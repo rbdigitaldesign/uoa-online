@@ -1,4 +1,4 @@
-media: 
+media:
   input: src/images
   output: docs/images
 content:
@@ -6,30 +6,32 @@ content:
     label: Issues
     type: file
     path: src/issues.md
-    fields: 
+    fields:
       - name: layout
         label: Layout
+        type: string
         hidden: true
       - name: title
         label: Issues
+        type: string
         hidden: true
       - name: issues
         label: Issues
         type: object
         list:
-          collapsible: 
+          collapsible:
             collapsed: true
-            summary: "{index}. {fields.Name}"
-        fields: 
+            summary: "{index}. {fields.name}"
+        fields:
           - name: name
             label: What's the issue?
             type: string
           - name: type
             label: Type
             type: select
-            options: 
+            options:
               multiple: false
-              values: ["Content Edit - Somethings Wrong","Bug - Somethings Weird", "Issue - Somethings Broken", "Feature - Make it better" ]
+              values: ["Content Edit - Somethings Wrong", "Bug - Somethings Weird", "Issue - Somethings Broken", "Feature - Make it better"]
           - name: description
             label: Description
             type: rich-text
@@ -39,29 +41,31 @@ content:
           - name: status
             label: Status
             type: select
-            options: 
+            options:
               multiple: false
               values: ["Open", "In Progress", "Closed"]
+
   - name: people
     label: Profiles
     type: collection
     path: src/people
-    view: 
-      fields: ["name"]
-      primary: Name
+    view:
+      fields: [name]
+      primary: name
+      sort: [name]
       default:
-        order: desc
-        sort: ["name"]
-    fields: 
+        sort: name
+        order: asc
+    fields:
       - name: name
         label: Name
         type: string
       - name: roles
         label: Roles
         type: select
-        options: 
+        options:
           multiple: true
-          values: ["Learning Designer", "Digital Education Developer", "Project Officer", "Manager Educational Design", "Learning Resource Designer", "Course Author", "Program Coordinator", ]
+          values: ["Learning Designer", "Digital Education Developer", "Project Officer", "Manager Educational Design", "Learning Resource Designer", "Course Author", "Program Coordinator"]
       - name: email
         label: Email Address
         type: string
@@ -70,27 +74,28 @@ content:
         type: string
       - name: socials
         label: Social Media
-        type: string       
+        type: string
       - name: linkedin
         label: LinkedIn
         type: string
       - name: body
         label: Bio text
         type: rich-text
- 
+
   - name: pages
     label: Pages
     type: collection
     path: src
     subfolders: false
-    view: 
-      fields: ["title", "filename"]
-      primary: Title
-      default: 
-        order: desc
-        sort: ["title", "filename"]
-    fields: 
-      - name: title 
+    view:
+      fields: [title]
+      primary: title
+      sort: [title]
+      default:
+        sort: title
+        order: asc
+    fields:
+      - name: title
         label: Page Name
         type: string
       - name: body
@@ -98,24 +103,29 @@ content:
         type: rich-text
       - name: layout
         label: Layout
+        type: string
         hidden: true
       - name: tags
         label: Tags
+        type: string
+        list: true
         hidden: true
+
   - name: courses
     label: Courses
     type: collection
     path: src/courses
-    view: 
-      fields: ["CourseName","DevCycle"]
+    view:
+      fields: [CourseName, DevCycle]
       primary: CourseName
-      default: 
+      sort: [DevCycle, CourseName]
+      default:
+        sort: DevCycle
         order: desc
-        sort: ["DevCycle","CourseName"]
-    fields: 
+    fields:
       - { name: CourseName, label: Course Name, type: string }
       - name: Programs
-        label: programs
+        label: Programs
         type: select
         options:
           multiple: true
@@ -128,64 +138,64 @@ content:
         type: select
         options:
           multiple: true
-          values: ["Review course description","Add learning experience","Review learning experience","Add assessment descriptions","Add snapshots","Add snapshot descriptions","Review snapshots","Add learning resources","Add learning resource descriptions","Download media resources","Review learning resources","Editorial review","Course ready to publish"]
+          values: ["Review course description", "Add learning experience", "Review learning experience", "Add assessment descriptions", "Add snapshots", "Add snapshot descriptions", "Review snapshots", "Add learning resources", "Add learning resource descriptions", "Download media resources", "Review learning resources", "Editorial review", "Course ready to publish"]
       - name: Team
         label: Team
         type: object
         list:
-          collapsible: 
+          collapsible:
             collapsed: true
             summary: "{index}. {fields.Name}"
-        fields: 
+        fields:
           - name: Name
             label: Name
             type: string
           - name: Role
             label: Role
             type: select
-            options: 
-              values: ["Course Author","Learning Designer","Digital Education Developer"]
+            options:
+              values: ["Course Author", "Learning Designer", "Digital Education Developer"]
           - name: Involvement
             label: Involvement
             type: select
-            options: 
-              values: ["Lead", "Collaborator", "Contributer"]
+            options:
+              values: ["Lead", "Collaborator", "Contributor"]
       - name: CLOs
         label: Course Learning Outcomes
         type: text
         list: true
-        options: 
+        options:
           rows: 1
           autoresize: true
       - name: Topics
         label: Topics
         type: text
         list: true
-        options: 
+        options:
           rows: 1
           autoresize: true
       - name: Assessments
         label: Assessments
         type: object
         list:
-          collapsible: 
+          collapsible:
             collapsed: true
             summary: "{index}. {fields.Name}"
-        fields: 
+        fields:
           - { name: Name, label: Name, type: string }
           - { name: Weighting, label: Weighting, type: number }
           - name: Type
             label: Type
-            type: select 
+            type: select
             options:
               multiple: true
-              values: ["Annotated Bibliography","Assessment Plan","Case Study","Concept Design","Creative Work","Critical Analysis","Data Collection and/or Analysis","Design Project","Discussion","Essay","Interactive Questions","Interview","Learning Journal","Linguistics Exercise","Literature Review","Media Task","Model","Multiple Choice Questions","Oral Defence","Peer Review","Performance","Persuasive Piece","Placement or Workplace-based Assessment","Portfolio","Problem Solving","Professional Simulation","Proposal","Report","Short Response Questions","Skills Demonstration","Thesis"]
+              values: ["Annotated Bibliography", "Assessment Plan", "Case Study", "Concept Design", "Creative Work", "Critical Analysis", "Data Collection and/or Analysis", "Design Project", "Discussion", "Essay", "Interactive Questions", "Interview", "Learning Journal", "Linguistics Exercise", "Literature Review", "Media Task", "Model", "Multiple Choice Questions", "Oral Defence", "Peer Review", "Performance", "Persuasive Piece", "Placement or Workplace-based Assessment", "Portfolio", "Problem Solving", "Professional Simulation", "Proposal", "Report", "Short Response Questions", "Skills Demonstration", "Thesis"]
           - { name: Description, label: Description, type: text }
       - name: Media
         label: Media
         type: object
         list:
-          collapsible: 
+          collapsible:
             collapsed: true
             summary: "{index}. {fields.Name}"
         fields:
@@ -193,34 +203,34 @@ content:
           - name: Type
             label: Type
             type: select
-            options: 
-              values: ['H5P','IMG','ECHO','YOUTUBE','IFRAME',]
+            options:
+              values: ["H5P", "IMG", "ECHO", "YOUTUBE", "IFRAME"]
           - { name: Link, label: Link, type: string }
-          - { name: Description, Description: Link, type: rich-text }
+          - { name: Description, label: Description, type: rich-text }
           - { name: Location, label: Location, type: string }
       - name: Snapshot
         label: Snapshot
         type: object
         list:
-          collapsible: 
+          collapsible:
             collapsed: true
             summary: "{index}. {fields.Name}"
         fields:
           - { name: Name, label: Name, type: string }
           - { name: Link, label: Link, type: string }
-          - { name: Description, Description: Link, type: rich-text }
+          - { name: Description, label: Description, type: rich-text }
           - { name: Location, label: Location, type: string }
       - name: Planning
         label: Planning
         type: object
         list:
-          collapsible: 
+          collapsible:
             collapsed: true
             summary: "{index}. {fields.Name}"
         fields:
           - { name: Name, label: Name, type: string }
           - { name: Link, label: Link, type: string }
-          - { name: Description, Description: Link, type: rich-text }
+          - { name: Description, label: Description, type: rich-text }
           - { name: Download, label: Download, type: string }
       - name: Jobs
         label: Jobs
@@ -229,4 +239,3 @@ content:
       - name: body
         label: Learning Experience
         type: rich-text
- 
