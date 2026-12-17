@@ -13,7 +13,6 @@ Description: >
   challenges. The course explores social entrepreneurship and social business
   worldwide.
 ToDo:
-  - Add learning experience
   - Review learning experience
   - Add snapshots
   - Add snapshot descriptions
@@ -27,7 +26,7 @@ ToDo:
 Team:
   - Name: Hussain Rammal
     Role: Course Author
-  - Role: Course Author
+    Involvement: Lead
   - Name: Rich Bartlett
     Role: Learning Designer
     Involvement: Lead
@@ -35,23 +34,29 @@ Team:
     Role: Digital Education Developer
     Involvement: Lead
 CLOs:
-  - Apply critical and analytical thinking skills to problems and dilemmas in
+  - >-
+    Apply critical and analytical thinking skills to problems and dilemmas in
     global corporate responsibility.
-  - Develop applied research skills to address a practical problem in global
+  - >-
+    Develop applied research skills to address a practical problem in global
     corporate responsibility, specifically through problem framing, literature
     research, data collection, analysis and interpretation, and the formulation
     of managerial recommendations.
-  - Engage in and contribute to online discussions to foster understanding and
+  - >-
+    Engage in and contribute to online discussions to foster understanding and
     application of team skills and collaborative practices within the context of
     global corporate responsibility.
-  - Synthesise knowledge and skills from international business, accounting,
+  - >-
+    Synthesise knowledge and skills from international business, accounting,
     finance, marketing, and management to inform decisions and strategies in
     corporate responsibility.
-  - Develop argumentation skills within contemporary debates in global corporate
+  - >-
+    Develop argumentation skills within contemporary debates in global corporate
     responsibility, such as the shareholder-stakeholder debate, strategic CSR,
     environmental and social dumping, social business, and social
     entrepreneurship.
-  - Understand the conceptual foundations in the field of corporate
+  - >-
+    Understand the conceptual foundations in the field of corporate
     responsibility and comprehend the complexity of corporate responsibility for
     global business.
 Topics:
@@ -79,7 +84,8 @@ Assessments:
     Weighting: 30
     Type:
       - Case Study
-    Description: This assessment involves a detailed analysis of a case study that
+    Description: >-
+      This assessment involves a detailed analysis of a case study that
       highlights the complexities of international business expansion. Learners
       focus on cultural differences, human resource management, and ethical
       considerations within global market settings. Learners have a chance to
@@ -87,7 +93,7 @@ Assessments:
       real-world business scenarios and applying theoretical concepts to
       identify strategic solutions.
   - Name: Business Advisory Report
-    Weighting: 40
+    Weighting: 30
     Type:
       - Report
     Description: >
@@ -99,13 +105,58 @@ Assessments:
     Weighting: 10
     Type:
       - Discussion
-    Description: Learners share their recommended solutions and justifications and
-      provide feedback to their peers on their work and how theu have understood
-      the issues discussed.
+    Description: >-
+      Learners share their recommended solutions and justifications and provide
+      feedback to their peers on their work and how theu have understood the
+      issues discussed.
 Media:
-  - {}
-Snapshot:
-  - {}
+  - Name: Sustainable Development Goals explorer
+    Type: IFRAME
+    Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/sustainable-development-goals
+    Description: >-
+      This interactive presents the 17 United Nations Sustainable Development
+      Goals as a clickable wheel. Selecting a goal reveals what it aims to
+      achieve alongside a real social enterprise working towards it, such as
+      Kidogo's affordable early childhood centres for Quality Education.
+
+
+      It sits within the lesson on defining social progress and applying systems
+      thinking, where the SDGs are positioned as a shared framework that lets
+      businesses align their own sustainability objectives with global outcomes.
+      Pairing each goal with a business example keeps the framework concrete and
+      shows learners that the goals are something organisations act on, not just
+      a policy list.
+
+
+      From a learning design perspective, learner-controlled exploration breaks
+      a large framework into manageable pieces and reduces cognitive load
+      compared with presenting all 17 goals as text. The SDG wheel also becomes
+      a recurring visual anchor across the course, preparing learners for the
+      first assessment, an individual research project on how an Australian
+      project contributes to one of the goals.
+  - Name: Diversity and the Sustainable Development Goals
+    Type: IFRAME
+    Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/diversity-and-sustainable-development-goals
+    Description: >-
+      This interactive revisits the SDG wheel through a diversity lens. Learners
+      can switch between an SDG view and a diversity view, and selecting a goal
+      surfaces evidence of how diversity connects to it, such as International
+      Finance Corporation data on the number of female-owned micro, small and
+      medium enterprises worldwide.
+
+
+      Placed in the module on negotiating diversity, it shows learners that
+      inclusion is not a separate agenda but is threaded through goals such as
+      gender equality, decent work and reduced inequality. Grounding each goal
+      in data helps learners build evidence-based arguments rather than relying
+      on general claims about the value of diversity.
+
+
+      Instructionally, reusing the familiar SDG wheel from Module 6 lowers the
+      learning curve and signals a deliberate connection between modules. The
+      toggle between views supports comparison and encourages learners to look
+      at the same framework from more than one perspective, reinforcing the
+      systems thinking approach that runs through the course.
 ---
 This course is designed to help students understand, critique, and apply corporate responsibility in the realities of global business. It brings together the ethical, strategic, and governance dimensions of corporate social responsibility (CSR) and corporate social performance (CSP), with a consistent focus on the practical dilemmas organisations face when operating across borders, cultures, and regulatory environments.
 
