@@ -162,7 +162,7 @@ Snapshot:
       the learning experience practical, engaging, and highly applicable to
       real-life marketing scenarios.
 Planning:
-  - Name: Course Catalogie
+  - Name: Course Catalogue
     Link: Intro-marketing-course-catalogue.jpg
     Description: >-
       The course catalogue artefact operates at an operational level. It
