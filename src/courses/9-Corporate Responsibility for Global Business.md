@@ -252,6 +252,39 @@ Snapshot:
       learners define their own role in corporate responsibility. Ending the
       course with reflective, future-focused content encourages transfer of
       learning beyond the assessment and into professional practice.
+Planning:
+  - Name: Course map
+    Link: CSR-course-map.jpg
+    Description: >-
+      The course map charts the student journey week by week across the
+      trimester. The top band tracks the four assessments from release to due
+      date, so assessment load can be read against the weekly topics beneath it.
+
+
+      Below the timeline, each module is split into new content and existing
+      content columns. This made it possible to see at a glance which lessons
+      could be adapted from the original on-campus course and which needed to be
+      written from scratch, and where interactives, knowledge checks,
+      discussions and HSP activities would sit in each lesson.
+
+
+      As a planning tool it supported scoping conversations with the course
+      author, kept the build team aligned on what was new work, and made gaps in
+      the sequence easy to spot before development started.
+  - Name: Course catalogue
+    Link: CSR-course-catalogue.jpg
+    Description: >-
+      The course catalogue sits at a more granular level than the course map.
+      Every lesson question is laid out as a card, followed by its orientation,
+      H3 and H4 headings, examples, readings, practice tasks and discussions,
+      colour coded by activity type.
+
+
+      This artefact was primarily a working tool for the learning designer and
+      course author. It shows how each lesson builds from an orienting question
+      through theory and examples to application, and it was used to agree
+      lesson structure, flag where the subject matter expert needed to supply
+      examples or case studies, and track content as it moved into development.
 ---
 This course is designed to help students understand, critique, and apply corporate responsibility in the realities of global business. It brings together the ethical, strategic, and governance dimensions of corporate social responsibility (CSR) and corporate social performance (CSP), with a consistent focus on the practical dilemmas organisations face when operating across borders, cultures, and regulatory environments.
 
