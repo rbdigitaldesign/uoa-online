@@ -25,22 +25,27 @@ Team:
     Involvement: Collaborator
   - Name: Rea Bachtis
     Role: Course Author
-    Involvement: Contributer
+    Involvement: Contributor
   - Name: Rich Bartlett
     Role: Learning Designer
     Involvement: Lead
 CLOs:
-  - Analyse your personal professional development using professional reflective
+  - >-
+    Analyse your personal professional development using professional reflective
     practices.
   - Explain the role of ethics in professions.
-  - Analyse and represent your personal professional learning ecosystem
+  - >-
+    Analyse and represent your personal professional learning ecosystem
     (incorporating formal and informal sources of learning.
-  - Reflect on the nature of their involvement in cooperative learning processes.
+  - >-
+    Reflect on the nature of their involvement in cooperative learning
+    processes.
 Topics:
   - What is Personal Professional Development?
   - Ethics
   - Ethical Decision-Making
-  - Skills to help you develop self-awareness in personal and professional
+  - >-
+    Skills to help you develop self-awareness in personal and professional
     contexts
   - Managing work groups and teams
   - Professional Development
@@ -56,14 +61,16 @@ Assessments:
     Type:
       - Case Study
       - Proposal
-    Description: This assessment helps learners develop an understanding of ethical
+    Description: >-
+      This assessment helps learners develop an understanding of ethical
       behaviour in an entrepreneurial business context.
   - Name: Personal professional development plan
     Weighting: 25
     Type:
       - Learning Journal
       - Proposal
-    Description: These three tasks aim to provide learners with a self-assessment to
+    Description: >-
+      These three tasks aim to provide learners with a self-assessment to
       determine their potential areas of development as a professional person.
       The Personal Professional Development Action Plan that aims to help them
       set career goals, create strategies to improving your knowledge and
@@ -72,17 +79,19 @@ Assessments:
     Weighting: 30
     Type:
       - Portfolio
-    Description: Developing a personal and professional portfolio learners make
-      connections between people, networks, professional communities, skills,
-      and further professional development.
+    Description: >-
+      Developing a personal and professional portfolio learners make connections
+      between people, networks, professional communities, skills, and further
+      professional development.
   - Name: Cooperative learning - Problem solution
     Weighting: 25
     Type:
       - Problem Solving
-    Description: This assessment challenges learners to work cooperatively to
-      develop possible solutions to challenges. Using the discussion tool,
-      learners are asked to develop sustainable pratcices and learn to cooperate
-      effectively in the process.
+    Description: >-
+      This assessment challenges learners to work cooperatively to develop
+      possible solutions to challenges. Using the discussion tool, learners are
+      asked to develop sustainable pratcices and learn to cooperate effectively
+      in the process.
 Media:
   - Name: What is a learning ecosystem?
     Type: YOUTUBE
@@ -185,48 +194,53 @@ Media:
   - Name: Which school of ethics do you lean towards?
     Type: IFRAME
     Link: https://lti-adx.adelaide.edu.au/online-programs/ethics-quiz/#
-    Description: Learners are asked to find out which ethical framework or
-      perspective drives their choices. The results help learners unpack beliefs
-      they are strongly aware of (explicit principles) and others may be a
-      surprise to see (implicit principles).
+    Description: >-
+      Learners are asked to find out which ethical framework or perspective
+      drives their choices. The results help learners unpack beliefs they are
+      strongly aware of (explicit principles) and others may be a surprise to
+      see (implicit principles).
     Location: https://myuni.adelaide.edu.au/courses/76549/pages/lesson-2-dot-1-2-ethical-theories
   - Name: "Tutorial activity 1.3: How to Respond to an Ethical Dilemma"
     Type: IFRAME
     Link: https://uamediaprod.github.io/oua/ppd-scenario-table
-    Description: In this interactive learners are asked how they would respond in
-      three scenarios. There are no right or wrong answers, the aim is to help
+    Description: >-
+      In this interactive learners are asked how they would respond in three
+      scenarios. There are no right or wrong answers, the aim is to help
       facilitate discussiong and compare selections in tutorial session with the
       tutor and other students.
     Location: https://myuni.adelaide.edu.au/courses/76549/pages/lesson-3-dot-3-how-do-i-respond-to-a-request-to-implement-an-unethical-decision
   - Name: The Work-life Balance Wheel
     Type: IFRAME
     Link: https://uamediaprod.github.io/oua/wheel-of-life-radargraph/?d=wheel
-    Description: The Work-life Balance Wheel is a simple but powerful tool that
-      helps learners visualise all the important areas of their life at once.
-      The wheel helps learners understand which of areas of life are flourishing
-      and which ones need the most work.
+    Description: >-
+      The Work-life Balance Wheel is a simple but powerful tool that helps
+      learners visualise all the important areas of their life at once. The
+      wheel helps learners understand which of areas of life are flourishing and
+      which ones need the most work.
     Location: https://myuni.adelaide.edu.au/courses/76549/pages/lesson-9-dot-3-why-is-a-work-life-balance-essential?module_item_id=2680812
 Snapshot:
   - Name: "Lesson 1.1.2: The PPD journey"
     Link: 018_Page_module_1_what_is_personal_professional_development_lesson_1_1_2_the_ppd_journey.png
-    Description: This lesson uses relatable and a non binary persona and
-      storytelling to illustrate personal and professional development (PPD)
-      concepts. Sarah and Alex's distinct journeys make abstract ideas tangible
-      and relatable, helping learners connect the principles to their own
-      experiences. Storytelling provides context, while visual aids and MBTI
-      insights offer clear, structured examples of development paths, making the
-      content engaging and actionable.
+    Description: >-
+      This lesson uses relatable and a non binary persona and storytelling to
+      illustrate personal and professional development (PPD) concepts. Sarah and
+      Alex's distinct journeys make abstract ideas tangible and relatable,
+      helping learners connect the principles to their own experiences.
+      Storytelling provides context, while visual aids and MBTI insights offer
+      clear, structured examples of development paths, making the content
+      engaging and actionable.
   - Name: "Lesson 1.6: What does it mean to be professional?"
     Link: 030_Page_module_1_what_is_personal_professional_development_lesson_1_6_what_does_it_mean_to_be_professional_.png
-    Description: The interactive slideshow, combined with a downloadable PDF,
-      balances engagement and accessibility while adhering to the university's
-      style guide for colours and fonts. This alignment reinforces brand
-      consistency and professional standards, offering a cohesive visual
-      identity. The slideshow encourages active, self-paced learning, while the
-      PDF ensures inclusivity for those preferring static or offline materials.
-      By catering to diverse learning styles and incorporating real-world
-      professional tools, this dual format provides a clear, accessible, and
-      brand-aligned learning experience.
+    Description: >-
+      The interactive slideshow, combined with a downloadable PDF, balances
+      engagement and accessibility while adhering to the university's style
+      guide for colours and fonts. This alignment reinforces brand consistency
+      and professional standards, offering a cohesive visual identity. The
+      slideshow encourages active, self-paced learning, while the PDF ensures
+      inclusivity for those preferring static or offline materials. By catering
+      to diverse learning styles and incorporating real-world professional
+      tools, this dual format provides a clear, accessible, and brand-aligned
+      learning experience.
   - Name: "Lesson 2.1.2: Ethical theories"
     Link: 037_Page_module_2_ethics_lesson_2_1_2_ethical_theories.png
     Description: >-
@@ -256,8 +270,9 @@ Snapshot:
       judgement. By weighing competing pressures, consequences and
       responsibilities, students practise navigating ambiguity and develop the
       confidence to justify ethical decisions in professional contexts.
-  - Name: "Lesson 3.3: How do I respond to a request to implement an unethical
-      decision?"
+  - Name: >-
+      Lesson 3.3: How do I respond to a request to implement an unethical
+      decision?
     Link: 047_Page_module_3_ethical_decision_making_lesson_3_3_how_do_i_respond_to_a_request_to_implement_an_unethical_.png
     Description: >-
       This lesson explores how individuals can respond when asked to act
@@ -327,7 +342,8 @@ Snapshot:
       strategies.
   - Name: "Lesson 5.2.1: How to develop your portfolio using MS Sway"
     Link: 064_Page_module_5_how_metacognition_contributes_to_your_learning_as_well_as_your_ppd_lesson_5_2_1_how_to_deve.png
-    Description: This page guides students in creating professional portfolios with
+    Description: >-
+      This page guides students in creating professional portfolios with
       Microsoft Sway, offering clear instructions, a tutorial video, and a
       ready-to-use template. It highlights Sway’s intuitive design, multimedia
       integration, and export options, ensuring students can effectively
@@ -379,7 +395,8 @@ Snapshot:
       their own balance and identify areas for improvement.
   - Name: "Lesson 10.2.1: Importance of diversity and inclusion in the workplace"
     Link: 109_Page_module_10_the_importance_of_diversity_and_innovation_in_the_workplace_lesson_10_2_1_importance_of_di.png
-    Description: This lesson demonstrates a collaborative team effort where learning
+    Description: >-
+      This lesson demonstrates a collaborative team effort where learning
       designers crafted the core content on diversity and inclusion, including
       its legal, ethical, and societal significance, while the media team
       visualised complex data using figures and charts based on the Diversity
