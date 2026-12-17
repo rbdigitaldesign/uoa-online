@@ -269,6 +269,27 @@ Snapshot:
       that confidence comes from repetition sets expectations, and the
       structured steps give them a reliable scaffold for the probability and
       hypothesis testing case study.
+Planning:
+  - Name: Course map
+    Link: DA-course-map.jpg
+    Description: >-
+      The course map charts the student experience across the trimester. The
+      assessment band shows the weekly quizzes running alongside the three
+      larger tasks, with notes on how the lowest quiz scores are dropped to
+      accommodate illness or missed weeks.
+
+
+      Beneath the timeline, every lesson is broken into its orientation,
+      definitions, worked examples, graphs, videos, practice tasks and lesson
+      summary. Because Data Analytics I is an introductory statistics course for
+      learners who may be anxious about maths, the map was used to check that
+      each new concept was introduced with a plain language definition, followed
+      by a worked example and then an Excel based practice task.
+
+
+      The map also made it easy to see where content was heavy, prompting
+      decisions such as splitting dense weeks into more manageable lessons and
+      identifying where animations and bespoke videos would do the most work.
 Jobs:
   - Media Missing
   - Learning Experience
