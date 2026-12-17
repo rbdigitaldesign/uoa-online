@@ -20,10 +20,7 @@ Description: >
   unpredictable environments, to influence outcomes more profoundly than linear
   or mechanistic thinking can.
 ToDo:
-  - Add learning experience
   - Review learning experience
-  - Add snapshots
-  - Add snapshot descriptions
   - Review snapshots
   - Add learning resources
   - Add learning resource descriptions
@@ -42,17 +39,23 @@ Team:
     Role: Digital Education Developer
     Involvement: Lead
 CLOs:
-  - Combine the elements of complexity and systems with the role of
+  - >-
+    Combine the elements of complexity and systems with the role of
     connectedness to gain a better insight into local and global issues.
-  - Discriminate between the structural components of systems and how they shape
+  - >-
+    Discriminate between the structural components of systems and how they shape
     system behaviour.
-  - Choose appropriate system locations to intervene when system change is
+  - >-
+    Choose appropriate system locations to intervene when system change is
     required.
-  - Ccompare and resolve the archetypal patterns of systems dynamics that may
+  - >-
+    Ccompare and resolve the archetypal patterns of systems dynamics that may
     give rise to unintended consequences of systems interventions.
-  - Propose systems interventions in an insightful way within identified
+  - >-
+    Propose systems interventions in an insightful way within identified
     boundaries.
-  - Diagnose uncertain, messy systems environments and the issues that emerge
+  - >-
+    Diagnose uncertain, messy systems environments and the issues that emerge
     from complex living systems.
 Topics:
   - Introduction to systems and systems thinking
@@ -83,8 +86,9 @@ Assessments:
     Weighting: 25
     Type:
       - Short Response Questions
-    Description: In this assessment learners apply the theory of systems archetypes
-      to a real-world scenario derived from their experience. By exploring the
+    Description: >-
+      In this assessment learners apply the theory of systems archetypes to a
+      real-world scenario derived from their experience. By exploring the
       application of systems archetypes, leaners deepen their understanding of
       systemic behaviours, dynamics, and interdependencies, fostering insights
       that can contribute to effective problem-solving and decision-making
@@ -93,35 +97,39 @@ Assessments:
     Weighting: 25
     Type:
       - Report
-    Description: "This assessment requires learners to apply systems thinking to
-      give policy advice on a significant social issue, emphasising the
-      interrelation and interdependence of system parts. They must evaluate
-      recommendations for change, gaining insights into systemic behaviours and
-      intervention leverage points. "
+    Description: >-
+      This assessment requires learners to apply systems thinking to give policy
+      advice on a significant social issue, emphasising the interrelation and
+      interdependence of system parts. They must evaluate recommendations for
+      change, gaining insights into systemic behaviours and intervention
+      leverage points. 
   - Name: Case Study Discussions
     Weighting: 25
     Type:
       - Case Study
-    Description: "This assessment presents various case studies that offer
-      opportunities for learners to apply systems thinking. Through practical
-      exercises and real-world scenarios they deepen their understanding of how
-      systems operate, from visible elements to deeply rooted structures and
-      recurring patterns. Engaging with multi-dimensional aspects of systems,
-      they refine their analytical abilities and written communication skills. "
+    Description: >-
+      This assessment presents various case studies that offer opportunities for
+      learners to apply systems thinking. Through practical exercises and
+      real-world scenarios they deepen their understanding of how systems
+      operate, from visible elements to deeply rooted structures and recurring
+      patterns. Engaging with multi-dimensional aspects of systems, they refine
+      their analytical abilities and written communication skills. 
   - Name: Reflective Journal
     Weighting: 25
     Type:
       - Learning Journal
-    Description: "For this task learners critically engage with the course topics
-      and how they interrelate within the context of a system. Learners are
-      asked to go beyond a passive recollection of the course content and are
-      invited to explore and reflect on their growth in Systems Thinking. "
+    Description: >-
+      For this task learners critically engage with the course topics and how
+      they interrelate within the context of a system. Learners are asked to go
+      beyond a passive recollection of the course content and are invited to
+      explore and reflect on their growth in Systems Thinking. 
 Media:
   - Name: Traditional vs Systems thinking
     Type: IMG
     Link: STCW_M1_0080_Traditional vs Systems thinking.png
-    Description: This composite image showcases two contrasting diagrams. On the
-      left, a series of straight arrows flowing neatly from top to bottom depict
+    Description: >-
+      This composite image showcases two contrasting diagrams. On the left, a
+      series of straight arrows flowing neatly from top to bottom depict
       traditional linear thinking, illustrating a single-path progression from
       problem to solution. On the right, a complex, interconnected web of
       multi-directional arrows and nodes represents systems thinking, indicating
@@ -130,12 +138,132 @@ Media:
   - Name: Explanation of the Cynefin Model
     Type: ECHO
     Link: https://echo360.net.au/media/7806a938-131e-497a-801b-125ae26f22d1/public?autoplay=false&automute=false
-    Description: "Introducing the Cynefin model: a decision-making framework that
-      effectively helps you tackle complex issues."
+    Description: >-
+      Introducing the Cynefin model: a decision-making framework that
+      effectively helps you tackle complex issues.
     Location: https://myuni.adelaide.edu.au/courses/88449/pages/lesson-1-dot-2-how-is-the-world-changing?module_item_id=3186448
 Snapshot:
   - Name: "Lesson 1.3: How can you see systems in the world around you?"
     Link: 019_Page_module_1_systems_thinking_and_complexity_lesson_1_3_how_can_you_see_systems_in_the_world_around_you_.png
+    Description: >-
+      This lesson helps learners start seeing systems in the world around them.
+      Using Yellowstone National Park as an anchor case, it shows how familiar
+      things such as animals, rivers and people can be described as parts of
+      interconnected systems.
+
+
+      An H5P activity, Nouns in action, asks learners to build short systems
+      narratives from the Yellowstone case, and videos show how the removal and
+      later reintroduction of wolves rippled through the whole ecosystem, before
+      the lesson broadens out to the idea of a trophic cascade.
+
+
+      Instructionally, introducing a single rich case early gives learners a
+      shared reference point that is revisited throughout the course. Asking
+      them to construct their own narratives encourages active sense-making and
+      builds the habit of looking for connections rather than isolated parts.
+  - Name: "Lesson 2.2: How do we visually represent systems?"
+    Link: 032_Page_module_2_representing_systems_lesson_2_2_how_do_we_visually_represent_systems_.png
+    Description: >-
+      This lesson introduces the two core diagramming tools of systems thinking:
+      stock and flow diagrams, which show what accumulates in a system and how
+      it changes over time, and causal loop diagrams, which map cause-and-effect
+      relationships and feedback loops. Clear definitions draw on Donella
+      Meadows, with everyday examples such as a pile of firewood or a person's
+      motivation.
+
+
+      A video explains how stock and flow diagrams work, and learners then
+      practise by creating their own diagram of the eagle population in
+      Yellowstone National Park, the case that threads through the course.
+
+
+      Instructionally, the lesson pairs explanation with immediate application.
+      Building a diagram from a familiar case turns abstract notation into a
+      practical skill, and introducing both tools early gives learners a shared
+      visual language they use in every later module, including the archetypes
+      and interventions.
+  - Name: "Lesson 4.2: Exploring the layers of the systems iceberg"
+    Link: 057_Page_module_4_mental_models_and_the_systems_iceberg_lesson_4_2_exploring_the_layers_of_the_systems_iceber.png
+    Description: >-
+      This lesson uses the systems iceberg to separate what is visible in a
+      system from what drives it. Above the waterline are events and patterns
+      that can be observed and measured; below are the systemic structures and
+      mental models that produce them.
+
+
+      Each layer is illustrated with a staged visual of the iceberg and
+      real-world examples from healthcare and international business, so
+      learners can see how the same model applies across the different
+      disciplines in the cohort.
+
+
+      The iceberg works as a cognitive scaffold. Revealing the model layer by
+      layer reduces cognitive load and encourages learners to look past surface
+      events to underlying causes, a habit of thinking that underpins the root
+      cause analysis and intervention work in later modules.
+  - Name: "Lesson 6.4: Archetype - Fixes that fail"
+    Link: 083_Page_module_6_systems_archetypes_part_1_lesson_6_4_archetype_fixes_that_fail.png
+    Description: >-
+      This lesson introduces one of the most common systems archetypes, fixes
+      that fail, where a quick solution relieves a problem in the short term but
+      makes it worse over time. It opens with a relatable analogy: taking
+      painkillers for a sore knee and continuing to jog on an underlying injury.
+
+
+      A short video explains the archetype's causal loop structure, followed by
+      a brief summary, strategies for addressing it, its links to complexity,
+      and an activity where learners craft and diagram their own fixes that fail
+      scenario.
+
+
+      The lesson follows a consistent pattern used for each of the ten
+      archetypes across Modules 6 and 7: analogy, video, diagram, strategies and
+      application. This predictable structure lets learners focus on the content
+      rather than the format, and asking them to build their own scenario moves
+      them from recognising an archetype to applying it to situations they know.
+  - Name: "Lesson 9.1: What are Meadows' 12 intervention points?"
+    Link: 113_Page_module_9_interventions_part_1_lesson_9_1_what_are_meadows_12_intervention_points_.png
+    Description: >-
+      This lesson introduces Donella Meadows' 12 intervention points, a
+      framework for deciding where to act in a system to create lasting change.
+      It challenges the instinct to 'pick the low-hanging fruit', explaining why
+      quick fixes often fall short and why the most effective intervention
+      points are often counterintuitive.
+
+
+      A video introduces the full set of intervention points, which then
+      structures this module and the next as learners work through low, medium
+      and high-leverage interventions in turn, each with its own short
+      explainer.
+
+
+      Instructionally, this lesson acts as an advance organiser. Presenting the
+      whole framework first gives learners a mental map of what is coming, and
+      linking interventions back to the archetypes and the systems iceberg helps
+      them integrate earlier concepts into a practical toolkit for change.
+  - Name: >-
+      Lesson 11.3: Where can we see examples of complex adaptive systems around
+      us?
+    Link: 130_Page_module_11_adding_complexity_to_systems_thinking_lesson_11_3_where_can_we_see_examples_of_complex_ada.png
+    Description: >-
+      This lesson explores complex adaptive systems through examples learners
+      encounter every day: natural ecosystems, human social systems, transport
+      networks and the internet, along with the ethical considerations of
+      intervening in them.
+
+
+      It opens with an audio story, Gecko's complaint, in which a sleepless
+      lizard sets off a chain of events in a village that a wise chief must
+      unravel. The story illustrates how small actions and interactions within a
+      system can lead to surprising outcomes.
+
+
+      From a learning design perspective, storytelling makes an abstract idea
+      memorable and accessible. Using a narrative rather than a diagram to
+      introduce emergence offers a different way into the concept, and it shows
+      the course's use of varied media, including audio, to keep engagement high
+      late in the course.
 ---
 This course is designed to support students in developing the capability to work effectively in complex, uncertain, and interconnected environments by moving beyond traditional linear problem-solving approaches. Systems thinking is positioned as both a conceptual framework and a practical discipline, with deliberate application to health service management and international business contexts.
 
