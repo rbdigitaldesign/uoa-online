@@ -124,7 +124,7 @@ Media:
     Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-4-dot-3-what-are-supply-curves?module_item_id=3024831
   - Name: Mr A's healthcare journey
     Type: H5P
-    Link: https://adelaide.h5p.com/lti/542374/content/1291914203989186309
+    Link: https://adelaide.h5p.com/content/1291914203989186309/embed
     Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-6-dot-4-how-does-australia-finance-health?module_item_id=3051613
   - Name: The Cost-Effectiveness Acceptability Curve (CEAC)
     Type: H5P
