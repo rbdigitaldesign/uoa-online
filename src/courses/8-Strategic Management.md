@@ -220,6 +220,23 @@ Planning:
       path reached a meaningful outcome, kept the decision points aligned with
       the business-level strategy content, and gave developers a clear
       specification for building the H5P branching scenario.
+  - Name: Course map
+    Link: SM-course-map.jpg
+    Description: >-
+      The course map sets out the assessment timeline and the lesson questions
+      for each week of the trimester. The assessment band shows the paired
+      tasks, from the strategic analysis showcase and written report through to
+      the strategic concept poster, analytical report, and CEO level
+      presentation with peer review.
+
+
+      Beneath it, each week's topic is broken into lesson questions that move
+      from foundations of strategy and planning, through strategic inputs and
+      formulation at business and corporate level, to implementation,
+      governance, strategic leadership and innovation. Framing every lesson as a
+      question gave the course a consistent inquiry based structure and made it
+      easy to check alignment between lessons and the assessments they prepare
+      learners for.
 Jobs:
   - Media
   - Learning Experience
