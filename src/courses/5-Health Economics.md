@@ -73,7 +73,7 @@ Assessments:
     Type:
       - Multiple Choice Questions
     Description: >-
-      This assessment provides learners with a regular check-in to ensures that
+      This assessment provides learners with a regular check-in to ensure that
       concepts from the course material have been understood.
   - Name: Discussion Paper
     Weighting: 30
@@ -82,7 +82,7 @@ Assessments:
     Description: >-
       Learners demonstrate their understanding of the current Australian context
       of healthcare expenditure, and describe how they propose to change this
-      and the aniticipated impact on future expenditure and healthcare equity.
+      and the anticipated impact on future expenditure and healthcare equity.
   - Name: Economic evaluation
     Weighting: 20
     Type:
