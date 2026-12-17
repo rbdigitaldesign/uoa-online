@@ -48,9 +48,11 @@ CLOs:
   - Describe the fundamental concepts of economics.
   - Relate economic principles to the healthcare industry.
   - Explain the economic rationale behind various health policies.
-  - Understand economic principles such as demand and supply, elasticity, market
+  - >-
+    Understand economic principles such as demand and supply, elasticity, market
     failure and regulation.
-  - Understand the fundamentals of health economic evaluation, particularly
+  - >-
+    Understand the fundamentals of health economic evaluation, particularly
     cost-effectiveness analysis.
 Topics:
   - What is economics?
@@ -70,22 +72,24 @@ Assessments:
     Weighting: 50
     Type:
       - Multiple Choice Questions
-    Description: This assessment provides learners with a regular check-in to
-      ensures that concepts from the course material have been understood.
+    Description: >-
+      This assessment provides learners with a regular check-in to ensures that
+      concepts from the course material have been understood.
   - Name: Discussion Paper
     Weighting: 30
     Type:
       - Critical Analysis
-    Description: Learners demonstrate their understanding of the current Australian
-      context of healthcare expenditure, and describe how they propose to change
-      this and the aniticipated impact on future expenditure and healthcare
-      equity.
+    Description: >-
+      Learners demonstrate their understanding of the current Australian context
+      of healthcare expenditure, and describe how they propose to change this
+      and the aniticipated impact on future expenditure and healthcare equity.
   - Name: Economic evaluation
     Weighting: 20
     Type:
       - Report
-    Description: Learners critically review a published economic evaluation and
-      comment on the validity and relevance of the findings.
+    Description: >-
+      Learners critically review a published economic evaluation and comment on
+      the validity and relevance of the findings.
 Media:
   - Name: "Resources analogy: Making a cake"
     Type: YOUTUBE
@@ -100,17 +104,20 @@ Media:
     Link: ZUnflsu2m7E
     Description: Presentation and use of mind map to explain the case study
     Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-12-dot-1-is-your-health-service-efficient?module_item_id=3056818
-  - Name: Acute Cost Weights data in the NHCDC Round 24 spreadsheet (Interactive
+  - Name: >-
+      Acute Cost Weights data in the NHCDC Round 24 spreadsheet (Interactive
       Video)
     Type: H5P
     Link: https://adelaide.h5p.com/lti/542374/content/1291885598474530539
     Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-2-dot-5-understanding-activity-based-funding-abf-in-public-hospitals?module_item_id=2987161
-  - Name: Work out the utility using the Standard Gamble (SG), Time Trade-Off (TTO),
+  - Name: >-
+      Work out the utility using the Standard Gamble (SG), Time Trade-Off (TTO),
       and Multi-Attribute Utility Instrument (MAUI) methods
     Type: IFRAME
     Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/health-utility
     Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-3-dot-4-how-to-measure-utility-values?module_item_id=3003721
-  - Name: Changes in supply - movement along the supply curve or a shift of the
+  - Name: >-
+      Changes in supply - movement along the supply curve or a shift of the
       supply curve?
     Type: H5P
     Link: https://adelaide.h5p.com/lti/542374/content/1291909630264810729
@@ -134,7 +141,8 @@ Media:
 Snapshot:
   - Name: "Lesson 2.1: What is a resource?"
     Link: 026_Page_module_2_economic_resources_lesson_2_1_what_is_a_resource_.png
-    Description: The 'What are economic resources?' segment in this lesson was a
+    Description: >-
+      The 'What are economic resources?' segment in this lesson was a
       collaborative innovation, conceptualised from scratch and refined through
       iterative storyboarding sessions with subject matter experts (SMEs). Input
       from the media team played a crucial role in transforming the initial idea
@@ -148,7 +156,8 @@ Snapshot:
       test student knowledge in a drag and drop h5p.
   - Name: "Lesson 3.4: How to measure utility values?"
     Link: 043_Page_module_3_economic_health_outcomes_lesson_3_4_how_to_measure_utility_values_.png
-    Description: This lesson explores utility measurement in health economics, using
+    Description: >-
+      This lesson explores utility measurement in health economics, using
       methods like Standard Gamble, Time Trade-Off, and Multi-Attribute Utility
       Instruments. Students apply these methods through vignette activities,
       comparing subjective utility estimates and discussing findings.
@@ -156,10 +165,11 @@ Snapshot:
       lesson thoughtfully addresses the sensitive nature of health scenarios.
   - Name: "Lesson 8.1: What are key components in an economic evaluation?"
     Link: 089_Page_module_8_introduction_to_economic_evaluation_lesson_8_1_what_are_key_components_in_an_economic_evalu.png
-    Description: This lesson introduces the PICOC framework—Population,
-      Intervention, Comparator, Outcomes, and Costs—using a creative peacock
-      graphic to enhance engagement with the acronym. Developed collaboratively
-      with subject matter experts and the media team, the design combines
+    Description: >-
+      This lesson introduces the PICOC framework—Population, Intervention,
+      Comparator, Outcomes, and Costs—using a creative peacock graphic to
+      enhance engagement with the acronym. Developed collaboratively with
+      subject matter experts and the media team, the design combines
       storytelling and visual appeal to simplify complex healthcare evaluations.
       Real-world examples, such as treatment-resistant depression studies, and
       interactive activities provide practical context, encouraging active
@@ -181,6 +191,37 @@ Snapshot:
 
       *   This approach bridges theory and practice, enhancing critical thinking
       and decision-making skills.
+Planning:
+  - Name: Course map
+    Link: HE-course-map.jpg
+    Description: >-
+      The course map charts the online course week by week, with the assessment
+      timeline across the top and the lesson structure below. Each lesson card
+      is followed by its orientation, readings, examples, practice tasks, mini
+      quizzes, discussions and interactive session, colour coded by activity
+      type.
+
+
+      Health Economics introduces a lot of technical vocabulary and modelling,
+      from elasticity and market failure through to QALYs, decision trees and
+      Markov models. The map was used to sequence these concepts so each one
+      builds on the last, and to plan where interactives, animations and
+      practice calculations would help learners work through the more abstract
+      material.
+  - Name: Course catalogue
+    Link: HE-course-catalogue.jpg
+    Description: >-
+      The course catalogue documents the existing on-campus course before
+      redesign. It records the weekly topics, readings, lecture and tutorial
+      recordings, practicals, worked solutions and assessments, with links back
+      to the original course site.
+
+
+      This was the starting point for the online design. Mapping every existing
+      resource made it clear what could be reused, what needed to be rewritten
+      for online learners, and which concepts were carried mainly by live
+      lectures and tutorials and would need new interactive or worked example
+      content to replace them.
 ---
 Health economics is designed as a structured twelve-module learning journey that progressively builds students’ capability to understand, analyse, and apply economic thinking within real healthcare contexts. Early modules establish foundational concepts, including scarcity, choice, opportunity cost, and the trade-offs between equity and efficiency, before extending these ideas into healthcare-specific contexts such as economic health outcomes, healthcare as a market, market failure, government intervention, and the organisation and financing of healthcare systems. Together, these modules provide students with a coherent mental model of how the healthcare industry operates and how economics shapes decision-making within it.
 
