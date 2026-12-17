@@ -108,7 +108,7 @@ Media:
       Acute Cost Weights data in the NHCDC Round 24 spreadsheet (Interactive
       Video)
     Type: H5P
-    Link: https://adelaide.h5p.com/lti/542374/content/1291885598474530539
+    Link: https://adelaide.h5p.com/content/1291885598474530539/embed
     Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-2-dot-5-understanding-activity-based-funding-abf-in-public-hospitals?module_item_id=2987161
   - Name: >-
       Work out the utility using the Standard Gamble (SG), Time Trade-Off (TTO),
