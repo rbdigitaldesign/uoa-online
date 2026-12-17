@@ -17,7 +17,6 @@ Description: >
   the course, students will know how to use statistics, the limitations of
   statistical inference and the ethics of data analysis and statistics.
 ToDo:
-  - Add learning experience
   - Review learning experience
   - Add snapshots
   - Add snapshot descriptions
@@ -42,12 +41,15 @@ Team:
     Role: Learning Designer
     Involvement: Lead
 CLOs:
-  - Apply correctly a variety of statistical techniques, both descriptive and
+  - >-
+    Apply correctly a variety of statistical techniques, both descriptive and
     inferential.
-  - Interpret, in plain language, the application and outcomes of statistical
+  - >-
+    Interpret, in plain language, the application and outcomes of statistical
     techniques.
   - Interpret computer output and use it to solve problems.
-  - Recognise inappropriate use or interpretation of statistics in other
+  - >-
+    Recognise inappropriate use or interpretation of statistics in other
     courses, in the media and in life in general and comment critically on the
     appropriateness of this use of statistics.
 Topics:
@@ -67,33 +69,100 @@ Assessments:
     Weighting: 20
     Type:
       - Multiple Choice Questions
-    Description: These quizzes have been designed to assess learners understanding
-      of statistical and mathematical concepts.
+    Description: >-
+      These quizzes have been designed to assess learners understanding of
+      statistical and mathematical concepts.
   - Name: Descriptive stats case study
     Weighting: 25
     Type:
       - Case Study
-    Description: This assessment allows learners to showcase their skills in
-      descriptive statistics using visual and quantitative tools to explore and
-      analyse data.
+    Description: >-
+      This assessment allows learners to showcase their skills in descriptive
+      statistics using visual and quantitative tools to explore and analyse
+      data.
   - Name: Probability & hypothesis testing case study
+    Weighting: 30
+    Type:
+      - Case Study
+    Description: >-
+      This assessment asks learners to apply their statistical skills to draw
+      conclusions about a population from samples.
+  - Name: Association and regression case study
     Weighting: 25
     Type:
       - Case Study
-    Description: This assessment asks learners to apply their statistical skills to
-      draw conclusions about a population from samples.
-  - Name: Assocation and regression case study
-    Weighting: 25
-    Type:
-      - Case Study
-    Description: This assignment evaluates learners understanding of the
-      relationships between two variables and building a simple linear
-      regression model and demonstrate graphical and numerical presentation and
-      evaluation of their results.
+    Description: >-
+      This assignment evaluates learners understanding of the relationships
+      between two variables and building a simple linear regression model and
+      demonstrate graphical and numerical presentation and evaluation of their
+      results.
 Media:
-  - {}
-Snapshot:
-  - {}
+  - Name: Using statistics to explain the justice system
+    Type: YOUTUBE
+    Link: xDcvMCveB6s
+    Description: >-
+      In this video, course author Virginie Masson uses the justice system to
+      explain hypothesis testing. A trial starts from the presumption of
+      innocence, just as a test starts from the null hypothesis, and the
+      evidence must be strong enough to reject it. Learners are asked which
+      mistake they would rather make: jailing an innocent person or freeing a
+      guilty one, which frames the difference between Type I and Type II errors.
+
+
+      The distinction between the two error types is one of the most commonly
+      misunderstood ideas in introductory statistics, and it underpins how
+      learners set up every hypothesis test in the probability and hypothesis
+      testing case study.
+
+
+      From a learning design perspective, the legal analogy gives learners an
+      intuitive, familiar mental model before the formal steps are introduced.
+      Framing the concept as a moral dilemma invites learners to reason about
+      consequences rather than memorise definitions, and a downloadable
+      transcript supports accessibility and review.
+  - Name: How to use Excel to produce descriptive statistics
+    Type: YOUTUBE
+    Link: tqesktwmwLs
+    Description: >-
+      In this short screencast, course author Florian Ploeckl demonstrates how
+      to calculate descriptive statistics in Excel, including measures of
+      central location such as the mean and median and measures of variability
+      such as variance and standard deviation. The demonstration uses the same
+      sample of household electricity bills introduced earlier in the course.
+
+
+      The skill is directly transferable: learners use Excel throughout the
+      descriptive statistics case study, so seeing the process modelled step by
+      step reduces the barrier for those with little prior experience of
+      spreadsheets or statistics.
+
+
+      Instructionally, reusing a familiar dataset lets learners focus on the new
+      tool rather than on new context, and the worked demonstration supports the
+      course's broader aim of building confidence in computation and
+      interpretation rather than manual calculation.
+  - Name: Stratified random sampling
+    Type: YOUTUBE
+    Link: X2d-JwO4PBE
+    Description: >-
+      This short animation shows how stratified random sampling works: a
+      population is divided into groups, such as occupation or age categories,
+      and simple random samples are then drawn from each group in proportion to
+      its size.
+
+
+      It is one of three companion animations, alongside simple random sampling
+      and cluster sampling, that let learners compare sampling methods side by
+      side. Understanding these differences helps learners judge how sampling
+      choices affect bias and error before they collect or analyse data
+      themselves.
+
+
+      From a learning design perspective, the series shows a consistent
+      micro-video pattern: each method is explained visually in a minute or two,
+      replacing dense text with step-by-step animation. Visualising the process
+      supports conceptual accuracy without overwhelming learners with notation,
+      which suits a cohort that often starts with little confidence in maths.
 Jobs:
   - Media Missing
   - Learning Experience
