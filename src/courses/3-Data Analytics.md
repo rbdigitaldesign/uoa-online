@@ -18,8 +18,6 @@ Description: >
   statistical inference and the ethics of data analysis and statistics.
 ToDo:
   - Review learning experience
-  - Add snapshots
-  - Add snapshot descriptions
   - Review snapshots
   - Add learning resources
   - Add learning resource descriptions
@@ -162,6 +160,115 @@ Media:
       replacing dense text with step-by-step animation. Visualising the process
       supports conceptual accuracy without overwhelming learners with notation,
       which suits a cohort that often starts with little confidence in maths.
+Snapshot:
+  - Name: What are the different types of data collection?
+    Link: 021_Page_module_1_introduction_to_statistics_data_analytics_lesson_1_4_what_are_the_different_types_of_data_c.png
+    Description: >-
+      This lesson introduces sampling: how to select a subset of data from a
+      population, and why that choice has a large effect on results. It opens
+      with a relatable example, comparing the grades of the five best and five
+      worst students in a class, before working through sampling plans, surveys,
+      and sampling and non-sampling errors.
+
+
+      Each sampling method, simple random, stratified and cluster, is explained
+      in a short animation that uses simple geometric shapes and narration to
+      show how samples are drawn. A direct comparison of stratified and cluster
+      sampling then helps learners tell apart two methods that are easily
+      confused.
+
+
+      Instructionally, the series of micro-animations replaces dense text and
+      notation with visual modelling, which suits a cohort that often starts
+      with low confidence in statistics. Seeing each process unfold step by step
+      supports accurate mental models of how sampling choices introduce bias and
+      error before learners work with real data.
+  - Name: How to best graph nominal data?
+    Link: 029_Page_module_2_graphically_analysing_data_lesson_2_2_how_to_best_graph_nominal_data_.png
+    Description: >-
+      This lesson teaches learners how to choose and build charts for
+      categorical data. It explains vertical and horizontal bar charts and pie
+      charts, with short videos demonstrating how to build each one, and
+      discusses the strengths and limitations of each form for communicating
+      information clearly.
+
+
+      Three H5P presentations then step through increasingly complex uses of
+      these charts: the basics, showing change over time, and
+      cross-classification tables. The lesson closes by pointing learners to the
+      Financial Times visual vocabulary as a professional reference for choosing
+      the right chart.
+
+
+      The design reflects the course's emphasis on visual communication as a
+      professional skill. Breaking the topic into a sequence of short, checkable
+      H5P steps chunks the content and manages cognitive load, while the
+      professionally redrawn charts model the clarity and consistency learners
+      are expected to show in their own case study reports.
+  - Name: What are the measures of central location?
+    Link: 040_Page_module_3_analysing_data_numerically_lesson_3_1_what_are_the_measures_of_central_location_.png
+    Description: >-
+      This lesson asks a simple question: if you had to describe a data set with
+      one number, which would you choose? It introduces the mean, median and
+      mode, starting from real Australian statistics such as median personal
+      income and national health spending, and explains how to calculate each
+      measure and when each is most useful.
+
+
+      An H5P activity on the impact of outliers lets learners see how the mean
+      and median respond differently when extreme values are added, followed by
+      worked questions with reveal-able answers. A final section shows how the
+      three measures relate to one another.
+
+
+      Instructionally, the lesson moves from intuition to calculation to
+      judgement. Real data makes the content relevant, and the interactive
+      comparison helps learners understand why the choice of measure matters for
+      decision-making, rather than simply memorising formulas.
+  - Name: What is a sampling distribution?
+    Link: 072_Page_module_6_sampling_distributions_lesson_6_1_what_is_a_sampling_distribution_.png
+    Description: >-
+      Sampling distributions are one of the hardest ideas in introductory
+      statistics. This lesson explains what they are and why they matter for
+      statistical inference, using everyday examples such as the average
+      customer bill in a day or the proportion of emergency department patients
+      sent home after treatment.
+
+
+      Learners explore two ways of generating a sampling distribution: through
+      simulation, using a coin toss tool that lets them generate data and watch
+      sample means stabilise as samples grow, and through the rules of
+      probability, using a single die. Seeing both approaches side by side
+      connects probability, sampling and inference.
+
+
+      From a learning design perspective, the simulation creates a concrete
+      bridge to an abstract concept. Generating and observing data helps
+      learners understand what a sampling distribution represents rather than
+      memorising a definition, preparing them for estimation and hypothesis
+      testing in later modules.
+  - Name: What are the 6 key steps in hypothesis testing?
+    Link: 092_Page_module_8_hypothesis_testing_lesson_8_1_what_are_the_6_key_steps_in_hypothesis_testing_.png
+    Description: >-
+      This lesson introduces the general procedure for hypothesis testing, which
+      learners will apply across many tests in the rest of the course. It works
+      through null and alternative hypotheses, levels of significance, test
+      statistics, rejection regions for left-tail, right-tail and two-tail
+      tests, p-values, and Type I and Type II errors.
+
+
+      The lesson builds intuition before formality. A video by course author
+      Virginie Masson uses the justice system as an analogy, asking learners
+      whether they would rather jail an innocent person or free a guilty one,
+      and the module follows with a series of practice lessons so that the steps
+      become second nature.
+
+
+      Instructionally, the page combines a clear, repeatable process with an
+      intuitive mental model and plenty of practice. Explicitly telling learners
+      that confidence comes from repetition sets expectations, and the
+      structured steps give them a reliable scaffold for the probability and
+      hypothesis testing case study.
 Jobs:
   - Media Missing
   - Learning Experience
