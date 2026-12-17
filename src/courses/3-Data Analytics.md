@@ -58,7 +58,7 @@ Topics:
   - Analysing Data Numerically
   - Probability & Chance
   - Probability Distributions
-  - "Sampling Distributions "
+  - Sampling Distributions
   - Estimation
   - Hypothesis Testing
   - Estimation & Hypothesis Testing with Two Populations
@@ -70,7 +70,7 @@ Assessments:
     Type:
       - Multiple Choice Questions
     Description: >-
-      These quizzes have been designed to assess learners understanding of
+      These quizzes have been designed to assess learners' understanding of
       statistical and mathematical concepts.
   - Name: Descriptive stats case study
     Weighting: 25
@@ -92,10 +92,9 @@ Assessments:
     Type:
       - Case Study
     Description: >-
-      This assignment evaluates learners understanding of the relationships
-      between two variables and building a simple linear regression model and
-      demonstrate graphical and numerical presentation and evaluation of their
-      results.
+      This assignment evaluates learners' understanding of the relationship
+      between two variables. Learners build a simple linear regression model and
+      present and evaluate their results graphically and numerically.
 Media:
   - Name: Using statistics to explain the justice system
     Type: YOUTUBE
@@ -169,7 +168,7 @@ Jobs:
   - Assessment Details
   - Snapshots Missing
 ---
-Data analytics i is an introductory statistics subject designed to help students make informed decisions using data and communicate results clearly. It covers both descriptive and inferential statistics, progressing from data collection and visualisation through probability and hypothesis testing, and into simple modelling concepts such as correlation and linear regression. A central design intent was to prioritise concepts, reasoning, and interpretation over manual calculation, while still guiding students through necessary computation and terminology to build confidence and a shared language.
+Data Analytics I is an introductory statistics course designed to help students make informed decisions using data and communicate results clearly. It covers both descriptive and inferential statistics, progressing from data collection and visualisation through probability and hypothesis testing, and into simple modelling concepts such as correlation and linear regression. A central design intent was to prioritise concepts, reasoning, and interpretation over manual calculation, while still guiding students through necessary computation and terminology to build confidence and a shared language.
 
 The learning experience was structured across modules with an intentional shift in learner focus over time. Early modules emphasised “feeling how the data behave” through visual and descriptive techniques. Mid-course content introduced more formal statistical language and inference concepts, and later modules moved into modelling and interpretation. This progressive structure supported students from varied backgrounds (business, economics, health, and beyond), many of whom enter the course with low confidence in maths and statistics.
 
@@ -177,7 +176,7 @@ A key feature of the design was the use of multimodal explanations to make abstr
 
 Interactivity was used to strengthen intuition and support transfer to assessment. A simulation-based tool for coin toss sampling distributions enabled students to generate data, observe sample means stabilising with larger samples, and then build a sampling distribution from repeated simulations. This created a concrete bridge between probability, sampling, and inference, helping students understand what a sampling distribution represents rather than memorising a definition.
 
-Formative practice was also supported through an embedded “streak test” activity, **adapted from earlier University of Adelaide MOOC development work** and integrated into Canvas. Rather than a single, static quiz attempt, the streak test used randomised, resettable question sets that students could repeat until they achieved a correct streak. This design encouraged deliberate practice, reduced the penalty of early mistakes, and reinforced statistical intuition through repetition and immediate feedback.
+Formative practice was also supported through an embedded “streak test” activity, adapted from earlier University of Adelaide MOOC development work and integrated into Canvas. Rather than a single, static quiz attempt, the streak test used randomised, resettable question sets that students could repeat until they achieved a correct streak. This design encouraged deliberate practice, reduced the penalty of early mistakes, and reinforced statistical intuition through repetition and immediate feedback.
 
 The course placed strong emphasis on visual communication as a professional skill. Statistical images, graphs, and charts were uplifted by the media team to improve clarity, consistency, and accessibility, supporting students to interpret outputs and explain findings in plain language. Where possible, interactive assets developed in earlier University of Adelaide courses were reused and adapted, accelerating production while maintaining quality and consistency. Reusing proven components reduced cognitive friction for students, as interactions and visual conventions remained familiar across topics.
 
