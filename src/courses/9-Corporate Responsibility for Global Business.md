@@ -14,8 +14,6 @@ Description: >
   worldwide.
 ToDo:
   - Review learning experience
-  - Add snapshots
-  - Add snapshot descriptions
   - Review snapshots
   - Add learning resources
   - Add learning resource descriptions
@@ -157,6 +155,103 @@ Media:
       toggle between views supports comparison and encourages learners to look
       at the same framework from more than one perspective, reinforcing the
       systems thinking approach that runs through the course.
+Snapshot:
+  - Name: What is corporate responsibility?
+    Link: 017_Page_module_1_corporate_responsibility_in_a_global_context_lesson_1_1_what_is_corporate_responsibility_.png
+    Description: >-
+      This opening lesson establishes what corporate responsibility means for
+      global businesses. It moves from a working definition through a visual
+      timeline of how corporate responsibility evolved, from early philanthropy
+      to today's comprehensive strategies, and introduces Carroll's pyramid and
+      the Sustainable Development Goals as reference frameworks for the rest of
+      the course.
+
+
+      The lesson then grounds the theory in real organisations. Learners examine
+      Sims Limited's workplace policies through an infographic, watch Patagonia
+      and DHL explain their approaches, and read Apple's supplier responsibility
+      report before completing a drag-and-drop activity that sorts Apple's
+      initiatives into impact areas such as environmental sustainability, worker
+      empowerment, and labour and human rights.
+
+
+      From a learning design perspective, the page follows a deliberate concept,
+      example, apply sequence. Visual models make an abstract and contested idea
+      easier to grasp, contrasting company cases show that responsibility looks
+      different across industries, and the sorting activity asks learners to
+      classify real initiatives rather than recall a definition, giving them
+      early, low-stakes practice in the analysis they will use throughout the
+      course.
+  - Name: How do we define social progress and apply systems thinking?
+    Link: 070_Page_module_6_addressing_complex_problems_in_global_businesses_lesson_6_2_how_do_we_define_social_progres.png
+    Description: >-
+      This lesson asks what social progress actually means and how businesses
+      contribute to it. It compares three ways of measuring progress, the Social
+      Progress Index, the Human Development Index and the Sustainable
+      Development Goals, before introducing systems thinking as a way to
+      understand how business decisions ripple through interconnected social and
+      environmental systems.
+
+
+      The interactive SDG wheel lets learners explore each goal alongside a real
+      social enterprise working towards it, and a jigsaw-style visual frames
+      systems thinking as understanding how the parts make up the whole. A
+      structured summary closes the lesson by connecting holistic thinking,
+      feedback loops and stakeholder perspectives back to sustainable business
+      practice.
+
+
+      Instructionally, the lesson builds a bridge between measurement and
+      action. Comparing indices helps learners see that progress can be defined
+      in different ways, while the systems thinking lens prepares them to
+      analyse complex problems in later modules and in their Business Advisory
+      Report, rather than treating CSR initiatives as isolated activities.
+  - Name: How can embracing diversity contribute to sustainable development?
+    Link: 082_Page_module_7_negotiating_diversity_lesson_7_4_how_can_embracing_diversity_contribute_to_sustainable_deve.png
+    Description: >-
+      This lesson positions diversity as a strategic driver of sustainable
+      development rather than a separate social agenda. It explores how
+      diversity contributes to social wellbeing and equality, to innovation and
+      economic performance, and to environmental sustainability, drawing on
+      examples such as national multiculturalism policies and gender equality
+      initiatives.
+
+
+      At its centre is an interactive SDG wheel repurposed from an earlier
+      course and extended with a diversity view. Clear step-by-step instructions
+      guide learners to explore the goals, switch views and select diversity
+      categories to see how gender, ethnicity, socioeconomic status and other
+      dimensions connect to specific goals.
+
+
+      The design shows purposeful reuse: adapting an existing interactive kept
+      production efficient while giving learners a familiar tool to approach a
+      new idea. Pairing the interactive with written explanation and a concise
+      summary supports different ways of engaging with the content and helps
+      learners build evidence-based arguments about the value of diversity.
+  - Name: What is locus of control?
+    Link: 128_Page_module_12_responsibility_for_your_future_lesson_12_3_what_is_locus_of_control_.png
+    Description: >-
+      In the final module, the course turns the lens from organisations to the
+      learner. This lesson introduces locus of control, the belief about whether
+      outcomes are shaped by our own actions or by external forces, and examines
+      how it influences responsibility, accountability, decision-making and
+      attitudes towards CSR in teams and organisations.
+
+
+      A clear visual contrasts internal and external locus of control, and short
+      worked examples show how each orientation plays out for students,
+      employees and entrepreneurs. Learners then complete a self-assessment
+      questionnaire to reflect on their own tendencies before considering how
+      different loci of control can be balanced within a team tackling CSR
+      challenges.
+
+
+      From a learning design perspective, the self-assessment makes the concept
+      personal and memorable, and it supports the module's aim of helping
+      learners define their own role in corporate responsibility. Ending the
+      course with reflective, future-focused content encourages transfer of
+      learning beyond the assessment and into professional practice.
 ---
 This course is designed to help students understand, critique, and apply corporate responsibility in the realities of global business. It brings together the ethical, strategic, and governance dimensions of corporate social responsibility (CSR) and corporate social performance (CSP), with a consistent focus on the practical dilemmas organisations face when operating across borders, cultures, and regulatory environments.
 
