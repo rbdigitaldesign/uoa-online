@@ -199,7 +199,7 @@ Snapshot:
       of green, strike through items or not, therefore students will know which
       articles they've missed.
 Planning:
-  - Name: "Branching scenario storyboard: Tesla strategic decisio-making"
+  - Name: "Branching scenario storyboard: Tesla strategic decision-making"
     Link: https://miro.com/app/board/uXjVNS9GIm8=/
     Description: >-
       This Miro storyboard maps the full structure of the Tesla strategic
