@@ -264,6 +264,39 @@ Snapshot:
       introduce emergence offers a different way into the concept, and it shows
       the course's use of varied media, including audio, to keep engagement high
       late in the course.
+Planning:
+  - Name: Course map
+    Link: ST-course-map.jpg
+    Description: >-
+      The course map charts the student journey across the trimester, with the
+      assessment timeline across the top and each module's lessons laid out
+      beneath it. Lesson questions are followed by orientation, images, Pearson
+      videos, explanations of each systems archetype, practice tasks and the
+      interactive tasks that ask learners to bring their own attempts to the
+      weekly session.
+
+
+      The map was used to plan a consistent rhythm for the archetype modules,
+      where each archetype is explained, illustrated with health services
+      management and international business examples, then practised through a
+      learner built causal loop diagram. It also flagged content still to be
+      confirmed with the course author, so the build team could see what was
+      ready for development.
+  - Name: Time on task
+    Link: ST-time-on-task.jpg
+    Description: >-
+      This artefact maps the expected hours per week by activity type, using the
+      same colour coding as the course map. Each week shows the balance between
+      course content, external resources, practice, review, discussion,
+      interactive sessions and the four assessments: the case study discussions,
+      reflective journal, research report and evaluative report.
+
+
+      Mapping time on task made the student workload visible. It was used to
+      check that the weekly journal and interactive session stayed consistent,
+      that heavier content weeks did not coincide with assessment deadlines, and
+      that overall effort sat within a realistic range for an online learner
+      studying part time.
 ---
 This course is designed to support students in developing the capability to work effectively in complex, uncertain, and interconnected environments by moving beyond traditional linear problem-solving approaches. Systems thinking is positioned as both a conceptual framework and a practical discipline, with deliberate application to health service management and international business contexts.
 
