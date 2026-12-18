@@ -21,7 +21,6 @@ Description: >
 ToDo:
   - Review learning experience
   - Review snapshots
-  - Add learning resource descriptions
   - Review learning resources
   - Editorial review
   - Course ready to publish
@@ -91,10 +90,28 @@ Media:
   - Name: "Resources analogy: Making a cake"
     Type: YOUTUBE
     Link: 13blF2lpiTk
+    Description: >-
+      A short animated analogy that explains economic resources through baking a
+      cake: ingredients, equipment, labour and know-how all have to come
+      together, and each has a cost.
+
+
+      Using an everyday example gives learners without an economics background a
+      concrete way into the idea of scarce resources before the lesson
+      introduces formal terms.
     Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-2-dot-1-what-is-a-resource?module_item_id=2974586
   - Name: Working through an example of a decision tree
     Type: YOUTUBE
     Link: Rc9fCu2LANc
+    Description: >-
+      A worked example that walks learners step by step through building and
+      solving a decision tree, from mapping the choices and chance events to
+      calculating expected costs and outcomes.
+
+
+      Decision analysis is one of the more technical skills in the course, so a
+      narrated worked example lets learners see the method applied before they
+      attempt one themselves.
     Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-9-dot-1-how-to-conceptualise-the-economic-decision?module_item_id=3062712
   - Name: Presentation and use of mind map to explain the case study
     Type: YOUTUBE
@@ -106,34 +123,98 @@ Media:
       Video)
     Type: H5P
     Link: https://adelaide.h5p.com/content/1291885598474530539/embed
+    Description: >-
+      An interactive video that walks learners through the Acute Cost Weights
+      data in the National Hospital Cost Data Collection (NHCDC) spreadsheet,
+      with questions and prompts embedded along the way.
+
+
+      It turns a large, unfamiliar government dataset into a guided exploration,
+      helping learners see how activity-based funding uses real cost data to
+      price hospital services.
     Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-2-dot-5-understanding-activity-based-funding-abf-in-public-hospitals?module_item_id=2987161
   - Name: >-
       Work out the utility using the Standard Gamble (SG), Time Trade-Off (TTO),
       and Multi-Attribute Utility Instrument (MAUI) methods
     Type: IFRAME
     Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/health-utility
+    Description: >-
+      A bespoke interactive where learners work out utility values for a health
+      state using three methods: the Standard Gamble, the Time Trade-Off and a
+      Multi-Attribute Utility Instrument.
+
+
+      Comparing the methods side by side makes an abstract measurement concept
+      tangible and shows learners why different approaches can produce different
+      values for the same health state.
     Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-3-dot-4-how-to-measure-utility-values?module_item_id=3003721
   - Name: >-
       Changes in supply - movement along the supply curve or a shift of the
       supply curve?
     Type: H5P
     Link: https://adelaide.h5p.com/content/1291909630264810729/embed
+    Description: >-
+      An interactive animated graph, with accessible text boxes, that asks
+      learners to decide whether a change produces a movement along the supply
+      curve or a shift of the whole curve.
+
+
+      This distinction is a common sticking point, so the activity gives
+      learners immediate practice and feedback straight after the concept is
+      introduced.
     Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-4-dot-3-what-are-supply-curves?module_item_id=3024831
   - Name: Mr A's healthcare journey
     Type: H5P
     Link: https://adelaide.h5p.com/content/1291914203989186309/embed
+    Description: >-
+      A drag and drop activity that follows Mr A through a healthcare journey,
+      from an ambulance ride to emergency, to discharge and a GP visit, and asks
+      learners to match each step to who funds it.
+
+
+      Tracing one patient's journey makes Australia's complex mix of
+      Commonwealth, state, insurer and out-of-pocket funding concrete and
+      memorable.
     Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-6-dot-4-how-does-australia-finance-health?module_item_id=3051613
   - Name: The Cost-Effectiveness Acceptability Curve (CEAC)
     Type: H5P
     Link: https://adelaide.h5p.com/content/1291921897575349939/embed
+    Description: >-
+      A step-by-step interactive presentation that builds the cost-effectiveness
+      acceptability curve (CEAC) from the results of a probabilistic sensitivity
+      analysis, starting from a scatter plot of simulated ICERs on the
+      cost-effectiveness plane.
+
+
+      Revealing the curve one stage at a time helps learners understand how
+      uncertainty in an economic evaluation is reported, rather than just
+      reading a finished graph.
     Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-10-dot-3-reporting-uncertainty-in-the-icer?module_item_id=3063049
   - Name: What are economic resources?
     Type: YOUTUBE
     Link: bSPqaPBodEk
+    Description: >-
+      A short explainer video introducing economic resources and why their
+      scarcity sits at the heart of health economics.
+
+
+      It opens Module 2 and pairs with the cake analogy and the drag and drop
+      activity in the same lesson, giving learners several ways into the same
+      core idea.
     Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-2-dot-1-what-is-a-resource?module_item_id=2974586
   - Name: Lesson 2.1-M004_Connecting health resources
     Type: H5P
     Link: https://adelaide.h5p.com/content/1291866633251666999/embed
+    Description: >-
+      A drag and drop activity where learners sort health resources, such as
+      GPs, physiotherapists, community health centres and self-help books, into
+      categories including medical professionals, allied health, community
+      resources and self-care.
+
+
+      It applies the lesson's definition of resources to the health system
+      learners already know, giving immediate feedback so they can keep refining
+      their answers.
     Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-2-dot-1-what-is-a-resource?module_item_id=2974586
   - Name: Factors influencing supply
     Type: YOUTUBE
