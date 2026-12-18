@@ -22,8 +22,6 @@ Description: >
 ToDo:
   - Review learning experience
   - Review snapshots
-  - Add learning resources
-  - Add learning resource descriptions
   - Download media resources
   - Review learning resources
   - Editorial review
@@ -136,12 +134,54 @@ Media:
       a myriad of influences, feedback loops, and outcomes, highlighting the
       chaotic, non-linear nature of the approach
   - Name: Explanation of the Cynefin Model
-    Type: ECHO
-    Link: https://echo360.net.au/media/7806a938-131e-497a-801b-125ae26f22d1/public?autoplay=false&automute=false
+    Type: YOUTUBE
+    Link: -2ZHbzHnYkg
     Description: >-
       Introducing the Cynefin model: a decision-making framework that
       effectively helps you tackle complex issues.
     Location: https://myuni.adelaide.edu.au/courses/88449/pages/lesson-1-dot-2-how-is-the-world-changing?module_item_id=3186448
+  - Name: Fixes that fail archetype
+    Type: YOUTUBE
+    Link: VPyY7s8kWf4
+    Description: >-
+      Part of a consistent series of explainer videos, one for each of the
+      eleven systems archetypes covered in the course. This one introduces
+      'Fixes that fail', where a quick fix relieves the symptoms of a problem in
+      the short term but triggers unintended consequences that make it worse
+      over time.
+
+
+      Each archetype video follows the same structure, so learners quickly
+      recognise the pattern: the archetype is explained, illustrated with a
+      causal loop diagram and applied to examples before learners build their
+      own diagram in a practice task.
+    Location: https://myuni.adelaide.edu.au/courses/88449/pages/lesson-6-dot-4-archetype-fixes-that-fail
+  - Name: Tragedy of the commons archetype
+    Type: YOUTUBE
+    Link: gUU_FETxXSI
+    Description: >-
+      Another video from the archetype series, explaining the 'Tragedy of the
+      commons', where individuals acting in their own short-term interest
+      overuse a shared resource until it is depleted for everyone.
+
+
+      As one of the most widely recognised archetypes, it works well alongside
+      'Fixes that fail' to show how the series builds a shared visual language
+      for recognising recurring patterns of behaviour in complex systems.
+    Location: https://myuni.adelaide.edu.au/courses/88449/pages/lesson-7-dot-4-archetype-tragedy-of-the-commons
+  - Name: "The power of intervention: Meadows' leverage points"
+    Type: YOUTUBE
+    Link: 3OG-M4cQmyI
+    Description: >-
+      Course author David Pender introduces Donella Meadows' leverage points:
+      the places to intervene in a system, from adjusting parameters through to
+      changing the goals and paradigms that shape how a system behaves.
+
+
+      This short video opens the two modules on intervention and signposts the
+      series of videos that follows, one for each leverage point, moving from
+      the easiest but least powerful interventions to the most transformative.
+    Location: https://myuni.adelaide.edu.au/courses/88449/pages/lesson-9-dot-1-what-are-meadows-12-intervention-points
 Snapshot:
   - Name: "Lesson 1.3: How can you see systems in the world around you?"
     Link: 019_Page_module_1_systems_thinking_and_complexity_lesson_1_3_how_can_you_see_systems_in_the_world_around_you_.png
