@@ -18,7 +18,6 @@ Description: >
 ToDo:
   - Review learning experience
   - Review snapshots
-  - Add learning resource descriptions
   - Download media resources
   - Review learning resources
   - Editorial review
@@ -98,18 +97,58 @@ Media:
   - Name: Levels of Strategy
     Type: YOUTUBE
     Link: VAUlg8u5vyQ
+    Description: >-
+      A short explainer on the three levels of strategy in an organisation:
+      corporate, business and functional, and how marketing decisions connect to
+      each.
+
+
+      It sets up the strategic planning frameworks that follow, so learners can
+      see where marketing sits within the wider organisation.
   - Name: How the Wiggles use Ansoff's Matrix
     Type: YOUTUBE
     Link: NtCOTo_T8zw
+    Description: >-
+      An engaging explainer that uses The Wiggles, a familiar Australian brand,
+      to illustrate Ansoff's Matrix and its four growth strategies: market
+      penetration, market development, product development and diversification.
+
+
+      A recognisable local example helps learners remember the framework and
+      apply it to brands of their own choosing in the assessment.
   - Name: BCG Matrix
     Type: YOUTUBE
     Link: ankADrn9s9g
+    Description: >-
+      A short explainer on the Boston Consulting Group (BCG) matrix, which
+      classifies a business's products as stars, cash cows, question marks or
+      dogs based on market growth and market share.
+
+
+      Part of the course's series of framework videos, it gives learners a clear
+      visual model to use when analysing a product portfolio.
   - Name: Keller’s Brand Equity Model
     Type: YOUTUBE
     Link: SYmNG5e1XaU
+    Description: >-
+      A short explainer on Keller's brand equity model, which shows how brands
+      build strong customer relationships step by step, from identity and
+      meaning to response and resonance.
+
+
+      The pyramid structure gives learners a practical tool for analysing real
+      brands in the module on branding.
   - Name: Adoption categories
     Type: YOUTUBE
     Link: royklEy6i_I
+    Description: >-
+      A short explainer on the adoption categories, from innovators and early
+      adopters through to laggards, describing how different groups take up new
+      products over time.
+
+
+      It helps learners link consumer behaviour to marketing decisions about
+      targeting and timing when launching a new product.
   - Name: Marketing management philosophies drag and drop H5P
     Type: H5P
     Link: introduction-to-marketing-M1-4-management.html
@@ -121,10 +160,26 @@ Media:
   - Name: Product Lifecycle H5P drag and drop
     Type: H5P
     Link: introduction-to-marketing-M7-3-lifecycle.html
+    Description: >-
+      A drag and drop activity where learners match characteristics and
+      marketing strategies to each stage of the product lifecycle: introduction,
+      growth, maturity and decline.
+
+
+      It gives immediate practice applying the model, reinforcing how marketing
+      priorities change as a product moves through its life.
     Location: Local
   - Name: The communications process (Interactive Presentation)
     Type: IFRAME
     Link: https://www.canva.com/design/DAFENET4PxU/view?embed
+    Description: >-
+      An interactive presentation that steps learners through the communications
+      process, from the sender encoding a message through the media to the
+      receiver decoding it, including noise and feedback.
+
+
+      Built in Canva, it lets learners move through each part of the model at
+      their own pace before applying it to promotion decisions.
     Location: https://myuni.adelaide.edu.au/courses/76552/pages/lesson-9-dot-1-how-do-businesses-make-promotion-decisions?module_item_id=2755361
   - Name: How to conduct an environmental scan
     Type: YOUTUBE
