@@ -22,7 +22,6 @@ ToDo:
   - Review learning experience
   - Review snapshots
   - Add learning resource descriptions
-  - Download media resources
   - Review learning resources
   - Editorial review
   - Course ready to publish
