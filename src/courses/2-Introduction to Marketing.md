@@ -16,12 +16,8 @@ Description: >
   Students explore promotion through traditional and digital marketing
   communication.
 ToDo:
-  - Add learning experience
   - Review learning experience
-  - Add snapshots
-  - Add snapshot descriptions
   - Review snapshots
-  - Add learning resources
   - Add learning resource descriptions
   - Download media resources
   - Review learning resources
@@ -130,6 +126,18 @@ Media:
     Type: IFRAME
     Link: https://www.canva.com/design/DAFENET4PxU/view?embed
     Location: https://myuni.adelaide.edu.au/courses/76552/pages/lesson-9-dot-1-how-do-businesses-make-promotion-decisions?module_item_id=2755361
+  - Name: How to conduct an environmental scan
+    Type: YOUTUBE
+    Link: aVliv4coxT8
+    Description: >-
+      A bespoke explainer on how businesses conduct an environmental scan to
+      understand the broader forces shaping their marketing situation.
+
+
+      It belongs to the same series of short marketing explainers as the other
+      videos listed here, using a consistent format so learners know what to
+      expect each time a new framework is introduced.
+    Location: https://myuni.adelaide.edu.au/courses/76552/pages/lesson-2-dot-3-how-do-businesses-analyse-their-broader-marketing-situation
 Snapshot:
   - Name: "Lesson 1.2: What are Marketing Management Philosophies?"
     Link: 017_Page_module_1_marketing_basics_lesson_1_2_what_are_marketing_management_philosophies_.png
