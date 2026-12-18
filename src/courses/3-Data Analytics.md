@@ -158,6 +158,45 @@ Media:
       replacing dense text with step-by-step animation. Visualising the process
       supports conceptual accuracy without overwhelming learners with notation,
       which suits a cohort that often starts with little confidence in maths.
+  - Name: How to build a histogram
+    Type: YOUTUBE
+    Link: K1_PEjA4mqg
+    Description: >-
+      A short worked demonstration of how to build a histogram, from grouping
+      the data into classes to reading the shape of the distribution.
+
+
+      The video is paired with an interactive histogram activity in the same
+      lesson, creating a watch-then-practise sequence that lets learners apply
+      the technique straight away.
+    Location: https://myuni.adelaide.edu.au/courses/80190/pages/lesson-2-dot-4-how-to-examine-the-histograms-shape
+  - Name: Interpretation of the central limit theorem
+    Type: YOUTUBE
+    Link: oEDkCzu5yFc
+    Description: >-
+      A visual explanation of the central limit theorem, showing how the
+      distribution of sample means approaches a normal distribution as sample
+      size grows.
+
+
+      This is one of the most challenging ideas in the course, so it is taught
+      with a dedicated animation rather than text alone, building on the
+      sampling distribution simulation in the previous lesson.
+    Location: https://myuni.adelaide.edu.au/courses/80190/pages/lesson-6-dot-2-what-is-the-central-limit-theorem
+  - Name: Probability simulator
+    Type: IFRAME
+    Link: https://mediaproduction.adelaide.edu.au/alliance-interactives/#/probability
+    Description: >-
+      An interactive coin toss simulator. Learners toss a coin one at a time or
+      simulate a hundred tosses, and watch the observed proportions of heads and
+      tails move towards the true 50:50 probability.
+
+
+      The simulation makes an abstract idea visible: small samples vary widely,
+      while larger samples settle close to the expected value. It sets up the
+      lessons on sampling distributions and the central limit theorem that
+      follow.
+    Location: https://myuni.adelaide.edu.au/courses/80190/pages/lesson-6-dot-1-what-is-a-sampling-distribution
 Snapshot:
   - Name: What are the different types of data collection?
     Link: 021_Page_module_1_introduction_to_statistics_data_analytics_lesson_1_4_what_are_the_different_types_of_data_c.png
