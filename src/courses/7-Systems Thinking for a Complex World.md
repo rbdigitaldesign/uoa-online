@@ -182,6 +182,21 @@ Media:
       series of videos that follows, one for each leverage point, moving from
       the easiest but least powerful interventions to the most transformative.
     Location: https://myuni.adelaide.edu.au/courses/88449/pages/lesson-9-dot-1-what-are-meadows-12-intervention-points
+  - Name: Gecko's complaint (audio story)
+    Type: YOUTUBE
+    Link: YCHTREpwfts
+    Description: >-
+      An original audio story used to teach emergence and complex adaptive
+      systems. Rather than defining the concept outright, the lesson asks
+      learners to listen to the story and identify the patterns of
+      interconnection, feedback and adaptation it illustrates.
+
+
+      Using narrative audio is a deliberate change of pace late in the course.
+      It gives learners a memorable, low-pressure way into an abstract idea and
+      prompts discussion about where similar dynamics appear in their own
+      organisations.
+    Location: https://myuni.adelaide.edu.au/courses/88449/pages/lesson-11-dot-3-where-can-we-see-examples-of-complex-adaptive-systems-around-us
 Snapshot:
   - Name: "Lesson 1.3: How can you see systems in the world around you?"
     Link: 019_Page_module_1_systems_thinking_and_complexity_lesson_1_3_how_can_you_see_systems_in_the_world_around_you_.png
