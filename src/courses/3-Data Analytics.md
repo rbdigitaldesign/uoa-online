@@ -19,8 +19,6 @@ Description: >
 ToDo:
   - Review learning experience
   - Review snapshots
-  - Add learning resources
-  - Add learning resource descriptions
   - Download media resources
   - Review learning resources
   - Editorial review
