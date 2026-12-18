@@ -196,6 +196,32 @@ Media:
       good example of inquiry-led design, scaffolding independent research into
       a clear structure that also prepares learners for the written assessment.
     Location: https://myuni.adelaide.edu.au/courses/96762/pages/lesson-5-dot-3-what-are-the-sustainability-efforts-of-international-trade-organisations-on-global-businesses
+  - Name: Bribery and corruption in international business
+    Type: YOUTUBE
+    Link: MjJO2GPqYQg
+    Description: >-
+      A bespoke explainer on bribery and corruption in international business,
+      originally produced for International Business Operation and reused here
+      to review governance, ethics and culture.
+
+
+      Reusing media across the program kept key concepts consistent for learners
+      moving between courses, and let this course revisit prior knowledge before
+      building on it.
+    Location: https://myuni.adelaide.edu.au/courses/96762/pages/lesson-4-dot-1-concepts-review-governance-ethics-and-culture
+  - Name: Locus of control self-assessment
+    Type: IFRAME
+    Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/locusofcontrol
+    Description: >-
+      A bespoke self-assessment where learners rate a series of statements to
+      find out whether they lean towards an internal or external locus of
+      control.
+
+
+      Placed in the final module, it turns the course's focus on corporate
+      responsibility towards the learner, prompting reflection on their own
+      sense of agency and responsibility for their future.
+    Location: https://myuni.adelaide.edu.au/courses/96762/pages/lesson-12-dot-3-what-is-locus-of-control
 Snapshot:
   - Name: What is corporate responsibility?
     Link: 017_Page_module_1_corporate_responsibility_in_a_global_context_lesson_1_1_what_is_corporate_responsibility_.png
