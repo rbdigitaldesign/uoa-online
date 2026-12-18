@@ -19,10 +19,8 @@ Description: >
   healthcare system. It also demonstrates practical applications of economic
   approaches to problem-solving.
 ToDo:
-  - Add learning experience
   - Review learning experience
   - Review snapshots
-  - Add learning resources
   - Add learning resource descriptions
   - Download media resources
   - Review learning resources
@@ -138,6 +136,31 @@ Media:
     Type: H5P
     Link: https://adelaide.h5p.com/content/1291866633251666999/embed
     Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-2-dot-1-what-is-a-resource?module_item_id=2974586
+  - Name: Factors influencing supply
+    Type: YOUTUBE
+    Link: vCo01vTzG3k
+    Description: >-
+      A short explainer on the factors that influence the supply of health goods
+      and services, and how a change in any of them shifts the supply curve.
+
+
+      The video pairs with the supply curve animation in the same lesson:
+      learners first see what drives supply, then use the interactive to
+      distinguish a movement along the curve from a shift of the whole curve.
+    Location: https://myuni.adelaide.edu.au/courses/86265/pages/lesson-4-dot-3-what-are-supply-curves
+  - Name: Course introduction
+    Type: YOUTUBE
+    Link: 13qbmD5YQJo
+    Description: >-
+      The course author welcomes learners to Health Economics, outlining what
+      the course covers, why economic thinking matters for health services and
+      what learners can expect.
+
+
+      A personal welcome from the course author helps humanise a technical
+      subject and sets the tone for an online course that many learners approach
+      without an economics background.
+    Location: https://myuni.adelaide.edu.au/courses/86265/pages/welcome-to-health-economics
 Snapshot:
   - Name: "Lesson 2.1: What is a resource?"
     Link: 026_Page_module_2_economic_resources_lesson_2_1_what_is_a_resource_.png
