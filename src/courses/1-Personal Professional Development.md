@@ -218,6 +218,18 @@ Media:
       wheel helps learners understand which of areas of life are flourishing and
       which ones need the most work.
     Location: https://myuni.adelaide.edu.au/courses/76549/pages/lesson-9-dot-3-why-is-a-work-life-balance-essential?module_item_id=2680812
+  - Name: Doors closed, doors open
+    Type: YOUTUBE
+    Link: LNwvVP68Kq0
+    Description: >-
+      A bespoke video from the course's series of short reflective pieces, used
+      in Lesson 9.5.1 as learners look ahead to their next professional steps.
+
+
+      It continues the consistent style of the PPD videos listed here, giving
+      learners a personal and relatable prompt for reflection rather than more
+      theory.
+    Location: https://myuni.adelaide.edu.au/courses/76549/pages/lesson-9-dot-5-1-doors-closed-doors-open
 Snapshot:
   - Name: "Lesson 1.1.2: The PPD journey"
     Link: 018_Page_module_1_what_is_personal_professional_development_lesson_1_1_2_the_ppd_journey.png
