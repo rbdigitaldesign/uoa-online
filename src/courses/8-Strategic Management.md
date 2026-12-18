@@ -16,12 +16,8 @@ Description: >
   strategic tasks and the interaction between internal and external environments
   are components of a successful strategy.
 ToDo:
-  - Add learning experience
   - Review learning experience
-  - Add snapshots
-  - Add snapshot descriptions
   - Review snapshots
-  - Add learning resources
   - Add learning resource descriptions
   - Download media resources
   - Review learning resources
