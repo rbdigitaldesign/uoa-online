@@ -15,7 +15,6 @@ Description: >
 ToDo:
   - Review learning experience
   - Review snapshots
-  - Download media resources
   - Review learning resources
   - Editorial review
   - Course ready to publish
