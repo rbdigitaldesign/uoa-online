@@ -155,6 +155,49 @@ Media:
       toggle between views supports comparison and encourages learners to look
       at the same framework from more than one perspective, reinforcing the
       systems thinking approach that runs through the course.
+  - Name: Initiatives and impact areas
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292318493197648939/embed
+    Description: >-
+      This activity opens the course by asking learners to sort real corporate
+      responsibility initiatives into the impact areas they address, such as
+      environment, community, workplace and marketplace.
+
+
+      Rather than starting with a definition, learners build an understanding of
+      corporate responsibility through classification and discussion of concrete
+      examples. The activity sets up the vocabulary used throughout the rest of
+      the course.
+    Location: https://myuni.adelaide.edu.au/courses/96762/pages/lesson-1-dot-1-what-is-corporate-responsibility
+  - Name: Stakeholder interest vs power grid
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292331443082548579/embed
+    Description: >-
+      Learners drag stakeholders from a scenario onto a power and interest grid,
+      deciding who needs to be managed closely, kept satisfied, kept informed or
+      monitored.
+
+
+      The activity moves learners from knowing the model to applying it,
+      prompting judgement calls about stakeholder influence that link directly
+      to the lesson's focus on how power is used and abused in corporate
+      responsibility performance.
+    Location: https://myuni.adelaide.edu.au/courses/96762/pages/lesson-3-dot-2-how-can-power-use-and-abuse-play-key-roles-in-csr-performance
+  - Name: Investigating trade organisations and sustainability
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292332360353795309/embed
+    Description: >-
+      A structured documentation tool that guides learners through investigating
+      the real-world sustainability efforts of an international trade
+      organisation. Learners write an introduction, summarise their research
+      findings, critically analyse the organisation's efforts and record
+      concluding thoughts.
+
+
+      At the end, learners export their entries as a document. The activity is a
+      good example of inquiry-led design, scaffolding independent research into
+      a clear structure that also prepares learners for the written assessment.
+    Location: https://myuni.adelaide.edu.au/courses/96762/pages/lesson-5-dot-3-what-are-the-sustainability-efforts-of-international-trade-organisations-on-global-businesses
 Snapshot:
   - Name: What is corporate responsibility?
     Link: 017_Page_module_1_corporate_responsibility_in_a_global_context_lesson_1_1_what_is_corporate_responsibility_.png
