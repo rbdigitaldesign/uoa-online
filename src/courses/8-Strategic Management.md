@@ -18,7 +18,6 @@ Description: >
 ToDo:
   - Review learning experience
   - Review snapshots
-  - Add learning resource descriptions
   - Download media resources
   - Review learning resources
   - Editorial review
@@ -106,6 +105,15 @@ Media:
   - Name: "Mission vs Vision: A Flip Card Exploration"
     Type: H5P
     Link: strategic-management-M1-2-flip-card.html
+    Description: >-
+      A flip card activity that helps learners tell the difference between
+      mission and vision statements, using real examples to test their judgement
+      before revealing the answer.
+
+
+      It makes a commonly confused pair of concepts concrete at the very start
+      of the course, building a foundation for the strategic planning that
+      follows.
     Location: Local
   - Name: Strategic Decision-Making Simulation
     Type: H5P
@@ -119,10 +127,26 @@ Media:
   - Name: "Strategic Conquest: The Five Forces Unveiled"
     Type: ECHO
     Link: https://echo360.net.au/ui/player/de7810f4-3c02-4474-853a-f06c17f1f2bc?secureLinkAccessDataId=e44f7ed1-08b4-4b37-b762-07fbb8e9842e&autoplay=false&automute=false
+    Description: >-
+      A scenario-based video that explores Porter's Five Forces, showing how
+      competitive rivalry, the threat of new entrants and substitutes, and the
+      bargaining power of buyers and suppliers shape an industry.
+
+
+      It is one of a series of narrative explainers in the course that use a
+      story to make strategic frameworks memorable.
     Location: https://myuni.adelaide.edu.au/courses/89959/pages/lesson-2-dot-3-how-can-industry-environment-and-competitor-analysis-inform-strategic-decision-making?module_item_id=3229935
   - Name: "Strategic Resource Management: Cultivating Organisational Capabilities"
     Type: ECHO
     Link: https://echo360.net.au/ui/player/70d5da6d-9797-4797-b54d-e87ff5630bf0?secureLinkAccessDataId=763536f9-afac-44ca-bdf8-16e18e07239c&autoplay=false&automute=false
+    Description: >-
+      A scenario-based video on how organisations manage their resources and
+      build capabilities that create competitive advantage.
+
+
+      It supports the lesson on how resources and capabilities influence
+      strategic management, using a narrative format consistent with the other
+      explainer videos in the course.
     Location: https://myuni.adelaide.edu.au/courses/89959/pages/lesson-3-dot-2-in-what-ways-do-resources-and-capabilities-influence-strategic-management/
   - Name: Business vs Corporate Strategy
     Type: H5P
@@ -132,6 +156,18 @@ Media:
       analysis skills by broadly identifying terms that may constitute Business
       and or Corporate level strategy.
     Location: Local
+  - Name: "Branching scenario storyboard: Tesla strategic decision-making"
+    Type: IFRAME
+    Link: https://miro.com/app/live-embed/uXjVNS9GIm8=/?embedMode=view_only_without_ui&moveToViewport=-1995,-1364,2961,2863&embedId=940265654476
+    Description: >-
+      The live Miro storyboard used to design the Tesla strategic
+      decision-making simulation. It maps every decision point, consequence and
+      feedback path in the branching scenario before it was built in H5P.
+
+
+      Shown alongside the finished simulation, it gives a behind-the-scenes view
+      of how a complex branching scenario was planned, making the design logic
+      visible to other teams who want to create their own.
 Snapshot:
   - Name: >-
       Lesson 2.3: How can industry environment and competitor analysis inform
