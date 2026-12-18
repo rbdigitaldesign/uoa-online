@@ -232,7 +232,7 @@ Snapshot:
       articles they've missed.
 Planning:
   - Name: "Branching scenario storyboard: Tesla strategic decision-making"
-    Link: https://miro.com/app/board/uXjVNS9GIm8=/
+    Link: SM-Tesla-branching-storyboard.jpg
     Description: >-
       This Miro storyboard maps the full structure of the Tesla strategic
       decision-making simulation used in Module 4. It lays out the starting
@@ -252,6 +252,9 @@ Planning:
       path reached a meaningful outcome, kept the decision points aligned with
       the business-level strategy content, and gave developers a clear
       specification for building the H5P branching scenario.
+
+
+      View the live storyboard on Miro: https://miro.com/app/board/uXjVNS9GIm8=/
   - Name: Course map
     Link: SM-course-map.jpg
     Description: >-
@@ -269,6 +272,35 @@ Planning:
       question gave the course a consistent inquiry based structure and made it
       easy to check alignment between lessons and the assessments they prepare
       learners for.
+  - Name: Course catalogue
+    Link: SM-course-catalogue.jpg
+    Description: >-
+      The course catalogue breaks each week of the trimester into its individual
+      lessons. For every lesson it records the lesson focus and the learning
+      activities and resources students work through, with a legend for activity
+      types and an assessment timeline running alongside.
+
+
+      As a planning artefact, the catalogue sits one level below the course map.
+      It gave the team a shared, lesson-by-lesson specification to build from,
+      made it easy to check the balance of activity types across the course, and
+      kept every lesson visibly connected to the assessment sequence.
+  - Name: Card sort exercise
+    Link: SM-card-sort.jpg
+    Description: >-
+      The card sort was run with the course team at the start of the redesign. A
+      large set of topic cards drawn from the strategic management subject
+      matter, from SWOT analysis and Porter's competitive forces through to
+      mergers and acquisitions, governance and international strategy, were
+      dragged into an open sorting space, clustered by theme, and then labelled
+      with heading cards.
+
+
+      The exercise did three jobs at once: it familiarised the team with Miro as
+      a collaborative tool, built a shared understanding of the key themes and
+      concepts, and produced the clusters that became the course's module
+      structure. It shows the module sequence was derived collaboratively from
+      the content rather than imposed up front.
 Jobs:
   - Media
   - Learning Experience
