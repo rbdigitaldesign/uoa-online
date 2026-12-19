@@ -16,6 +16,8 @@ const markdownItTocOptions = {
 };
 
 module.exports = function (eleventyConfig) {
+  // Changes with every build so browsers fetch the new stylesheet straight away
+  eleventyConfig.addGlobalData("buildTime", () => Date.now());
   eleventyConfig.addPassthroughCopy("./src/images");
   eleventyConfig.addPassthroughCopy("./src/assets");
   eleventyConfig.addPassthroughCopy("./src/media");
