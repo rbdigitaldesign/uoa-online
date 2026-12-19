@@ -1701,7 +1701,7 @@ main.review-page .review-compare.is-independent {
    .chapter-link { margin-top: auto; padding-top: .5rem; }
 }
 
-main .learning-resources ul.list { transition: height .25s ease; }
+main .learning-resources ul.list { transition: height .25s ease; position: relative; }
 
 /* Home hero photo: PLACEHOLDER: replace with a licensed image from Marketing under a red overlay */
 .home-hero.has-photo {
@@ -1805,3 +1805,104 @@ ol.plos {
    ol.plos li { gap: .6rem; padding: .6rem .7rem; font-size: .95rem; }
 }
 
+
+/* ---------- Vote stickers ---------- */
+.vote-host { position: relative; }
+.vote-host-clip > .vote-stickers { top: .6rem; }
+.vote-stickers {
+   position: absolute;
+   top: -1.15rem;
+   right: 1rem;
+   z-index: 30;
+   display: flex;
+   gap: .6rem;
+   pointer-events: none;
+   & > * { pointer-events: auto; }
+}
+.vote-sticker {
+   position: relative;
+   display: flex;
+   flex-direction: column;
+   align-items: flex-start;
+   gap: .1rem;
+   padding: .5rem .85rem .55rem;
+   border: 0;
+   border-radius: 10px;
+   background: #ffd23f;
+   color: #1b1b1b;
+   font-family: inherit;
+   text-align: left;
+   line-height: 1.1;
+   cursor: pointer;
+   transform: rotate(4deg);
+   box-shadow: 0 6px 14px rgba(0,0,0,.22), inset 0 -2px 0 rgba(0,0,0,.08);
+   transition: transform .15s ease, box-shadow .15s ease;
+   animation: stickerIn .45s cubic-bezier(.2,1.4,.4,1) both;
+
+   .vs-main { font-weight: 700; font-size: .9rem; }
+   small { font-size: .72rem; font-weight: 500; opacity: .8; }
+
+   /* peeled corner */
+   &::after {
+      content: "";
+      position: absolute;
+      right: 0; bottom: 0;
+      width: 14px; height: 14px;
+      border-radius: 0 0 10px 0;
+      background: linear-gradient(135deg, transparent 50%, rgba(0,0,0,.12) 50%);
+   }
+
+   &:hover, &:focus-visible { transform: rotate(0deg) scale(1.06); box-shadow: 0 10px 22px rgba(0,0,0,.28); }
+   &:focus-visible { outline: 3px solid var(--primary-default); outline-offset: 3px; }
+   &[aria-expanded="true"] { transform: rotate(0deg) scale(1.04); }
+
+   &.is-voted { background: #2e7d32; color: #fff; }
+   &.is-voted small { opacity: .9; }
+   &.vs-wiggle { animation: stickerWiggle .6s ease; }
+   &.vs-stamp { animation: stickerStamp .5s ease; }
+}
+
+@keyframes stickerIn { from { opacity: 0; transform: rotate(-10deg) scale(1.5); } to { opacity: 1; transform: rotate(4deg) scale(1); } }
+@keyframes stickerWiggle { 0%,100% { transform: rotate(4deg); } 25% { transform: rotate(-6deg) scale(1.1); } 50% { transform: rotate(8deg) scale(1.1); } 75% { transform: rotate(-3deg); } }
+@keyframes stickerStamp { 0% { transform: rotate(4deg) scale(1.35); } 60% { transform: rotate(4deg) scale(.92); } 100% { transform: rotate(4deg) scale(1); } }
+
+/* The vote card as a popover next to its sticker */
+.vote-card.vote-pop {
+   position: fixed;
+   z-index: 1000;
+   width: min(30rem, calc(100vw - 16px));
+   max-height: calc(100vh - 16px);
+   overflow: auto;
+   margin: 0 !important;
+   border-style: solid;
+   background: #fff;
+   box-shadow: 0 18px 40px rgba(0,0,0,.28);
+   padding-right: 2.5rem;
+
+   &[hidden] { display: none !important; }
+   &.as-sheet {
+      top: auto !important; left: 0 !important; right: 0; bottom: 0;
+      width: 100%;
+      max-height: 85vh;
+      border-radius: 16px 16px 0 0;
+      border-width: 1px 0 0;
+   }
+}
+.vote-close {
+   position: absolute;
+   top: .45rem; right: .55rem;
+   width: 2rem; height: 2rem;
+   border: 0; border-radius: 50%;
+   background: transparent;
+   font-size: 1.4rem; line-height: 1;
+   cursor: pointer;
+   color: inherit;
+   &:hover, &:focus-visible { background: rgba(0,0,0,.06); }
+}
+@media (max-width: 800px) {
+   .vote-stickers { right: .6rem; top: -1.6rem; }
+   .vote-sticker { padding: .4rem .7rem .45rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+   .vote-sticker, .vote-sticker.vs-wiggle, .vote-sticker.vs-stamp { animation: none; transition: none; }
+}
