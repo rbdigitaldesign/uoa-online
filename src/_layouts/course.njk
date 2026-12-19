@@ -25,11 +25,15 @@ layout: base.njk
     <p>{{ Description | nl2br |safe }}</p>
 
     <h3 class="label">Learning Outcomes</h3>
-    <ul>
+    <p class="clo-stem">On successful completion of this course, students will be able to:</p>
+    <ol class="clos">
       {%-for item in CLOs -%}
-      <li>{{ item }}</li>
+      {%- set words = (item | trim).split(' ') -%}
+      {#- Highlight the action verb, including a leading adverb such as "Critically analyse" -#}
+      {%- set verbCount = 2 if (words[0] | lower).slice(-2) == "ly" else 1 -%}
+      <li><span class="clo-code">CLO {{ loop.index }}</span><span class="clo-text"><strong class="clo-verb">{{ words.slice(0, verbCount).join(' ') }}</strong> {{ words.slice(verbCount).join(' ') }}</span></li>
       {%-endfor-%}
-    </ul>
+    </ol>
 
     <h3 class="label">Learning Experience</h3>
     {{ content | safe }}
