@@ -41,7 +41,7 @@
       "page": "/courses/",
       "where": "Courses page",
       "original": "All course tiles are red, and they turn blue on hover or tap.",
-      "proposed": "Tiles show the development cycle. Choosing Health Service Management turns the tiles light blue; International Business stays red. Tiles keep their colour on hover or tap.",
+      "proposed": "Tiles take the colour of the program you filter by: light blue for Health Service Management, red for International Business. Each tile shows its development cycle, and tiles keep their colour on hover or tap.",
       "short": "the course tile colours"
     },
     {
