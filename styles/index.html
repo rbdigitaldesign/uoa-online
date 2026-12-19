@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Visual Styles</title>
+        <link rel="stylesheet" href="/uoa-online/css/style.css" />
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"><link rel="stylesheet" href="/uoa-online/css/oua-theme.css">
+            <style>
+                section.adx-podcast-square div {z-index: 0;}
+                .adx div.adx-direction:before, .adx div.adx-direction-assess:before, .adx div.adx-direction-inform:before, .adx div.adx-direction-ib:before, .adx div.adx-direction-hsm:before, .adx div.adx-direction-write:before, .adx div.adx-direction-watch:before, .adx div.adx-direction-reflect:before, .adx div.adx-direction-reading:before, .adx div.adx-direction-practice:before, .adx div.adx-direction-investigate:before, .adx div.adx-direction-interactive:before, .adx div.adx-direction-extra:before, .adx div.adx-direction-discussion:before, .adx div.adx-direction-assessment:before, .adx div.adx-direction-negative:before, .adx div.adx-direction-positive:before, .adx div.adx-direction-warning:before, .adx div.adx-direction-question:before, .adx div.adx-direction-info:before, .adx div.adx-direction-listen:before, .adx div.adx-direction-university:before {height: 100%;}
+                figcaption {font-size: .9rem;}
+            </style></head>
+
+    <body>
+
+        <nav>
+			    <a href="/uoa-online/">
+    			  <h1 class="logo-present">Visual Styles</h1>
+    			  <img src="/uoa-online/images/Icon.svg" alt="UoA Online Logo">
+  			  </a>
+          <ul>
+            <li><a href="/uoa-online/about/">About</a></li>
+            <li><a href="/uoa-online/programs/">Programs</a></li>
+            <li><a href="/uoa-online/courses/">Courses</a></li>
+            <li><a href="/uoa-online/people/">People</a></li>
+            <li><a href="/uoa-online/process/">Process</a></li>
+            
+            <li><a href="/uoa-online/tools/">Tools</a></li>
+          </ul>
+        </nav>  
+
+        <main >
+  <div class="long-page">
+    <aside>
+<div class="table-of-contents"><h4>Table of Contents</h4><ul><li><a href="#cues-and-directions">Cues and Directions</a></li><li><a href="#media">Media</a></li><li><a href="#people">People</a></li><li><a href="#lists">Lists</a></li><li><a href="#navigation">Navigation</a></li></ul></div>
+</aside>
+<article>
+<h1 id="visual-styles" tabindex="-1">Visual Styles</h1>
+<p>The purpose of the visual design system that was for the project was to enable a consistent and cohesive experience that could be developed by multiple contributors. The aim was to ensure the creation of an engaging experience whilst maintaining the unique characteristics of each course, discipline, topics and authors.</p>
+<p>To achieve this the team developed a distinct visual language and common approaches for design decisions. Use of the design system meant teams weren't needing to reinvent or rethink the visual and graphic design by solving problems centrally. This allowed teams to spend more time on the learner experience, creating value-adds and clarity of purpose.</p>
+<p>This enabled the deliverable of each course, the MVP to switch from the traditional <em>Minimum Viable Product</em> to the <strong>Maximum Value Product</strong>.</p>
+<p>A sample of some of the unique components of the broader design system are outlined below.</p>
+<h2 id="cues-and-directions" tabindex="-1">Cues and Directions</h2>
+<p>These two components provided learners with clear signposting throughout each course.</p>
+<h3 id="cues" tabindex="-1">Cues</h3>
+<p>Cues visually communicated specific information about the content. These helped define for students critical types of content, rather than rely on their interpretation. This reduced the coginitive load on students to read AND interpret implied meaning of content. Cues helped direct learner attention to specific informationo on the page - to find definitions, see examples, be warned about sensitive content or to find the summary of specific topics or references.</p>
+<div class="adx">
+<h4 class="adx-markup-label">Basic Cues</h4>
+<div class="adx-cue"><p>This is a basic cue, with no border. This <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-cue <i class="far fa-clipboard"></i></code> is used as a low-tier hierarchy element and contains extra information inside the flow of the content on the page.</p></div>
+<div class="adx-cue-left"><p>This is a basic cue, with a border on the left. This <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-cue-left <i class="far fa-clipboard"></i></code> is used as a mid-tier hierarchy element inside the flow of content but can stand alone as a key point to draw the eye and interrupt the reading eyeline motion.</p></div>
+<div class="adx-cue-bordered"><p>This is a basic cue, with a border on the left and a surrounding border. This <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-cue-bordered <i class="far fa-clipboard"></i></code> is used as a top-tier hierarchy element to call extra attention to important information.</p></div>
+<h4 class="adx-markup-label">Cue Variants</h4>
+<div class="adx-cue-note"><p>The note cue should be used to call out information on a page without breaking the flow of the readers attention. Using the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-cue-note <i class="far fa-clipboard"></i></code> cue should be used if there is useful content on the page - items that students should note down or could be marked with an N.B. (Nota Bene).</p></div>
+<div class="adx-cue-case-study"><p>The case study cue should be used to call out the scaffolding text or context of a case study using the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-cue-case-study <i class="far fa-clipboard"></i></code> cue should be used if there a case study layout on the page before the case study text content and then followed by a direction box with the appropriate call-to-action task.</p></div>
+<div class="adx-cue-example"><p>An example should use the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-cue-example <i class="far fa-clipboard"></i></code> cue. This is a visual clue to an example and does not require a heading explaining that to a student, but should be evident in the text itself.</p></div>
+<div class="adx-cue-definition"><p>When providing a definition for a specific term or concept you should use the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-cue-definition <i class="far fa-clipboard"></i></code> cue. This will provide a visual cue to students that something important is being defined in the content.</p></div>
+<div class="adx-cue-phil-toolkit"><p>The <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-cue-phil-toolkit <i class="far fa-clipboard"></i></code> cue is there to call out content that is used to call out specific re-usable concepts in your "philosophical toolkit" used in the Introduction to Health Ethics course</p></div>
+<div class="adx-cue-notification"><p>A notification should be used to notify the student of the information contained within the cue box. This might be to nudge students to complete certain tasks or activities, that there is an upcoming assessment or interactive session. The <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-cue-notification <i class="far fa-clipboard"></i></code> cue is a subtle hint to students.</p></div>
+<div class="adx-cue-attention"><p>The <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-cue-attention <i class="far fa-clipboard"></i></code> is a non-subtle cue that contains critical information that students must address or is of the utmost importance they take on. This might be useful to flag upcoming events, due dates, important tasks and reminders for students, or key content beyond simply assessment or course-related reasons (legal, safety, etc).</p></div>
+<div class="adx-cue-content-warning"><p>The <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-cue-content-warning <i class="far fa-clipboard"></i></code> is an obvious cue that contains a warning about possibly sensitive content. This might be used to warn students about content that may be upsetting or distressing, or content that may be triggering for students with a history of trauma.</p></div>
+<div class="adx-cue-summary"><p>The <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-cue-summary <i class="far fa-clipboard"></i></code> cue is there to call out content that is a summary of prior content or learning. Use it to wrap up a lesson, module or course or to reintroduce content learnt earlier in the course or in a previous course.</p></div>
+<div class="adx-cue-reference"><p>The <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-cue-reference <i class="far fa-clipboard"></i></code> cue is for a single or multiple references. These can be contained within a <code>ul</code> or as <code>p</code>. These are not resources for students to access, but rather to provide academic rigour to the content. Do not use this cue for readings or other student tasks. </p><p>Albanese, A (Minister for Infrastructure, Transport, Regional Development and Local Government) 2009, Fairer compensation for air travellers, media release, 29 January, Department of Infrastructure, Transport, Regional Development and Local Government, Canberra, viewed 30 January 2009, <a href="http://www.minister.infrastructure.gov.au/releases/2009" target="_blank" rel="noreferrer noopener">www.minister.infrastructure.gov.au/releases/2009</a>. </p><ul><li><p>Albanese, A (Minister for Infrastructure, Transport, Regional Development and Local Government) 2009, Fairer compensation for air travellers, media release, 29 January, Department of Infrastructure, Transport, Regional Development and Local Government, Canberra, viewed 30 January 2009, <a href="http://www.minister.infrastructure.gov.au/releases/2009" target="_blank" rel="noreferrer noopener">www.minister.infrastructure.gov.au/releases/2009</a>.</p></li><li><p>Australian Government Publishing Service 1987, Commonwealth printing and publishing manual, 2nd edn, A.G.P.S., Canberra.</p></li><li><p>Australian Institute of Health and Welfare 2010, Child protection Australia 2008-09, Child welfare series no. 47. Cat. no. CWS 35, Australian Institute of Health and Welfare, Canberra, viewed 06 November 2012, <a href="https://www.aihw.gov.au/reports/child-protection/child-protection-australia-2008-09/contents/table-of-contents" target="_blank" rel="noreferrer noopener">www.aihw.gov.au/reports/child-protection/child-protection-australia-2008-09/contents/table-of-contents</a>.</p></li></ul></div>
+</div>
+<h3 id="directions" tabindex="-1">Directions</h3>
+<p>Directions were developed to provide clear prompts for learners to act on. This helped to remove any ambiguity in regards what learners needed to do throughout the course. The directions also helped students recognise types of activity, allowing them to make choices in regards to how they would approach tasks and manage their time and effort.</p>
+<div class="adx">
+<div class="adx-direction">
+  <p><strong>This is a Direction Box</strong></figure>
+  <p>Directions are used to <em>direct</em> students to take action or do something external to the current content flow inside the LMS.</p>
+</div>
+<p>Use the following direction boxes to markup specific directions for students. These are callouts to complete specific tasks external to the page and flow of the lesson.</p>
+<div class="adx-direction-assessment"><p><strong>This is an Assessment Direction</strong></figure><p>Use the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-direction-assessment <i class="far fa-clipboard"></i></code> class to define information on the page about assessment tasks. This would specifically include directions to complete the task itself, or elements of the task.</p></div>
+<div class="adx-direction-discussion"><p><strong>This is a Discussion Direction</strong></figure><p>Use the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-direction-discussion <i class="far fa-clipboard"></i></code> class to alert students to tasks that relate to discussions. This maybe located on another page - but if context information is suitable, i.e. the information in this lesson is the logical point to carry out and contribute to the discussion, then use this direction.</p></div>
+<div class="adx-direction-extra"><p><strong>This is an Extra Direction</strong></figure><p>Use the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-direction-extra <i class="far fa-clipboard"></i></code> class to alert students to extra tasks. These are not required but could be seen as extensions beyond the content and activities required in this course. This may be useful for "parking" concepts and ideas that students aren't required to complete but may be useful in the longer term.</p></div>
+<div class="adx-direction-interactive"><p><strong>This is an Interactive Direction</strong></figure><p>Use the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-direction-interactive <i class="far fa-clipboard"></i></code> class to alert students to interactive activities and ways to engage with other students. Can be used for synchronous sessions on Zoom or on other tools.</p></div>
+<div class="adx-direction-investigate"><p><strong>This is an Investigate Direction</strong></figure><p>Use the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-direction-investigate <i class="far fa-clipboard"></i></code> class to alert students to tasks that ask them to investigate, search and find information. Useful for research tasks like accessing databases, papers or articles.</p></div>
+<div class="adx-direction-listen"><p><strong>This is a Listen Direction</strong></figure><p>Use the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-direction-listen <i class="far fa-clipboard"></i></code> class to alert students to audio they need to listen to. This could include a podcast or other audio recording.</p></div>
+<div class="adx-direction-practice"><p><strong>This is a Practice Direction</strong></figure><p>Use the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-direction-practice <i class="far fa-clipboard"></i></code> class to alert students to activities where they practice skills, tasks and processes.</p></div>
+<div class="adx-direction-reading"><p><strong>This is a Reading Direction</strong></figure><p>Use the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-direction-reading <i class="far fa-clipboard"></i></code> class to alert students to reading tasks. This could include reading texts, articles and papers.</p></div>
+<div class="adx-direction-reflect"><p><strong>This is a Reflect Direction</strong></figure><p>Use the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-direction-reflect <i class="far fa-clipboard"></i></code> class to alert students to reflection tasks.</p></div>
+<div class="adx-direction-watch"><p><strong>This is a Watch Direction</strong></figure><p>Use the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-direction-watch <i class="far fa-clipboard"></i></code> class to alert students to videos or presentations they need to watch. This can be used for any video that can't be embedded or if the video is not required viewing, but part of an extension task.</p></div>
+<div class="adx-direction-write"><p><strong>This is a Write Direction</strong></figure><p>Use the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-direction-write <i class="far fa-clipboard"></i></code> class to alert students to writing tasks.</p></div>
+<div class="adx-direction-university"><p><strong>This is a University Direction</strong></figure><p>Use the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-direction-university <i class="far fa-clipboard"></i></code> class to define information on the page about University services and engagement tasks.</p></div>
+<h4 class="adx-markup-label">Programme Directions</h4>
+<p>These directions are used to highlight activities or information specific to each programme for the shared courses in OUA.</p>
+<div class="adx-direction-hsm"><p><strong>This is an HSM Direction</strong></figure><p>Use the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-direction-hsm <i class="far fa-clipboard"></i></code> class to define information on the page about this programme.</p></div>
+<div class="adx-direction-ib"><p><strong>This is an IB Direction</strong></figure><p>Use the <code class="cursor-pointer hover:text-brand-midblue" title="Copy to clipboard">adx-direction-ib <i class="far fa-clipboard"></i></code> class to define information on the page about this programme.</p></div>
+</div>
+<h2 id="media" tabindex="-1">Media</h2>
+<p>Media elements were key for the online learning experience and so a number of visual elements were developed to ensure that different media types would display correctly and consistently through out the courses. These elements helped to embed accessibility practices into the development workflow, so having captions and transcripts became normalised practices and not seen as additional work.</p>
+<div class="adx">
+<h4 class="adx-markup-label">Default landscape image set to 80%</h4>
+<figure class="w80" style="margin: auto; text-align: center;"><img src="https://mediaproduction.adelaide.edu.au/uoa-styles/assets/spacex-unsplash.d9507b06.jpg" alt="" class="top kl_popup_image"><figcaption><strong>Figure 1.1.1: </strong>This is one hell of a rocket with its width set to 80%.<br><em>Source: <a href="http://www.unsplash.com/" target="_blank" class="text-brand-midblue underline">http://www.unsplash.com/</a></em></figcaption></figure>
+<h4 class="adx-markup-label">Side by side</h4>
+<section class="adx-gallery two-up">
+  <figure>
+    <img src="https://mediaproduction.adelaide.edu.au/uoa-styles/assets/persona.987c5b3c.jpg" alt="" class="top kl_popup_image">
+    <figcaption>
+      <strong>Figure 1.1.5(a):</strong> Image on the left.<br />
+      <em>Source: <a href="http://www.unsplash.com/" target="_blank">http://www.unsplash.com/</a></em>
+    </figcaption>
+  </figure>
+  <figure>
+    <img src="https://mediaproduction.adelaide.edu.au/uoa-styles/assets/persona.987c5b3c.jpg" alt="" class="top kl_popup_image">
+    <figcaption>
+      <strong>Figure 1.1.5(b):</strong> Image on the right.<br />
+      <em>Source: <a href="http://www.unsplash.com/" target="_blank">http://www.unsplash.com/</a></em>
+    </figcaption>
+  </figure>
+</section>
+<h4 class="adx-markup-label">Video Player with Transcript</h4>
+<section class="adx video">
+  <div class="videoWrapper">
+    <iframe title="YouTube video player" src="https://www.youtube.com/embed/U9OPRtMRwE0" width="560" height="315" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+  </div>
+  <footer>
+    <div class="v-icon-holder">
+     <a href="#" class="adx-icon download">Transcript [.txt]</a>
+    </div>
+  </footer>
+</section>
+<h4 class="adx-markup-label">Responsive iFrame Wrapper</h4>
+<section class="adx video"><iframe class="adx-frame" src="https://mediaproduction.adelaide.edu.au/oua-interactives/#/economy-transition-map" width="100%" height="900px"></iframe></section>
+<h4 class="adx-markup-label">Podcast Player</h4>
+<section class="adx-podcast-square">
+  <div class="adx-aspect square adx-bg-primary art">
+    <img src="https://mediaproduction.adelaide.edu.au/uoa-styles/assets/diff-square.d23bf47b.jpg" alt="" class="center-center">
+  </div>
+  <h3>Track Title Goes Here</h3>
+  <p>Some track details go here.</p>
+  <audio controls src="">
+  </audio>
+</section>
+<section class="adx-podcast-wide">
+  <div class="track">
+    <h3>Track Title Goes Here</h3>
+    <p>Some track details go here.</p>
+  </div>
+  <div class="adx-aspect square adx-bg-primary art">
+    <img src="https://mediaproduction.adelaide.edu.au/uoa-styles/assets/diff-square.d23bf47b.jpg" alt="" class="center-center">
+  </div>
+  <audio controls src="">
+  </audio>
+</section>
+</div>
+<h2 id="people" tabindex="-1">People</h2>
+<p>One aspect the team was keen to embed was a consistent approach to how people were represented in the course. The profile cards were developed for all teaching staff to ensure consistent information was displayed to students, and that they would located consistently for each course. A number of coures utilised personas within the teaching materials to help illustrate different experiences. These visual elements were developed with different colour palettes, so that multiple personas could be used – as one offs, or as an ongoing feature throughout the course.</p>
+<div class="adx">
+<h4 class="adx-markup-label">Profile Card</h4>
+<article class="adx-profile"><img src="https://mediaproduction.adelaide.edu.au/uoa-styles/assets/persona.987c5b3c.jpg" alt=""><section><h3 class="name">Christian Surname</h3><p class="title">Senior Deputy Vice President</p><p class="location">Adelaide, Australia</p><p class="contact">christian.surname@adelaide.edu.au</p><p class="availability">Mon-Fri 9-3pm</p><p>Here's my bio about stuff</p></section></article>
+<h4 class="adx-markup-label">base Persona</h4>
+<div class="adx-cue persona"><div class="persona-image"><img src="https://mediaproduction.adelaide.edu.au/uoa-styles/assets/persona.987c5b3c.jpg" alt="" class="persona"></div><div class="persona-content"><h5>Persona Name</h5><p>Testing content!</p></div></div>
+<div class="adx-cue persona-brand-midblue"><div class="persona-image"><img src="https://mediaproduction.adelaide.edu.au/uoa-styles/assets/persona.987c5b3c.jpg" alt="" class="persona"></div><div class="persona-content"><h5>Persona Name</h5><p>Testing content!</p></div></div>
+<div class="adx-cue persona-warning"><div class="persona-image"><img src="https://mediaproduction.adelaide.edu.au/uoa-styles/assets/persona.987c5b3c.jpg" alt="" class="persona"></div><div class="persona-content"><h5>Persona Name</h5><p>Testing content!</p></div></div>
+<div class="adx-cue persona-positive"><div class="persona-image"><img src="https://mediaproduction.adelaide.edu.au/uoa-styles/assets/persona.987c5b3c.jpg" alt="" class="persona"></div><div class="persona-content"><h5>Persona Name</h5><p>Testing content!</p></div></div>
+</div>
+<h2 id="lists" tabindex="-1">Lists</h2>
+<p><mark>REQUIRES SOME TEXT</mark></figure>
+<div class="adx">
+<h4 class="adx-markup-label">Fancy Ordered List</h4>
+<ol class="fancy-ol">
+  <li>Gather your ingredients</li>
+  <li>Pour all the ingreients into a bowl</li>
+  <li>Stir and mix together</li>
+  <li>Place into the over to cook</li>
+  <li>Remove from the oven and eat</li>
+  <li>Meditation cray snackwave raw denim thundercats banh mi. XOXO pour-over unicorn bushwick YOLO brunch. Flexitarian direct trade hammock cloud bread art party occupy. Slow-carb glossier literally thundercats truffaut, church-key quinoa tousled. Pour-over asymmetrical brooklyn narwhal, hell of waistcoat 8-bit irony.</li>
+</ol>
+<h4 class="adx-markup-label">Step List</h4>
+<ul class="step-list">
+  <li class="step-2">Gather your ingredients</li>
+  <li>Pour all the ingreients into a bowl</li>
+  <li>Stir and mix together</li>
+  <li>Place into the over to cook</li>
+  <li>Remove from the oven and eat</li>
+  <li>Meditation cray snackwave raw denim thundercats banh mi. XOXO pour-over unicorn bushwick YOLO brunch. Flexitarian direct trade hammock cloud bread art party occupy. Slow-carb glossier literally thundercats truffaut, church-key quinoa tousled. Pour-over asymmetrical brooklyn narwhal, hell of waistcoat 8-bit irony.</li>
+</ul>
+</div>
+<h2 id="navigation" tabindex="-1">Navigation</h2>
+<p><mark>REQUIRES SOME TEXT</mark></figure>
+<div class="adx">
+<h4 class="adx-markup-label">Nav Table</h4>
+  <ul class="adx-nav-table">
+    <li class="full"><h4><a href="#">About this course</a></h4></li>
+    <li><h4><a href="#">Module 1</a></h4>
+      <p>Digital Security</p></li>
+    <li><h4><a href="#">Module 2</a></h4>
+      <p>Security Audit</p></li>
+    <li><h4><a href="#">Module 3</a></h4>
+      <p>Cyber Security Attacks</p></li>
+    <li><h4><a href="#">Module 4</a></h4>
+      <p>Security Investigation</p></li>
+    <li><h4><a href="#">Module 5</a></h4>
+      <p>Security Management</p></li>
+    <li><h4><a href="#">Module 6</a></h4>
+      <p>Privacy and Ethics</p></li>
+    <li class="full"><h4><a href="#">Online Orientations</a></h4>
+      <p>Seperate MyUni course</p></li>
+  </ul>
+</div>
+</article>
+  </div>
+
+  <script>
+document.addEventListener('DOMContentLoaded', function() {
+  // Add smooth scroll to all existing TOC links
+  const tocLinks = document.querySelectorAll('.table-of-contents a[href^="#"]');
+  tocLinks.forEach(function(link) {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      const targetId = this.getAttribute('href');
+      const targetElement = document.querySelector(targetId);
+      if (targetElement) {
+        targetElement.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+  
+  // Add back to top link
+  const tocList = document.querySelector('.table-of-contents ul');
+  
+  if (tocList) {
+    // Create new list item
+    const newLi = document.createElement('li');
+    
+    // Create the back to top link
+    const backLink = document.createElement('a');
+    backLink.href = '#visual-styles';
+    backLink.textContent = '↑ Back to top';
+    backLink.className = '';
+
+    // Add smooth scroll
+    backLink.addEventListener('click', function(e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    
+    // Add link to list item
+    newLi.appendChild(backLink);
+    
+    // Append to the end of the list
+    tocList.appendChild(newLi);
+  }
+});
+</script>
+</main>
+
+
+
+    </body>
+</html>
