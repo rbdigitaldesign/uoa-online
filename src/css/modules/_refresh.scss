@@ -1762,17 +1762,14 @@ main .learning-resources ul.list { transition: height .25s ease; }
 @keyframes statFocus { 0% { filter: blur(8px); letter-spacing: .3em; } 80% { filter: blur(0); letter-spacing: 0; } }
 @media (prefers-reduced-motion: reduce) { .home-stats .stat-pop, .home-stats .stat-focus { animation: none; } }
 
-/* Programs side by side, with PLOs styled like CLOs */
-article > .program-grid { grid-column: 1 / -1; }
+/* Programs stacked, with PLOs styled like CLOs */
 .program-grid {
    display: grid;
-   grid-template-columns: repeat(auto-fit, minmax(min(26rem, 100%), 1fr));
+   grid-template-columns: minmax(0, 1fr);
    gap: 1.5rem;
-   align-items: stretch;
    margin: 1.5rem 0;
 
-   .program-card { margin: 0; display: flex; flex-direction: column; }
-   .program-card-link { margin-top: auto; padding-top: .5rem; }
+   .program-card { margin: 0; }
 }
 ol.plos {
    list-style: none;
@@ -1805,6 +1802,5 @@ ol.plos {
    .plo-lead { color: color-mix(in srgb, var(--program), black 30%); }
 }
 @media (max-width: 800px) {
-   article > .program-grid { grid-column: 1 / -1 !important; }
    ol.plos li { gap: .6rem; padding: .6rem .7rem; font-size: .95rem; }
 }
