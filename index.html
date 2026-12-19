@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>The University of Adelaide — *Online*</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797676598369" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797677247805" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -128,7 +128,7 @@
     <p>An overview of the project to take the learning experiences created at the University of Adelaide and deliver them online.</p>
     <div class="video-frame">
       <button type="button" class="video-facade" data-video="tR5PW51ImJI" aria-label="Play video: UoA Online project overview">
-        <img src="https://i.ytimg.com/vi/tR5PW51ImJI/maxresdefault.jpg" alt="" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/tR5PW51ImJI/hqdefault.jpg'">
+        <img src="https://i.ytimg.com/vi/tR5PW51ImJI/maxresdefault.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/tR5PW51ImJI/hqdefault.jpg'">
         <span class="video-play" aria-hidden="true"></span>
       </button>
     </div>
@@ -184,34 +184,91 @@
     });
   });
 
-  /* Stats count up when they come into view */
-  var stats = document.querySelectorAll('.home-stats .stat');
+  /* Stats: each number animates in turn, with its own effect */
+  var section = document.querySelector('.home-stats');
+  var stats = section ? Array.prototype.slice.call(section.querySelectorAll('.stat')) : [];
   if (!stats.length) return;
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var duration = 1400;
-  function run(el) {
-    var target = parseInt(el.getAttribute('data-target'), 10), start = null;
-    function step(ts) {
-      if (start === null) start = ts;
-      var p = Math.min((ts - start) / duration, 1);
-      el.textContent = p < 1 ? Math.round(target * (1 - Math.pow(1 - p, 3))) : target;
-      if (p < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
-  }
-  stats.forEach(function (el) {
-    var n = parseInt(el.textContent, 10);
-    if (isNaN(n)) return;
-    el.setAttribute('data-target', n);
-    el.style.fontVariantNumeric = 'tabular-nums';
+
+  var targets = stats.map(function (el) { return parseInt(el.textContent, 10); });
+  stats.forEach(function (el, i) {
+    el.setAttribute('aria-label', targets[i]);
+    el.classList.add('stat-anim', 'stat-waiting');
     el.textContent = '0';
   });
-  var section = document.querySelector('.home-stats');
-  section.setAttribute('aria-live', 'off');
-  var go = function () { stats.forEach(function (el) { if (el.hasAttribute('data-target')) run(el); }); };
-  if (!('IntersectionObserver' in window)) { go(); return; }
+
+  function tween(ms, ease, onStep, done) {
+    var start = null;
+    function f(ts) {
+      if (start === null) start = ts;
+      var p = Math.min((ts - start) / ms, 1);
+      onStep(ease(p));
+      if (p < 1) requestAnimationFrame(f); else if (done) done();
+    }
+    requestAnimationFrame(f);
+  }
+  var easeOut = function (p) { return 1 - Math.pow(1 - p, 3); };
+
+  /* 1. Slot roll: digits spin past like a slot machine and land */
+  function slot(el, n, done) {
+    el.classList.remove('stat-waiting');
+    var reel = document.createElement('span');
+    reel.className = 'stat-reel';
+    var spins = 3, seq = [];
+    for (var r = 0; r < spins; r++) for (var d = 0; d <= 9; d++) seq.push(d);
+    for (var k = 0; k <= n; k++) seq.push(k);
+    reel.innerHTML = seq.map(function (d) { return '<span>' + d + '</span>'; }).join('');
+    el.textContent = '';
+    var win = document.createElement('span');
+    win.className = 'stat-window';
+    win.appendChild(reel);
+    el.appendChild(win);
+    var steps = seq.length - 1;
+    tween(1300, easeOut, function (p) {
+      reel.style.transform = 'translateY(' + (-p * steps * 1.15) + 'em)';
+    }, function () { el.textContent = n; done(); });
+  }
+
+  /* 2. Count up smoothly */
+  function count(el, n, done) {
+    el.classList.remove('stat-waiting');
+    tween(1200, easeOut, function (p) { el.textContent = Math.round(n * p); }, done);
+  }
+
+  /* 3. Tick through each cycle with a pop */
+  function tick(el, n, done) {
+    el.classList.remove('stat-waiting');
+    var i = 0;
+    (function next() {
+      i++;
+      el.textContent = i;
+      el.classList.remove('stat-pop'); void el.offsetWidth; el.classList.add('stat-pop');
+      if (i < n) setTimeout(next, 130); else setTimeout(done, 250);
+    })();
+  }
+
+  /* 4. Scramble then settle, coming into focus */
+  function focusIn(el, n, done) {
+    el.classList.remove('stat-waiting');
+    el.classList.add('stat-focus');
+    var digits = String(n).length;
+    tween(1100, function (p) { return p; }, function (p) {
+      if (p < 0.75) {
+        var v = ''; for (var d = 0; d < digits; d++) v += Math.floor(Math.random() * 10);
+        el.textContent = v;
+      } else el.textContent = n;
+    }, function () { el.textContent = n; el.classList.remove('stat-focus'); done(); });
+  }
+
+  var effects = [slot, count, tick, focusIn];
+  function play(i) {
+    if (i >= stats.length) return;
+    effects[i % effects.length](stats[i], targets[i], function () { setTimeout(function () { play(i + 1); }, 150); });
+  }
+
+  if (!('IntersectionObserver' in window)) { play(0); return; }
   var io = new IntersectionObserver(function (entries) {
-    if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); go(); }
+    if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); play(0); }
   }, { threshold: 0.4 });
   io.observe(section);
 })();
