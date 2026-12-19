@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718799358" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797719299385" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -84,7 +84,20 @@
 </p>
 
     <h3 class="label">Learning Outcomes</h3><p class="clo-stem">On successful completion of this course, students will be able to:</p>
-    <ol class="clos"><li><span class="clo-code">CLO 1</span><span class="clo-text"><strong class="clo-verb">Apply</strong> basic communication theories and concepts to understand the business environment for a company and understand marketing communication activities.</span></li><li><span class="clo-code">CLO 2</span><span class="clo-text"><strong class="clo-verb">Undertake</strong> analysis to develop appropriate marketing communication objectives for a specified target market, considering a range of media and methods available to marketers.</span></li><li><span class="clo-code">CLO 3</span><span class="clo-text"><strong class="clo-verb">Identify,</strong> analyse and evaluate data and information based on evidence to develop a relevant marketing communications brief and audit.</span></li><li><span class="clo-code">CLO 4</span><span class="clo-text"><strong class="clo-verb">Show</strong> analysis indicating critical thinking and consideration of ethical implications.</span></li></ol>
+    <p class="clo-hint"><span class="clo-hint-hover">Hover over</span><span class="clo-hint-tap">Tap</span> an outcome to see how it's built: the <span class="clo-key clo-key-verb">verb</span>, the <span class="clo-key clo-key-content">content</span> and the <span class="clo-key clo-key-context">context</span>.</p>
+    <ol class="clos"><li class="clo-anatomy" tabindex="0" aria-label="CLO 1: Apply basic communication theories and concepts to understand the business environment for a company and understand marketing communication activities. Verb: Apply. Content: basic communication theories and concepts. Context: to understand the business environment for a company and understand marketing communication activities.">
+        <span class="clo-code" aria-hidden="true">CLO 1</span>
+        <span class="clo-text" aria-hidden="true"><span class="clo-part clo-part-verb clo-verb" data-label="Verb">Apply</span> <span class="clo-part clo-part-content" data-label="Content">basic communication theories and concepts</span> <span class="clo-part clo-part-context" data-label="Context">to understand the business environment for a company and understand marketing communication activities.</span></span>
+      </li><li class="clo-anatomy" tabindex="0" aria-label="CLO 2: Undertake analysis to develop appropriate marketing communication objectives for a specified target market, considering a range of media and methods available to marketers. Verb: Undertake. Content: analysis. Context: to develop appropriate marketing communication objectives for a specified target market, considering a range of media and methods available to marketers.">
+        <span class="clo-code" aria-hidden="true">CLO 2</span>
+        <span class="clo-text" aria-hidden="true"><span class="clo-part clo-part-verb clo-verb" data-label="Verb">Undertake</span> <span class="clo-part clo-part-content" data-label="Content">analysis</span> <span class="clo-part clo-part-context" data-label="Context">to develop appropriate marketing communication objectives for a specified target market, considering a range of media and methods available to marketers.</span></span>
+      </li><li class="clo-anatomy" tabindex="0" aria-label="CLO 3: Identify, analyse and evaluate data and information based on evidence to develop a relevant marketing communications brief and audit. Verb: Identify, analyse and evaluate. Content: data and information based on evidence. Context: to develop a relevant marketing communications brief and audit.">
+        <span class="clo-code" aria-hidden="true">CLO 3</span>
+        <span class="clo-text" aria-hidden="true"><span class="clo-part clo-part-verb clo-verb" data-label="Verb">Identify, analyse and evaluate</span> <span class="clo-part clo-part-content" data-label="Content">data and information based on evidence</span> <span class="clo-part clo-part-context" data-label="Context">to develop a relevant marketing communications brief and audit.</span></span>
+      </li><li class="clo-anatomy" tabindex="0" aria-label="CLO 4: Show analysis indicating critical thinking and consideration of ethical implications. Verb: Show. Content: analysis. Context: indicating critical thinking and consideration of ethical implications.">
+        <span class="clo-code" aria-hidden="true">CLO 4</span>
+        <span class="clo-text" aria-hidden="true"><span class="clo-part clo-part-verb clo-verb" data-label="Verb">Show</span> <span class="clo-part clo-part-content" data-label="Content">analysis</span> <span class="clo-part clo-part-context" data-label="Context">indicating critical thinking and consideration of ethical implications.</span></span>
+      </li></ol>
     <aside class="vote-card" id="vote-d6" data-decision="d6" data-labels='{&quot;proposed&quot;:&quot;Use the suggested design&quot;,&quot;original&quot;:&quot;Keep the current design&quot;,&quot;different&quot;:&quot;Something different&quot;,&quot;none&quot;:&quot;No preference&quot;}' aria-labelledby="vote-d6-title">
   <div class="vote-head">
     <span class="vote-step">Design question 6 of 15</span>
@@ -537,28 +550,7 @@ document.addEventListener('keydown', function(e) {
 })();
 </script>
 
-<script>
-(function () {
-  /* CLO anatomy: hover on desktop, tap on touch screens, Enter/Space from the keyboard */
-  var items = document.querySelectorAll('li.clo-anatomy');
-  if (!items.length) return;
-  function toggle(li, force) {
-    var open = typeof force === 'boolean' ? force : !li.classList.contains('is-open');
-    items.forEach(function (x) { if (x !== li) x.classList.remove('is-open'); });
-    li.classList.toggle('is-open', open);
-  }
-  items.forEach(function (li) {
-    li.addEventListener('click', function () { toggle(li); });
-    li.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(li); }
-      if (e.key === 'Escape') toggle(li, false);
-    });
-  });
-  document.addEventListener('click', function (e) {
-    if (!e.target.closest('li.clo-anatomy')) items.forEach(function (x) { x.classList.remove('is-open'); });
-  });
-})();
-</script>
+
 
         <div class="vote-progress" id="voteProgress" hidden>
           <a class="vote-progress-main" id="voteProgressMain" href="/uoa-online/design-review/"></a>
@@ -802,5 +794,37 @@ document.addEventListener('keydown', function(e) {
         })();
         </script>
 
-    </body>
+    <script>
+(function () {
+  /* Outcome anatomy (CLOs and PLOs): opens after the pointer rests briefly, so moving down the list stays calm.
+     Tap on touch screens; Enter or Space from the keyboard. */
+  var items = Array.prototype.slice.call(document.querySelectorAll('.clo-anatomy'));
+  if (!items.length) return;
+  var OPEN_DELAY = 350, CLOSE_DELAY = 120, openTimer = null, closeTimer = null;
+  function closeAll(except) { items.forEach(function (x) { if (x !== except) x.classList.remove('is-open'); }); }
+  function open(li) { clearTimeout(closeTimer); closeAll(li); li.classList.add('is-open'); }
+  items.forEach(function (li) {
+    li.addEventListener('pointerenter', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      clearTimeout(openTimer);
+      openTimer = setTimeout(function () { open(li); }, OPEN_DELAY);
+    });
+    li.addEventListener('pointerleave', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      clearTimeout(openTimer);
+      closeTimer = setTimeout(function () { li.classList.remove('is-open'); }, CLOSE_DELAY);
+    });
+    li.addEventListener('click', function (e) {
+      if (e.pointerType === 'mouse' && li.classList.contains('is-open')) return;
+      li.classList.contains('is-open') ? li.classList.remove('is-open') : open(li);
+    });
+    li.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); li.classList.contains('is-open') ? li.classList.remove('is-open') : open(li); }
+      if (e.key === 'Escape') li.classList.remove('is-open');
+    });
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.clo-anatomy')) closeAll(); });
+})();
+</script>
+</body>
 </html>

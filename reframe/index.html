@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Reframing</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718799358" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797719299385" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -338,5 +338,37 @@
         })();
         </script>
 
-    </body>
+    <script>
+(function () {
+  /* Outcome anatomy (CLOs and PLOs): opens after the pointer rests briefly, so moving down the list stays calm.
+     Tap on touch screens; Enter or Space from the keyboard. */
+  var items = Array.prototype.slice.call(document.querySelectorAll('.clo-anatomy'));
+  if (!items.length) return;
+  var OPEN_DELAY = 350, CLOSE_DELAY = 120, openTimer = null, closeTimer = null;
+  function closeAll(except) { items.forEach(function (x) { if (x !== except) x.classList.remove('is-open'); }); }
+  function open(li) { clearTimeout(closeTimer); closeAll(li); li.classList.add('is-open'); }
+  items.forEach(function (li) {
+    li.addEventListener('pointerenter', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      clearTimeout(openTimer);
+      openTimer = setTimeout(function () { open(li); }, OPEN_DELAY);
+    });
+    li.addEventListener('pointerleave', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      clearTimeout(openTimer);
+      closeTimer = setTimeout(function () { li.classList.remove('is-open'); }, CLOSE_DELAY);
+    });
+    li.addEventListener('click', function (e) {
+      if (e.pointerType === 'mouse' && li.classList.contains('is-open')) return;
+      li.classList.contains('is-open') ? li.classList.remove('is-open') : open(li);
+    });
+    li.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); li.classList.contains('is-open') ? li.classList.remove('is-open') : open(li); }
+      if (e.key === 'Escape') li.classList.remove('is-open');
+    });
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.clo-anatomy')) closeAll(); });
+})();
+</script>
+</body>
 </html>

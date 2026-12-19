@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718799358" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797719299385" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -84,7 +84,23 @@
 </p>
 
     <h3 class="label">Learning Outcomes</h3><p class="clo-stem">On successful completion of this course, students will be able to:</p>
-    <ol class="clos"><li><span class="clo-code">CLO 1</span><span class="clo-text"><strong class="clo-verb">Explain</strong> the key concepts that underpin the preparation of general-purpose financial statements.</span></li><li><span class="clo-code">CLO 2</span><span class="clo-text"><strong class="clo-verb">Analyse</strong> and interpret financial statements.</span></li><li><span class="clo-code">CLO 3</span><span class="clo-text"><strong class="clo-verb">Evaluate</strong> the accounting information needs of management.</span></li><li><span class="clo-code">CLO 4</span><span class="clo-text"><strong class="clo-verb">Understand</strong> and apply key principles of budgeting.</span></li><li><span class="clo-code">CLO 5</span><span class="clo-text"><strong class="clo-verb">Apply</strong> various management accounting techniques to analyse decisions faced by management</span></li></ol>
+    <p class="clo-hint"><span class="clo-hint-hover">Hover over</span><span class="clo-hint-tap">Tap</span> an outcome to see how it's built: the <span class="clo-key clo-key-verb">verb</span>, the <span class="clo-key clo-key-content">content</span> and the <span class="clo-key clo-key-context">context</span>.</p>
+    <ol class="clos"><li class="clo-anatomy" tabindex="0" aria-label="CLO 1: Explain the key concepts that underpin the preparation of general-purpose financial statements. Verb: Explain. Content: the key concepts. Context: that underpin the preparation of general-purpose financial statements.">
+        <span class="clo-code" aria-hidden="true">CLO 1</span>
+        <span class="clo-text" aria-hidden="true"><span class="clo-part clo-part-verb clo-verb" data-label="Verb">Explain</span> <span class="clo-part clo-part-content" data-label="Content">the key concepts</span> <span class="clo-part clo-part-context" data-label="Context">that underpin the preparation of general-purpose financial statements.</span></span>
+      </li><li class="clo-anatomy" tabindex="0" aria-label="CLO 2: Analyse and interpret financial statements. Verb: Analyse and interpret. Content: financial statements..">
+        <span class="clo-code" aria-hidden="true">CLO 2</span>
+        <span class="clo-text" aria-hidden="true"><span class="clo-part clo-part-verb clo-verb" data-label="Verb">Analyse and interpret</span> <span class="clo-part clo-part-content" data-label="Content">financial statements.</span></span>
+      </li><li class="clo-anatomy" tabindex="0" aria-label="CLO 3: Evaluate the accounting information needs of management. Verb: Evaluate. Content: the accounting information needs of management..">
+        <span class="clo-code" aria-hidden="true">CLO 3</span>
+        <span class="clo-text" aria-hidden="true"><span class="clo-part clo-part-verb clo-verb" data-label="Verb">Evaluate</span> <span class="clo-part clo-part-content" data-label="Content">the accounting information needs of management.</span></span>
+      </li><li class="clo-anatomy" tabindex="0" aria-label="CLO 4: Understand and apply key principles of budgeting. Verb: Understand and apply. Content: key principles of budgeting..">
+        <span class="clo-code" aria-hidden="true">CLO 4</span>
+        <span class="clo-text" aria-hidden="true"><span class="clo-part clo-part-verb clo-verb" data-label="Verb">Understand and apply</span> <span class="clo-part clo-part-content" data-label="Content">key principles of budgeting.</span></span>
+      </li><li class="clo-anatomy" tabindex="0" aria-label="CLO 5: Apply various management accounting techniques to analyse decisions faced by management Verb: Apply. Content: various management accounting techniques. Context: to analyse decisions faced by management">
+        <span class="clo-code" aria-hidden="true">CLO 5</span>
+        <span class="clo-text" aria-hidden="true"><span class="clo-part clo-part-verb clo-verb" data-label="Verb">Apply</span> <span class="clo-part clo-part-content" data-label="Content">various management accounting techniques</span> <span class="clo-part clo-part-context" data-label="Context">to analyse decisions faced by management</span></span>
+      </li></ol>
     <aside class="vote-card" id="vote-d6" data-decision="d6" data-labels='{&quot;proposed&quot;:&quot;Use the suggested design&quot;,&quot;original&quot;:&quot;Keep the current design&quot;,&quot;different&quot;:&quot;Something different&quot;,&quot;none&quot;:&quot;No preference&quot;}' aria-labelledby="vote-d6-title">
   <div class="vote-head">
     <span class="vote-step">Design question 6 of 15</span>
@@ -561,28 +577,7 @@ document.addEventListener('keydown', function(e) {
 })();
 </script>
 
-<script>
-(function () {
-  /* CLO anatomy: hover on desktop, tap on touch screens, Enter/Space from the keyboard */
-  var items = document.querySelectorAll('li.clo-anatomy');
-  if (!items.length) return;
-  function toggle(li, force) {
-    var open = typeof force === 'boolean' ? force : !li.classList.contains('is-open');
-    items.forEach(function (x) { if (x !== li) x.classList.remove('is-open'); });
-    li.classList.toggle('is-open', open);
-  }
-  items.forEach(function (li) {
-    li.addEventListener('click', function () { toggle(li); });
-    li.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(li); }
-      if (e.key === 'Escape') toggle(li, false);
-    });
-  });
-  document.addEventListener('click', function (e) {
-    if (!e.target.closest('li.clo-anatomy')) items.forEach(function (x) { x.classList.remove('is-open'); });
-  });
-})();
-</script>
+
 
         <div class="vote-progress" id="voteProgress" hidden>
           <a class="vote-progress-main" id="voteProgressMain" href="/uoa-online/design-review/"></a>
@@ -826,5 +821,37 @@ document.addEventListener('keydown', function(e) {
         })();
         </script>
 
-    </body>
+    <script>
+(function () {
+  /* Outcome anatomy (CLOs and PLOs): opens after the pointer rests briefly, so moving down the list stays calm.
+     Tap on touch screens; Enter or Space from the keyboard. */
+  var items = Array.prototype.slice.call(document.querySelectorAll('.clo-anatomy'));
+  if (!items.length) return;
+  var OPEN_DELAY = 350, CLOSE_DELAY = 120, openTimer = null, closeTimer = null;
+  function closeAll(except) { items.forEach(function (x) { if (x !== except) x.classList.remove('is-open'); }); }
+  function open(li) { clearTimeout(closeTimer); closeAll(li); li.classList.add('is-open'); }
+  items.forEach(function (li) {
+    li.addEventListener('pointerenter', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      clearTimeout(openTimer);
+      openTimer = setTimeout(function () { open(li); }, OPEN_DELAY);
+    });
+    li.addEventListener('pointerleave', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      clearTimeout(openTimer);
+      closeTimer = setTimeout(function () { li.classList.remove('is-open'); }, CLOSE_DELAY);
+    });
+    li.addEventListener('click', function (e) {
+      if (e.pointerType === 'mouse' && li.classList.contains('is-open')) return;
+      li.classList.contains('is-open') ? li.classList.remove('is-open') : open(li);
+    });
+    li.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); li.classList.contains('is-open') ? li.classList.remove('is-open') : open(li); }
+      if (e.key === 'Escape') li.classList.remove('is-open');
+    });
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.clo-anatomy')) closeAll(); });
+})();
+</script>
+</body>
 </html>
