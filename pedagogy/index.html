@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Pedagogy</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797659311358" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797662971189" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -23,14 +23,8 @@
             
             <li><a href="/uoa-online/tools/">Tools</a></li>
           </ul>
-        </nav>
-        <div class="review-banner" role="region" aria-label="Design review">
-          <p><strong>Design review open.</strong> Help the team decide how this site should look. Sections marked <span class="review-badge-dot" aria-hidden="true"></span> are up for a vote.</p>
-          <div class="review-banner-links">
-            <a href="/uoa-online/design-review/">Compare and vote</a>
-            <a href="https://timklapdor.github.io/uoa-online/pedagogy/" target="_blank" rel="noopener">View this page in Tim's original design</a>
-          </div>
-        </div>
+        </nav>  
+
 
         <main>
   <article>
@@ -44,6 +38,150 @@
 
 </main>
 
+        <div class="vote-progress" id="voteProgress" hidden>
+          <a class="vote-progress-main" id="voteProgressMain" href="/uoa-online/design-review/"></a>
+          <a class="vote-progress-all" href="/uoa-online/design-review/">See all side by side</a>
+          <button type="button" class="vote-progress-close" id="voteProgressClose" aria-label="Hide for now">&times;</button>
+        </div>
+        <script>
+        (function () {
+          var REVIEW = {"enabled":true,"originalSite":"https://timklapdor.github.io/uoa-online","decisions":[{"id":"d1","title":"Home page","page":"/","where":"Home page","original":"A 'Jobs to be done' checklist showing each course's progress, with links to the media list, Box folder and issues, followed by the paper abstract and overview video.","proposed":"A story-led landing page: headline and buttons, project numbers, six story chapters linking to each section, the overview video and the ASCILITE paper with citation. The working checklist and internal links are removed from the home page.","short":"the home page"},{"id":"d2","title":"Layout on phones","page":"/courses/health-economics/","where":"Every page, on a phone","mobile":true,"original":"The desktop layout narrows to fit, so course pages keep two columns side by side and the menu wraps over three lines.","proposed":"One column on phones, a single-row menu, filter chips that scroll sideways, two-across course tiles and team cards, and learning resources listed top to bottom.","short":"the phone layout"},{"id":"d3","title":"Course filters","page":"/courses/","where":"Courses page","original":"Rows of standard buttons for programs, development cycles and lead designers.","proposed":"Rounded filter chips, with program colour dots and each lead designer's photo. A count shows how many courses match, and the chosen filter is remembered when you press Back.","short":"the course filters"},{"id":"d4","title":"Course tile colours","page":"/courses/","where":"Courses page","original":"All course tiles are red, and they turn blue on hover or tap.","proposed":"Tiles show the development cycle. Choosing Health Service Management turns the tiles light blue; International Business stays red. Tiles keep their colour on hover or tap.","short":"the course tile colours"},{"id":"d5","title":"The people behind each course","page":"/courses/health-economics/","where":"Course pages","original":"The development team is listed in the right-hand column, below the topics.","proposed":"The team appears first, straight under the course title, as cards with photo, name, role and involvement.","short":"putting the people first"},{"id":"d6","title":"Learning outcomes","page":"/courses/health-economics/","where":"Course pages","original":"A bulleted list of outcomes.","proposed":"Numbered CLO badges, the standard 'On successful completion…' stem and the action verb highlighted.","short":"the learning outcomes style"},{"id":"d7","title":"Topics","page":"/courses/health-economics/","where":"Course pages","original":"A plain list of topic names.","proposed":"A numbered list (01, 02…) with dividers.","short":"the topics list"},{"id":"d8","title":"Assessments","page":"/courses/health-economics/","where":"Course pages","original":"Large outlined boxes with the assessment name, type, description and a large weighting at the bottom.","proposed":"Smaller cards with an 'Assessment 1' label, the type, the description and a weighting badge in the corner.","short":"the assessment cards"},{"id":"d9","title":"Planning thumbnails","page":"/courses/health-economics/","where":"Course pages","original":"Miro thumbnails keep the image's proportions, so tall course maps show as a thin strip.","proposed":"Thumbnails fill their box and show the top of each Miro board.","short":"the planning thumbnails"},{"id":"d10","title":"Learning resources","page":"/courses/health-economics/","where":"Course pages","original":"A sideways carousel with the description above each resource. The page scrolls itself back to the carousel when it comes into view.","proposed":"Each resource reads top to bottom: type label, title, the video or interactive, then the description with Read more. Arrow buttons and a counter move between resources, and the page no longer scrolls itself.","short":"the learning resources layout"},{"id":"d11","title":"Moving between courses","page":"/courses/health-economics/","where":"Course pages","original":"No links between courses; visitors return to the Courses page.","proposed":"Previous and next course links at the bottom of each course, plus a link back to the filtered course list.","short":"previous and next course links"},{"id":"d12","title":"Programs page","page":"/programs/","where":"Programs page","original":"Both programs in the same neutral style, with taglines in grey quote boxes.","proposed":"Health Service Management in a light blue card and International Business in a red card, with italic taglines and a button to each program's courses.","short":"the programs page"},{"id":"d13","title":"Tools page","page":"/tools/","where":"Tools page","original":"Plain navy tiles with the tool name and description.","proposed":"Navy tiles with a simple icon for each tool and a touch of colour.","short":"the tools page"},{"id":"d14","title":"QA rubric","page":"/q-and-a/","where":"QA Assessment page","original":"A placeholder note: 'INSERT IMAGE or LINK TO RUBRIC'.","proposed":"The Online Course Assessment Tool rubric added, with each principle in an expandable box and the four levels side by side. (This is content as well as style, so it also needs Tim's OK.)","short":"adding the QA rubric"}],"form":{"action":"","entries":{}},"formUrl":""};
+          var KEY = 'uoaDesignReview';
+          var CHOICE_TEXT = {
+            proposed: "Use the proposed design (Rich's suggestion)",
+            original: "Keep the original (Tim's design)",
+            different: "Do something different as a team",
+            none: "No preference"
+          };
+          var CHOICE_SHORT = { proposed: 'Use this design', original: "Keep Tim's original", different: 'Something different', none: 'No preference' };
+          var decisions = REVIEW.decisions;
+          var total = decisions.length;
+          var prefix = '/uoa-online/'.replace(/\/$/, '');
+
+          function load() { try { return JSON.parse(localStorage.getItem(KEY)) || { name: '', votes: {} }; } catch (e) { return { name: '', votes: {} }; } }
+          function save(state) { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+          var state = load();
+
+          function formReady() { return REVIEW.form && REVIEW.form.action && REVIEW.form.entries && REVIEW.form.entries.name; }
+
+          // Each vote is sent to the Google Form as its own response, so nothing is lost if someone stops part way
+          function send(id) {
+            var v = state.votes[id];
+            if (!v || v.sent || !formReady()) return;
+            var e = REVIEW.form.entries, de = e.decisions && e.decisions[id];
+            if (!de) return;
+            var body = new URLSearchParams();
+            body.append(e.name, state.name || 'Not given');
+            body.append(de.choice, CHOICE_TEXT[v.choice]);
+            if (v.comment) body.append(de.comment, v.comment);
+            fetch(REVIEW.form.action, { method: 'POST', mode: 'no-cors', body: body })
+              .then(function () { state.votes[id].sent = true; save(state); refreshCards(); })
+              .catch(function () {});
+          }
+          function flush() { Object.keys(state.votes).forEach(send); }
+
+          function doneCount() { return decisions.filter(function (d) { return state.votes[d.id]; }).length; }
+          function nextDecision() {
+            // Finish the sections on this page first, then move on to the next page
+            var cards = Array.prototype.slice.call(document.querySelectorAll('.vote-card'));
+            var hereCard = cards.find(function (c) { return !state.votes[c.dataset.decision]; });
+            var here = hereCard && decisions.find(function (d) { return d.id === hereCard.dataset.decision; });
+            return here || decisions.find(function (d) { return !state.votes[d.id]; });
+          }
+
+          function goTo(d) {
+            var card = document.getElementById('vote-' + d.id);
+            if (card) { card.scrollIntoView({ behavior: 'smooth', block: 'center' }); card.classList.add('vote-flash'); setTimeout(function () { card.classList.remove('vote-flash'); }, 1600); return; }
+            location.href = prefix + d.page + '#vote-' + d.id;
+          }
+
+          function renderProgress() {
+            var bar = document.getElementById('voteProgress');
+            if (!bar) return;
+            try { if (sessionStorage.getItem(KEY + 'Hidden')) return; } catch (e) {}
+            var main = document.getElementById('voteProgressMain');
+            var done = doneCount(), next = nextDecision();
+            bar.style.setProperty('--progress', (done / total * 100) + '%');
+            if (done === 0) {
+              main.innerHTML = '<strong>Help choose this site\'s design</strong> <span>' + total + ' quick votes, one per section</span>';
+            } else if (next) {
+              main.innerHTML = '<strong>Design vote: ' + done + ' of ' + total + ' done</strong> <span>' + (total - done) + ' to go. Next: ' + next.title + ' &rarr;</span>';
+            } else {
+              main.innerHTML = '<strong>All ' + total + ' votes done. Thank you!</strong> <span>Change any vote on its section</span>';
+            }
+            main.onclick = function (ev) { if (next) { ev.preventDefault(); goTo(next); } };
+            bar.hidden = false;
+          }
+
+          function refreshCards() {
+            document.querySelectorAll('.vote-card').forEach(function (card) {
+              var id = card.dataset.decision, v = state.votes[id];
+              card.classList.toggle('is-voted', !!v);
+              card.querySelectorAll('.vote-btn').forEach(function (b) {
+                b.setAttribute('aria-pressed', v && v.choice === b.dataset.choice ? 'true' : 'false');
+              });
+              var status = card.querySelector('.vote-status');
+              if (v && !card.classList.contains('is-editing')) {
+                card.querySelector('.vote-more').hidden = true;
+                status.textContent = '';
+                var done = card.querySelector('.vote-done');
+                if (!done) { done = document.createElement('p'); done.className = 'vote-done'; card.appendChild(done); }
+                done.innerHTML = '&#10003; You voted: <strong>' + CHOICE_SHORT[v.choice] + '</strong>' + (v.sent ? '' : (formReady() ? ' (sending…)' : ' (saved on this device until voting opens)')) + '. Tap another option to change it.';
+              }
+            });
+          }
+
+          document.querySelectorAll('.vote-card').forEach(function (card) {
+            var id = card.dataset.decision;
+            var more = card.querySelector('.vote-more');
+            var nameLabel = card.querySelector('.vote-name-label');
+            var nameInput = card.querySelector('.vote-name');
+            var comment = card.querySelector('.vote-comment');
+            var pending = null;
+            card.querySelectorAll('.vote-btn').forEach(function (btn) {
+              btn.addEventListener('click', function () {
+                pending = btn.dataset.choice;
+                card.classList.add('is-editing');
+                card.querySelectorAll('.vote-btn').forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+                nameLabel.hidden = !!state.name;
+                if (state.votes[id] && state.votes[id].comment) comment.value = state.votes[id].comment;
+                more.hidden = false;
+                var done = card.querySelector('.vote-done'); if (done) done.remove();
+                (state.name ? comment : nameInput).focus();
+              });
+            });
+            card.querySelector('.vote-send').addEventListener('click', function () {
+              var status = card.querySelector('.vote-status');
+              if (!state.name) {
+                var n = nameInput.value.trim();
+                if (!n) { status.textContent = 'Please add your name first.'; nameInput.focus(); return; }
+                state.name = n;
+              }
+              state.votes[id] = { choice: pending, comment: comment.value.trim(), sent: false, at: new Date().toISOString() };
+              save(state);
+              card.classList.remove('is-editing');
+              send(id);
+              refreshCards();
+              renderProgress();
+            });
+          });
+
+          var close = document.getElementById('voteProgressClose');
+          if (close) close.addEventListener('click', function () {
+            document.getElementById('voteProgress').hidden = true;
+            try { sessionStorage.setItem(KEY + 'Hidden', '1'); } catch (e) {}
+          });
+
+          if (location.hash.indexOf('#vote-') === 0) {
+            var target = document.querySelector(location.hash);
+            if (target) setTimeout(function () { target.scrollIntoView({ block: 'center' }); target.classList.add('vote-flash'); }, 300);
+          }
+
+          refreshCards();
+          renderProgress();
+          flush();
+        })();
+        </script>
 
     </body>
 </html>
