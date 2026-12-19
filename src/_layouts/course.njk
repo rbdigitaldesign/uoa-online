@@ -159,12 +159,16 @@ layout: base.njk
  
     <ul class="list" id="mediaCarousel">
       {%- for media in Media-%}
+      {%- if media.Type == "YOUTUBE" or media.Type == "ECHO" -%}{%- set typeLabel = "Video" -%}
+      {%- elif media.Type == "H5P" or media.Type == "IFRAME" -%}{%- set typeLabel = "Interactive" -%}
+      {%- elif media.Type == "IMG" -%}{%- set typeLabel = "Image" -%}
+      {%- else -%}{%- set typeLabel = "Resource" -%}{%- endif %}
       <li class="media {{ media.Type }}">
-
-        <section> 
-          <h4>{{ media.Name }} </h4>
-          {{ media.Description | markdown | safe }}
-        </section>
+        <div class="resource-header">
+          <span class="resource-type">{{ typeLabel }}</span>
+          <h4>{{ media.Name }}</h4>
+        </div>
+        <div class="resource-media">
             {%- if media.Type=="IMG"%}
                 <figure>
                     <img src="/uoa-online/images/resources/{{ media.Link }}" alt="{{ media.Name }}" title="{{ media.Name }}">
@@ -202,6 +206,12 @@ layout: base.njk
                 </div>
                 <a class="open-resource" href="{{ media.Link if ('https://' in media.Link or 'http://' in media.Link) else '/uoa-online/media/h5p/' + media.Link }}" target="_blank" rel="noopener">Open full screen<span class="visually-hidden"> (new tab)</span></a>
             {%- endif-%}
+        </div>
+        {%- if media.Description %}
+        <div class="resource-description" data-clamp>
+          {{ media.Description | markdown | safe }}
+        </div>
+        {%- endif %}
 
       </li>
     {%- endfor-%}
@@ -387,6 +397,24 @@ document.addEventListener('keydown', function(e) {
   });
 
   updateIndicators();
+})();
+
+// Long resource descriptions show a few lines with a Read more toggle
+(function () {
+  document.querySelectorAll('.resource-description[data-clamp]').forEach((desc) => {
+    if (desc.scrollHeight <= desc.clientHeight + 4) { desc.classList.add('fits'); return; }
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'read-more';
+    btn.textContent = 'Read more';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.addEventListener('click', () => {
+      const open = desc.classList.toggle('expanded');
+      btn.textContent = open ? 'Show less' : 'Read more';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    desc.after(btn);
+  });
 })();
 
 // "All courses" returns to the filtered list when the visitor came from it

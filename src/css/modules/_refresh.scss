@@ -280,74 +280,138 @@ main .snapshots ul {
 }
 
 /* ---------- Course page: learning resources ---------- */
+/* Each resource reads top to bottom: type and title, the resource, then its description */
 
 main .learning-resources {
    ul.list {
       grid-template-rows: auto;
       grid-auto-columns: 100%;
+      align-items: start;
       overflow-x: auto;
       overflow-y: hidden;
       overscroll-behavior-x: contain;
 
       & > li.media {
-         display: grid;
-         grid-template-columns: minmax(14rem, 1fr) 2.4fr;
-         gap: 1.5rem;
-         align-items: start;
-         padding: 1rem 0;
-         max-height: none;
+         display: flex;
+         flex-direction: column;
+         gap: .9rem;
+         padding: .5rem 0 1rem;
+         max-width: 62rem;
+         margin: 0 auto;
+         width: 100%;
 
          &:not(:last-child) { border-right: 0; }
+      }
+   }
 
-         & > section {
-            grid-column: 1;
-            grid-row: 1 / span 3;
-            font-size: .9rem;
-            max-height: 72vh;
-            overflow-y: auto;
-            overscroll-behavior: auto;
-            border-radius: var(--radius);
-         }
+   .resource-header {
+      display: flex;
+      flex-direction: column;
+      gap: .3rem;
 
-         & > :not(section) {
-            grid-column: 2;
-            margin: 0;
+      h4 {
+         margin: 0;
+         font-size: 1.3rem;
+         line-height: 1.25;
+      }
+   }
+
+   .resource-type {
+      align-self: flex-start;
+      font-size: .7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: var(--rev);
+      background: var(--secondary-default);
+      border-radius: 999px;
+      padding: .15rem .6rem;
+   }
+
+   li.H5P .resource-type, li.IFRAME .resource-type { background: var(--accent-default); }
+   li.IMG .resource-type { background: var(--tertiary-default); }
+
+   .resource-media {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+
+      .responsive-iframe-container {
+         position: relative;
+         width: 100%;
+         height: auto;
+         padding: 0;
+         border-radius: var(--radius);
+         overflow: hidden;
+         background: #000;
+         box-shadow: var(--shadow);
+
+         iframe {
+            position: static;
+            display: block;
             width: 100%;
-         }
-
-         .responsive-iframe-container {
-            position: relative;
-            width: 100%;
+            border: 0;
+            aspect-ratio: 16 / 9;
             height: auto;
-            padding: 0;
+         }
+
+         &.interactive {
+            background: var(--rev);
+            border: 1px solid color-mix(in srgb, var(--primary-default), white 80%);
 
             iframe {
-               position: static;
-               display: block;
-               width: 100%;
-               height: min(72vh, 720px);
-               border: 0;
-               border-radius: var(--radius);
+               aspect-ratio: auto;
+               height: min(68vh, 640px);
             }
-
-            &:not(.interactive) iframe {
-               height: auto;
-               aspect-ratio: 16 / 9;
-               max-height: 72vh;
-            }
-         }
-
-         figure img {
-            max-height: 72vh;
-            width: auto;
-            max-width: 100%;
-            object-fit: contain;
-         }
-
-         &.ECHO > p {
-            align-self: center;
          }
       }
+
+      figure {
+         margin: 0;
+         img { max-height: 65vh; max-width: 100%; width: auto; object-fit: contain; border-radius: var(--radius); }
+      }
+
+      & > p { margin: 0; }
+   }
+
+   .resource-description {
+      font-size: .95rem;
+      line-height: 1.55;
+      border-left: 3px solid var(--secondary-default);
+      padding: .1rem 0 .1rem 1rem;
+      position: relative;
+
+      p { margin: 0 0 .6rem; }
+      p:last-child { margin-bottom: 0; }
+
+      &[data-clamp]:not(.expanded):not(.fits) {
+         max-height: calc(1.55em * 4 + .2rem);
+         overflow: hidden;
+
+         &::after {
+            content: '';
+            position: absolute;
+            left: 0; right: 0; bottom: 0;
+            height: 2.2em;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 0), var(--rev));
+         }
+      }
+   }
+
+   li.H5P .resource-description, li.IFRAME .resource-description { border-left-color: var(--accent-default); }
+
+   .read-more {
+      align-self: flex-start;
+      margin-left: 1rem;
+      font: inherit;
+      font-size: .85rem;
+      font-weight: 600;
+      color: var(--secondary-default);
+      background: none;
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+      text-decoration: underline;
    }
 
    .carousel-controls {
@@ -386,15 +450,6 @@ main .learning-resources {
       font-size: .85rem;
       min-width: 4.5rem;
       text-align: center;
-   }
-}
-
-@media (max-width: 900px) {
-   main .learning-resources ul.list > li.media {
-      grid-template-columns: 1fr;
-
-      & > section { grid-row: auto; max-height: none; }
-      & > :not(section) { grid-column: 1; }
    }
 }
 
@@ -466,14 +521,24 @@ main .learning-resources {
    padding: .25rem 1.5rem 1rem;
    margin: 1.5rem 0;
 
-   h2 { color: var(--program); }
+   h2 { color: var(--program); margin-bottom: .35rem; }
 
+   /* Tagline: a quiet subheading in the programme colour, not a box */
    blockquote {
-      border-color: var(--program) !important;
-      background: var(--rev);
-      font-size: 1.1rem;
-      font-weight: 600;
-      margin-left: 0;
+      border: 0 !important;
+      background: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      max-width: none;
+      width: auto;
+
+      p {
+         margin: 0;
+         font-size: 1.15rem;
+         font-style: italic;
+         font-weight: 500;
+         color: color-mix(in srgb, var(--program), black 25%);
+      }
    }
 
    &.program-card-hsm { --program: var(--hsm-colour); }
@@ -872,17 +937,6 @@ main a { overflow-wrap: anywhere; }
       li { height: 9rem; }
    }
 
-   main .learning-resources ul.list > li.media {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 1rem;
-      padding: .5rem 0;
-
-      & > section { grid-row: auto; max-height: none; font-size: .9rem; }
-      & > :not(section) { grid-column: 1; }
-
-      .responsive-iframe-container iframe { height: min(70vh, 560px); }
-   }
-
    /* On phones the resources are a simple vertical list: no sideways swiping,
       and each interactive is short enough to scroll past easily */
    main .learning-resources ul.list {
@@ -898,7 +952,7 @@ main a { overflow-wrap: anywhere; }
 
          &:last-child { border-bottom: 0; }
 
-         .responsive-iframe-container.interactive iframe { height: 420px; }
+         .responsive-iframe-container.interactive iframe { height: 440px; }
       }
    }
 
