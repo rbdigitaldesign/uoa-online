@@ -2100,3 +2100,5 @@ ul.team-list li {
 ol.plos li.plo-anatomy { --verb: color-mix(in srgb, var(--program), black 30%); }
 ol.plos li.plo-anatomy { --content-bg: #d9efdf; --content-ink: #1f5130; }
 .plo-hint .clo-key-content { color: #1f5130; background: #d9efdf; }
+/* PLO legend matches the highlight: capability in the program's own colour */
+.plo-hint .clo-key-verb { background: color-mix(in srgb, var(--program), black 30%); }
