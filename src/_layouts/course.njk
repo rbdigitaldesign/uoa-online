@@ -28,10 +28,8 @@ layout: base.njk
     <p class="clo-stem">On successful completion of this course, students will be able to:</p>
     <ol class="clos">
       {%-for item in CLOs -%}
-      {%- set words = (item | trim).split(' ') -%}
-      {#- Highlight the action verb, including a leading adverb such as "Critically analyse" -#}
-      {%- set verbCount = 2 if (words[0] | lower).slice(-2) == "ly" else 1 -%}
-      <li><span class="clo-code">CLO {{ loop.index }}</span><span class="clo-text"><strong class="clo-verb">{{ words.slice(0, verbCount).join(' ') }}</strong> {{ words.slice(verbCount).join(' ') }}</span></li>
+      {%- set clo = item | cloSplit -%}
+      <li><span class="clo-code">CLO {{ loop.index }}</span><span class="clo-text"><strong class="clo-verb">{{ clo[0] }}</strong> {{ clo[1] }}</span></li>
       {%-endfor-%}
     </ol>
 

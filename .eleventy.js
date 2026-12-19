@@ -42,6 +42,17 @@ module.exports = function (eleventyConfig) {
   return array.find(item => item[key] === value);
   });
 
+  // Split a learning outcome into its action verb (with any leading adverbs) and the rest
+  eleventyConfig.addFilter("cloSplit", function(text) {
+    const words = String(text || "").trim().split(/\s+/);
+    const notAdverbs = ["apply", "supply", "rely", "comply", "reply", "family"];
+    const isAdverb = (w) => /ly,?$/i.test(w) && !notAdverbs.includes(w.toLowerCase().replace(/,$/, ""));
+    let n = 0;
+    while (n < words.length - 1 && (isAdverb(words[n]) || (n > 0 && words[n].toLowerCase() === "and" && isAdverb(words[n + 1])))) n++;
+    n = Math.min(n + 1, words.length);
+    return [words.slice(0, n).join(" "), words.slice(n).join(" ")];
+  });
+
   // To identify any image type:
   eleventyConfig.addFilter("isImage", function(value) {
   if (!value) return false;
