@@ -113,6 +113,7 @@
               main.innerHTML = '<strong>All ' + total + ' questions answered. Thank you!</strong> <span>Change any answer on its section</span>';
             }
             main.onclick = function (ev) { if (next) { ev.preventDefault(); goTo(next); } };
+            bar.classList.toggle('is-done', done === total);
             bar.hidden = false;
           }
 

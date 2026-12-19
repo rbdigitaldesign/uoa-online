@@ -1906,3 +1906,44 @@ ol.plos {
 @media (prefers-reduced-motion: reduce) {
    .vote-sticker, .vote-sticker.vs-wiggle, .vote-sticker.vs-stamp { animation: none; transition: none; }
 }
+
+/* Progress pill restyled as a sticker, to match the section stickers */
+.vote-progress {
+   border-radius: 12px;
+   background: #ffd23f;
+   color: #1b1b1b;
+   transform: rotate(-2deg);
+   box-shadow: 0 8px 20px rgba(0,0,0,.25), inset 0 -2px 0 rgba(0,0,0,.08);
+   padding: .6rem .5rem .8rem 1rem;
+   transition: transform .15s ease;
+   animation: stickerIn .45s cubic-bezier(.2,1.4,.4,1) both;
+
+   &:hover { transform: rotate(0deg); }
+   a { color: #1b1b1b; }
+   .vote-progress-main span { opacity: .75; }
+   .vote-progress-all { opacity: .75; }
+   .vote-progress-close { color: #1b1b1b; opacity: .6; }
+
+   /* progress shown as a green strip along the bottom of the sticker */
+   &::after { height: 5px; background: #2e7d32; border-radius: 0 3px 0 12px; }
+
+   /* peeled corner */
+   &::before {
+      content: "";
+      position: absolute;
+      right: 0; top: 0;
+      width: 16px; height: 16px;
+      background: linear-gradient(225deg, transparent 50%, rgba(0,0,0,.14) 50%);
+      border-radius: 0 12px 0 0;
+   }
+
+   &.is-done { background: #2e7d32; color: #fff; }
+   &.is-done a, &.is-done .vote-progress-close { color: #fff; }
+   &.is-done::after { display: none; }
+}
+@media (max-width: 800px) {
+   .vote-progress { transform: rotate(-1deg); border-radius: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+   .vote-progress { animation: none; transition: none; }
+}
