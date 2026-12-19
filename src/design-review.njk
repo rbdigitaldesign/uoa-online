@@ -8,20 +8,20 @@ permalink: /design-review/
     <p class="eyebrow">Team design review</p>
     <h1>Help shape how this site looks and works</h1>
     <p class="lede">Tim built this site and its content system, which has let all of us add our courses. This review is a chance for everyone in the team to have a say in how the site looks and works, in the same collaborative way we developed the courses.</p>
-    <p>Rich has drafted some changes to the styling and layout. They are suggestions, not decisions. For each section below you can compare Tim's original design with the proposed version, then vote to:</p>
+    <p>Some changes to the styling and layout have been suggested. They are suggestions, not decisions. For each section below you can compare the current design with the suggested version, then vote to:</p>
     <ul class="review-options">
-      <li><strong>Keep the original</strong> design</li>
-      <li><strong>Use the proposed</strong> design</li>
+      <li><strong>Keep the current</strong> design</li>
+      <li><strong>Use the suggested</strong> design</li>
       <li><strong>Do something different</strong> as a team, and tell us your idea</li>
     </ul>
-    <p>Everyone's votes and comments will be collated and shared back with the team. If nobody has a strong view on a section, Tim and Rich will talk it through and agree what stays or changes.</p>
+    <p>Everyone's votes and comments will be collated and shared back with the team. If nobody has a strong view on a section, it will be talked through and agreed with the site owner.</p>
     <p>You can vote as you browse: each section that's up for a decision has a short vote just below it, and a tracker in the corner shows how many are left. Or vote on everything from this page. Each vote is saved as you go, so you can stop and come back.</p>
     <div class="review-actions">
       <a class="button button-dark" href="#d1">Start voting here</a>
       {%- if review.formUrl %}
       <a class="button button-outline-dark" href="{{ review.formUrl }}" target="_blank" rel="noopener">Answer everything in one form</a>
       {%- endif %}
-      <a class="button button-outline-dark" href="{{ review.originalSite }}/" target="_blank" rel="noopener">Open Tim's original site</a>
+      <a class="button button-outline-dark" href="{{ review.originalSite }}/" target="_blank" rel="noopener">Open the current site</a>
     </div>
     <p class="review-note">In the previews below, videos and interactives don't load, so they show as blank areas. Use the "see it live" links to view them properly.</p>
   </section>
@@ -39,31 +39,31 @@ permalink: /design-review/
       {%- if d.independent %}
       <div class="review-compare is-independent">
         <figure>
-          <figcaption><span class="tag tag-proposed">New</span> Rich's proposed home page</figcaption>
-          <a href="{{ '/' | url }}images/review/{{ d.id }}-proposed.jpg" target="_blank"><img src="{{ '/' | url }}images/review/{{ d.id }}-proposed.jpg" alt="Proposed home page" loading="lazy"></a>
+          <figcaption><span class="tag tag-proposed">Suggested</span> Suggested home page</figcaption>
+          <a href="{{ '/' | url }}images/review/{{ d.id }}-proposed.jpg" target="_blank"><img src="{{ '/' | url }}images/review/{{ d.id }}-proposed.jpg" alt="Suggested home page" loading="lazy"></a>
           <p>{{ d.proposed }}</p>
           <p class="review-independent-note">{{ d.original }}</p>
-          <a class="review-live" href="{{ d.page | url }}">See it live on this site</a>
+          <a class="review-live" href="{{ d.page | url }}">See it live here</a>
         </figure>
       </div>
       {%- else %}
       <div class="review-compare{% if d.mobile %} is-mobile{% endif %}">
         <figure>
-          <figcaption><span class="tag tag-original">Original</span> Tim's design</figcaption>
+          <figcaption><span class="tag tag-original">Current</span> Current design</figcaption>
           {%- set origImg = 'images/review/' + d.id + '-original.jpg' %}
           {%- if d.id != 'd11' %}
-          <a href="{{ '/' | url }}{{ origImg }}" target="_blank"><img src="{{ '/' | url }}{{ origImg }}" alt="Original design: {{ d.title }}" loading="lazy"></a>
+          <a href="{{ '/' | url }}{{ origImg }}" target="_blank"><img src="{{ '/' | url }}{{ origImg }}" alt="Current design: {{ d.title }}" loading="lazy"></a>
           {%- else %}
-          <div class="review-empty">Not in the original design</div>
+          <div class="review-empty">Not in the current design</div>
           {%- endif %}
           <p>{{ d.original }}</p>
-          <a class="review-live" href="{{ review.originalSite }}{{ d.page }}" target="_blank" rel="noopener">See it live on Tim's site</a>
+          <a class="review-live" href="{{ review.originalSite }}{{ d.page }}" target="_blank" rel="noopener">See it live on the current site</a>
         </figure>
         <figure>
-          <figcaption><span class="tag tag-proposed">Proposed</span> Rich's suggestion</figcaption>
-          <a href="{{ '/' | url }}images/review/{{ d.id }}-proposed.jpg" target="_blank"><img src="{{ '/' | url }}images/review/{{ d.id }}-proposed.jpg" alt="Proposed design: {{ d.title }}" loading="lazy"></a>
+          <figcaption><span class="tag tag-proposed">Suggested</span> Suggested design</figcaption>
+          <a href="{{ '/' | url }}images/review/{{ d.id }}-proposed.jpg" target="_blank"><img src="{{ '/' | url }}images/review/{{ d.id }}-proposed.jpg" alt="Suggested design: {{ d.title }}" loading="lazy"></a>
           <p>{{ d.proposed }}</p>
-          <a class="review-live" href="{{ d.page | url }}">See it live on this site</a>
+          <a class="review-live" href="{{ d.page | url }}">See it live here</a>
         </figure>
       </div>
       {%- endif %}

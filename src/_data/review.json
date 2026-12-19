@@ -7,7 +7,7 @@
       "title": "Home page",
       "page": "/",
       "where": "Home page",
-      "original": "Tim's site uses the home page for the team's working 'Jobs to be done' checklist rather than a designed landing page, so this isn't a like-for-like comparison. Vote on the new home page on its own merits.",
+      "original": "The current site uses the home page for the team's working 'Jobs to be done' checklist rather than a designed landing page, so this isn't a like-for-like comparison. Vote on the suggested home page on its own merits.",
       "proposed": "A story-led landing page: headline and buttons, project numbers, six story chapters linking to each section, the overview video and the ASCILITE paper with citation. The working checklist and internal links are removed from the home page.",
       "short": "this new home page",
       "independent": true,
@@ -132,7 +132,7 @@
       "page": "/q-and-a/",
       "where": "QA Assessment page",
       "original": "A placeholder note: 'INSERT IMAGE or LINK TO RUBRIC'.",
-      "proposed": "The Online Course Assessment Tool rubric added, with each principle in an expandable box and the four levels side by side. (This is content as well as style, so it also needs Tim's OK.)",
+      "proposed": "The Online Course Assessment Tool rubric added, with each principle in an expandable box and the four levels side by side. (This is content as well as style, so it also needs the site owner's OK.)",
       "short": "adding the QA rubric"
     }
   ],

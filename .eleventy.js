@@ -63,14 +63,14 @@ module.exports = function (eleventyConfig) {
     const total = review.decisions.length;
     const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
     const isIndependent = !!d.independent;
-    const labels = Object.assign({ proposed: "Use this design", original: "Keep Tim's original", different: "Something different", none: "No preference" }, d.choices || {});
+    const labels = Object.assign({ proposed: "Use the suggested design", original: "Keep the current design", different: "Something different", none: "No preference" }, d.choices || {});
     const order = isIndependent ? ["proposed", "different", "none"] : ["proposed", "original", "different", "none"];
     const buttons = order.map(k => `<button type="button" class="vote-btn${k === "none" ? " vote-btn-quiet" : ""}" data-choice="${k}">${esc(labels[k])}</button>`).join("\n    ");
     const intro = isIndependent
-      ? `<p class="vote-compare">This is a new home page. Tim's site uses this page for the team's working checklist, so it isn't a like-for-like comparison: please vote on this page on its own merits.</p>`
-      : `<p class="vote-compare">You're looking at <strong>Rich's proposed design</strong> for this section. Compare it with Tim's original before you vote:</p>
+      ? `<p class="vote-compare">This is a suggested new home page. The current site uses this page for the team's working checklist, so it isn't a like-for-like comparison: please vote on this page on its own merits.</p>`
+      : `<p class="vote-compare">You're looking at the <strong>suggested design</strong> for this section. Compare it with the current design before you vote:</p>
   <div class="vote-links">
-    <a class="vote-link vote-link-original" href="${review.originalSite}${d.page}" target="_blank" rel="noopener">View Tim's original version<span class="visually-hidden"> (opens in a new tab)</span> &#8599;</a>
+    <a class="vote-link vote-link-original" href="${review.originalSite}${d.page}" target="_blank" rel="noopener">View the current design<span class="visually-hidden"> (opens in a new tab)</span> &#8599;</a>
     <a class="vote-link" href="/uoa-online/design-review/#${d.id}">See both side by side</a>
   </div>`;
     return `<aside class="vote-card${isIndependent ? " is-independent" : ""}" id="vote-${d.id}" data-decision="${d.id}" data-labels='${esc(JSON.stringify(labels)).replace(/'/g, "&#39;")}' aria-labelledby="vote-${d.id}-title">
