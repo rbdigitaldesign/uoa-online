@@ -1691,3 +1691,12 @@ main.review-page .review-compare.is-independent {
 
    .review-independent-note { font-style: italic; opacity: .85; }
 }
+
+/* Home story: links sit along the bottom of every card */
+.home-story .chapters > li > div {
+   display: flex;
+   flex-direction: column;
+   height: 100%;
+
+   .chapter-link { margin-top: auto; padding-top: .5rem; }
+}
