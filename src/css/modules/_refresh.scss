@@ -1703,16 +1703,16 @@ main.review-page .review-compare.is-independent {
 
 main .learning-resources ul.list { transition: height .25s ease; }
 
-/* Home hero photo: Mitchell Building (Wikimedia Commons, CC BY-SA 4.0) under a red overlay */
+/* Home hero photo: Mitchell Building c.1925 (History Trust of SA, CC0) under a red overlay */
 .home-hero.has-photo {
-   --hero-photo: url("https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Mitchell_Building_of_Adelaide_University%2C_December_2026_%28028A8653%29.jpg/1920px-Mitchell_Building_of_Adelaide_University%2C_December_2026_%28028A8653%29.jpg");
+   --hero-photo: url("https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Adelaide_University_North_Terrace%28GN05216%29.jpg/1920px-Adelaide_University_North_Terrace%28GN05216%29.jpg");
    position: relative;
    background-color: var(--accent-default);
    background-image:
       linear-gradient(90deg, rgba(212,0,0,.94) 0%, rgba(212,0,0,.86) 40%, rgba(212,0,0,.55) 75%, rgba(212,0,0,.4) 100%),
       var(--hero-photo);
    background-size: cover;
-   background-position: center, 60% 30%;
+   background-position: center, 65% 35%;
    background-repeat: no-repeat;
 }
 .home-hero .hero-credit {
@@ -1727,9 +1727,25 @@ main .learning-resources ul.list { transition: height .25s ease; }
 }
 @media (max-width: 800px) {
    .home-hero.has-photo {
-      --hero-photo: url("https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Mitchell_Building_of_Adelaide_University%2C_December_2026_%28028A8653%29.jpg/960px-Mitchell_Building_of_Adelaide_University%2C_December_2026_%28028A8653%29.jpg");
+      --hero-photo: url("https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Adelaide_University_North_Terrace%28GN05216%29.jpg/960px-Adelaide_University_North_Terrace%28GN05216%29.jpg");
       background-image: linear-gradient(180deg, rgba(212,0,0,.9) 0%, rgba(212,0,0,.8) 100%), var(--hero-photo);
       padding-bottom: 2.5rem;
    }
    .home-hero .hero-credit { left: 1rem; right: auto; }
+}
+
+/* Video poster that loads YouTube on press (hides YouTube's overlay labels until played) */
+.video-facade {
+   position: relative; display: block; width: 100%; aspect-ratio: 16/9;
+   padding: 0; border: 0; border-radius: 8px; overflow: hidden; cursor: pointer; background: #000;
+   img { width: 100%; height: 100%; object-fit: cover; display: block; }
+   .video-play {
+      position: absolute; inset: 50% auto auto 50%; transform: translate(-50%,-50%);
+      width: 4.5rem; height: 4.5rem; border-radius: 50%;
+      background: var(--accent-default); box-shadow: 0 4px 16px rgba(0,0,0,.35);
+      &::after { content: ""; position: absolute; left: 54%; top: 50%; transform: translate(-50%,-50%);
+         border-style: solid; border-width: .8rem 0 .8rem 1.35rem; border-color: transparent transparent transparent #fff; }
+   }
+   &:hover .video-play, &:focus-visible .video-play { transform: translate(-50%,-50%) scale(1.08); }
+   &:focus-visible { outline: 3px solid var(--accent-default); outline-offset: 3px; }
 }
