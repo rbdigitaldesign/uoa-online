@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797667586025" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797673926811" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -443,7 +443,17 @@ document.addEventListener('keydown', function(e) {
     indicators.appendChild(button);
   });
 
+  // Size the carousel to the resource on show, so short videos don't leave a gap under them
+  function fitHeight() {
+    if (window.matchMedia('(max-width: 800px)').matches) { carousel.style.height = ''; return; }
+    const item = items[currentIndex];
+    if (item) carousel.style.height = item.offsetHeight + 'px';
+  }
+  window.addEventListener('resize', fitHeight);
+  window.addEventListener('load', fitHeight);
+
   function updateIndicators() {
+    fitHeight();
     indicators.querySelectorAll('button').forEach((btn, index) => {
       btn.classList.toggle('active', index === currentIndex);
     });
