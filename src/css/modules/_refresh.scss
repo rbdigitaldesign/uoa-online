@@ -1749,3 +1749,15 @@ main .learning-resources ul.list { transition: height .25s ease; }
    &:hover .video-play, &:focus-visible .video-play { transform: translate(-50%,-50%) scale(1.08); }
    &:focus-visible { outline: 3px solid var(--accent-default); outline-offset: 3px; }
 }
+
+/* Stats animations */
+.home-stats .stat-anim { display: inline-block; align-self: flex-start; transform-origin: left bottom; min-height: 1em; font-variant-numeric: tabular-nums; transition: opacity .3s; }
+.home-stats .stat-waiting { opacity: .25; }
+.home-stats .stat-window { display: inline-block; height: 1.15em; line-height: 1.15em; margin-bottom: -.15em; overflow: hidden; vertical-align: top; }
+.home-stats .stat-reel { display: block; will-change: transform;
+   span { display: block; height: 1.15em; line-height: 1.15em; } }
+.home-stats .stat-pop { animation: statPop .22s ease-out; }
+@keyframes statPop { 0% { transform: scale(1.3); color: #ffcfcf; } 100% { transform: scale(1); } }
+.home-stats .stat-focus { animation: statFocus 1.1s ease-out; }
+@keyframes statFocus { 0% { filter: blur(8px); letter-spacing: .3em; } 80% { filter: blur(0); letter-spacing: 0; } }
+@media (prefers-reduced-motion: reduce) { .home-stats .stat-pop, .home-stats .stat-focus { animation: none; } }
