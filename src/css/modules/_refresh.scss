@@ -763,6 +763,19 @@ article:has(#course-list) > h1 { grid-column: 2/5; }
 
 img, iframe, video { max-width: 100%; }
 
+main a { overflow-wrap: anywhere; }
+
+.open-resource {
+   align-self: flex-start;
+   font-size: .85rem;
+   font-weight: 600;
+   color: var(--secondary-default);
+   margin-top: .5rem !important;
+   width: auto !important;
+
+   &::after { content: ' \2197'; }
+}
+
 @media (max-width: 800px) {
 
    body { overflow-x: hidden; }
@@ -870,7 +883,26 @@ img, iframe, video { max-width: 100%; }
       .responsive-iframe-container iframe { height: min(70vh, 560px); }
    }
 
-   .carousel-controls { gap: .5rem; }
+   /* On phones the resources are a simple vertical list: no sideways swiping,
+      and each interactive is short enough to scroll past easily */
+   main .learning-resources ul.list {
+      display: block;
+      overflow: visible;
+      scroll-snap-type: none;
+
+      & > li.media {
+         display: flex;
+         flex-direction: column;
+         padding: 1.25rem 0;
+         border-bottom: 1px solid color-mix(in srgb, var(--primary-default), white 75%);
+
+         &:last-child { border-bottom: 0; }
+
+         .responsive-iframe-container.interactive iframe { height: 420px; }
+      }
+   }
+
+   main .learning-resources .carousel-controls { display: none; }
 
    .course-pager {
       grid-template-columns: 1fr 1fr;
