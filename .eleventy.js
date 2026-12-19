@@ -75,7 +75,7 @@ module.exports = function (eleventyConfig) {
   </div>`;
     return `<aside class="vote-card${isIndependent ? " is-independent" : ""}" id="vote-${d.id}" data-decision="${d.id}" data-labels='${esc(JSON.stringify(labels)).replace(/'/g, "&#39;")}' aria-labelledby="vote-${d.id}-title">
   <div class="vote-head">
-    <span class="vote-step">Design vote ${i + 1} of ${total}</span>
+    <span class="vote-step">Design question ${i + 1} of ${total}</span>
     <h4 id="vote-${d.id}-title">What do you think of ${esc(d.short)}?</h4>
     ${intro}
   </div>

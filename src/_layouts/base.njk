@@ -106,11 +106,11 @@
             var done = doneCount(), next = nextDecision();
             bar.style.setProperty('--progress', (done / total * 100) + '%');
             if (done === 0) {
-              main.innerHTML = '<strong>Help choose this site\'s design</strong> <span>' + total + ' quick votes, one per section</span>';
+              main.innerHTML = '<strong>Help choose this site\'s design</strong> <span>' + total + ' quick questions, one per section</span>';
             } else if (next) {
-              main.innerHTML = '<strong>Design vote: ' + done + ' of ' + total + ' done</strong> <span>' + (total - done) + ' to go. Next: ' + next.title + ' &rarr;</span>';
+              main.innerHTML = '<strong>' + done + ' of ' + total + ' questions answered</strong> <span>' + (total - done) + ' to go. Next: ' + next.title + ' &rarr;</span>';
             } else {
-              main.innerHTML = '<strong>All ' + total + ' votes done. Thank you!</strong> <span>Change any vote on its section</span>';
+              main.innerHTML = '<strong>All ' + total + ' questions answered. Thank you!</strong> <span>Change any answer on its section</span>';
             }
             main.onclick = function (ev) { if (next) { ev.preventDefault(); goTo(next); } };
             bar.hidden = false;
@@ -188,7 +188,7 @@
             document.querySelectorAll('.vote-card').forEach(function (card) {
               var host = hostFor(card);
               var step = card.querySelector('.vote-step');
-              card._step = step ? step.textContent.replace('Design vote ', 'Vote ') : '';
+              card._step = step ? step.textContent.replace('Design question ', 'Question ') : '';
               card._title = (card.querySelector('h4') || {}).textContent || 'this section';
               var st = document.createElement('button');
               st.type = 'button'; st.className = 'vote-sticker';
