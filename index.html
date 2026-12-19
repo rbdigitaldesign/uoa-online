@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>The University of Adelaide — *Online*</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797675934054" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797676139601" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -39,7 +39,7 @@
         <a class="button button-outline" href="#research">Read the paper</a>
       </div>
     </div>
-    <p class="hero-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Mitchell_Building_of_Adelaide_University,_December_2026_(028A8653).jpg">Mitchell Building</a> by Yu Chu Chin, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, tinted</p>
+    <p class="hero-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Adelaide_University_North_Terrace(GN05216).jpg">The University building, North Terrace, c.1925</a>, History Trust of South Australia</p>
   </section>
 
   <section class="home-stats" aria-label="The project in numbers">
@@ -127,7 +127,10 @@
     <h2 class="section-title">Watch the overview</h2>
     <p>An overview of the project to take the learning experiences created at the University of Adelaide and deliver them online.</p>
     <div class="video-frame">
-      <iframe loading="lazy" title="UoA Online project overview" src="https://www.youtube-nocookie.com/embed/tR5PW51ImJI" allowfullscreen allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      <button type="button" class="video-facade" data-video="tR5PW51ImJI" aria-label="Play video: UoA Online project overview">
+        <img src="https://i.ytimg.com/vi/tR5PW51ImJI/maxresdefault.jpg" alt="" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/tR5PW51ImJI/hqdefault.jpg'">
+        <span class="video-play" aria-hidden="true"></span>
+      </button>
     </div>
   </section>
 
@@ -164,6 +167,53 @@
     btn.textContent = open ? 'Show less' : 'Read the full abstract';
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
+})();
+</script>
+
+<script>
+(function () {
+  /* Video: show a clean poster, load the YouTube player only when pressed */
+  document.querySelectorAll('.video-facade').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + btn.dataset.video + '?autoplay=1&rel=0&modestbranding=1';
+      f.title = 'UoA Online project overview';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      f.allowFullscreen = true;
+      btn.replaceWith(f);
+    });
+  });
+
+  /* Stats count up when they come into view */
+  var stats = document.querySelectorAll('.home-stats .stat');
+  if (!stats.length) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var duration = 1400;
+  function run(el) {
+    var target = parseInt(el.getAttribute('data-target'), 10), start = null;
+    function step(ts) {
+      if (start === null) start = ts;
+      var p = Math.min((ts - start) / duration, 1);
+      el.textContent = p < 1 ? Math.round(target * (1 - Math.pow(1 - p, 3))) : target;
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  stats.forEach(function (el) {
+    var n = parseInt(el.textContent, 10);
+    if (isNaN(n)) return;
+    el.setAttribute('data-target', n);
+    el.style.fontVariantNumeric = 'tabular-nums';
+    el.textContent = '0';
+  });
+  var section = document.querySelector('.home-stats');
+  section.setAttribute('aria-live', 'off');
+  var go = function () { stats.forEach(function (el) { if (el.hasAttribute('data-target')) run(el); }); };
+  if (!('IntersectionObserver' in window)) { go(); return; }
+  var io = new IntersectionObserver(function (entries) {
+    if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); go(); }
+  }, { threshold: 0.4 });
+  io.observe(section);
 })();
 </script>
 
