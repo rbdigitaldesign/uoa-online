@@ -8,7 +8,7 @@ layout: base.njk
 
   <ul class="tools">
     {%- for item in tool -%}
-    <li>
+    <li{% if item.image %} class="has-image" style="background-image: url('{{ '/images/tools/' | url }}{{ item.image }}');"{% endif %}>
       <h3>{{item.name}}</h3>
       <p>{{item.blurb}}</p>
       <a href="../{{ item.link | url }}/"></a>

@@ -1,54 +1,102 @@
 ---
 layout: base.njk
 ---
+{%- set courseCount = collections.courses | length -%}
+{%- set peopleCount = people.teamMembers | length -%}
 
+<main class="home">
 
-<main>
-    <article>
+  <section class="home-hero" style="background: url('{% bgImageUrlShort 'systems-thinking-for-a-complex-world.png', 1200 %}') no-repeat, var(--accent-default); background-size: cover; background-blend-mode: soft-light; background-position: 50% 40%;">
+    <div class="home-hero-inner">
+      <p class="eyebrow">The University of Adelaide &times; Open Universities Australia</p>
+      <h1>Two online degrees, designed together.</h1>
+      <p class="lede">This site tells the story of how a small team designed and built two fully online undergraduate programs, and shares the courses, tools and practices that came out of it.</p>
+      <div class="hero-actions">
+        <a class="button button-light" href="{{ '/courses/' | url }}">Explore the courses</a>
+        <a class="button button-outline" href="#story">Read the story</a>
+      </div>
+    </div>
+  </section>
 
-        {%- set allTodos = ["Review course description","Add learning experience","Review learning experience","Add assessment descriptions","Add snapshots","Add snapshot descriptions","Review snapshots","Add learning resources","Add learning resource descriptions","Download media resources","Review learning resources","Editorial review","Course ready to publish"] -%}
+  <section class="home-stats" aria-label="The project in numbers">
+    <ul>
+      <li><span class="stat">2</span><span class="stat-label">fully online degrees</span></li>
+      <li><span class="stat">{{ courseCount }}</span><span class="stat-label">courses showcased</span></li>
+      <li><span class="stat">9</span><span class="stat-label">development cycles of 16 weeks</span></li>
+      <li><span class="stat">{{ peopleCount }}</span><span class="stat-label">people involved</span></li>
+    </ul>
+  </section>
 
-        <h1>Jobs to be Done</h1>
+  <section class="home-story" id="story">
+    <h2 class="section-title">The story</h2>
 
-        <h4><a href=" {{ "/media/" | url }}">Media List</a></h4>
-        <h4><a href="https://adelaideuniversity.box.com/s/s2b7wdqn3o57barwv2guiph6zn9w73h2" target="_blank">Box Folder</a></h4>
-        <h4><a href=" {{ "/issues/" | url }}">Issues</a></h4>
+    <ol class="chapters">
+      <li>
+        <span class="chapter-number" aria-hidden="true">01</span>
+        <div>
+          <h3>The challenge</h3>
+          <p>In 2021 the University partnered with Open Universities Australia to open high-quality online study to a wider community of learners. Students would study asynchronously over 12-week trimesters, while the courses were still being built.</p>
+          <a class="chapter-link" href="{{ '/about/' | url }}">About the project</a>
+        </div>
+      </li>
+      <li>
+        <span class="chapter-number" aria-hidden="true">02</span>
+        <div>
+          <h3>Two programs, one shared spine</h3>
+          <p>The Bachelor of International Business and the Bachelor of Health Service Management share a spine of foundational business courses, plus open enrolment courses anyone can take.</p>
+          <div class="program-links">
+            <a class="program-pill program-pill-ib" href="{{ '/courses/' | url }}?filter=program:IB">International Business courses</a>
+            <a class="program-pill program-pill-hsm" href="{{ '/courses/' | url }}?filter=program:HSM">Health Service Management courses</a>
+          </div>
+          <a class="chapter-link" href="{{ '/programs/' | url }}">About the programs</a>
+        </div>
+      </li>
+      <li>
+        <span class="chapter-number" aria-hidden="true">03</span>
+        <div>
+          <h3>A process built for complexity</h3>
+          <p>Linear, transactional approaches couldn't keep pace with the interconnected challenges of pedagogy, technology, quality and commercial realities. The team developed a flexible workflow, from scope to delivery, that became a foundation for the University's wider practice.</p>
+          <a class="chapter-link" href="{{ '/process/' | url }}">See the process</a>
+        </div>
+      </li>
+      <li>
+        <span class="chapter-number" aria-hidden="true">04</span>
+        <div>
+          <h3>Tools that opened up collaboration</h3>
+          <p>Visual course maps in Miro, a shared vocabulary of learning types and patterns, and the Smart Storyboard authoring tool shifted the focus from a minimum viable product to maximum value.</p>
+          <a class="chapter-link" href="{{ '/tools/' | url }}">Browse the tools</a>
+        </div>
+      </li>
+      <li>
+        <span class="chapter-number" aria-hidden="true">05</span>
+        <div>
+          <h3>The courses</h3>
+          <p>Each course page shows the learning outcomes, assessments, planning artefacts, snapshots of the learning experience and a selection of learning resources.</p>
+          <a class="chapter-link" href="{{ '/courses/' | url }}">Explore the courses</a>
+        </div>
+      </li>
+      <li>
+        <span class="chapter-number" aria-hidden="true">06</span>
+        <div>
+          <h3>The people</h3>
+          <p>Learning designers, digital education developers, media producers, program coordinators, course authors and project managers all shaped the work.</p>
+          <a class="chapter-link" href="{{ '/people/' | url }}">Meet the team</a>
+        </div>
+      </li>
+    </ol>
+  </section>
 
-        <ul class="jobs">
-            {%- for item in collections.courses | sort(attribute="data.CourseName") | sort(false, false, 'data.DevCycle') -%}
-            <li>
-                <h4><a href="{{ item.url |url }}">{{ item.data.CourseName }}</a> {{item.data.DevCycle}}</h4>
-                {%- for member in item.data.Team -%}
-                    <span class="lead-ld">{{ member.Name if member.Role=="Learning Designer" and member.Involvement=="Lead"}}</span>
-                    <span class="lead-ded">{{ member.Name if member.Role=="Digital Education Developer" and member.Involvement=="Lead"}}</span>
-                {%- endfor -%}
-                <div class="todo-list">
-                    <ul>
-                    {%- for task in allTodos -%}
-                        {%- set isIncomplete = false -%}
-                        {%- if item.data.ToDo -%}
-                            {%- for todoItem in item.data.ToDo -%}
-                                {%- if todoItem == task -%}
-                                    {%- set isIncomplete = true -%}
-                                {%- endif -%}
-                            {%- endfor -%}
-                        {%- endif -%}
-                        <li class="todo-item {% if not isIncomplete %}completed{% endif %}">
-                            <label>
-                                <input type="checkbox" {% if not isIncomplete %}checked{% endif %} disabled>
-                                <span>{{ task }}</span>
-                            </label>
-                        </li>
-                    {%- endfor -%}
-                    </ul>
-                </div>
-            </li>
-            {%- endfor -%}
-        </ul>
-    </article>
+  <section class="home-video">
+    <h2 class="section-title">Watch the overview</h2>
+    <p>An overview of the project to take the learning experiences created at the University of Adelaide and deliver them online.</p>
+    <div class="video-frame">
+      <iframe loading="lazy" title="UoA Online project overview" src="https://www.youtube-nocookie.com/embed/tR5PW51ImJI" allowfullscreen allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+    </div>
+  </section>
 
-    <article>
-            {{ content | safe }}
-    </article>
+  <section class="home-paper">
+    <h2 class="section-title">The research</h2>
+    {{ content | safe }}
+  </section>
+
 </main>
-

@@ -3,57 +3,63 @@ layout: page.njk
 title: Courses
 ---
 
-<div class="filters" id="filters">
-			<h3>Programs</h3>
-			<button type="button" class="btn all" onclick="filterSelection('all')">All</button>
-      <button type="button" class="btn content" onclick="filterSelection('IB')">International Business</button>
-      <button type="button" class="btn content" onclick="filterSelection('HSM')">Health Service Management</button>
-</div>
+{#- Collect lead learning designers once, so the filter chips and tiles share one list -#}
+{%- set leadDesigners = [] -%}
+{%- for item in collections.courses -%}
+  {%- for member in item.data.Team -%}
+    {%- if member.Role == "Learning Designer" and member.Involvement == "Lead" and member.Name not in leadDesigners -%}
+      {%- set temp = leadDesigners.push(member.Name) -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
 
-<div class="filters" id="filters">
-			<h3>Development Cycles</h3>
-			<button type="button" class="btn all" onclick="filterSelection('all')">All</button>
-      <button type="button" class="btn content" onclick="filterSelection('Dev-1')">1</button>
-      <button type="button" class="btn content" onclick="filterSelection('Dev-2')">2</button>
-      <button type="button" class="btn content" onclick="filterSelection('Dev-3')">3</button>
-      <button type="button" class="btn content" onclick="filterSelection('Dev-4')">4</button>
-      <button type="button" class="btn content" onclick="filterSelection('Dev-5')">5</button>
-      <button type="button" class="btn content" onclick="filterSelection('Dev-6')">6</button>
-      <button type="button" class="btn content" onclick="filterSelection('Dev-7')">7</button>
-      <button type="button" class="btn content" onclick="filterSelection('Dev-8')">8</button>
-      <button type="button" class="btn content" onclick="filterSelection('Dev-9')">9</button>
-</div>
+<div class="course-filters" id="courseFilters">
 
-<div class="filters" id="filters">
-  <h3>Lead Designers</h3>
-  <button type="button" class="btn all" onclick="filterSelection('all')">All</button>
-  
-  {%- set leadDesigners = [] -%}
-  
-  {# Collect all lead designer names #}
-  {% for item in collections.courses %}
-    {% for member in item.data.Team %}
-      {% if member.Role == "Learning Designer" and member.Involvement == "Lead" %}
-        {%- if member.Name not in leadDesigners -%}
-          {%- set temp = leadDesigners.push(member.Name) -%}
-        {%- endif -%}
-      {% endif %}
-    {% endfor %}
-  {% endfor %}
-  
-  {# Sort and create buttons for unique names #}
-  {%- set sortedDesigners = leadDesigners | sort -%}
-  {% for name in sortedDesigners %}
-    <button type="button" class="btn content" onclick="filterSelection('{{ name }}')">{{ name }}</button>
-  {% endfor %}
-</div>
+  <div class="filter-group" role="group" aria-labelledby="filter-programs">
+    <h3 id="filter-programs">Programs</h3>
+    <div class="chips">
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="chip chip-ib" data-filter="program:IB" aria-pressed="false">International Business</button>
+      <button type="button" class="chip chip-hsm" data-filter="program:HSM" aria-pressed="false">Health Service Management</button>
+    </div>
+  </div>
 
+  <div class="filter-group" role="group" aria-labelledby="filter-cycles">
+    <h3 id="filter-cycles">Development cycles</h3>
+    <div class="chips">
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+      {%- for n in range(1, 10) %}
+      <button type="button" class="chip chip-cycle" data-filter="cycle:{{ n }}" aria-pressed="false" aria-label="Cycle {{ n }}">{{ n }}</button>
+      {%- endfor %}
+    </div>
+  </div>
+
+  <div class="filter-group" role="group" aria-labelledby="filter-designers">
+    <h3 id="filter-designers">Lead learning designers</h3>
+    <div class="chips designer-chips">
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+      {%- for name in leadDesigners | sort %}
+        {%- set personData = people.teamMembers | find("name", name) %}
+        <button type="button" class="chip chip-person" data-filter="designer:{{ name | slugify }}" aria-pressed="false">
+          {%- if personData and personData.image %}
+          <img src="{{ '/images/people/' | url }}{{ personData.image }}" alt="" loading="lazy">
+          {%- else %}
+          <span class="initials" aria-hidden="true">{% for part in name.split(' ') %}{{ part[0] }}{% endfor %}</span>
+          {%- endif %}
+          <span class="chip-name">{{ name }}</span>
+        </button>
+      {%- endfor %}
+    </div>
+  </div>
+
+  <p class="filter-status" id="filterStatus" aria-live="polite"></p>
+</div>
 
 <ul id="course-list">
     {%- set regularCourses = [] -%}
     {%- set eChallengeCourse = [] -%}
 
-    {%- for item in collections.courses  | sort(attribute="data.CourseName") | sort(false, false, 'data.DevCycle') -%}
+    {%- for item in collections.courses | sort(attribute="data.CourseName") | sort(false, false, 'data.DevCycle') -%}
       {%- if item.data.CourseName == "eChallenge" -%}
         {%- set temp = eChallengeCourse.push(item) -%}
       {%- else -%}
@@ -62,68 +68,86 @@ title: Courses
     {%- endfor -%}
 
     {%- set sortedCourses = regularCourses.concat(eChallengeCourse) -%}
-    {% for item in sortedCourses -%}    
+    {% for item in sortedCourses -%}
 
     {%- set courseSlug = item.data.CourseName | slugify -%}
     {%- set bannerFile = courseSlug + '.png' -%}
-      <li 
-        class="filterDiv {% for program in item.data.Programs %}{{ program }} {% endfor %} Dev-{{ item.data.DevCycle }} {% for member in item.data.Team %} {{ member.Name if member.Role=="Learning Designer" and member.Involvement=="Lead"}} {% endfor %}"
-        style="background: url('{% bgImageUrlShort bannerFile, 400 %}') no-repeat, var(--accent-default); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
+    {%- set leads = [] -%}
+    {%- for member in item.data.Team -%}
+      {%- if member.Role == "Learning Designer" and member.Involvement == "Lead" -%}
+        {%- set temp = leads.push(member.Name | slugify) -%}
+      {%- endif -%}
+    {%- endfor -%}
+      <li
+        class="filterDiv show {% for program in item.data.Programs %}program-{{ program | lower }} {% endfor %}"
+        data-programs="{{ item.data.Programs | join(' ') }}"
+        data-cycle="{{ item.data.DevCycle }}"
+        data-designers="{{ leads | join(' ') }}"
+        style="background: url('{% bgImageUrlShort bannerFile, 400 %}') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
-        <a href="{{ item.url |url }}">
-          <h3>{{ item.data.CourseName }}</h3> 
+        <a href="{{ item.url | url }}">
+          <h3>{{ item.data.CourseName }}</h3>
         </a>
+        <span class="tile-cycle">Cycle {{ item.data.DevCycle }}</span>
    </li>
     {% endfor %}
 </ul>
 
-
 <script>
-filterSelection("all")
-function filterSelection(c) {
-  var x, i;
-  x = document.getElementsByClassName("filterDiv");
-  if (c == "all") c = "";
-  // Add the "show" class (display:block) to the filtered elements, and remove the "show" class from the elements that are not selected
-  for (i = 0; i < x.length; i++) {
-    w3RemoveClass(x[i], "show");
-    if (x[i].className.indexOf(c) > -1) w3AddClass(x[i], "show");
-  }
-}
+(function () {
+  var list = document.getElementById('course-list');
+  var tiles = Array.prototype.slice.call(list.querySelectorAll('li.filterDiv'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#courseFilters .chip'));
+  var status = document.getElementById('filterStatus');
 
-// Show filtered elements
-function w3AddClass(element, name) {
-  var i, arr1, arr2;
-  arr1 = element.className.split(" ");
-  arr2 = name.split(" ");
-  for (i = 0; i < arr2.length; i++) {
-    if (arr1.indexOf(arr2[i]) == -1) {
-      element.className += " " + arr2[i];
+  function matches(tile, filter) {
+    if (!filter || filter === 'all') return true;
+    var parts = filter.split(':');
+    var type = parts[0], value = parts.slice(1).join(':');
+    if (type === 'program') return (' ' + tile.dataset.programs + ' ').indexOf(' ' + value + ' ') > -1;
+    if (type === 'cycle') return tile.dataset.cycle === value;
+    if (type === 'designer') return (' ' + tile.dataset.designers + ' ').indexOf(' ' + value + ' ') > -1;
+    return true;
+  }
+
+  function apply(filter, updateUrl) {
+    filter = filter || 'all';
+    var shown = 0;
+    tiles.forEach(function (tile) {
+      var ok = matches(tile, filter);
+      tile.classList.toggle('show', ok);
+      if (ok) shown++;
+    });
+
+    // Program colour: HSM view shows light blue tiles, IB stays red
+    list.classList.toggle('view-hsm', filter === 'program:HSM');
+    list.classList.toggle('view-ib', filter === 'program:IB');
+
+    // One pressed chip per group: the chosen chip, or "All" in every group when no filter
+    document.querySelectorAll('#courseFilters .filter-group').forEach(function (group) {
+      var groupChips = group.querySelectorAll('.chip');
+      var hasMatch = Array.prototype.some.call(groupChips, function (c) { return c.dataset.filter === filter; });
+      groupChips.forEach(function (c) {
+        var pressed = hasMatch ? c.dataset.filter === filter : c.dataset.filter === 'all';
+        c.setAttribute('aria-pressed', pressed ? 'true' : 'false');
+      });
+    });
+
+    status.textContent = filter === 'all' ? 'Showing all ' + shown + ' courses' : 'Showing ' + shown + ' of ' + tiles.length + ' courses';
+
+    // Keep the filter in the address so the back button returns to it
+    if (updateUrl) {
+      var url = new URL(window.location.href);
+      if (filter === 'all') url.searchParams.delete('filter'); else url.searchParams.set('filter', filter);
+      history.replaceState(null, '', url);
     }
   }
-}
 
-// Hide elements that are not selected
-function w3RemoveClass(element, name) {
-  var i, arr1, arr2;
-  arr1 = element.className.split(" ");
-  arr2 = name.split(" ");
-  for (i = 0; i < arr2.length; i++) {
-    while (arr1.indexOf(arr2[i]) > -1) {
-      arr1.splice(arr1.indexOf(arr2[i]), 1);
-    }
-  }
-  element.className = arr1.join(" ");
-}
-
-// Add active class to the current control button (highlight it)
-var btnContainer = document.getElementById("filters");
-var btns = btnContainer.getElementsByClassName("btn");
-for (var i = 0; i < btns.length; i++) {
-  btns[i].addEventListener("click", function() {
-    var current = document.getElementsByClassName("active");
-    current[0].className = current[0].className.replace(" active", "");
-    this.className += " active";
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () { apply(chip.dataset.filter, true); });
   });
-} 
+
+  var initial = new URL(window.location.href).searchParams.get('filter');
+  apply(initial || 'all', true);
+})();
 </script>

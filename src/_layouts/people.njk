@@ -126,20 +126,5 @@ layout: base.njk
   </ul>
 </section>
 
-<h2>People Without Images</h2>
-<h3>Summary</h3>
-{%- set missingCount = 0 -%}
-{%- for person in people.teamMembers -%}
-  {%- if person.image == "" -%}
-    {%- set missingCount = missingCount + 1 -%}
-  {%- endif -%}
-{%- endfor -%}
-<p><strong>{{ missingCount }}</strong> out of <strong>{{ people.teamMembers | length }}</strong> people are missing images.</p>
-
-<ul>
-{% for person in people.teamMembers %}
-  {% if person.image == "" %}
-  <li>{{ person.name | slugify }}</li>
-  {% endif %}
-{% endfor %}
-</ul>
+  </article>
+</main>
