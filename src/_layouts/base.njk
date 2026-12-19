@@ -48,12 +48,13 @@
         (function () {
           var REVIEW = {{ review | dump | safe }};
           var KEY = 'uoaDesignReview';
-          var CHOICE_TEXT = {
-            proposed: "Use the proposed design (Rich's suggestion)",
-            original: "Keep the original (Tim's design)",
-            different: "Do something different as a team",
-            none: "No preference"
-          };
+          // The form's answer options match these labels word for word (set per question in review.json)
+          var DEFAULT_LABELS = { proposed: 'Use the suggested design', original: 'Keep the current design', different: 'Something different', none: 'No preference' };
+          function labelFor(id, choice) {
+            var d = (REVIEW.decisions || []).find(function (x) { return x.id === id; });
+            var l = Object.assign({}, DEFAULT_LABELS, (d && d.choices) || {});
+            return l[choice];
+          }
           var CHOICE_SHORT = { proposed: 'Use the suggested design', original: 'Keep the current design', different: 'Something different', none: 'No preference' };
           var decisions = REVIEW.decisions;
           var total = decisions.length;
@@ -74,12 +75,12 @@
             var body = new URLSearchParams();
             body.append(e.name, state.name || 'Not given');
             if (de) {
-              body.append(de.choice, CHOICE_TEXT[v.choice]);
+              body.append(de.choice, labelFor(id, v.choice));
               if (v.comment) body.append(de.comment, v.comment);
             } else {
               // No question for this decision in the form yet: record it in the "anything else" field
               var dd = decisions.find(function (x) { return x.id === id; }) || { title: id };
-              body.append(e.other, '[' + dd.title + '] ' + CHOICE_TEXT[v.choice] + (v.comment ? ' | Comment: ' + v.comment : ''));
+              body.append(e.other, '[' + dd.title + '] ' + labelFor(id, v.choice) + (v.comment ? ' | Comment: ' + v.comment : ''));
             }
             if (REVIEW.form.pageHistory) body.append('pageHistory', REVIEW.form.pageHistory);
             fetch(REVIEW.form.action, { method: 'POST', mode: 'no-cors', body: body })
