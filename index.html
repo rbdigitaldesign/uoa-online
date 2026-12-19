@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>The University of Adelaide — *Online*</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797656113989" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797656349759" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -122,10 +122,11 @@
       <p class="paper-venue">ASCILITE 2025 Conference Proceedings &middot; Full paper &middot; pp. 118&ndash;128</p>
       <h3 class="paper-title">Reframing: Solving complex problems with learning design</h3>
       <p class="paper-authors">Tim Klapdor, Kat Alchin, Richard Bartlett, Danielle Lemieux and Jonathon Klynsmith</p>
-      <div class="paper-abstract">
+      <div class="paper-abstract" id="paperAbstract">
         <p><strong>Abstract.</strong> This paper presents a case study of developing two fully online undergraduate programs that reframes course development from a complicated problem requiring linear solutions to a complex problem demanding collaborative, adaptive practices. As Australian universities face increasing demand for online education, traditional linear and transactional approaches fail to navigate the interconnected challenges of pedagogy, technology, quality expectations, and commercial realities. Drawing on design thinking and systems thinking, the authors propose a framework centred on six working principles: establishing clear scope through shared value and language, adopting team-focused collaboration, maintaining human-centred processes, embracing continuous iteration, utilising appropriate collaboration tools, and working across organisational layers. Practical innovations, including visual Course Maps, program workshops, a custom Smart Storyboard authoring tool, and a shared vocabulary of learning types and patterns, shifted focus from delivering minimum viable products to creating maximum value through meaningful collaboration and sustainable practices. The framework offers universities a replicable approach for developing high-quality online courses through design-led practices that acknowledge complexity while building institutional capacity and fostering educational innovation.</p>
 
       </div>
+      <button type="button" class="read-more" id="abstractToggle" aria-expanded="false" aria-controls="paperAbstract">Read the full abstract</button>
       <div class="paper-actions">
         <a class="button button-dark" href="https://open-publishing.org/publications/index.php/APUB/article/view/2632" target="_blank" rel="noopener">Read the paper</a>
         <a class="button button-outline-dark" href="https://open-publishing.org/publications/index.php/APUB/article/download/2632/2424" target="_blank" rel="noopener">Download PDF</a>
@@ -137,6 +138,19 @@
   </section>
 
 </main>
+
+<script>
+(function () {
+  const abs = document.getElementById('paperAbstract');
+  const btn = document.getElementById('abstractToggle');
+  if (!abs || !btn) return;
+  btn.addEventListener('click', () => {
+    const open = abs.classList.toggle('expanded');
+    btn.textContent = open ? 'Show less' : 'Read the full abstract';
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+})();
+</script>
 
 
     </body>
