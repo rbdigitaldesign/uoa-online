@@ -171,52 +171,73 @@
   <div class="learning-resources media-carousel-container">
     <h3 class="label">Learning Resources</h3>
  
-    <ul class="list" id="mediaCarousel"><li class="media H5P">
-
-        <section> 
-          <h4>Timeline - History of the Ottawa Charter </h4>
-          
-        </section>
+    <ul class="list" id="mediaCarousel">
+      <li class="media H5P">
+        <div class="resource-header">
+          <span class="resource-type">Interactive</span>
+          <h4>Timeline - History of the Ottawa Charter</h4>
+        </div>
+        <div class="resource-media">
               <div class="responsive-iframe-container interactive" ><iframe loading="lazy" class="lti-embed" width="100%" height="800" title="Timeline - History of the Ottawa Charter" src="https://adelaide.h5p.com/lti/760885/content/1292103371506062839" frameborder="0"></iframe></div>
-              <a class="open-resource" href="https://adelaide.h5p.com/lti/760885/content/1292103371506062839" target="_blank" rel="noopener">Open full screen<span class="visually-hidden"> (new tab)</span></a></li><li class="media ECHO">
+              <a class="open-resource" href="https://adelaide.h5p.com/lti/760885/content/1292103371506062839" target="_blank" rel="noopener">Open full screen<span class="visually-hidden"> (new tab)</span></a></div>
 
-        <section> 
-          <h4>Stanford Cardiovascular Disease Prevention Programs </h4>
+      </li>
+      <li class="media ECHO">
+        <div class="resource-header">
+          <span class="resource-type">Video</span>
+          <h4>Stanford Cardiovascular Disease Prevention Programs</h4>
+        </div>
+        <div class="resource-media"><p><a href="https://myuni.adelaide.edu.au/courses/90116/pages/lesson-4-dot-1-the-stanford-cardiovascular-disease-prevention-programs?module_item_id=3228333">Stanford Cardiovascular Disease Prevention Programs</a></p></div>
+        <div class="resource-description" data-clamp>
           <p>Carmel Williams and Scott Hanson-Easey discuss the importance and relevance of the Stanford Cardiovascular Disease Prevention Programs for health promotion practice:</p>
 
-        </section><p><a href="https://myuni.adelaide.edu.au/courses/90116/pages/lesson-4-dot-1-the-stanford-cardiovascular-disease-prevention-programs?module_item_id=3228333">Stanford Cardiovascular Disease Prevention Programs</a></p></li><li class="media IMG">
+        </div>
 
-        <section> 
-          <h4>Arnstein&#39;s Ladder </h4>
-          
-        </section>
+      </li>
+      <li class="media IMG">
+        <div class="resource-header">
+          <span class="resource-type">Image</span>
+          <h4>Arnstein&#39;s Ladder</h4>
+        </div>
+        <div class="resource-media">
                 <figure>
                     <img src="/uoa-online/images/resources/HP3_0039_Arnsteins Ladder 1909.png" alt="Arnstein&#39;s Ladder" title="Arnstein&#39;s Ladder">
-                </figure></li><li class="media IMG">
+                </figure></div>
 
-        <section> 
-          <h4> HPS Framework </h4>
-          
-        </section>
+      </li>
+      <li class="media IMG">
+        <div class="resource-header">
+          <span class="resource-type">Image</span>
+          <h4> HPS Framework</h4>
+        </div>
+        <div class="resource-media">
                 <figure>
                     <img src="/uoa-online/images/resources/HP3_M7_0041_Health Promoting Schools Framework.png" alt=" HPS Framework" title=" HPS Framework">
-                </figure></li><li class="media IMG">
+                </figure></div>
 
-        <section> 
-          <h4>Total Worker Health model and Hierarchy of Controls </h4>
-          
-        </section>
+      </li>
+      <li class="media IMG">
+        <div class="resource-header">
+          <span class="resource-type">Image</span>
+          <h4>Total Worker Health model and Hierarchy of Controls</h4>
+        </div>
+        <div class="resource-media">
                 <figure>
                     <img src="/uoa-online/images/resources/HP3_M8_0047_Hierarchy of controls.png" alt="Total Worker Health model and Hierarchy of Controls" title="Total Worker Health model and Hierarchy of Controls">
-                </figure></li><li class="media IMG">
+                </figure></div>
 
-        <section> 
-          <h4>Characteristics of a walkable environment </h4>
-          
-        </section>
+      </li>
+      <li class="media IMG">
+        <div class="resource-header">
+          <span class="resource-type">Image</span>
+          <h4>Characteristics of a walkable environment</h4>
+        </div>
+        <div class="resource-media">
                 <figure>
                     <img src="/uoa-online/images/resources/HP3_M9_0058_Characteristics of a walkable environment.png" alt="Characteristics of a walkable environment" title="Characteristics of a walkable environment">
-                </figure></li></ul>
+                </figure></div>
+
+      </li></ul>
     <div class="carousel-controls">
       <button type="button" class="carousel-nav prev" onclick="navigateCarousel(-1)" aria-label="Previous resource">&larr;</button>
       <div class="carousel-indicators" id="carouselIndicators"></div>
@@ -374,6 +395,24 @@ document.addEventListener('keydown', function(e) {
   });
 
   updateIndicators();
+})();
+
+// Long resource descriptions show a few lines with a Read more toggle
+(function () {
+  document.querySelectorAll('.resource-description[data-clamp]').forEach((desc) => {
+    if (desc.scrollHeight <= desc.clientHeight + 4) { desc.classList.add('fits'); return; }
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'read-more';
+    btn.textContent = 'Read more';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.addEventListener('click', () => {
+      const open = desc.classList.toggle('expanded');
+      btn.textContent = open ? 'Show less' : 'Read more';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    desc.after(btn);
+  });
 })();
 
 // "All courses" returns to the filtered list when the visitor came from it

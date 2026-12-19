@@ -182,20 +182,26 @@
   <div class="learning-resources media-carousel-container">
     <h3 class="label">Learning Resources</h3>
  
-    <ul class="list" id="mediaCarousel"><li class="media IMG">
-
-        <section> 
-          <h4>The structure of the Australian healthcare system </h4>
-          
-        </section>
+    <ul class="list" id="mediaCarousel">
+      <li class="media IMG">
+        <div class="resource-header">
+          <span class="resource-type">Image</span>
+          <h4>The structure of the Australian healthcare system</h4>
+        </div>
+        <div class="resource-media">
                 <figure>
                     <img src="/uoa-online/images/resources/DBH_M1_0005_The structure of the Australian healthcare system since 2020.png" alt="The structure of the Australian healthcare system" title="The structure of the Australian healthcare system">
-                </figure></li><li class="media ECHO">
+                </figure></div>
 
-        <section> 
-          <h4>Mixed Model  </h4>
-          
-        </section><p><a href="https://myuni.adelaide.edu.au/courses/90115/pages/lesson-5-dot-1-how-are-healthcare-systems-financed?module_item_id=3243765">Mixed Model </a></p></li></ul>
+      </li>
+      <li class="media ECHO">
+        <div class="resource-header">
+          <span class="resource-type">Video</span>
+          <h4>Mixed Model </h4>
+        </div>
+        <div class="resource-media"><p><a href="https://myuni.adelaide.edu.au/courses/90115/pages/lesson-5-dot-1-how-are-healthcare-systems-financed?module_item_id=3243765">Mixed Model </a></p></div>
+
+      </li></ul>
     <div class="carousel-controls">
       <button type="button" class="carousel-nav prev" onclick="navigateCarousel(-1)" aria-label="Previous resource">&larr;</button>
       <div class="carousel-indicators" id="carouselIndicators"></div>
@@ -353,6 +359,24 @@ document.addEventListener('keydown', function(e) {
   });
 
   updateIndicators();
+})();
+
+// Long resource descriptions show a few lines with a Read more toggle
+(function () {
+  document.querySelectorAll('.resource-description[data-clamp]').forEach((desc) => {
+    if (desc.scrollHeight <= desc.clientHeight + 4) { desc.classList.add('fits'); return; }
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'read-more';
+    btn.textContent = 'Read more';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.addEventListener('click', () => {
+      const open = desc.classList.toggle('expanded');
+      btn.textContent = open ? 'Show less' : 'Read more';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    desc.after(btn);
+  });
 })();
 
 // "All courses" returns to the filtered list when the visitor came from it

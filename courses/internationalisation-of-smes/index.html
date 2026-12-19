@@ -156,30 +156,48 @@
   <div class="learning-resources media-carousel-container">
     <h3 class="label">Learning Resources</h3>
  
-    <ul class="list" id="mediaCarousel"><li class="media IMG">
-
-        <section> 
-          <h4>Schumpeter&#39;s view of creative destruction </h4>
-          <p>Visualisation of Schumpeter's 4 pillars of creative destruction: innovation, competition, entrepreneurship and capital.</p>
-
-        </section>
+    <ul class="list" id="mediaCarousel">
+      <li class="media IMG">
+        <div class="resource-header">
+          <span class="resource-type">Image</span>
+          <h4>Schumpeter&#39;s view of creative destruction</h4>
+        </div>
+        <div class="resource-media">
                 <figure>
                     <img src="/uoa-online/images/resources/ISME_M1_0061_schumpeter&#39;s creative destruction infographic.png" alt="Schumpeter&#39;s view of creative destruction" title="Schumpeter&#39;s view of creative destruction">
-                </figure></li><li class="media H5P">
+                </figure></div>
+        <div class="resource-description" data-clamp>
+          <p>Visualisation of Schumpeter's 4 pillars of creative destruction: innovation, competition, entrepreneurship and capital.</p>
 
-        <section> 
-          <h4>Personal characteristics that can prevent you reaching your goals and objectives </h4>
+        </div>
+
+      </li>
+      <li class="media H5P">
+        <div class="resource-header">
+          <span class="resource-type">Interactive</span>
+          <h4>Personal characteristics that can prevent you reaching your goals and objectives</h4>
+        </div>
+        <div class="resource-media">
+              <div class="responsive-iframe-container interactive" ><iframe loading="lazy" class="lti-embed" width="100%" height="800" title="Personal characteristics that can prevent you reaching your goals and objectives" src="/uoa-online/media/h5p/internationalisation-of-smes-M1-personal.html" frameborder="0"></iframe></div>
+              <a class="open-resource" href="/uoa-online/media/h5p/internationalisation-of-smes-M1-personal.html" target="_blank" rel="noopener">Open full screen<span class="visually-hidden"> (new tab)</span></a></div>
+        <div class="resource-description" data-clamp>
           <p>Entrepreneurs may need to work on attitudes and habits that prevent them from reaching their goals and objectives. This activity will help you understand some of these personal characteristics and why it is important to avoid them.</p>
 
-        </section>
-              <div class="responsive-iframe-container interactive" ><iframe loading="lazy" class="lti-embed" width="100%" height="800" title="Personal characteristics that can prevent you reaching your goals and objectives" src="/uoa-online/media/h5p/internationalisation-of-smes-M1-personal.html" frameborder="0"></iframe></div>
-              <a class="open-resource" href="/uoa-online/media/h5p/internationalisation-of-smes-M1-personal.html" target="_blank" rel="noopener">Open full screen<span class="visually-hidden"> (new tab)</span></a></li><li class="media ECHO">
+        </div>
 
-        <section> 
-          <h4>Motivations to Internationalise </h4>
+      </li>
+      <li class="media ECHO">
+        <div class="resource-header">
+          <span class="resource-type">Video</span>
+          <h4>Motivations to Internationalise</h4>
+        </div>
+        <div class="resource-media"><p><a href="https://myuni.adelaide.edu.au/courses/90186/pages/lesson-2-dot-3-what-are-the-common-motivations-for-smes-that-drive-internationalisation?module_item_id=3288768">Motivations to Internationalise</a></p></div>
+        <div class="resource-description" data-clamp>
           <p>In this video, you're introduced to two SMEs: Goolwa Pipi Co. and Woods Bagot. Each guest gives a brief introduction to their firms, before discussing some of the motivations for each of the firms to move into new markets.</p>
 
-        </section><p><a href="https://myuni.adelaide.edu.au/courses/90186/pages/lesson-2-dot-3-what-are-the-common-motivations-for-smes-that-drive-internationalisation?module_item_id=3288768">Motivations to Internationalise</a></p></li></ul>
+        </div>
+
+      </li></ul>
     <div class="carousel-controls">
       <button type="button" class="carousel-nav prev" onclick="navigateCarousel(-1)" aria-label="Previous resource">&larr;</button>
       <div class="carousel-indicators" id="carouselIndicators"></div>
@@ -337,6 +355,24 @@ document.addEventListener('keydown', function(e) {
   });
 
   updateIndicators();
+})();
+
+// Long resource descriptions show a few lines with a Read more toggle
+(function () {
+  document.querySelectorAll('.resource-description[data-clamp]').forEach((desc) => {
+    if (desc.scrollHeight <= desc.clientHeight + 4) { desc.classList.add('fits'); return; }
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'read-more';
+    btn.textContent = 'Read more';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.addEventListener('click', () => {
+      const open = desc.classList.toggle('expanded');
+      btn.textContent = open ? 'Show less' : 'Read more';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    desc.after(btn);
+  });
 })();
 
 // "All courses" returns to the filtered list when the visitor came from it

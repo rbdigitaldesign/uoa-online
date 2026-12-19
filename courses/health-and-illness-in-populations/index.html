@@ -186,33 +186,51 @@
   <div class="learning-resources media-carousel-container">
     <h3 class="label">Learning Resources</h3>
  
-    <ul class="list" id="mediaCarousel"><li class="media IMG">
-
-        <section> 
-          <h4>The five stages of the demographic transition </h4>
-          <p>The demographic transition is a model that describes population change over time from high mortality, including high infant mortality, and high fertility to low mortality and fertility and higher life expectancy. The demographic transition occurs as part of the economic development of a country.</p>
-
-        </section>
+    <ul class="list" id="mediaCarousel">
+      <li class="media IMG">
+        <div class="resource-header">
+          <span class="resource-type">Image</span>
+          <h4>The five stages of the demographic transition</h4>
+        </div>
+        <div class="resource-media">
                 <figure>
                     <img src="/uoa-online/images/resources/HIP_M1_0019_five_stages.png" alt="The five stages of the demographic transition" title="The five stages of the demographic transition">
-                </figure></li><li class="media IMG">
+                </figure></div>
+        <div class="resource-description" data-clamp>
+          <p>The demographic transition is a model that describes population change over time from high mortality, including high infant mortality, and high fertility to low mortality and fertility and higher life expectancy. The demographic transition occurs as part of the economic development of a country.</p>
 
-        <section> 
-          <h4>Three levels of prevention mapped across a &#39;stages of disease&#39; continuum. </h4>
-          <p>The three levels of prevention - preventing the occurrence of disease, detecting it early, arresting its progress, and reducing its consequences - are mapped onto the stages of the disease continuum.</p>
+        </div>
 
-        </section>
+      </li>
+      <li class="media IMG">
+        <div class="resource-header">
+          <span class="resource-type">Image</span>
+          <h4>Three levels of prevention mapped across a &#39;stages of disease&#39; continuum.</h4>
+        </div>
+        <div class="resource-media">
                 <figure>
                     <img src="/uoa-online/images/resources/HIP_M2_0074_levels_disease_prevention_A.png" alt="Three levels of prevention mapped across a &#39;stages of disease&#39; continuum." title="Three levels of prevention mapped across a &#39;stages of disease&#39; continuum.">
-                </figure></li><li class="media YOUTUBE">
+                </figure></div>
+        <div class="resource-description" data-clamp>
+          <p>The three levels of prevention - preventing the occurrence of disease, detecting it early, arresting its progress, and reducing its consequences - are mapped onto the stages of the disease continuum.</p>
 
-        <section> 
-          <h4>What outcomes are you interested in measuring? </h4>
+        </div>
+
+      </li>
+      <li class="media YOUTUBE">
+        <div class="resource-header">
+          <span class="resource-type">Video</span>
+          <h4>What outcomes are you interested in measuring?</h4>
+        </div>
+        <div class="resource-media"><div class="responsive-iframe-container">
+                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/4H0Ax0OqzJI" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+              </div></div>
+        <div class="resource-description" data-clamp>
           <p>Andrew Gardner introduces the different types of outcomes you can measure and what's required for evaluating long-term outcomes, impacts, and processes of interventions.</p>
 
-        </section><div class="responsive-iframe-container">
-                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/4H0Ax0OqzJI" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
-              </div></li></ul>
+        </div>
+
+      </li></ul>
     <div class="carousel-controls">
       <button type="button" class="carousel-nav prev" onclick="navigateCarousel(-1)" aria-label="Previous resource">&larr;</button>
       <div class="carousel-indicators" id="carouselIndicators"></div>
@@ -370,6 +388,24 @@ document.addEventListener('keydown', function(e) {
   });
 
   updateIndicators();
+})();
+
+// Long resource descriptions show a few lines with a Read more toggle
+(function () {
+  document.querySelectorAll('.resource-description[data-clamp]').forEach((desc) => {
+    if (desc.scrollHeight <= desc.clientHeight + 4) { desc.classList.add('fits'); return; }
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'read-more';
+    btn.textContent = 'Read more';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.addEventListener('click', () => {
+      const open = desc.classList.toggle('expanded');
+      btn.textContent = open ? 'Show less' : 'Read more';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    desc.after(btn);
+  });
 })();
 
 // "All courses" returns to the filtered list when the visitor came from it

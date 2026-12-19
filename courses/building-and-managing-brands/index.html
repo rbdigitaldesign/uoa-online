@@ -165,19 +165,31 @@
   <div class="learning-resources media-carousel-container">
     <h3 class="label">Learning Resources</h3>
  
-    <ul class="list" id="mediaCarousel"><li class="media ECHO">
-
-        <section> 
-          <h4>CBBE Model Explained </h4>
+    <ul class="list" id="mediaCarousel">
+      <li class="media ECHO">
+        <div class="resource-header">
+          <span class="resource-type">Video</span>
+          <h4>CBBE Model Explained</h4>
+        </div>
+        <div class="resource-media"><p><a href="https://myuni.adelaide.edu.au/courses/86262/pages/lesson-2-dot-1-what-are-the-components-of-customer-based-brand-equity?module_item_id=3062196">CBBE Model Explained</a></p></div>
+        <div class="resource-description" data-clamp>
           <p>Nigel Barker expands on Keller's customer-based brand equity model.</p>
 
-        </section><p><a href="https://myuni.adelaide.edu.au/courses/86262/pages/lesson-2-dot-1-what-are-the-components-of-customer-based-brand-equity?module_item_id=3062196">CBBE Model Explained</a></p></li><li class="media ECHO">
+        </div>
 
-        <section> 
-          <h4>Brand Value Chain </h4>
+      </li>
+      <li class="media ECHO">
+        <div class="resource-header">
+          <span class="resource-type">Video</span>
+          <h4>Brand Value Chain</h4>
+        </div>
+        <div class="resource-media"><p><a href="https://myuni.adelaide.edu.au/courses/86262/pages/lesson-2-dot-5-how-does-branding-create-value-for-the-business?module_item_id=3062200">Brand Value Chain</a></p></div>
+        <div class="resource-description" data-clamp>
           <p>Nigel Barker explains the four stages of the brand value chain, and how the model can be used to create brand equity.</p>
 
-        </section><p><a href="https://myuni.adelaide.edu.au/courses/86262/pages/lesson-2-dot-5-how-does-branding-create-value-for-the-business?module_item_id=3062200">Brand Value Chain</a></p></li></ul>
+        </div>
+
+      </li></ul>
     <div class="carousel-controls">
       <button type="button" class="carousel-nav prev" onclick="navigateCarousel(-1)" aria-label="Previous resource">&larr;</button>
       <div class="carousel-indicators" id="carouselIndicators"></div>
@@ -335,6 +347,24 @@ document.addEventListener('keydown', function(e) {
   });
 
   updateIndicators();
+})();
+
+// Long resource descriptions show a few lines with a Read more toggle
+(function () {
+  document.querySelectorAll('.resource-description[data-clamp]').forEach((desc) => {
+    if (desc.scrollHeight <= desc.clientHeight + 4) { desc.classList.add('fits'); return; }
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'read-more';
+    btn.textContent = 'Read more';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.addEventListener('click', () => {
+      const open = desc.classList.toggle('expanded');
+      btn.textContent = open ? 'Show less' : 'Read more';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    desc.after(btn);
+  });
 })();
 
 // "All courses" returns to the filtered list when the visitor came from it

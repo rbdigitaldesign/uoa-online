@@ -175,41 +175,65 @@
   <div class="learning-resources media-carousel-container">
     <h3 class="label">Learning Resources</h3>
  
-    <ul class="list" id="mediaCarousel"><li class="media YOUTUBE">
-
-        <section> 
-          <h4>Impacts of globalisation </h4>
+    <ul class="list" id="mediaCarousel">
+      <li class="media YOUTUBE">
+        <div class="resource-header">
+          <span class="resource-type">Video</span>
+          <h4>Impacts of globalisation</h4>
+        </div>
+        <div class="resource-media"><div class="responsive-iframe-container">
+                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/04eUlhGFuLE" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+              </div></div>
+        <div class="resource-description" data-clamp>
           <p>Course author Chanaka Wijewardena shares his experience with globalisation and how it has impacted on his own life.</p>
 
-        </section><div class="responsive-iframe-container">
-                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/04eUlhGFuLE" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
-              </div></li><li class="media H5P">
+        </div>
 
-        <section> 
-          <h4>Components of ethical behaviour </h4>
+      </li>
+      <li class="media H5P">
+        <div class="resource-header">
+          <span class="resource-type">Interactive</span>
+          <h4>Components of ethical behaviour</h4>
+        </div>
+        <div class="resource-media">
+              <div class="responsive-iframe-container interactive" ><iframe loading="lazy" class="lti-embed" width="100%" height="800" title="Components of ethical behaviour" src="/uoa-online/media/h5p/international-business-environments-M3-ethical-behaviour.html" frameborder="0"></iframe></div>
+              <a class="open-resource" href="/uoa-online/media/h5p/international-business-environments-M3-ethical-behaviour.html" target="_blank" rel="noopener">Open full screen<span class="visually-hidden"> (new tab)</span></a></div>
+        <div class="resource-description" data-clamp>
           <p>This interactive displays the relationship between Corporate Governance, Ethics, Corporate Social Responsibility and Sustainability.</p>
 
-        </section>
-              <div class="responsive-iframe-container interactive" ><iframe loading="lazy" class="lti-embed" width="100%" height="800" title="Components of ethical behaviour" src="/uoa-online/media/h5p/international-business-environments-M3-ethical-behaviour.html" frameborder="0"></iframe></div>
-              <a class="open-resource" href="/uoa-online/media/h5p/international-business-environments-M3-ethical-behaviour.html" target="_blank" rel="noopener">Open full screen<span class="visually-hidden"> (new tab)</span></a></li><li class="media IMG">
+        </div>
 
-        <section> 
-          <h4>The evolution of government trade interventions </h4>
-          <p>A timeline of the evolution of government intervention in trade.</p>
-
-        </section>
+      </li>
+      <li class="media IMG">
+        <div class="resource-header">
+          <span class="resource-type">Image</span>
+          <h4>The evolution of government trade interventions</h4>
+        </div>
+        <div class="resource-media">
                 <figure>
                     <img src="/uoa-online/images/resources/IBE_M9_0021_The evolution of government trade interventions.png" alt="The evolution of government trade interventions" title="The evolution of government trade interventions">
-                </figure></li><li class="media IMG">
+                </figure></div>
+        <div class="resource-description" data-clamp>
+          <p>A timeline of the evolution of government intervention in trade.</p>
 
-        <section> 
-          <h4>PESTLE in the international business environment </h4>
-          <p>The diagram uses the PESTLE model to explore the external factors that can influence the global operations of business organisations.</p>
+        </div>
 
-        </section>
+      </li>
+      <li class="media IMG">
+        <div class="resource-header">
+          <span class="resource-type">Image</span>
+          <h4>PESTLE in the international business environment</h4>
+        </div>
+        <div class="resource-media">
                 <figure>
                     <img src="/uoa-online/images/resources/IBE_M12_0034_Factors influencing international markets.png" alt="PESTLE in the international business environment" title="PESTLE in the international business environment">
-                </figure></li></ul>
+                </figure></div>
+        <div class="resource-description" data-clamp>
+          <p>The diagram uses the PESTLE model to explore the external factors that can influence the global operations of business organisations.</p>
+
+        </div>
+
+      </li></ul>
     <div class="carousel-controls">
       <button type="button" class="carousel-nav prev" onclick="navigateCarousel(-1)" aria-label="Previous resource">&larr;</button>
       <div class="carousel-indicators" id="carouselIndicators"></div>
@@ -367,6 +391,24 @@ document.addEventListener('keydown', function(e) {
   });
 
   updateIndicators();
+})();
+
+// Long resource descriptions show a few lines with a Read more toggle
+(function () {
+  document.querySelectorAll('.resource-description[data-clamp]').forEach((desc) => {
+    if (desc.scrollHeight <= desc.clientHeight + 4) { desc.classList.add('fits'); return; }
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'read-more';
+    btn.textContent = 'Read more';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.addEventListener('click', () => {
+      const open = desc.classList.toggle('expanded');
+      btn.textContent = open ? 'Show less' : 'Read more';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    desc.after(btn);
+  });
 })();
 
 // "All courses" returns to the filtered list when the visitor came from it

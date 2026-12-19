@@ -194,33 +194,51 @@
   <div class="learning-resources media-carousel-container">
     <h3 class="label">Learning Resources</h3>
  
-    <ul class="list" id="mediaCarousel"><li class="media H5P">
-
-        <section> 
-          <h4>Team Expectations Agreement </h4>
+    <ul class="list" id="mediaCarousel">
+      <li class="media H5P">
+        <div class="resource-header">
+          <span class="resource-type">Interactive</span>
+          <h4>Team Expectations Agreement</h4>
+        </div>
+        <div class="resource-media">
+              <div class="responsive-iframe-container interactive" ><iframe loading="lazy" class="lti-embed" width="100%" height="800" title="Team Expectations Agreement" src="/uoa-online/media/h5p/business-lifecycles-team-agreement.html" frameborder="0"></iframe></div>
+              <a class="open-resource" href="/uoa-online/media/h5p/business-lifecycles-team-agreement.html" target="_blank" rel="noopener">Open full screen<span class="visually-hidden"> (new tab)</span></a></div>
+        <div class="resource-description" data-clamp>
           <p>This H5P helps to create an agreement for the team to work together, stepping through the key decisions they need to make to form a team, establish communication, responsibility and accountability for the team.</p>
 
-        </section>
-              <div class="responsive-iframe-container interactive" ><iframe loading="lazy" class="lti-embed" width="100%" height="800" title="Team Expectations Agreement" src="/uoa-online/media/h5p/business-lifecycles-team-agreement.html" frameborder="0"></iframe></div>
-              <a class="open-resource" href="/uoa-online/media/h5p/business-lifecycles-team-agreement.html" target="_blank" rel="noopener">Open full screen<span class="visually-hidden"> (new tab)</span></a></li><li class="media IMG">
+        </div>
 
-        <section> 
-          <h4>AIDA Model </h4>
-          <p>The AIDA concept (Awareness, Interest, Desire and Action) is a model that outlines the stages of the consumer decision-making process. The concept helps businesses understand their consumers in relation to what promotional tactics will be most effective depending on where the consumer is at with their decision-making process of “to buy the product, or not?”.</p>
-
-        </section>
+      </li>
+      <li class="media IMG">
+        <div class="resource-header">
+          <span class="resource-type">Image</span>
+          <h4>AIDA Model</h4>
+        </div>
+        <div class="resource-media">
                 <figure>
                     <img src="/uoa-online/images/resources/BL_M4_05.png" alt="AIDA Model" title="AIDA Model">
-                </figure></li><li class="media IMG">
+                </figure></div>
+        <div class="resource-description" data-clamp>
+          <p>The AIDA concept (Awareness, Interest, Desire and Action) is a model that outlines the stages of the consumer decision-making process. The concept helps businesses understand their consumers in relation to what promotional tactics will be most effective depending on where the consumer is at with their decision-making process of “to buy the product, or not?”.</p>
 
-        <section> 
-          <h4>Leadership and management approaches across the stages of business growth </h4>
-          <p>This graphic illustrates the different leadership and management approaches required for diffferent stages of business growth and highlights the different aspects of leadership and management that change.</p>
+        </div>
 
-        </section>
+      </li>
+      <li class="media IMG">
+        <div class="resource-header">
+          <span class="resource-type">Image</span>
+          <h4>Leadership and management approaches across the stages of business growth</h4>
+        </div>
+        <div class="resource-media">
                 <figure>
                     <img src="/uoa-online/images/resources/BL_M8_05.png" alt="Leadership and management approaches across the stages of business growth" title="Leadership and management approaches across the stages of business growth">
-                </figure></li></ul>
+                </figure></div>
+        <div class="resource-description" data-clamp>
+          <p>This graphic illustrates the different leadership and management approaches required for diffferent stages of business growth and highlights the different aspects of leadership and management that change.</p>
+
+        </div>
+
+      </li></ul>
     <div class="carousel-controls">
       <button type="button" class="carousel-nav prev" onclick="navigateCarousel(-1)" aria-label="Previous resource">&larr;</button>
       <div class="carousel-indicators" id="carouselIndicators"></div>
@@ -378,6 +396,24 @@ document.addEventListener('keydown', function(e) {
   });
 
   updateIndicators();
+})();
+
+// Long resource descriptions show a few lines with a Read more toggle
+(function () {
+  document.querySelectorAll('.resource-description[data-clamp]').forEach((desc) => {
+    if (desc.scrollHeight <= desc.clientHeight + 4) { desc.classList.add('fits'); return; }
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'read-more';
+    btn.textContent = 'Read more';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.addEventListener('click', () => {
+      const open = desc.classList.toggle('expanded');
+      btn.textContent = open ? 'Show less' : 'Read more';
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    desc.after(btn);
+  });
 })();
 
 // "All courses" returns to the filtered list when the visitor came from it
