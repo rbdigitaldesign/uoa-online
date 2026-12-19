@@ -1182,3 +1182,109 @@ ol.clos {
 @media (max-width: 800px) {
    ol.clos li { gap: .6rem; padding: .6rem .7rem; font-size: .95rem; }
 }
+
+/* ---------- Course page: people first ---------- */
+
+main .course-team {
+   grid-column: 3/5;
+   padding: 1.5rem 2ch;
+   border-bottom: 4px solid;
+
+   .label { margin-top: 0; }
+
+   ul.development-team {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr));
+      gap: .75rem;
+      margin: 0;
+
+      li {
+         grid-template-columns: 4rem 1fr;
+         grid-template-rows: auto auto 1fr;
+         column-gap: .9rem;
+         row-gap: .15rem;
+         align-items: start;
+         margin: 0;
+         padding: .9rem;
+         border: 0;
+         border-radius: var(--radius);
+         background: color-mix(in srgb, var(--primary-default), white 95%);
+
+         .profile-picture {
+            grid-column: 1;
+            grid-row: 1 / 4;
+            width: 4rem;
+            height: 4rem;
+            overflow: hidden;
+
+            img { width: 100%; height: 100%; object-fit: cover; display: block; }
+         }
+
+         .team-name, .team-role, .team-involvement { grid-column: 2; }
+         .team-name { font-size: 1.05rem; }
+         .team-role { font-size: .75rem; letter-spacing: .04em; color: var(--secondary-default); }
+         .team-involvement { font-size: .85rem; opacity: .75; }
+
+         &:not(:has(.profile-picture)) {
+            .team-name, .team-role, .team-involvement { grid-column: 1 / -1; }
+         }
+      }
+   }
+}
+
+@media (max-width: 800px) {
+   main .course-team {
+      grid-column: 2 / 3 !important;
+      padding: 1.25rem 0;
+
+      ul.development-team {
+         grid-template-columns: 1fr 1fr;
+         gap: .5rem;
+
+         li {
+            grid-template-columns: 1fr;
+            padding: .7rem;
+            text-align: left;
+
+            .profile-picture { grid-row: auto; width: 3rem; height: 3rem; margin-bottom: .35rem; }
+            .team-name, .team-role, .team-involvement { grid-column: 1; }
+            .team-name { font-size: .95rem; }
+            .team-role { font-size: .65rem; }
+            .team-involvement { font-size: .8rem; }
+         }
+      }
+   }
+}
+
+/* Home: abstract shows a few lines until expanded */
+.paper-card {
+   .paper-abstract {
+      position: relative;
+
+      &:not(.expanded) {
+         max-height: calc(1.6em * 4 + 1em);
+         overflow: hidden;
+
+         &::after {
+            content: '';
+            position: absolute;
+            left: 0; right: 0; bottom: 0;
+            height: 2.5em;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 0), var(--rev));
+         }
+      }
+   }
+
+   .read-more {
+      font: inherit;
+      font-size: .9rem;
+      font-weight: 600;
+      color: var(--secondary-default);
+      background: none;
+      border: 0;
+      padding: 0;
+      margin-top: .25rem;
+      cursor: pointer;
+      text-decoration: underline;
+   }
+}

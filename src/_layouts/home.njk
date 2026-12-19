@@ -101,9 +101,10 @@ layout: base.njk
       <p class="paper-venue">ASCILITE 2025 Conference Proceedings &middot; Full paper &middot; pp. 118&ndash;128</p>
       <h3 class="paper-title">Reframing: Solving complex problems with learning design</h3>
       <p class="paper-authors">Tim Klapdor, Kat Alchin, Richard Bartlett, Danielle Lemieux and Jonathon Klynsmith</p>
-      <div class="paper-abstract">
+      <div class="paper-abstract" id="paperAbstract">
         {{ content | safe }}
       </div>
+      <button type="button" class="read-more" id="abstractToggle" aria-expanded="false" aria-controls="paperAbstract">Read the full abstract</button>
       <div class="paper-actions">
         <a class="button button-dark" href="https://open-publishing.org/publications/index.php/APUB/article/view/2632" target="_blank" rel="noopener">Read the paper</a>
         <a class="button button-outline-dark" href="https://open-publishing.org/publications/index.php/APUB/article/download/2632/2424" target="_blank" rel="noopener">Download PDF</a>
@@ -115,3 +116,16 @@ layout: base.njk
   </section>
 
 </main>
+
+<script>
+(function () {
+  const abs = document.getElementById('paperAbstract');
+  const btn = document.getElementById('abstractToggle');
+  if (!abs || !btn) return;
+  btn.addEventListener('click', () => {
+    const open = abs.classList.toggle('expanded');
+    btn.textContent = open ? 'Show less' : 'Read the full abstract';
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+})();
+</script>

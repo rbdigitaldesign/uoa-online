@@ -20,6 +20,26 @@ layout: base.njk
 </header>
 
 <main class="course">
+  <div class="course-team">
+    <h3 class="label">The people behind this course</h3>
+    <ul  class="development-team">
+      {%-for member in Team -%}
+<li>
+    {%- set personData = people.teamMembers | find("name", member.Name) -%}
+      {%-if personData and personData.image != ""-%}
+    <div class="profile-picture">
+        <img src="../../images/people/{{ personData.image }}" alt="{{ member.Name }}" /> 
+    </div>
+      {%-endif-%}
+
+    <h4 class="team-name">{{ member.Name }}</h4>
+    <h5 class="team-role label">{{ member.Role }}</h5>
+    <p class="team-involvement">{{ member.Involvement | capitalize }}</p>
+</li>
+{%-endfor-%}
+    </ul>
+  </div>
+
   <div class="course-details">
     <h3 class="label">Course Description</h3>
     <p>{{ Description | nl2br |safe }}</p>
@@ -46,23 +66,7 @@ layout: base.njk
         {%-endfor-%}
     </ol>
 
-    <h3 class="label">Development Team</h3>
-    <ul  class="development-team">
-      {%-for member in Team -%}
-<li>
-    {%- set personData = people.teamMembers | find("name", member.Name) -%}
-      {%-if personData and personData.image != ""-%}
-    <div class="profile-picture">
-        <img src="../../images/people/{{ personData.image }}" alt="{{ member.Name }}" /> 
-    </div>
-      {%-endif-%}
 
-    <h4 class="team-name">{{ member.Name }}</h4>
-    <h5 class="team-role label">{{ member.Role }}</h5>
-    <p class="team-involvement">{{ member.Involvement | capitalize }}</p>
-</li>
-{%-endfor-%}
-    </ul>
 
 
   </div>
