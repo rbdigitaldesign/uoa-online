@@ -14,6 +14,7 @@ layout: base.njk
       <div class="hero-actions">
         <a class="button button-light" href="{{ '/courses/' | url }}">Explore the courses</a>
         <a class="button button-outline" href="#story">Read the story</a>
+        <a class="button button-outline" href="#research">Read the paper</a>
       </div>
     </div>
   </section>
@@ -83,6 +84,14 @@ layout: base.njk
           <a class="chapter-link" href="{{ '/people/' | url }}">Meet the team</a>
         </div>
       </li>
+      <li class="chapter-featured">
+        <span class="chapter-number" aria-hidden="true">07</span>
+        <div>
+          <h3>Sharing what we learnt</h3>
+          <p>The team brought the project's lessons together in a peer-reviewed paper, presented at ASCILITE 2025. It sets out six working principles for treating course development as a complex problem, and the practical tools that made them work.</p>
+          <a class="chapter-link" href="#research">Read about the paper</a>
+        </div>
+      </li>
     </ol>
   </section>
 
@@ -94,9 +103,23 @@ layout: base.njk
     </div>
   </section>
 
-  <section class="home-paper">
+  <section class="home-paper" id="research">
     <h2 class="section-title">The research</h2>
-    {{ content | safe }}
+    <div class="paper-card">
+      <p class="paper-venue">ASCILITE 2025 Conference Proceedings &middot; Full paper &middot; pp. 118&ndash;128</p>
+      <h3 class="paper-title">Reframing: Solving complex problems with learning design</h3>
+      <p class="paper-authors">Tim Klapdor, Kat Alchin, Richard Bartlett, Danielle Lemieux and Jonathon Klynsmith</p>
+      <div class="paper-abstract">
+        {{ content | safe }}
+      </div>
+      <div class="paper-actions">
+        <a class="button button-dark" href="https://open-publishing.org/publications/index.php/APUB/article/view/2632" target="_blank" rel="noopener">Read the paper</a>
+        <a class="button button-outline-dark" href="https://open-publishing.org/publications/index.php/APUB/article/download/2632/2424" target="_blank" rel="noopener">Download PDF</a>
+        <a class="button button-outline-dark" href="{{ '/reframe/' | url }}">How we applied reframing</a>
+      </div>
+      <p class="paper-citation"><span>Cite as</span> Klapdor, T., Alchin, K., Bartlett, R., Lemieux, D., &amp; Klynsmith, J. (2025). Reframing: Solving complex problems with learning design. In <em>ASCILITE 2025 Conference Proceedings</em> (pp. 118&ndash;128). ASCILITE Publications. <a href="https://doi.org/10.65106/apubs.2025.2632">https://doi.org/10.65106/apubs.2025.2632</a></p>
+      <p class="paper-licence">Published open access under a CC BY 4.0 licence.</p>
+    </div>
   </section>
 
 </main>

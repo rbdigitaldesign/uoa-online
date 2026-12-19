@@ -693,3 +693,66 @@ main.home {
 
 /* Line the Courses heading up with the filters */
 article:has(#course-list) > h1 { grid-column: 2/5; }
+
+/* Home: featured chapter and research paper */
+.home-story .chapters > li.chapter-featured {
+   grid-column: 1 / -1;
+   background: color-mix(in srgb, var(--accent-default), white 94%);
+   border-top-color: var(--accent-default);
+}
+
+.paper-card {
+   max-width: 60rem;
+   background: var(--rev);
+   border-left: 6px solid var(--accent-default);
+   border-radius: 0 var(--radius) var(--radius) 0;
+   box-shadow: var(--shadow);
+   padding: 1.5rem 2rem;
+
+   .paper-venue {
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      font-size: .8rem;
+      color: var(--secondary-default);
+      margin: 0 0 .5rem;
+   }
+
+   .paper-title {
+      font-family: var(--heading-font);
+      font-size: 1.8rem;
+      line-height: 1.15;
+      margin: 0 0 .5rem;
+   }
+
+   .paper-authors { margin: 0 0 1rem; font-weight: 600; }
+   .paper-abstract p { line-height: 1.6; }
+
+   .paper-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem;
+      margin: 1.25rem 0;
+   }
+
+   .paper-citation {
+      font-size: .85rem;
+      line-height: 1.5;
+      background: color-mix(in srgb, var(--primary-default), white 94%);
+      padding: .75rem 1rem;
+      border-radius: var(--radius);
+
+      span {
+         display: block;
+         text-transform: uppercase;
+         letter-spacing: .08em;
+         font-size: .7rem;
+         font-weight: 700;
+         margin-bottom: .25rem;
+      }
+   }
+
+   .paper-licence { font-size: .8rem; margin: .5rem 0 0; opacity: .75; }
+}
+
+.button-dark { background: var(--primary-default); color: var(--rev); &:hover { background: var(--secondary-default); } }
+.button-outline-dark { border: 2px solid var(--primary-default); color: var(--primary-default); &:hover { background: var(--primary-default); color: var(--rev); } }
