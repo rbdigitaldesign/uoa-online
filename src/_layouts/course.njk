@@ -46,11 +46,23 @@ layout: base.njk
     <p>{{ Description | nl2br |safe }}</p>
 
     <h3 class="label">Learning Outcomes</h3>
+    {%- set anatomy = cloAnatomy[page.fileSlug | slugify] or cloAnatomy[page.url | replace("/courses/", "") | replace("/", "")] -%}
     <p class="clo-stem">On successful completion of this course, students will be able to:</p>
+    {%- if anatomy %}
+    <p class="clo-hint"><span class="clo-hint-hover">Hover over</span><span class="clo-hint-tap">Tap</span> an outcome to see how it's built: the <span class="clo-key clo-key-verb">verb</span>, the <span class="clo-key clo-key-content">content</span> and the <span class="clo-key clo-key-context">context</span>.</p>
+    {%- endif %}
     <ol class="clos">
       {%-for item in CLOs -%}
+      {%- set parts = anatomy[loop.index] if anatomy else false -%}
+      {%- if parts -%}
+      <li class="clo-anatomy" tabindex="0" aria-label="CLO {{ loop.index }}: {{ item }} Verb: {{ parts.verb }}. Content: {{ parts.content }}. Context: {{ parts.context }}">
+        <span class="clo-code" aria-hidden="true">CLO {{ loop.index }}</span>
+        <span class="clo-text" aria-hidden="true"><span class="clo-part clo-part-verb clo-verb" data-label="Verb">{{ parts.verb }}</span> <span class="clo-part clo-part-content" data-label="Content">{{ parts.content }}</span> <span class="clo-part clo-part-context" data-label="Context">{{ parts.context }}</span></span>
+      </li>
+      {%- else -%}
       {%- set clo = item | cloSplit -%}
       <li><span class="clo-code">CLO {{ loop.index }}</span><span class="clo-text"><strong class="clo-verb">{{ clo[0] }}</strong> {{ clo[1] }}</span></li>
+      {%- endif -%}
       {%-endfor-%}
     </ol>
     {% reviewVote "d6" %}
@@ -452,6 +464,29 @@ document.addEventListener('keydown', function(e) {
         location.href = ref.href;
       }
     } catch (err) {}
+  });
+})();
+</script>
+
+<script>
+(function () {
+  /* CLO anatomy: hover on desktop, tap on touch screens, Enter/Space from the keyboard */
+  var items = document.querySelectorAll('li.clo-anatomy');
+  if (!items.length) return;
+  function toggle(li, force) {
+    var open = typeof force === 'boolean' ? force : !li.classList.contains('is-open');
+    items.forEach(function (x) { if (x !== li) x.classList.remove('is-open'); });
+    li.classList.toggle('is-open', open);
+  }
+  items.forEach(function (li) {
+    li.addEventListener('click', function () { toggle(li); });
+    li.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(li); }
+      if (e.key === 'Escape') toggle(li, false);
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('li.clo-anatomy')) items.forEach(function (x) { x.classList.remove('is-open'); });
   });
 })();
 </script>
