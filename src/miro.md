@@ -3,10 +3,10 @@ layout: page.njk
 title: Miro 
 tags: page, tool
 resources: 
-- name: Miro Example from XXXX
-  link: test
-- name: Miro Example from XXXX
-  link: test  
+- name: Miro example from Introduction to Marketing
+  link: /uoa-online/courses/introduction-to-marketing/#planning
+- name: Miro example from Managing Organisations and People
+  link: /uoa-online/courses/managing-organisations-and-people/#planning
 ---
 
 Early in the project, the team settled on [Miro](https://miro.com) as our collaborative tool for course design. Miro provided key features essential to our work:
