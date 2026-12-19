@@ -254,7 +254,8 @@ Planning:
       specification for building the H5P branching scenario.
 
 
-      View the live storyboard on Miro: https://miro.com/app/board/uXjVNS9GIm8=/
+      An interactive version of the storyboard is embedded in the learning
+      resources below.
   - Name: Course map
     Link: SM-course-map.jpg
     Description: >-
