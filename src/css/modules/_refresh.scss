@@ -1482,3 +1482,182 @@ main.review-page {
 @media (max-width: 800px) {
    main.review-page .review-compare { grid-template-columns: 1fr; }
 }
+
+/* ---------- Design vote cards (one per section) ---------- */
+
+.vote-card {
+   margin: 1.25rem 0 .5rem;
+   padding: 1rem 1.1rem;
+   border-radius: var(--radius);
+   border: 1.5px dashed color-mix(in srgb, var(--accent-default), white 35%);
+   background: color-mix(in srgb, var(--accent-default), white 96%);
+   font-size: .9rem;
+   line-height: 1.45;
+   color: var(--primary-default);
+   text-shadow: none;
+   text-align: left;
+   transition: box-shadow .3s;
+
+   &.vote-flash { box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent-default), white 55%); }
+
+   &.is-voted:not(.is-editing) {
+      border-style: solid;
+      border-color: color-mix(in srgb, var(--positive-base), white 40%);
+      background: color-mix(in srgb, var(--positive-base), white 94%);
+   }
+
+   .vote-step {
+      font-size: .7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: var(--accent-default);
+   }
+
+   h4 {
+      margin: .2rem 0 .25rem;
+      font-size: 1.05rem;
+      font-family: system-ui, sans-serif;
+      text-transform: none;
+   }
+
+   .vote-compare { margin: 0 0 .75rem; font-size: .85rem; a { color: var(--secondary-default); } }
+
+   .vote-choices { display: flex; flex-wrap: wrap; gap: .45rem; }
+
+   .vote-btn {
+      font: inherit;
+      font-size: .85rem;
+      font-weight: 600;
+      padding: .45rem .85rem;
+      border-radius: 999px;
+      border: 1.5px solid var(--primary-default);
+      background: var(--rev);
+      color: var(--primary-default);
+      cursor: pointer;
+
+      &:hover { background: color-mix(in srgb, var(--primary-default), white 88%); }
+      &[aria-pressed="true"] { background: var(--primary-default); color: var(--rev); }
+      &.vote-btn-quiet { border-color: color-mix(in srgb, var(--primary-default), white 60%); font-weight: 500; }
+   }
+
+   .vote-more {
+      display: grid;
+      gap: .6rem;
+      margin-top: .8rem;
+
+      &[hidden] { display: none; }
+
+      label { display: grid; gap: .25rem; font-size: .8rem; font-weight: 600; &[hidden] { display: none; } }
+
+      input, textarea {
+         font: inherit;
+         font-size: .9rem;
+         font-weight: 400;
+         padding: .45rem .6rem;
+         border: 1px solid color-mix(in srgb, var(--primary-default), white 65%);
+         border-radius: .4rem;
+         background: var(--rev);
+         width: 100%;
+         box-sizing: border-box;
+      }
+   }
+
+   .vote-actions { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; }
+
+   .vote-send {
+      font: inherit;
+      font-size: .85rem;
+      font-weight: 700;
+      padding: .5rem 1rem;
+      border: 0;
+      border-radius: 999px;
+      background: var(--accent-default);
+      color: var(--rev);
+      cursor: pointer;
+   }
+
+   .vote-status { font-size: .8rem; color: var(--negative-base); }
+   .vote-done { margin: .75rem 0 0; font-size: .85rem; }
+}
+
+.home-story .vote-card, .course-list-vote, .pager-review { max-width: 48rem; }
+.course-list-vote { grid-column: 2/5; }
+.home-story .vote-card { margin-top: 1.5rem; }
+
+/* ---------- Progress tracker ---------- */
+
+.vote-progress {
+   --progress: 0%;
+   position: fixed;
+   right: 1rem;
+   bottom: 1rem;
+   z-index: 900;
+   display: flex;
+   align-items: center;
+   gap: .25rem;
+   max-width: min(28rem, calc(100vw - 2rem));
+   padding: .55rem .5rem .55rem 1rem;
+   border-radius: 999px;
+   background: var(--primary-default);
+   color: var(--rev);
+   box-shadow: 0 6px 20px rgba(16, 37, 53, .3);
+   font-size: .82rem;
+   overflow: hidden;
+
+   &[hidden] { display: none; }
+
+   &::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 4px;
+      width: var(--progress);
+      background: var(--accent-default);
+      transition: width .4s;
+   }
+
+   a { color: var(--rev); text-decoration: none; }
+
+   .vote-progress-main {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.3;
+      span { opacity: .8; font-size: .78rem; }
+      &:hover strong { text-decoration: underline; }
+   }
+
+   .vote-progress-all {
+      flex: none;
+      font-size: .72rem;
+      opacity: .8;
+      text-decoration: underline;
+      margin-left: .5rem;
+   }
+
+   .vote-progress-close {
+      flex: none;
+      background: none;
+      border: 0;
+      color: var(--rev);
+      font-size: 1.2rem;
+      line-height: 1;
+      padding: .2rem .45rem;
+      cursor: pointer;
+      opacity: .7;
+   }
+}
+
+@media (max-width: 800px) {
+   .vote-progress {
+      left: .5rem;
+      right: .5rem;
+      bottom: .5rem;
+      max-width: none;
+      border-radius: .8rem;
+      .vote-progress-all { display: none; }
+   }
+   body { padding-bottom: 4.5rem; }
+   .course-list-vote { grid-column: 1 / -1; }
+}

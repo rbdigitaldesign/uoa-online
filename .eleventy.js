@@ -53,14 +53,33 @@ module.exports = function (eleventyConfig) {
     return [words.slice(0, n).join(" "), words.slice(n).join(" ")];
   });
 
-  // Design review: a small "Have your say" badge that links a section to its decision
-  eleventyConfig.addShortcode("reviewBadge", function(id) {
+  // Design review: an in-section vote card for one decision
+  eleventyConfig.addShortcode("reviewVote", function(id) {
     const review = require("./src/_data/review.json");
     if (!review.enabled) return "";
-    const d = review.decisions.find(x => x.id === id);
-    if (!d) return "";
-    const n = review.decisions.indexOf(d) + 1;
-    return `<a class="review-badge" href="/uoa-online/design-review/#${d.id}" title="Team design review: ${d.title}"><span class="review-badge-dot" aria-hidden="true"></span>Decision ${n}: have your say</a>`;
+    const i = review.decisions.findIndex(x => x.id === id);
+    if (i < 0) return "";
+    const d = review.decisions[i];
+    const total = review.decisions.length;
+    const esc = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+    return `<aside class="vote-card" id="vote-${d.id}" data-decision="${d.id}" aria-labelledby="vote-${d.id}-title">
+  <div class="vote-head">
+    <span class="vote-step">Design vote ${i + 1} of ${total}</span>
+    <h4 id="vote-${d.id}-title">What do you think of ${esc(d.short)}?</h4>
+    <p class="vote-compare">This section shows a proposed design. <a href="${review.originalSite}${d.page}" target="_blank" rel="noopener">Compare with Tim's original</a> or <a href="/uoa-online/design-review/#${d.id}">see both side by side</a>.</p>
+  </div>
+  <div class="vote-choices" role="group" aria-label="Your vote">
+    <button type="button" class="vote-btn" data-choice="proposed">Use this design</button>
+    <button type="button" class="vote-btn" data-choice="original">Keep Tim's original</button>
+    <button type="button" class="vote-btn" data-choice="different">Something different</button>
+    <button type="button" class="vote-btn vote-btn-quiet" data-choice="none">No preference</button>
+  </div>
+  <div class="vote-more" hidden>
+    <label class="vote-name-label" hidden>Your name <input type="text" class="vote-name" autocomplete="name" placeholder="So we can follow up on ideas"></label>
+    <label>Comments or ideas (optional) <textarea class="vote-comment" rows="2" placeholder="What would you change or keep?"></textarea></label>
+    <div class="vote-actions"><button type="button" class="vote-send">Save my vote</button><span class="vote-status" aria-live="polite"></span></div>
+  </div>
+</aside>`;
   });
 
   // To identify any image type:

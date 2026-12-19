@@ -56,8 +56,6 @@ Reviews from students and faculty were funnelled back to Course Authors and the 
 
 3. **Adelaide Online Learning Experience Rubric** <br>  A final review was then conducted by the Manager, Educational Design, using a rubric developed from the Adelaide Online Learning Experience.
 
-{% reviewBadge "d14" %}
-
 <div class="rubric">
 <p>This course assessment tool has been developed to assist in measuring the quality of the student learning experience. The five descriptors of the experience - Clear, Contextual, Interactive, Challenging and Personalised - provide a framework for aligning the Quality Matters Framework, the University&#x27;s learning and teaching strategy and contemporary learning design and development.</p>
 <p>The tool provides a failure point (0) and a baseline level (1) for the minimum requirements of a University of Adelaide online course. The additional levels, (2) &amp; (3), provide direction for improvement and extension beyond the baseline. This helps to define the scope of the student’s learning experience and allows key aspects of the course to be extended and enhanced. The purpose of the tool is not to achieve the highest marks across all aspects of the course, but where appropriate, the course can extend into these higher levels. A balanced course should include scores from across the 1-2-3 spectrum.</p>
@@ -186,6 +184,9 @@ Reviews from students and faculty were funnelled back to Course Authors and the 
 <div class="rubric-level"><dt><span class="lvl lvl-0">0</span></dt><dd>Activities do not reflect professional practice or lack authenticity.</dd></div>
 </dl></div>
 </details>
+
+{% reviewVote "d14" %}
+
 </div>
 
 This tool was developed to evaluate the course experience against the five principles and highlight any deficiencies. The rubric also provided courses with feedback and identified areas for future improvement. If the course passed this final check, the Manager made a recommendation to sign off, which was then confirmed with the Program Coordinator. Only at this point was the course deemed ready to teach and made available to students.

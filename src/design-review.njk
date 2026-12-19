@@ -15,15 +15,12 @@ permalink: /design-review/
       <li><strong>Do something different</strong> as a team, and tell us your idea</li>
     </ul>
     <p>Everyone's votes and comments will be collated and shared back with the team. If nobody has a strong view on a section, Tim and Rich will talk it through and agree what stays or changes.</p>
+    <p>You can vote as you browse: each section that's up for a decision has a short vote just below it, and a tracker in the corner shows how many are left. Or vote on everything from this page. Each vote is saved as you go, so you can stop and come back.</p>
     <div class="review-actions">
-      {%- if review.formUrl %}
-      <a class="button button-dark" href="{{ review.formUrl }}" target="_blank" rel="noopener">Have your say (Google Form)</a>
-      {%- else %}
-      <span class="button button-disabled" aria-disabled="true">Voting form opens soon</span>
-      {%- endif %}
+      <a class="button button-dark" href="#d1">Start voting here</a>
       <a class="button button-outline-dark" href="{{ review.originalSite }}/" target="_blank" rel="noopener">Open Tim's original site</a>
     </div>
-    <p class="review-note">You'll see a red <span class="review-badge review-badge-sample"><span class="review-badge-dot"></span>Decision</span> marker on each section of the site that's up for a vote. In the previews below, videos and interactives don't load, so they show as blank areas.</p>
+    <p class="review-note">In the previews below, videos and interactives don't load, so they show as blank areas. Use the "see it live" links to view them properly.</p>
   </section>
 
   <ol class="review-decisions">
@@ -55,13 +52,7 @@ permalink: /design-review/
           <a class="review-live" href="{{ d.page | url }}">See it live on this site</a>
         </figure>
       </div>
-      <p class="review-vote">
-        {%- if review.formUrl %}
-        <a href="{{ review.formUrl }}" target="_blank" rel="noopener">Vote on decision {{ loop.index }} in the form</a>
-        {%- else %}
-        Voting form opens soon
-        {%- endif %}
-      </p>
+      {% reviewVote d.id %}
     </li>
     {%- endfor %}
   </ol>

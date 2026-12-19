@@ -1,49 +1,138 @@
 {
   "enabled": true,
-  "formUrl": "",
   "originalSite": "https://timklapdor.github.io/uoa-online",
   "decisions": [
-    { "id": "d1", "title": "Home page", "page": "/", "where": "Home page",
+    {
+      "id": "d1",
+      "title": "Home page",
+      "page": "/",
+      "where": "Home page",
       "original": "A 'Jobs to be done' checklist showing each course's progress, with links to the media list, Box folder and issues, followed by the paper abstract and overview video.",
-      "proposed": "A story-led landing page: headline and buttons, project numbers, six story chapters linking to each section, the overview video and the ASCILITE paper with citation. The working checklist and internal links are removed from the home page." },
-    { "id": "d2", "title": "Layout on phones", "page": "/courses/health-economics/", "where": "Every page, on a phone", "mobile": true,
+      "proposed": "A story-led landing page: headline and buttons, project numbers, six story chapters linking to each section, the overview video and the ASCILITE paper with citation. The working checklist and internal links are removed from the home page.",
+      "short": "the home page"
+    },
+    {
+      "id": "d2",
+      "title": "Layout on phones",
+      "page": "/courses/health-economics/",
+      "where": "Every page, on a phone",
+      "mobile": true,
       "original": "The desktop layout narrows to fit, so course pages keep two columns side by side and the menu wraps over three lines.",
-      "proposed": "One column on phones, a single-row menu, filter chips that scroll sideways, two-across course tiles and team cards, and learning resources listed top to bottom." },
-    { "id": "d3", "title": "Course filters", "page": "/courses/", "where": "Courses page",
+      "proposed": "One column on phones, a single-row menu, filter chips that scroll sideways, two-across course tiles and team cards, and learning resources listed top to bottom.",
+      "short": "the phone layout"
+    },
+    {
+      "id": "d3",
+      "title": "Course filters",
+      "page": "/courses/",
+      "where": "Courses page",
       "original": "Rows of standard buttons for programs, development cycles and lead designers.",
-      "proposed": "Rounded filter chips, with program colour dots and each lead designer's photo. A count shows how many courses match, and the chosen filter is remembered when you press Back." },
-    { "id": "d4", "title": "Course tile colours", "page": "/courses/", "where": "Courses page",
+      "proposed": "Rounded filter chips, with program colour dots and each lead designer's photo. A count shows how many courses match, and the chosen filter is remembered when you press Back.",
+      "short": "the course filters"
+    },
+    {
+      "id": "d4",
+      "title": "Course tile colours",
+      "page": "/courses/",
+      "where": "Courses page",
       "original": "All course tiles are red, and they turn blue on hover or tap.",
-      "proposed": "Tiles show the development cycle. Choosing Health Service Management turns the tiles light blue; International Business stays red. Tiles keep their colour on hover or tap." },
-    { "id": "d5", "title": "The people behind each course", "page": "/courses/health-economics/", "where": "Course pages",
+      "proposed": "Tiles show the development cycle. Choosing Health Service Management turns the tiles light blue; International Business stays red. Tiles keep their colour on hover or tap.",
+      "short": "the course tile colours"
+    },
+    {
+      "id": "d5",
+      "title": "The people behind each course",
+      "page": "/courses/health-economics/",
+      "where": "Course pages",
       "original": "The development team is listed in the right-hand column, below the topics.",
-      "proposed": "The team appears first, straight under the course title, as cards with photo, name, role and involvement." },
-    { "id": "d6", "title": "Learning outcomes", "page": "/courses/health-economics/", "where": "Course pages",
+      "proposed": "The team appears first, straight under the course title, as cards with photo, name, role and involvement.",
+      "short": "putting the people first"
+    },
+    {
+      "id": "d6",
+      "title": "Learning outcomes",
+      "page": "/courses/health-economics/",
+      "where": "Course pages",
       "original": "A bulleted list of outcomes.",
-      "proposed": "Numbered CLO badges, the standard 'On successful completion…' stem and the action verb highlighted." },
-    { "id": "d7", "title": "Topics", "page": "/courses/health-economics/", "where": "Course pages",
+      "proposed": "Numbered CLO badges, the standard 'On successful completion…' stem and the action verb highlighted.",
+      "short": "the learning outcomes style"
+    },
+    {
+      "id": "d7",
+      "title": "Topics",
+      "page": "/courses/health-economics/",
+      "where": "Course pages",
       "original": "A plain list of topic names.",
-      "proposed": "A numbered list (01, 02…) with dividers." },
-    { "id": "d8", "title": "Assessments", "page": "/courses/health-economics/", "where": "Course pages",
+      "proposed": "A numbered list (01, 02…) with dividers.",
+      "short": "the topics list"
+    },
+    {
+      "id": "d8",
+      "title": "Assessments",
+      "page": "/courses/health-economics/",
+      "where": "Course pages",
       "original": "Large outlined boxes with the assessment name, type, description and a large weighting at the bottom.",
-      "proposed": "Smaller cards with an 'Assessment 1' label, the type, the description and a weighting badge in the corner." },
-    { "id": "d9", "title": "Planning thumbnails", "page": "/courses/health-economics/", "where": "Course pages",
+      "proposed": "Smaller cards with an 'Assessment 1' label, the type, the description and a weighting badge in the corner.",
+      "short": "the assessment cards"
+    },
+    {
+      "id": "d9",
+      "title": "Planning thumbnails",
+      "page": "/courses/health-economics/",
+      "where": "Course pages",
       "original": "Miro thumbnails keep the image's proportions, so tall course maps show as a thin strip.",
-      "proposed": "Thumbnails fill their box and show the top of each Miro board." },
-    { "id": "d10", "title": "Learning resources", "page": "/courses/health-economics/", "where": "Course pages",
+      "proposed": "Thumbnails fill their box and show the top of each Miro board.",
+      "short": "the planning thumbnails"
+    },
+    {
+      "id": "d10",
+      "title": "Learning resources",
+      "page": "/courses/health-economics/",
+      "where": "Course pages",
       "original": "A sideways carousel with the description above each resource. The page scrolls itself back to the carousel when it comes into view.",
-      "proposed": "Each resource reads top to bottom: type label, title, the video or interactive, then the description with Read more. Arrow buttons and a counter move between resources, and the page no longer scrolls itself." },
-    { "id": "d11", "title": "Moving between courses", "page": "/courses/health-economics/", "where": "Course pages",
+      "proposed": "Each resource reads top to bottom: type label, title, the video or interactive, then the description with Read more. Arrow buttons and a counter move between resources, and the page no longer scrolls itself.",
+      "short": "the learning resources layout"
+    },
+    {
+      "id": "d11",
+      "title": "Moving between courses",
+      "page": "/courses/health-economics/",
+      "where": "Course pages",
       "original": "No links between courses; visitors return to the Courses page.",
-      "proposed": "Previous and next course links at the bottom of each course, plus a link back to the filtered course list." },
-    { "id": "d12", "title": "Programs page", "page": "/programs/", "where": "Programs page",
+      "proposed": "Previous and next course links at the bottom of each course, plus a link back to the filtered course list.",
+      "short": "previous and next course links"
+    },
+    {
+      "id": "d12",
+      "title": "Programs page",
+      "page": "/programs/",
+      "where": "Programs page",
       "original": "Both programs in the same neutral style, with taglines in grey quote boxes.",
-      "proposed": "Health Service Management in a light blue card and International Business in a red card, with italic taglines and a button to each program's courses." },
-    { "id": "d13", "title": "Tools page", "page": "/tools/", "where": "Tools page",
+      "proposed": "Health Service Management in a light blue card and International Business in a red card, with italic taglines and a button to each program's courses.",
+      "short": "the programs page"
+    },
+    {
+      "id": "d13",
+      "title": "Tools page",
+      "page": "/tools/",
+      "where": "Tools page",
       "original": "Plain navy tiles with the tool name and description.",
-      "proposed": "Navy tiles with a simple icon for each tool and a touch of colour." },
-    { "id": "d14", "title": "QA rubric", "page": "/q-and-a/", "where": "QA Assessment page",
+      "proposed": "Navy tiles with a simple icon for each tool and a touch of colour.",
+      "short": "the tools page"
+    },
+    {
+      "id": "d14",
+      "title": "QA rubric",
+      "page": "/q-and-a/",
+      "where": "QA Assessment page",
       "original": "A placeholder note: 'INSERT IMAGE or LINK TO RUBRIC'.",
-      "proposed": "The Online Course Assessment Tool rubric added, with each principle in an expandable box and the four levels side by side. (This is content as well as style, so it also needs Tim's OK.)" }
-  ]
+      "proposed": "The Online Course Assessment Tool rubric added, with each principle in an expandable box and the four levels side by side. (This is content as well as style, so it also needs Tim's OK.)",
+      "short": "adding the QA rubric"
+    }
+  ],
+  "form": {
+    "action": "",
+    "entries": {}
+  },
+  "formUrl": ""
 }

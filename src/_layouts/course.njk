@@ -21,7 +21,7 @@ layout: base.njk
 
 <main class="course">
   <div class="course-team">
-    <h3 class="label">The people behind this course</h3>{% reviewBadge "d5" %}
+    <h3 class="label">The people behind this course</h3>
     <ul  class="development-team">
       {%-for member in Team -%}
 <li>
@@ -38,13 +38,14 @@ layout: base.njk
 </li>
 {%-endfor-%}
     </ul>
+    {% reviewVote "d5" %}
   </div>
 
   <div class="course-details">
     <h3 class="label">Course Description</h3>
     <p>{{ Description | nl2br |safe }}</p>
 
-    <h3 class="label">Learning Outcomes</h3>{% reviewBadge "d6" %}
+    <h3 class="label">Learning Outcomes</h3>
     <p class="clo-stem">On successful completion of this course, students will be able to:</p>
     <ol class="clos">
       {%-for item in CLOs -%}
@@ -52,6 +53,7 @@ layout: base.njk
       <li><span class="clo-code">CLO {{ loop.index }}</span><span class="clo-text"><strong class="clo-verb">{{ clo[0] }}</strong> {{ clo[1] }}</span></li>
       {%-endfor-%}
     </ol>
+    {% reviewVote "d6" %}
 
     <h3 class="label">Learning Experience</h3>
     {{ content | safe }}
@@ -59,12 +61,13 @@ layout: base.njk
   </div>
 
   <div class="course-information">
-    <h3 class="label">Topics</h3>{% reviewBadge "d7" %}
+    <h3 class="label">Topics</h3>
     <ol class="topics">
         {%-for topic in Topics -%}
         <li><span class="topic-number" aria-hidden="true">{{ ("0" + loop.index) if loop.index < 10 else loop.index }}</span><span class="topic-name">{{ topic | trim }}</span></li>
         {%-endfor-%}
     </ol>
+    {% reviewVote "d7" %}
 
 
 
@@ -72,7 +75,7 @@ layout: base.njk
   </div>
 
   <div class="assessments">
-    <h3 class="label">Assessments</h3>{% reviewBadge "d8" %}
+    <h3 class="label">Assessments</h3>
     <ol>
       {%-for assignment in Assessments -%}
       <li>
@@ -92,12 +95,13 @@ layout: base.njk
       </li>
       {%-endfor-%}
     </ol>
+    {% reviewVote "d8" %}
   </div>
 
 {%-if Planning and Planning != "" -%}
 
 <div class="snapshots">
-    <h3 class="label">Planning</h3>{% reviewBadge "d9" %}
+    <h3 class="label">Planning</h3>
     <ul>
         {%-for item in Planning-%}
         <li class="miro">
@@ -118,6 +122,7 @@ layout: base.njk
         </li>
         {%-endfor-%}
     </ul>
+    {% reviewVote "d9" %}
 </div>
 {%-endif-%}
 
@@ -161,7 +166,7 @@ layout: base.njk
 </div>
 
   <div class="learning-resources media-carousel-container">
-    <h3 class="label">Learning Resources</h3>{% reviewBadge "d10" %}
+    <h3 class="label">Learning Resources</h3>
  
     <ul class="list" id="mediaCarousel">
       {%- for media in Media-%}
@@ -227,7 +232,8 @@ layout: base.njk
       <div class="carousel-indicators" id="carouselIndicators"></div>
       <span class="carousel-count" id="carouselCount" aria-live="polite"></span>
       <button type="button" class="carousel-nav next" onclick="navigateCarousel(1)" aria-label="Next resource">&rarr;</button>
-    </div>
+    </div>    {% reviewVote "d10" %}
+
   </div>
 
 {#- Previous and next course, in the same order as the Courses page -#}
@@ -249,7 +255,7 @@ layout: base.njk
   {%- set idx = position[0] -%}
   {%- set prevCourse = orderedCourses[idx - 1] if idx > 0 else orderedCourses[orderedCourses | length - 1] -%}
   {%- set nextCourse = orderedCourses[idx + 1] if idx < (orderedCourses | length - 1) else orderedCourses[0] -%}
-  <div class="pager-review">{% reviewBadge "d11" %}</div>
+  <div class="pager-review">{% reviewVote "d11" %}{% reviewVote "d2" %}</div>
   <nav class="course-pager" aria-label="Course navigation">
     <a class="pager-prev" href="{{ prevCourse.url | url }}">
       <span class="pager-label">&larr; Previous course</span>

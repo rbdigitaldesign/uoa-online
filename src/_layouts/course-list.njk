@@ -14,7 +14,6 @@ title: Courses
 {%- endfor -%}
 
 <div class="course-filters" id="courseFilters">
-  <div class="review-badges">{% reviewBadge "d3" %} {% reviewBadge "d4" %}</div>
 
   <div class="filter-group" role="group" aria-labelledby="filter-programs">
     <h3 id="filter-programs">Programs</h3>
@@ -54,6 +53,7 @@ title: Courses
   </div>
 
   <p class="filter-status" id="filterStatus" aria-live="polite"></p>
+  {% reviewVote "d3" %}
 </div>
 
 <ul id="course-list">
@@ -93,6 +93,7 @@ title: Courses
    </li>
     {% endfor %}
 </ul>
+<div class="course-list-vote">{% reviewVote "d4" %}</div>
 
 <script>
 (function () {
