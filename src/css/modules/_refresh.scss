@@ -1703,16 +1703,16 @@ main.review-page .review-compare.is-independent {
 
 main .learning-resources ul.list { transition: height .25s ease; }
 
-/* Home hero photo: Mitchell Building c.1925 (History Trust of SA, CC0) under a red overlay */
+/* Home hero photo: Mitchell Building, Gemma Stiles, CC BY 2.0 under a red overlay */
 .home-hero.has-photo {
-   --hero-photo: url("https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Adelaide_University_North_Terrace%28GN05216%29.jpg/1920px-Adelaide_University_North_Terrace%28GN05216%29.jpg");
+   --hero-photo: url("/uoa-online/images/hero-mitchell-building.jpg");
    position: relative;
    background-color: var(--accent-default);
    background-image:
-      linear-gradient(90deg, rgba(212,0,0,.94) 0%, rgba(212,0,0,.86) 40%, rgba(212,0,0,.55) 75%, rgba(212,0,0,.4) 100%),
+      linear-gradient(90deg, rgba(212,0,0,.9) 0%, rgba(212,0,0,.8) 45%, rgba(212,0,0,.5) 75%, rgba(212,0,0,.35) 100%),
       var(--hero-photo);
    background-size: cover;
-   background-position: center, 65% 35%;
+   background-position: center, 40% 30%;
    background-repeat: no-repeat;
 }
 .home-hero .hero-credit {
@@ -1727,7 +1727,7 @@ main .learning-resources ul.list { transition: height .25s ease; }
 }
 @media (max-width: 800px) {
    .home-hero.has-photo {
-      --hero-photo: url("https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Adelaide_University_North_Terrace%28GN05216%29.jpg/960px-Adelaide_University_North_Terrace%28GN05216%29.jpg");
+      --hero-photo: url("/uoa-online/images/hero-mitchell-building-sm.jpg");
       background-image: linear-gradient(180deg, rgba(212,0,0,.9) 0%, rgba(212,0,0,.8) 100%), var(--hero-photo);
       padding-bottom: 2.5rem;
    }
