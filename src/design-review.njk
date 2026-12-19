@@ -18,6 +18,9 @@ permalink: /design-review/
     <p>You can vote as you browse: each section that's up for a decision has a short vote just below it, and a tracker in the corner shows how many are left. Or vote on everything from this page. Each vote is saved as you go, so you can stop and come back.</p>
     <div class="review-actions">
       <a class="button button-dark" href="#d1">Start voting here</a>
+      {%- if review.formUrl %}
+      <a class="button button-outline-dark" href="{{ review.formUrl }}" target="_blank" rel="noopener">Answer everything in one form</a>
+      {%- endif %}
       <a class="button button-outline-dark" href="{{ review.originalSite }}/" target="_blank" rel="noopener">Open Tim's original site</a>
     </div>
     <p class="review-note">In the previews below, videos and interactives don't load, so they show as blank areas. Use the "see it live" links to view them properly.</p>
