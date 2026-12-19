@@ -1703,16 +1703,16 @@ main.review-page .review-compare.is-independent {
 
 main .learning-resources ul.list { transition: height .25s ease; }
 
-/* Home hero photo: Mitchell Building, Gemma Stiles, CC BY 2.0 under a red overlay */
+/* Home hero photo: PLACEHOLDER: replace with a licensed image from Marketing under a red overlay */
 .home-hero.has-photo {
-   --hero-photo: url("/uoa-online/images/hero-mitchell-building.jpg");
+   --hero-photo: url("/uoa-online/images/hero-campus-placeholder.jpg");
    position: relative;
    background-color: var(--accent-default);
    background-image:
       linear-gradient(90deg, rgba(212,0,0,.9) 0%, rgba(212,0,0,.8) 45%, rgba(212,0,0,.5) 75%, rgba(212,0,0,.35) 100%),
       var(--hero-photo);
    background-size: cover;
-   background-position: center, 40% 30%;
+   background-position: center, 60% 55%;
    background-repeat: no-repeat;
 }
 .home-hero .hero-credit {
@@ -1727,7 +1727,7 @@ main .learning-resources ul.list { transition: height .25s ease; }
 }
 @media (max-width: 800px) {
    .home-hero.has-photo {
-      --hero-photo: url("/uoa-online/images/hero-mitchell-building-sm.jpg");
+      --hero-photo: url("/uoa-online/images/hero-campus-placeholder-sm.jpg");
       background-image: linear-gradient(180deg, rgba(212,0,0,.9) 0%, rgba(212,0,0,.8) 100%), var(--hero-photo);
       padding-bottom: 2.5rem;
    }
