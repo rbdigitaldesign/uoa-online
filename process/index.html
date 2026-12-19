@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Process</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797680777866" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797683704145" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -116,6 +116,7 @@ The process of making small improvements to the existing course. These would be 
 
           function goTo(d) {
             var card = document.getElementById('vote-' + d.id);
+            if (card && card._sticker) { revealSticker(card); return; }
             if (card) { card.scrollIntoView({ behavior: 'smooth', block: 'center' }); card.classList.add('vote-flash'); setTimeout(function () { card.classList.remove('vote-flash'); }, 1600); return; }
             location.href = prefix + d.page + '#vote-' + d.id;
           }
@@ -141,6 +142,14 @@ The process of making small improvements to the existing course. These would be 
           function refreshCards() {
             document.querySelectorAll('.vote-card').forEach(function (card) {
               var id = card.dataset.decision, v = state.votes[id];
+              if (card._sticker) {
+                var lbl = {}; try { lbl = JSON.parse(card.dataset.labels || '{}'); } catch (e) {}
+                card._sticker.classList.toggle('is-voted', !!v);
+                card._sticker.innerHTML = v
+                  ? '<span class="vs-main">&#10003; Voted</span><small>' + (lbl[v.choice] || CHOICE_SHORT[v.choice]) + '</small>'
+                  : '<span class="vs-main">Have your say</span><small>' + card._step + '</small>';
+                card._sticker.setAttribute('aria-label', (v ? 'You voted: ' + (lbl[v.choice] || CHOICE_SHORT[v.choice]) + '. Change your vote on ' : 'Have your say on ') + card._title);
+              }
               card.classList.toggle('is-voted', !!v);
               card.querySelectorAll('.vote-btn').forEach(function (b) {
                 b.setAttribute('aria-pressed', v && v.choice === b.dataset.choice ? 'true' : 'false');
@@ -155,6 +164,81 @@ The process of making small improvements to the existing course. These would be 
                 done.innerHTML = '&#10003; You voted: <strong>' + (labels[v.choice] || CHOICE_SHORT[v.choice]) + '</strong>' + (v.sent ? '' : (formReady() ? ' (sending…)' : ' (saved on this device until voting opens)')) + '. Tap another option to change it.';
               }
             });
+          }
+
+          /* ---- Stickers: outside the review page, each vote becomes a sticker on its section ---- */
+          var openCard = null;
+          function hostFor(card) {
+            var id = card.dataset.decision, p = card.parentElement;
+            if (id === 'd2') return document.querySelector('.course-pager') || p;
+            if (id === 'd11') return document.querySelector('.course-pager') || p;
+            if (id === 'd4') return (p && p.previousElementSibling) || p;
+            if (id === 'd12' || id === 'd13') return card.previousElementSibling || p;
+            return p;
+          }
+          function placePop(card) {
+            var st = card._sticker;
+            if (window.innerWidth < 700) { card.classList.add('as-sheet'); card.style.top = ''; card.style.left = ''; return; }
+            card.classList.remove('as-sheet');
+            var r = st.getBoundingClientRect(), w = card.offsetWidth, h = card.offsetHeight;
+            var left = Math.min(Math.max(8, r.right - w), window.innerWidth - w - 8);
+            var top = r.bottom + 10;
+            if (top + h > window.innerHeight - 8) top = Math.max(8, r.top - h - 10);
+            card.style.left = left + 'px'; card.style.top = top + 'px';
+          }
+          function openPop(card) {
+            if (openCard && openCard !== card) closePop(openCard);
+            card.hidden = false; openCard = card;
+            card._sticker.setAttribute('aria-expanded', 'true');
+            placePop(card);
+            var first = card.querySelector('.vote-btn[aria-pressed="true"]') || card.querySelector('.vote-btn');
+            if (first) first.focus({ preventScroll: true });
+          }
+          function closePop(card, keepFocus) {
+            if (!card || card.hidden) return;
+            card.hidden = true; card.classList.remove('is-editing');
+            card._sticker.setAttribute('aria-expanded', 'false');
+            if (openCard === card) openCard = null;
+            if (!keepFocus) card._sticker.focus({ preventScroll: true });
+          }
+          function revealSticker(card) {
+            var st = card._sticker;
+            st.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            st.classList.add('vs-wiggle');
+            setTimeout(function () { st.classList.remove('vs-wiggle'); openPop(card); }, 650);
+          }
+          if (!document.querySelector('.review-page')) {
+            document.querySelectorAll('.vote-card').forEach(function (card) {
+              var host = hostFor(card);
+              var step = card.querySelector('.vote-step');
+              card._step = step ? step.textContent.replace('Design vote ', 'Vote ') : '';
+              card._title = (card.querySelector('h4') || {}).textContent || 'this section';
+              var st = document.createElement('button');
+              st.type = 'button'; st.className = 'vote-sticker';
+              st.setAttribute('aria-expanded', 'false'); st.setAttribute('aria-controls', card.id);
+              host.classList.add('vote-host');
+              var ov = getComputedStyle(host); if (ov.overflowX !== 'visible' || ov.overflowY !== 'visible') host.classList.add('vote-host-clip');
+              var rack = host.querySelector(':scope > .vote-stickers');
+              if (!rack) { rack = document.createElement('div'); rack.className = 'vote-stickers'; host.appendChild(rack); }
+              rack.appendChild(st);
+              card._sticker = st;
+              var oldParent = card.parentElement;
+              card.classList.add('vote-pop'); card.hidden = true;
+              card.setAttribute('role', 'dialog');
+              var x = document.createElement('button');
+              x.type = 'button'; x.className = 'vote-close'; x.setAttribute('aria-label', 'Close'); x.innerHTML = '&times;';
+              x.addEventListener('click', function () { closePop(card); });
+              card.insertBefore(x, card.firstChild);
+              document.body.appendChild(card);
+              if (oldParent && !oldParent.querySelector('*') ) oldParent.hidden = true;
+              st.addEventListener('click', function () { card.hidden ? openPop(card) : closePop(card); });
+            });
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && openCard) closePop(openCard); });
+            document.addEventListener('mousedown', function (e) {
+              if (openCard && !openCard.contains(e.target) && !openCard._sticker.contains(e.target)) closePop(openCard, true);
+            });
+            window.addEventListener('resize', function () { if (openCard) placePop(openCard); });
+            window.addEventListener('scroll', function () { if (openCard) placePop(openCard); }, { passive: true });
           }
 
           document.querySelectorAll('.vote-card').forEach(function (card) {
@@ -189,6 +273,7 @@ The process of making small improvements to the existing course. These would be 
               send(id);
               refreshCards();
               renderProgress();
+              if (card._sticker) setTimeout(function () { closePop(card, true); card._sticker.classList.add('vs-stamp'); setTimeout(function () { card._sticker.classList.remove('vs-stamp'); }, 600); }, 1200);
             });
           });
 
@@ -200,7 +285,8 @@ The process of making small improvements to the existing course. These would be 
 
           if (location.hash.indexOf('#vote-') === 0) {
             var target = document.querySelector(location.hash);
-            if (target) setTimeout(function () { target.scrollIntoView({ block: 'center' }); target.classList.add('vote-flash'); }, 300);
+            if (target && target._sticker) setTimeout(function () { revealSticker(target); }, 300);
+            else if (target) setTimeout(function () { target.scrollIntoView({ block: 'center' }); target.classList.add('vote-flash'); }, 300);
           }
 
           refreshCards();
