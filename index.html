@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>The University of Adelaide — *Online*</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797685869411" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797686114033" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -28,7 +28,12 @@
 
         <main class="home">
 
-  <section class="home-hero has-photo">
+  <section class="home-hero has-photo has-video">
+    <video class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"
+      poster="/uoa-online/images/hero-campus-video-poster.jpg">
+      <source src="/uoa-online/media/hero-campus-placeholder.mp4" type="video/mp4">
+    </video>
+    <button type="button" class="hero-video-toggle" aria-pressed="false" aria-label="Pause background video"><span aria-hidden="true">&#10074;&#10074;</span></button>
     <div class="home-hero-inner">
       <p class="eyebrow">The University of Adelaide &times; Open Universities Australia</p>
       <h1>Two online degrees, designed together.</h1>
@@ -270,6 +275,24 @@
     if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); play(0); }
   }, { threshold: 0.4 });
   io.observe(section);
+})();
+</script>
+
+<script>
+(function () {
+  /* Hero background video: muted, pausable, and still for people who prefer reduced motion */
+  var v = document.querySelector('.hero-video'), b = document.querySelector('.hero-video-toggle');
+  if (!v || !b) return;
+  v.muted = true;
+  function set(paused) {
+    if (paused) v.pause(); else { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    b.setAttribute('aria-pressed', paused ? 'true' : 'false');
+    b.setAttribute('aria-label', paused ? 'Play background video' : 'Pause background video');
+    b.innerHTML = paused ? '<span aria-hidden="true">&#9654;</span>' : '<span aria-hidden="true">&#10074;&#10074;</span>';
+  }
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  set(reduce);
+  b.addEventListener('click', function () { set(!v.paused); });
 })();
 </script>
 
