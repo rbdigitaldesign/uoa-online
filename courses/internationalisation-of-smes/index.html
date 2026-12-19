@@ -50,7 +50,7 @@
 
   <div class="course-information">
     <h3 class="label">Topics</h3>
-    <ul class="topics"><li>The Role of SMEs and the Entrepreneur in a Globalised World </li><li>SME Internationalisation: Opportunities and Challenges </li><li>The Internationalisation Process </li><li>Cognition and Mindsets </li><li>International Strategies for SMEs </li><li>Funding and Support for the Global Firm </li><li>International Performance of SMEs </li><li>Immigration and Global Entrepreneurship </li><li>Internationalising a Family SME </li><li>Social Entrepreneurship and Impact Investments </li><li>Digital Entrepreneurship </li></ul>
+    <ol class="topics"><li><span class="topic-number" aria-hidden="true">01</span><span class="topic-name">The Role of SMEs and the Entrepreneur in a Globalised World</span></li><li><span class="topic-number" aria-hidden="true">02</span><span class="topic-name">SME Internationalisation: Opportunities and Challenges</span></li><li><span class="topic-number" aria-hidden="true">03</span><span class="topic-name">The Internationalisation Process</span></li><li><span class="topic-number" aria-hidden="true">04</span><span class="topic-name">Cognition and Mindsets</span></li><li><span class="topic-number" aria-hidden="true">05</span><span class="topic-name">International Strategies for SMEs</span></li><li><span class="topic-number" aria-hidden="true">06</span><span class="topic-name">Funding and Support for the Global Firm</span></li><li><span class="topic-number" aria-hidden="true">07</span><span class="topic-name">International Performance of SMEs</span></li><li><span class="topic-number" aria-hidden="true">08</span><span class="topic-name">Immigration and Global Entrepreneurship</span></li><li><span class="topic-number" aria-hidden="true">09</span><span class="topic-name">Internationalising a Family SME</span></li><li><span class="topic-number" aria-hidden="true">10</span><span class="topic-name">Social Entrepreneurship and Impact Investments</span></li><li><span class="topic-number" aria-hidden="true">11</span><span class="topic-name">Digital Entrepreneurship</span></li></ol>
 
     <h3 class="label">Development Team</h3>
     <ul  class="development-team"><li><div class="profile-picture">
@@ -76,6 +76,7 @@
   <div class="assessments">
     <h3 class="label">Assessments</h3>
     <ol><li>
+        <span class="assessment-number">Assessment 1</span>
         <h4 class="assessment-name">Graded Discussions</h4>
         <h5 class="assessment-type">
           
@@ -83,8 +84,9 @@
           
         </h5>
         <p class="assessment-description">Learners respond to a series of discussion board posts, expressing their view on the topics throughout the course. They also engage in discussion by responding to the ideas and perspectives of their peers.</p>
-        <h4 class="assessment-weight">10%</h4>
+        <p class="assessment-weight"><span>10%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 2</span>
         <h4 class="assessment-name">Entrepreneurship Case Study Analysis</h4>
         <h5 class="assessment-type">
           
@@ -92,8 +94,9 @@
           
         </h5>
         <p class="assessment-description">Learners produce a brief report that analyses the  internationalisation process and needs of two Australian firms, through the lens of entrepreneurship.</p>
-        <h4 class="assessment-weight">20%</h4>
+        <p class="assessment-weight"><span>20%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 3</span>
         <h4 class="assessment-name">Group Presentation</h4>
         <h5 class="assessment-type">
           
@@ -101,8 +104,9 @@
           
         </h5>
         <p class="assessment-description">Working in a group, learners conduct an in-depth analysis of the  small and medium-sized enterprise (SME) sector in a specific country in the Asia-Pacific region and propose strategies to enhance its international competitiveness.</p>
-        <h4 class="assessment-weight">5%</h4>
+        <p class="assessment-weight"><span>5%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 4</span>
         <h4 class="assessment-name">Change Implementation Executive Report</h4>
         <h5 class="assessment-type">
           
@@ -110,7 +114,7 @@
           
         </h5>
         <p class="assessment-description">Utilising a case study of a SME getting ready to start internationalising, learners analyse the case through the lens of theories, models and concepts discussed during seminars, and recommend growth strategies for the business.</p>
-        <h4 class="assessment-weight">35%</h4>
+        <p class="assessment-weight"><span>35%</span><span class="visually-hidden"> of final grade</span></p>
       </li></ol>
   </div><div class="snapshots">
     <h3 class="label">Snapshots</h3>
@@ -151,7 +155,6 @@
 
   <div class="learning-resources media-carousel-container">
     <h3 class="label">Learning Resources</h3>
-      
  
     <ul class="list" id="mediaCarousel"><li class="media IMG">
 
@@ -176,12 +179,23 @@
           <p>In this video, you're introduced to two SMEs: Goolwa Pipi Co. and Woods Bagot. Each guest gives a brief introduction to their firms, before discussing some of the motivations for each of the firms to move into new markets.</p>
 
         </section><p><a href="https://myuni.adelaide.edu.au/courses/90186/pages/lesson-2-dot-3-what-are-the-common-motivations-for-smes-that-drive-internationalisation?module_item_id=3288768">Motivations to Internationalise</a></p></li></ul>
-      <ul class="carousel-indicators" id="carouselIndicators"></ul>
-  </div>
-
-
-
-</main>
+    <div class="carousel-controls">
+      <button type="button" class="carousel-nav prev" onclick="navigateCarousel(-1)" aria-label="Previous resource">&larr;</button>
+      <div class="carousel-indicators" id="carouselIndicators"></div>
+      <span class="carousel-count" id="carouselCount" aria-live="polite"></span>
+      <button type="button" class="carousel-nav next" onclick="navigateCarousel(1)" aria-label="Next resource">&rarr;</button>
+    </div>
+  </div><nav class="course-pager" aria-label="Course navigation">
+    <a class="pager-prev" href="/uoa-online/courses/health-promotions-iii/">
+      <span class="pager-label">&larr; Previous course</span>
+      <span class="pager-title">Health Promotions III</span>
+    </a>
+    <a class="pager-all" href="/uoa-online/courses/" id="backToCourses">All courses</a>
+    <a class="pager-next" href="/uoa-online/courses/knowing-what-works/">
+      <span class="pager-label">Next course &rarr;</span>
+      <span class="pager-title">Knowing What Works</span>
+    </a>
+  </nav></main>
 
 <script>
 // For Snapshots overlay
@@ -263,92 +277,83 @@ document.addEventListener('keydown', function(e) {
 </script>
 
 <script>
-// For media Carousel
-const carousel = document.getElementById('mediaCarousel');
-const indicators = document.getElementById('carouselIndicators');
-const items = carousel.querySelectorAll('li.media');
-let currentIndex = 0;
+// For media carousel
+(function () {
+  const carousel = document.getElementById('mediaCarousel');
+  if (!carousel) return;
+  const indicators = document.getElementById('carouselIndicators');
+  const count = document.getElementById('carouselCount');
+  const items = carousel.querySelectorAll('li.media');
+  const prev = document.querySelector('.carousel-nav.prev');
+  const next = document.querySelector('.carousel-nav.next');
+  let currentIndex = 0;
 
-// Create indicators
-items.forEach((item, index) => {
-  const button = document.createElement('button');
-  button.setAttribute('aria-label', `Go to slide ${index + 1}`);
-  button.onclick = () => scrollToItem(index);
-  if (index === 0) button.classList.add('active');
-  indicators.appendChild(button);
-});
+  if (items.length < 2) {
+    document.querySelector('.carousel-controls').hidden = true;
+  }
 
-function updateIndicators() {
-  const buttons = indicators.querySelectorAll('button');
-  buttons.forEach((btn, index) => {
-    btn.classList.toggle('active', index === currentIndex);
+  items.forEach((item, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', `Go to resource ${index + 1}`);
+    button.onclick = () => scrollToItem(index);
+    indicators.appendChild(button);
   });
-  
-  // Update nav button states
-  document.querySelector('.carousel-nav.prev').disabled = currentIndex === 0;
-  document.querySelector('.carousel-nav.next').disabled = currentIndex === items.length - 1;
-}
 
-function scrollToItem(index) {
-  currentIndex = Math.max(0, Math.min(index, items.length - 1));
-  items[currentIndex].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
-  updateIndicators();
-}
+  function updateIndicators() {
+    indicators.querySelectorAll('button').forEach((btn, index) => {
+      btn.classList.toggle('active', index === currentIndex);
+    });
+    if (prev) prev.disabled = currentIndex === 0;
+    if (next) next.disabled = currentIndex === items.length - 1;
+    if (count) count.textContent = `${currentIndex + 1} of ${items.length}`;
+  }
 
-function navigateCarousel(direction) {
-  scrollToItem(currentIndex + direction);
-}
-
-// Detect scroll position for indicators
-let scrollTimeout;
-carousel.addEventListener('scroll', () => {
-  clearTimeout(scrollTimeout);
-  scrollTimeout = setTimeout(() => {
-    const scrollLeft = carousel.scrollLeft;
-    const itemWidth = items[0].offsetWidth;
-    currentIndex = Math.round(scrollLeft / itemWidth);
+  function scrollToItem(index) {
+    currentIndex = Math.max(0, Math.min(index, items.length - 1));
+    // Scroll the carousel sideways only, so the page itself never jumps
+    carousel.scrollTo({ left: items[currentIndex].offsetLeft - carousel.offsetLeft, behavior: 'smooth' });
     updateIndicators();
-  }, 100);
-});
+  }
 
-// Keyboard navigation
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'ArrowLeft') navigateCarousel(-1);
-  if (e.key === 'ArrowRight') navigateCarousel(1);
-});
+  window.navigateCarousel = function (direction) { scrollToItem(currentIndex + direction); };
 
-// Initialize
-updateIndicators();
+  let scrollTimeout;
+  carousel.addEventListener('scroll', () => {
+    clearTimeout(scrollTimeout);
+    scrollTimeout = setTimeout(() => {
+      currentIndex = Math.round(carousel.scrollLeft / items[0].offsetWidth);
+      updateIndicators();
+    }, 100);
+  });
+
+  // Arrow keys move the carousel only when the snapshot viewer is closed
+  document.addEventListener('keydown', (e) => {
+    if (document.getElementById('snapshotPopover').classList.contains('active')) return;
+    if (/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
+    if (e.key === 'ArrowLeft') navigateCarousel(-1);
+    if (e.key === 'ArrowRight') navigateCarousel(1);
+  });
+
+  updateIndicators();
+})();
+
+// "All courses" returns to the filtered list when the visitor came from it
+(function () {
+  const back = document.getElementById('backToCourses');
+  if (!back) return;
+  back.addEventListener('click', (e) => {
+    try {
+      const ref = new URL(document.referrer);
+      if (ref.origin === location.origin && ref.pathname.endsWith('/courses/')) {
+        e.preventDefault();
+        location.href = ref.href;
+      }
+    } catch (err) {}
+  });
+})();
 </script>
 
-<script> 
-document.addEventListener('DOMContentLoaded', function() {
-  const carouselContainer = document.querySelector('.learning-resources.media-carousel-container');
-  
-  if (carouselContainer) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting && entry.intersectionRatio > 0.1) {
-          // Calculate bottom of element
-          const rect = carouselContainer.getBoundingClientRect();
-          const elementBottom = window.scrollY + rect.bottom;
-          
-          // Scroll so the bottom of the element is at the bottom of viewport
-          window.scrollTo({
-            top: elementBottom - window.innerHeight,
-            behavior: 'smooth'
-          });
-        }
-      });
-    }, {
-      threshold: [0.50], // Trigger when 10% visible
-      rootMargin: '0px'
-    });
-    
-    observer.observe(carouselContainer);
-  }
-});
-</script>  
 
     </body>
 </html>

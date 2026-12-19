@@ -50,7 +50,7 @@
 
   <div class="course-information">
     <h3 class="label">Topics</h3>
-    <ul class="topics"><li>What is Ethics and How Do We Do It?  </li><li>Policy Review Due </li><li>The Context of Health Care: Practice, Professionalism, and Integrity </li><li>Respect for Autonomy </li><li>Ethical Issues at the Beginning of Life </li><li>Ethical Issues at the End of Life </li><li>Ethics and Biomedical Research </li><li>Genetics as a Challenge to Individualistic Ethics </li><li>Ethics of Resource Allocation </li><li>Global Justice and Vulnerability </li><li>Big Pharma and Ownership of Knowledge </li><li>Ethics and Infectious Diseases </li></ul>
+    <ol class="topics"><li><span class="topic-number" aria-hidden="true">01</span><span class="topic-name">What is Ethics and How Do We Do It?</span></li><li><span class="topic-number" aria-hidden="true">02</span><span class="topic-name">Policy Review Due</span></li><li><span class="topic-number" aria-hidden="true">03</span><span class="topic-name">The Context of Health Care: Practice, Professionalism, and Integrity</span></li><li><span class="topic-number" aria-hidden="true">04</span><span class="topic-name">Respect for Autonomy</span></li><li><span class="topic-number" aria-hidden="true">05</span><span class="topic-name">Ethical Issues at the Beginning of Life</span></li><li><span class="topic-number" aria-hidden="true">06</span><span class="topic-name">Ethical Issues at the End of Life</span></li><li><span class="topic-number" aria-hidden="true">07</span><span class="topic-name">Ethics and Biomedical Research</span></li><li><span class="topic-number" aria-hidden="true">08</span><span class="topic-name">Genetics as a Challenge to Individualistic Ethics</span></li><li><span class="topic-number" aria-hidden="true">09</span><span class="topic-name">Ethics of Resource Allocation</span></li><li><span class="topic-number" aria-hidden="true">10</span><span class="topic-name">Global Justice and Vulnerability</span></li><li><span class="topic-number" aria-hidden="true">11</span><span class="topic-name">Big Pharma and Ownership of Knowledge</span></li><li><span class="topic-number" aria-hidden="true">12</span><span class="topic-name">Ethics and Infectious Diseases</span></li></ol>
 
     <h3 class="label">Development Team</h3>
     <ul  class="development-team"><li><div class="profile-picture">
@@ -79,6 +79,7 @@
   <div class="assessments">
     <h3 class="label">Assessments</h3>
     <ol><li>
+        <span class="assessment-number">Assessment 1</span>
         <h4 class="assessment-name">Policy review</h4>
         <h5 class="assessment-type">
           
@@ -86,8 +87,9 @@
           
         </h5>
         <p class="assessment-description">This assignment assesses learners ability to identify and discuss ethical underpinnings of a policy and how core principles of health ethics have informed and shaped the policy.</p>
-        <h4 class="assessment-weight">15%</h4>
+        <p class="assessment-weight"><span>15%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 2</span>
         <h4 class="assessment-name">Critical incident review</h4>
         <h5 class="assessment-type">
           
@@ -95,8 +97,9 @@
           
         </h5>
         <p class="assessment-description">Learners critically analyse a health care incident or challenge, the impact of policy, relevant ethical theories and principles, professional frameworks, and to provide clear recommendations with appropriate rationale.</p>
-        <h4 class="assessment-weight">30%</h4>
+        <p class="assessment-weight"><span>30%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 3</span>
         <h4 class="assessment-name">Essay plan</h4>
         <h5 class="assessment-type">
           
@@ -104,8 +107,9 @@
           
         </h5>
         <p class="assessment-description">This assessment provides learners with formative feedback on the argument, structure, and overall layout of their essay, and provides feedback to improve the overall quality of the final essay.</p>
-        <h4 class="assessment-weight">15%</h4>
+        <p class="assessment-weight"><span>15%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 4</span>
         <h4 class="assessment-name">Essay</h4>
         <h5 class="assessment-type">
           
@@ -113,7 +117,7 @@
           
         </h5>
         <p class="assessment-description">Learners are assessed on their ability to identify and apply relevant ethical theories and frameworks to a research question in health, write a coherent argument that reaches a clear conclusion regarding a proposed course of action, and substantiate their argument with relevant academic literature.</p>
-        <h4 class="assessment-weight">40%</h4>
+        <p class="assessment-weight"><span>40%</span><span class="visually-hidden"> of final grade</span></p>
       </li></ol>
   </div><div class="snapshots">
     <h3 class="label">Snapshots</h3>
@@ -138,15 +142,25 @@
 
   <div class="learning-resources media-carousel-container">
     <h3 class="label">Learning Resources</h3>
-      
  
     <ul class="list" id="mediaCarousel"></ul>
-      <ul class="carousel-indicators" id="carouselIndicators"></ul>
-  </div>
-
-
-
-</main>
+    <div class="carousel-controls">
+      <button type="button" class="carousel-nav prev" onclick="navigateCarousel(-1)" aria-label="Previous resource">&larr;</button>
+      <div class="carousel-indicators" id="carouselIndicators"></div>
+      <span class="carousel-count" id="carouselCount" aria-live="polite"></span>
+      <button type="button" class="carousel-nav next" onclick="navigateCarousel(1)" aria-label="Next resource">&rarr;</button>
+    </div>
+  </div><nav class="course-pager" aria-label="Course navigation">
+    <a class="pager-prev" href="/uoa-online/courses/data-analytics-1/">
+      <span class="pager-label">&larr; Previous course</span>
+      <span class="pager-title">Data Analytics 1</span>
+    </a>
+    <a class="pager-all" href="/uoa-online/courses/" id="backToCourses">All courses</a>
+    <a class="pager-next" href="/uoa-online/courses/international-business-operation/">
+      <span class="pager-label">Next course &rarr;</span>
+      <span class="pager-title">International Business Operation</span>
+    </a>
+  </nav></main>
 
 <script>
 // For Snapshots overlay
@@ -228,92 +242,83 @@ document.addEventListener('keydown', function(e) {
 </script>
 
 <script>
-// For media Carousel
-const carousel = document.getElementById('mediaCarousel');
-const indicators = document.getElementById('carouselIndicators');
-const items = carousel.querySelectorAll('li.media');
-let currentIndex = 0;
+// For media carousel
+(function () {
+  const carousel = document.getElementById('mediaCarousel');
+  if (!carousel) return;
+  const indicators = document.getElementById('carouselIndicators');
+  const count = document.getElementById('carouselCount');
+  const items = carousel.querySelectorAll('li.media');
+  const prev = document.querySelector('.carousel-nav.prev');
+  const next = document.querySelector('.carousel-nav.next');
+  let currentIndex = 0;
 
-// Create indicators
-items.forEach((item, index) => {
-  const button = document.createElement('button');
-  button.setAttribute('aria-label', `Go to slide ${index + 1}`);
-  button.onclick = () => scrollToItem(index);
-  if (index === 0) button.classList.add('active');
-  indicators.appendChild(button);
-});
+  if (items.length < 2) {
+    document.querySelector('.carousel-controls').hidden = true;
+  }
 
-function updateIndicators() {
-  const buttons = indicators.querySelectorAll('button');
-  buttons.forEach((btn, index) => {
-    btn.classList.toggle('active', index === currentIndex);
+  items.forEach((item, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', `Go to resource ${index + 1}`);
+    button.onclick = () => scrollToItem(index);
+    indicators.appendChild(button);
   });
-  
-  // Update nav button states
-  document.querySelector('.carousel-nav.prev').disabled = currentIndex === 0;
-  document.querySelector('.carousel-nav.next').disabled = currentIndex === items.length - 1;
-}
 
-function scrollToItem(index) {
-  currentIndex = Math.max(0, Math.min(index, items.length - 1));
-  items[currentIndex].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
-  updateIndicators();
-}
+  function updateIndicators() {
+    indicators.querySelectorAll('button').forEach((btn, index) => {
+      btn.classList.toggle('active', index === currentIndex);
+    });
+    if (prev) prev.disabled = currentIndex === 0;
+    if (next) next.disabled = currentIndex === items.length - 1;
+    if (count) count.textContent = `${currentIndex + 1} of ${items.length}`;
+  }
 
-function navigateCarousel(direction) {
-  scrollToItem(currentIndex + direction);
-}
-
-// Detect scroll position for indicators
-let scrollTimeout;
-carousel.addEventListener('scroll', () => {
-  clearTimeout(scrollTimeout);
-  scrollTimeout = setTimeout(() => {
-    const scrollLeft = carousel.scrollLeft;
-    const itemWidth = items[0].offsetWidth;
-    currentIndex = Math.round(scrollLeft / itemWidth);
+  function scrollToItem(index) {
+    currentIndex = Math.max(0, Math.min(index, items.length - 1));
+    // Scroll the carousel sideways only, so the page itself never jumps
+    carousel.scrollTo({ left: items[currentIndex].offsetLeft - carousel.offsetLeft, behavior: 'smooth' });
     updateIndicators();
-  }, 100);
-});
+  }
 
-// Keyboard navigation
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'ArrowLeft') navigateCarousel(-1);
-  if (e.key === 'ArrowRight') navigateCarousel(1);
-});
+  window.navigateCarousel = function (direction) { scrollToItem(currentIndex + direction); };
 
-// Initialize
-updateIndicators();
+  let scrollTimeout;
+  carousel.addEventListener('scroll', () => {
+    clearTimeout(scrollTimeout);
+    scrollTimeout = setTimeout(() => {
+      currentIndex = Math.round(carousel.scrollLeft / items[0].offsetWidth);
+      updateIndicators();
+    }, 100);
+  });
+
+  // Arrow keys move the carousel only when the snapshot viewer is closed
+  document.addEventListener('keydown', (e) => {
+    if (document.getElementById('snapshotPopover').classList.contains('active')) return;
+    if (/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
+    if (e.key === 'ArrowLeft') navigateCarousel(-1);
+    if (e.key === 'ArrowRight') navigateCarousel(1);
+  });
+
+  updateIndicators();
+})();
+
+// "All courses" returns to the filtered list when the visitor came from it
+(function () {
+  const back = document.getElementById('backToCourses');
+  if (!back) return;
+  back.addEventListener('click', (e) => {
+    try {
+      const ref = new URL(document.referrer);
+      if (ref.origin === location.origin && ref.pathname.endsWith('/courses/')) {
+        e.preventDefault();
+        location.href = ref.href;
+      }
+    } catch (err) {}
+  });
+})();
 </script>
 
-<script> 
-document.addEventListener('DOMContentLoaded', function() {
-  const carouselContainer = document.querySelector('.learning-resources.media-carousel-container');
-  
-  if (carouselContainer) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting && entry.intersectionRatio > 0.1) {
-          // Calculate bottom of element
-          const rect = carouselContainer.getBoundingClientRect();
-          const elementBottom = window.scrollY + rect.bottom;
-          
-          // Scroll so the bottom of the element is at the bottom of viewport
-          window.scrollTo({
-            top: elementBottom - window.innerHeight,
-            behavior: 'smooth'
-          });
-        }
-      });
-    }, {
-      threshold: [0.50], // Trigger when 10% visible
-      rootMargin: '0px'
-    });
-    
-    observer.observe(carouselContainer);
-  }
-});
-</script>  
 
     </body>
 </html>

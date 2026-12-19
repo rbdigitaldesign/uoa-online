@@ -50,7 +50,7 @@
 
   <div class="course-information">
     <h3 class="label">Topics</h3>
-    <ul class="topics"><li>Introduction to Health Care Systems </li><li>Financing and Delivery of Health Care </li><li>The Health Workforce </li><li>Understanding Different Health Systems </li><li>Health Policy </li><li>Developing Policy </li><li>Analysing Policy and Policy Tools </li><li>Public Health and Primary Health Care </li><li>Aboriginal Community Controlled Health Organisations </li><li>Chronic disease </li><li>Measuring Health System Performance </li><li>Health Reform and Challenges </li></ul>
+    <ol class="topics"><li><span class="topic-number" aria-hidden="true">01</span><span class="topic-name">Introduction to Health Care Systems</span></li><li><span class="topic-number" aria-hidden="true">02</span><span class="topic-name">Financing and Delivery of Health Care</span></li><li><span class="topic-number" aria-hidden="true">03</span><span class="topic-name">The Health Workforce</span></li><li><span class="topic-number" aria-hidden="true">04</span><span class="topic-name">Understanding Different Health Systems</span></li><li><span class="topic-number" aria-hidden="true">05</span><span class="topic-name">Health Policy</span></li><li><span class="topic-number" aria-hidden="true">06</span><span class="topic-name">Developing Policy</span></li><li><span class="topic-number" aria-hidden="true">07</span><span class="topic-name">Analysing Policy and Policy Tools</span></li><li><span class="topic-number" aria-hidden="true">08</span><span class="topic-name">Public Health and Primary Health Care</span></li><li><span class="topic-number" aria-hidden="true">09</span><span class="topic-name">Aboriginal Community Controlled Health Organisations</span></li><li><span class="topic-number" aria-hidden="true">10</span><span class="topic-name">Chronic disease</span></li><li><span class="topic-number" aria-hidden="true">11</span><span class="topic-name">Measuring Health System Performance</span></li><li><span class="topic-number" aria-hidden="true">12</span><span class="topic-name">Health Reform and Challenges</span></li></ol>
 
     <h3 class="label">Development Team</h3>
     <ul  class="development-team"><li><div class="profile-picture">
@@ -84,6 +84,7 @@
   <div class="assessments">
     <h3 class="label">Assessments</h3>
     <ol><li>
+        <span class="assessment-number">Assessment 1</span>
         <h4 class="assessment-name">Case studies</h4>
         <h5 class="assessment-type">
           
@@ -91,8 +92,9 @@
           
         </h5>
         <p class="assessment-description">Learners map a patient&#39;s journey through the health care system to identify issues and suggest solutions within different parts of the system.</p>
-        <h4 class="assessment-weight">30%</h4>
+        <p class="assessment-weight"><span>30%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 2</span>
         <h4 class="assessment-name">Comparing health systems report</h4>
         <h5 class="assessment-type">
           
@@ -100,8 +102,9 @@
           
         </h5>
         <p class="assessment-description">In this assessment Learners are asked to compare the health systems of two OECD countries using provided datasets. The comparison focuses on identifying similarities and differences in the structure and performance of these health systems.</p>
-        <h4 class="assessment-weight">15%</h4>
+        <p class="assessment-weight"><span>15%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 3</span>
         <h4 class="assessment-name">Stakeholder analysis</h4>
         <h5 class="assessment-type">
           
@@ -109,8 +112,9 @@
           
         </h5>
         <p class="assessment-description">Learners select a policy area and conduct a simple stakeholder analysis. This practice is often used in policy development and advocacy across multiple fields including health service administration and management.</p>
-        <h4 class="assessment-weight">10%</h4>
+        <p class="assessment-weight"><span>10%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 4</span>
         <h4 class="assessment-name">Policy brief</h4>
         <h5 class="assessment-type">
           
@@ -118,7 +122,7 @@
           
         </h5>
         <p class="assessment-description">Learners are asked to produce a policy brief for the Health Minister, providing information and a policy recommendation. They are then asked to present this information as a pitch through a 5 minute presentation.</p>
-        <h4 class="assessment-weight">30%</h4>
+        <p class="assessment-weight"><span>30%</span><span class="visually-hidden"> of final grade</span></p>
       </li></ol>
   </div><div class="snapshots">
     <h3 class="label">Snapshots</h3>
@@ -143,7 +147,6 @@
 
   <div class="learning-resources media-carousel-container">
     <h3 class="label">Learning Resources</h3>
-      
  
     <ul class="list" id="mediaCarousel"><li class="media ">
 
@@ -151,12 +154,23 @@
           <h4> </h4>
           
         </section></li></ul>
-      <ul class="carousel-indicators" id="carouselIndicators"></ul>
-  </div>
-
-
-
-</main>
+    <div class="carousel-controls">
+      <button type="button" class="carousel-nav prev" onclick="navigateCarousel(-1)" aria-label="Previous resource">&larr;</button>
+      <div class="carousel-indicators" id="carouselIndicators"></div>
+      <span class="carousel-count" id="carouselCount" aria-live="polite"></span>
+      <button type="button" class="carousel-nav next" onclick="navigateCarousel(1)" aria-label="Next resource">&rarr;</button>
+    </div>
+  </div><nav class="course-pager" aria-label="Course navigation">
+    <a class="pager-prev" href="/uoa-online/courses/environmental-and-occupational-health/">
+      <span class="pager-label">&larr; Previous course</span>
+      <span class="pager-title">Environmental &amp; Occupational Health </span>
+    </a>
+    <a class="pager-all" href="/uoa-online/courses/" id="backToCourses">All courses</a>
+    <a class="pager-next" href="/uoa-online/courses/managing-conflicts-and-change/">
+      <span class="pager-label">Next course &rarr;</span>
+      <span class="pager-title">Managing Conflicts &amp; Change</span>
+    </a>
+  </nav></main>
 
 <script>
 // For Snapshots overlay
@@ -238,92 +252,83 @@ document.addEventListener('keydown', function(e) {
 </script>
 
 <script>
-// For media Carousel
-const carousel = document.getElementById('mediaCarousel');
-const indicators = document.getElementById('carouselIndicators');
-const items = carousel.querySelectorAll('li.media');
-let currentIndex = 0;
+// For media carousel
+(function () {
+  const carousel = document.getElementById('mediaCarousel');
+  if (!carousel) return;
+  const indicators = document.getElementById('carouselIndicators');
+  const count = document.getElementById('carouselCount');
+  const items = carousel.querySelectorAll('li.media');
+  const prev = document.querySelector('.carousel-nav.prev');
+  const next = document.querySelector('.carousel-nav.next');
+  let currentIndex = 0;
 
-// Create indicators
-items.forEach((item, index) => {
-  const button = document.createElement('button');
-  button.setAttribute('aria-label', `Go to slide ${index + 1}`);
-  button.onclick = () => scrollToItem(index);
-  if (index === 0) button.classList.add('active');
-  indicators.appendChild(button);
-});
+  if (items.length < 2) {
+    document.querySelector('.carousel-controls').hidden = true;
+  }
 
-function updateIndicators() {
-  const buttons = indicators.querySelectorAll('button');
-  buttons.forEach((btn, index) => {
-    btn.classList.toggle('active', index === currentIndex);
+  items.forEach((item, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', `Go to resource ${index + 1}`);
+    button.onclick = () => scrollToItem(index);
+    indicators.appendChild(button);
   });
-  
-  // Update nav button states
-  document.querySelector('.carousel-nav.prev').disabled = currentIndex === 0;
-  document.querySelector('.carousel-nav.next').disabled = currentIndex === items.length - 1;
-}
 
-function scrollToItem(index) {
-  currentIndex = Math.max(0, Math.min(index, items.length - 1));
-  items[currentIndex].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
-  updateIndicators();
-}
+  function updateIndicators() {
+    indicators.querySelectorAll('button').forEach((btn, index) => {
+      btn.classList.toggle('active', index === currentIndex);
+    });
+    if (prev) prev.disabled = currentIndex === 0;
+    if (next) next.disabled = currentIndex === items.length - 1;
+    if (count) count.textContent = `${currentIndex + 1} of ${items.length}`;
+  }
 
-function navigateCarousel(direction) {
-  scrollToItem(currentIndex + direction);
-}
-
-// Detect scroll position for indicators
-let scrollTimeout;
-carousel.addEventListener('scroll', () => {
-  clearTimeout(scrollTimeout);
-  scrollTimeout = setTimeout(() => {
-    const scrollLeft = carousel.scrollLeft;
-    const itemWidth = items[0].offsetWidth;
-    currentIndex = Math.round(scrollLeft / itemWidth);
+  function scrollToItem(index) {
+    currentIndex = Math.max(0, Math.min(index, items.length - 1));
+    // Scroll the carousel sideways only, so the page itself never jumps
+    carousel.scrollTo({ left: items[currentIndex].offsetLeft - carousel.offsetLeft, behavior: 'smooth' });
     updateIndicators();
-  }, 100);
-});
+  }
 
-// Keyboard navigation
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'ArrowLeft') navigateCarousel(-1);
-  if (e.key === 'ArrowRight') navigateCarousel(1);
-});
+  window.navigateCarousel = function (direction) { scrollToItem(currentIndex + direction); };
 
-// Initialize
-updateIndicators();
+  let scrollTimeout;
+  carousel.addEventListener('scroll', () => {
+    clearTimeout(scrollTimeout);
+    scrollTimeout = setTimeout(() => {
+      currentIndex = Math.round(carousel.scrollLeft / items[0].offsetWidth);
+      updateIndicators();
+    }, 100);
+  });
+
+  // Arrow keys move the carousel only when the snapshot viewer is closed
+  document.addEventListener('keydown', (e) => {
+    if (document.getElementById('snapshotPopover').classList.contains('active')) return;
+    if (/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
+    if (e.key === 'ArrowLeft') navigateCarousel(-1);
+    if (e.key === 'ArrowRight') navigateCarousel(1);
+  });
+
+  updateIndicators();
+})();
+
+// "All courses" returns to the filtered list when the visitor came from it
+(function () {
+  const back = document.getElementById('backToCourses');
+  if (!back) return;
+  back.addEventListener('click', (e) => {
+    try {
+      const ref = new URL(document.referrer);
+      if (ref.origin === location.origin && ref.pathname.endsWith('/courses/')) {
+        e.preventDefault();
+        location.href = ref.href;
+      }
+    } catch (err) {}
+  });
+})();
 </script>
 
-<script> 
-document.addEventListener('DOMContentLoaded', function() {
-  const carouselContainer = document.querySelector('.learning-resources.media-carousel-container');
-  
-  if (carouselContainer) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting && entry.intersectionRatio > 0.1) {
-          // Calculate bottom of element
-          const rect = carouselContainer.getBoundingClientRect();
-          const elementBottom = window.scrollY + rect.bottom;
-          
-          // Scroll so the bottom of the element is at the bottom of viewport
-          window.scrollTo({
-            top: elementBottom - window.innerHeight,
-            behavior: 'smooth'
-          });
-        }
-      });
-    }, {
-      threshold: [0.50], // Trigger when 10% visible
-      rootMargin: '0px'
-    });
-    
-    observer.observe(carouselContainer);
-  }
-});
-</script>  
 
     </body>
 </html>

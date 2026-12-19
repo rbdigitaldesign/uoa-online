@@ -50,7 +50,7 @@
 
   <div class="course-information">
     <h3 class="label">Topics</h3>
-    <ul class="topics"><li>Thinking about health from a population perspective </li><li>Detecting and preventing health issues within populations </li><li>Measuring and interpreting health issues within populations </li><li>Identifying the factors that determine health within populations </li><li>Improving the health of Aboriginal and Torres Strait Islander peoples </li><li>Preventing poor health in populations through health promotion </li><li>Advancing population health with policy and legislation </li><li>Weighing up population health against values and vested interests </li><li>Understanding what public health interventions and programs work </li><li>Using epidemiology to tell compelling stories with data </li><li>Designing research studies to evaluate health interventions </li><li>Evaluating the Australian health system and its role in public health </li></ul>
+    <ol class="topics"><li><span class="topic-number" aria-hidden="true">01</span><span class="topic-name">Thinking about health from a population perspective</span></li><li><span class="topic-number" aria-hidden="true">02</span><span class="topic-name">Detecting and preventing health issues within populations</span></li><li><span class="topic-number" aria-hidden="true">03</span><span class="topic-name">Measuring and interpreting health issues within populations</span></li><li><span class="topic-number" aria-hidden="true">04</span><span class="topic-name">Identifying the factors that determine health within populations</span></li><li><span class="topic-number" aria-hidden="true">05</span><span class="topic-name">Improving the health of Aboriginal and Torres Strait Islander peoples</span></li><li><span class="topic-number" aria-hidden="true">06</span><span class="topic-name">Preventing poor health in populations through health promotion</span></li><li><span class="topic-number" aria-hidden="true">07</span><span class="topic-name">Advancing population health with policy and legislation</span></li><li><span class="topic-number" aria-hidden="true">08</span><span class="topic-name">Weighing up population health against values and vested interests</span></li><li><span class="topic-number" aria-hidden="true">09</span><span class="topic-name">Understanding what public health interventions and programs work</span></li><li><span class="topic-number" aria-hidden="true">10</span><span class="topic-name">Using epidemiology to tell compelling stories with data</span></li><li><span class="topic-number" aria-hidden="true">11</span><span class="topic-name">Designing research studies to evaluate health interventions</span></li><li><span class="topic-number" aria-hidden="true">12</span><span class="topic-name">Evaluating the Australian health system and its role in public health</span></li></ol>
 
     <h3 class="label">Development Team</h3>
     <ul  class="development-team"><li><div class="profile-picture">
@@ -99,6 +99,7 @@
   <div class="assessments">
     <h3 class="label">Assessments</h3>
     <ol><li>
+        <span class="assessment-number">Assessment 1</span>
         <h4 class="assessment-name">Quizzes</h4>
         <h5 class="assessment-type">
           
@@ -106,8 +107,9 @@
           
         </h5>
         <p class="assessment-description">These quizzes have been designed to assess learners understanding of determinants, health promotion &amp; policy.</p>
-        <h4 class="assessment-weight">30%</h4>
+        <p class="assessment-weight"><span>30%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 2</span>
         <h4 class="assessment-name">Epidemiology of a health priority report</h4>
         <h5 class="assessment-type">
           
@@ -115,8 +117,9 @@
           
         </h5>
         <p class="assessment-description">This written report assesses learners understanding of priority health issues that affect the population and focusses on key epidemiological measures to describe the issue. Learners use information from journal articles, published reports, and internet sources, and reference these appropriately. The assessment reflects real-world reporting styles expected in public health-related organisations.</p>
-        <h4 class="assessment-weight">30%</h4>
+        <p class="assessment-weight"><span>30%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 3</span>
         <h4 class="assessment-name">Intervening to improve a healthy priority presentation</h4>
         <h5 class="assessment-type">
           
@@ -124,7 +127,7 @@
           
         </h5>
         <p class="assessment-description">Learners are asked to create a presentation of 5 to 8 minute that provides summaryof how a health condition or issue can be prevented. It assess the learners understanding of how to respond to public health issues with disease prevention, health promotion, and protection interventions.</p>
-        <h4 class="assessment-weight">40%</h4>
+        <p class="assessment-weight"><span>40%</span><span class="visually-hidden"> of final grade</span></p>
       </li></ol>
   </div><div class="snapshots">
     <h3 class="label">Snapshots</h3>
@@ -182,7 +185,6 @@
 
   <div class="learning-resources media-carousel-container">
     <h3 class="label">Learning Resources</h3>
-      
  
     <ul class="list" id="mediaCarousel"><li class="media IMG">
 
@@ -211,12 +213,23 @@
         </section><div class="responsive-iframe-container">
                 <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/4H0Ax0OqzJI" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
               </div></li></ul>
-      <ul class="carousel-indicators" id="carouselIndicators"></ul>
-  </div>
-
-
-
-</main>
+    <div class="carousel-controls">
+      <button type="button" class="carousel-nav prev" onclick="navigateCarousel(-1)" aria-label="Previous resource">&larr;</button>
+      <div class="carousel-indicators" id="carouselIndicators"></div>
+      <span class="carousel-count" id="carouselCount" aria-live="polite"></span>
+      <button type="button" class="carousel-nav next" onclick="navigateCarousel(1)" aria-label="Next resource">&rarr;</button>
+    </div>
+  </div><nav class="course-pager" aria-label="Course navigation">
+    <a class="pager-prev" href="/uoa-online/courses/personal-professional-development/">
+      <span class="pager-label">&larr; Previous course</span>
+      <span class="pager-title">Personal Professional Development</span>
+    </a>
+    <a class="pager-all" href="/uoa-online/courses/" id="backToCourses">All courses</a>
+    <a class="pager-next" href="/uoa-online/courses/international-business-environments/">
+      <span class="pager-label">Next course &rarr;</span>
+      <span class="pager-title">International Business Environments</span>
+    </a>
+  </nav></main>
 
 <script>
 // For Snapshots overlay
@@ -298,92 +311,83 @@ document.addEventListener('keydown', function(e) {
 </script>
 
 <script>
-// For media Carousel
-const carousel = document.getElementById('mediaCarousel');
-const indicators = document.getElementById('carouselIndicators');
-const items = carousel.querySelectorAll('li.media');
-let currentIndex = 0;
+// For media carousel
+(function () {
+  const carousel = document.getElementById('mediaCarousel');
+  if (!carousel) return;
+  const indicators = document.getElementById('carouselIndicators');
+  const count = document.getElementById('carouselCount');
+  const items = carousel.querySelectorAll('li.media');
+  const prev = document.querySelector('.carousel-nav.prev');
+  const next = document.querySelector('.carousel-nav.next');
+  let currentIndex = 0;
 
-// Create indicators
-items.forEach((item, index) => {
-  const button = document.createElement('button');
-  button.setAttribute('aria-label', `Go to slide ${index + 1}`);
-  button.onclick = () => scrollToItem(index);
-  if (index === 0) button.classList.add('active');
-  indicators.appendChild(button);
-});
+  if (items.length < 2) {
+    document.querySelector('.carousel-controls').hidden = true;
+  }
 
-function updateIndicators() {
-  const buttons = indicators.querySelectorAll('button');
-  buttons.forEach((btn, index) => {
-    btn.classList.toggle('active', index === currentIndex);
+  items.forEach((item, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', `Go to resource ${index + 1}`);
+    button.onclick = () => scrollToItem(index);
+    indicators.appendChild(button);
   });
-  
-  // Update nav button states
-  document.querySelector('.carousel-nav.prev').disabled = currentIndex === 0;
-  document.querySelector('.carousel-nav.next').disabled = currentIndex === items.length - 1;
-}
 
-function scrollToItem(index) {
-  currentIndex = Math.max(0, Math.min(index, items.length - 1));
-  items[currentIndex].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
-  updateIndicators();
-}
+  function updateIndicators() {
+    indicators.querySelectorAll('button').forEach((btn, index) => {
+      btn.classList.toggle('active', index === currentIndex);
+    });
+    if (prev) prev.disabled = currentIndex === 0;
+    if (next) next.disabled = currentIndex === items.length - 1;
+    if (count) count.textContent = `${currentIndex + 1} of ${items.length}`;
+  }
 
-function navigateCarousel(direction) {
-  scrollToItem(currentIndex + direction);
-}
-
-// Detect scroll position for indicators
-let scrollTimeout;
-carousel.addEventListener('scroll', () => {
-  clearTimeout(scrollTimeout);
-  scrollTimeout = setTimeout(() => {
-    const scrollLeft = carousel.scrollLeft;
-    const itemWidth = items[0].offsetWidth;
-    currentIndex = Math.round(scrollLeft / itemWidth);
+  function scrollToItem(index) {
+    currentIndex = Math.max(0, Math.min(index, items.length - 1));
+    // Scroll the carousel sideways only, so the page itself never jumps
+    carousel.scrollTo({ left: items[currentIndex].offsetLeft - carousel.offsetLeft, behavior: 'smooth' });
     updateIndicators();
-  }, 100);
-});
+  }
 
-// Keyboard navigation
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'ArrowLeft') navigateCarousel(-1);
-  if (e.key === 'ArrowRight') navigateCarousel(1);
-});
+  window.navigateCarousel = function (direction) { scrollToItem(currentIndex + direction); };
 
-// Initialize
-updateIndicators();
+  let scrollTimeout;
+  carousel.addEventListener('scroll', () => {
+    clearTimeout(scrollTimeout);
+    scrollTimeout = setTimeout(() => {
+      currentIndex = Math.round(carousel.scrollLeft / items[0].offsetWidth);
+      updateIndicators();
+    }, 100);
+  });
+
+  // Arrow keys move the carousel only when the snapshot viewer is closed
+  document.addEventListener('keydown', (e) => {
+    if (document.getElementById('snapshotPopover').classList.contains('active')) return;
+    if (/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
+    if (e.key === 'ArrowLeft') navigateCarousel(-1);
+    if (e.key === 'ArrowRight') navigateCarousel(1);
+  });
+
+  updateIndicators();
+})();
+
+// "All courses" returns to the filtered list when the visitor came from it
+(function () {
+  const back = document.getElementById('backToCourses');
+  if (!back) return;
+  back.addEventListener('click', (e) => {
+    try {
+      const ref = new URL(document.referrer);
+      if (ref.origin === location.origin && ref.pathname.endsWith('/courses/')) {
+        e.preventDefault();
+        location.href = ref.href;
+      }
+    } catch (err) {}
+  });
+})();
 </script>
 
-<script> 
-document.addEventListener('DOMContentLoaded', function() {
-  const carouselContainer = document.querySelector('.learning-resources.media-carousel-container');
-  
-  if (carouselContainer) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting && entry.intersectionRatio > 0.1) {
-          // Calculate bottom of element
-          const rect = carouselContainer.getBoundingClientRect();
-          const elementBottom = window.scrollY + rect.bottom;
-          
-          // Scroll so the bottom of the element is at the bottom of viewport
-          window.scrollTo({
-            top: elementBottom - window.innerHeight,
-            behavior: 'smooth'
-          });
-        }
-      });
-    }, {
-      threshold: [0.50], // Trigger when 10% visible
-      rootMargin: '0px'
-    });
-    
-    observer.observe(carouselContainer);
-  }
-});
-</script>  
 
     </body>
 </html>

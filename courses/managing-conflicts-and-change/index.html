@@ -50,7 +50,7 @@
 
   <div class="course-information">
     <h3 class="label">Topics</h3>
-    <ul class="topics"><li>Introduction to conflict and alternative dispute resolution </li><li>Negotiation </li><li>Integrative and distributive bargaining </li><li>Decision-making and ethics </li><li>Organisational change and change resistance </li><li>Theoretical approaches to change </li><li>Diagnosing and planning change </li><li>Emergent views on change </li><li>Role of power, politics and leadership in change </li><li>Kotter&#39;s 8-step model </li><li>Varieties of change &amp; the choice-change management model </li></ul>
+    <ol class="topics"><li><span class="topic-number" aria-hidden="true">01</span><span class="topic-name">Introduction to conflict and alternative dispute resolution</span></li><li><span class="topic-number" aria-hidden="true">02</span><span class="topic-name">Negotiation</span></li><li><span class="topic-number" aria-hidden="true">03</span><span class="topic-name">Integrative and distributive bargaining</span></li><li><span class="topic-number" aria-hidden="true">04</span><span class="topic-name">Decision-making and ethics</span></li><li><span class="topic-number" aria-hidden="true">05</span><span class="topic-name">Organisational change and change resistance</span></li><li><span class="topic-number" aria-hidden="true">06</span><span class="topic-name">Theoretical approaches to change</span></li><li><span class="topic-number" aria-hidden="true">07</span><span class="topic-name">Diagnosing and planning change</span></li><li><span class="topic-number" aria-hidden="true">08</span><span class="topic-name">Emergent views on change</span></li><li><span class="topic-number" aria-hidden="true">09</span><span class="topic-name">Role of power, politics and leadership in change</span></li><li><span class="topic-number" aria-hidden="true">10</span><span class="topic-name">Kotter&#39;s 8-step model</span></li><li><span class="topic-number" aria-hidden="true">11</span><span class="topic-name">Varieties of change &amp; the choice-change management model</span></li></ol>
 
     <h3 class="label">Development Team</h3>
     <ul  class="development-team"><li><div class="profile-picture">
@@ -76,6 +76,7 @@
   <div class="assessments">
     <h3 class="label">Assessments</h3>
     <ol><li>
+        <span class="assessment-number">Assessment 1</span>
         <h4 class="assessment-name">Reflective journal</h4>
         <h5 class="assessment-type">
           
@@ -83,8 +84,9 @@
           
         </h5>
         <p class="assessment-description">In this task learners draw connections between their own personal experiences of conflict, and reflect on how they might better navigate and  resolve conflict. Learners are asked to consider specific concepts and techniques, identify which may have been present in their experiences, and consider how to create alternative outcomes and better manage conflict.</p>
-        <h4 class="assessment-weight">15%</h4>
+        <p class="assessment-weight"><span>15%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 2</span>
         <h4 class="assessment-name">Conflict management and negotiation observation</h4>
         <h5 class="assessment-type">
           
@@ -92,8 +94,9 @@
           
         </h5>
         <p class="assessment-description">Learners are asked to apply multiple technique to prepare for a negotiation, in order to actively and dynamically manage a conflict. They are asked to identify and explain the causes of conflict between two parties, propose alternative conflict management methods, and reflect upon their ways in which their preferences for handling conflict can influence their recommendations.</p>
-        <h4 class="assessment-weight">20%</h4>
+        <p class="assessment-weight"><span>20%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 3</span>
         <h4 class="assessment-name">Change management proposal presentation</h4>
         <h5 class="assessment-type">
           
@@ -101,8 +104,9 @@
           
         </h5>
         <p class="assessment-description">Learners are asked to make recommendations for an organisational change, based on a planned change approach. They will analyse and diagnose the issues experienced within an organisation, and present a proposed solution for management.</p>
-        <h4 class="assessment-weight">35%</h4>
+        <p class="assessment-weight"><span>35%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 4</span>
         <h4 class="assessment-name">Change implementation executive report</h4>
         <h5 class="assessment-type">
           
@@ -110,7 +114,7 @@
           
         </h5>
         <p class="assessment-description">Learners propose an organisational change along with an  implementation plan for a given case study. Using Kotter&#39;s 8 Step model they must write an executive report detailing their analysis and recommendations.</p>
-        <h4 class="assessment-weight">30%</h4>
+        <p class="assessment-weight"><span>30%</span><span class="visually-hidden"> of final grade</span></p>
       </li></ol>
   </div><div class="snapshots">
     <h3 class="label">Snapshots</h3>
@@ -171,7 +175,6 @@
 
   <div class="learning-resources media-carousel-container">
     <h3 class="label">Learning Resources</h3>
-      
  
     <ul class="list" id="mediaCarousel"><li class="media ">
 
@@ -204,12 +207,23 @@
           <h4> </h4>
           
         </section></li></ul>
-      <ul class="carousel-indicators" id="carouselIndicators"></ul>
-  </div>
-
-
-
-</main>
+    <div class="carousel-controls">
+      <button type="button" class="carousel-nav prev" onclick="navigateCarousel(-1)" aria-label="Previous resource">&larr;</button>
+      <div class="carousel-indicators" id="carouselIndicators"></div>
+      <span class="carousel-count" id="carouselCount" aria-live="polite"></span>
+      <button type="button" class="carousel-nav next" onclick="navigateCarousel(1)" aria-label="Next resource">&rarr;</button>
+    </div>
+  </div><nav class="course-pager" aria-label="Course navigation">
+    <a class="pager-prev" href="/uoa-online/courses/health-care-systems-structure-policy-and-people/">
+      <span class="pager-label">&larr; Previous course</span>
+      <span class="pager-title">Health Care Systems: Structure, Policy and People </span>
+    </a>
+    <a class="pager-all" href="/uoa-online/courses/" id="backToCourses">All courses</a>
+    <a class="pager-next" href="/uoa-online/courses/marketing-to-the-world/">
+      <span class="pager-label">Next course &rarr;</span>
+      <span class="pager-title">Marketing to the World</span>
+    </a>
+  </nav></main>
 
 <script>
 // For Snapshots overlay
@@ -291,92 +305,83 @@ document.addEventListener('keydown', function(e) {
 </script>
 
 <script>
-// For media Carousel
-const carousel = document.getElementById('mediaCarousel');
-const indicators = document.getElementById('carouselIndicators');
-const items = carousel.querySelectorAll('li.media');
-let currentIndex = 0;
+// For media carousel
+(function () {
+  const carousel = document.getElementById('mediaCarousel');
+  if (!carousel) return;
+  const indicators = document.getElementById('carouselIndicators');
+  const count = document.getElementById('carouselCount');
+  const items = carousel.querySelectorAll('li.media');
+  const prev = document.querySelector('.carousel-nav.prev');
+  const next = document.querySelector('.carousel-nav.next');
+  let currentIndex = 0;
 
-// Create indicators
-items.forEach((item, index) => {
-  const button = document.createElement('button');
-  button.setAttribute('aria-label', `Go to slide ${index + 1}`);
-  button.onclick = () => scrollToItem(index);
-  if (index === 0) button.classList.add('active');
-  indicators.appendChild(button);
-});
+  if (items.length < 2) {
+    document.querySelector('.carousel-controls').hidden = true;
+  }
 
-function updateIndicators() {
-  const buttons = indicators.querySelectorAll('button');
-  buttons.forEach((btn, index) => {
-    btn.classList.toggle('active', index === currentIndex);
+  items.forEach((item, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', `Go to resource ${index + 1}`);
+    button.onclick = () => scrollToItem(index);
+    indicators.appendChild(button);
   });
-  
-  // Update nav button states
-  document.querySelector('.carousel-nav.prev').disabled = currentIndex === 0;
-  document.querySelector('.carousel-nav.next').disabled = currentIndex === items.length - 1;
-}
 
-function scrollToItem(index) {
-  currentIndex = Math.max(0, Math.min(index, items.length - 1));
-  items[currentIndex].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
-  updateIndicators();
-}
+  function updateIndicators() {
+    indicators.querySelectorAll('button').forEach((btn, index) => {
+      btn.classList.toggle('active', index === currentIndex);
+    });
+    if (prev) prev.disabled = currentIndex === 0;
+    if (next) next.disabled = currentIndex === items.length - 1;
+    if (count) count.textContent = `${currentIndex + 1} of ${items.length}`;
+  }
 
-function navigateCarousel(direction) {
-  scrollToItem(currentIndex + direction);
-}
-
-// Detect scroll position for indicators
-let scrollTimeout;
-carousel.addEventListener('scroll', () => {
-  clearTimeout(scrollTimeout);
-  scrollTimeout = setTimeout(() => {
-    const scrollLeft = carousel.scrollLeft;
-    const itemWidth = items[0].offsetWidth;
-    currentIndex = Math.round(scrollLeft / itemWidth);
+  function scrollToItem(index) {
+    currentIndex = Math.max(0, Math.min(index, items.length - 1));
+    // Scroll the carousel sideways only, so the page itself never jumps
+    carousel.scrollTo({ left: items[currentIndex].offsetLeft - carousel.offsetLeft, behavior: 'smooth' });
     updateIndicators();
-  }, 100);
-});
+  }
 
-// Keyboard navigation
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'ArrowLeft') navigateCarousel(-1);
-  if (e.key === 'ArrowRight') navigateCarousel(1);
-});
+  window.navigateCarousel = function (direction) { scrollToItem(currentIndex + direction); };
 
-// Initialize
-updateIndicators();
+  let scrollTimeout;
+  carousel.addEventListener('scroll', () => {
+    clearTimeout(scrollTimeout);
+    scrollTimeout = setTimeout(() => {
+      currentIndex = Math.round(carousel.scrollLeft / items[0].offsetWidth);
+      updateIndicators();
+    }, 100);
+  });
+
+  // Arrow keys move the carousel only when the snapshot viewer is closed
+  document.addEventListener('keydown', (e) => {
+    if (document.getElementById('snapshotPopover').classList.contains('active')) return;
+    if (/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
+    if (e.key === 'ArrowLeft') navigateCarousel(-1);
+    if (e.key === 'ArrowRight') navigateCarousel(1);
+  });
+
+  updateIndicators();
+})();
+
+// "All courses" returns to the filtered list when the visitor came from it
+(function () {
+  const back = document.getElementById('backToCourses');
+  if (!back) return;
+  back.addEventListener('click', (e) => {
+    try {
+      const ref = new URL(document.referrer);
+      if (ref.origin === location.origin && ref.pathname.endsWith('/courses/')) {
+        e.preventDefault();
+        location.href = ref.href;
+      }
+    } catch (err) {}
+  });
+})();
 </script>
 
-<script> 
-document.addEventListener('DOMContentLoaded', function() {
-  const carouselContainer = document.querySelector('.learning-resources.media-carousel-container');
-  
-  if (carouselContainer) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting && entry.intersectionRatio > 0.1) {
-          // Calculate bottom of element
-          const rect = carouselContainer.getBoundingClientRect();
-          const elementBottom = window.scrollY + rect.bottom;
-          
-          // Scroll so the bottom of the element is at the bottom of viewport
-          window.scrollTo({
-            top: elementBottom - window.innerHeight,
-            behavior: 'smooth'
-          });
-        }
-      });
-    }, {
-      threshold: [0.50], // Trigger when 10% visible
-      rootMargin: '0px'
-    });
-    
-    observer.observe(carouselContainer);
-  }
-});
-</script>  
 
     </body>
 </html>

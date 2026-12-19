@@ -58,7 +58,7 @@
 
   <div class="course-information">
     <h3 class="label">Topics</h3>
-    <ul class="topics"><li>Corporate responsibility in a global context </li><li>Understanding the challenges of globalisation </li><li>Understanding CSR Performance </li><li>Governance, ethics, and culture </li><li>Understanding global trade agreements </li><li>Addressing complex problems in global businesses </li><li>Negotiating diversity </li><li>Complexity and change </li><li>Entrepreneurial thinking </li><li>Sustainability and global business </li><li>Government regulations and voluntary codes </li><li>Responsibility for your future </li></ul>
+    <ol class="topics"><li><span class="topic-number" aria-hidden="true">01</span><span class="topic-name">Corporate responsibility in a global context</span></li><li><span class="topic-number" aria-hidden="true">02</span><span class="topic-name">Understanding the challenges of globalisation</span></li><li><span class="topic-number" aria-hidden="true">03</span><span class="topic-name">Understanding CSR Performance</span></li><li><span class="topic-number" aria-hidden="true">04</span><span class="topic-name">Governance, ethics, and culture</span></li><li><span class="topic-number" aria-hidden="true">05</span><span class="topic-name">Understanding global trade agreements</span></li><li><span class="topic-number" aria-hidden="true">06</span><span class="topic-name">Addressing complex problems in global businesses</span></li><li><span class="topic-number" aria-hidden="true">07</span><span class="topic-name">Negotiating diversity</span></li><li><span class="topic-number" aria-hidden="true">08</span><span class="topic-name">Complexity and change</span></li><li><span class="topic-number" aria-hidden="true">09</span><span class="topic-name">Entrepreneurial thinking</span></li><li><span class="topic-number" aria-hidden="true">10</span><span class="topic-name">Sustainability and global business</span></li><li><span class="topic-number" aria-hidden="true">11</span><span class="topic-name">Government regulations and voluntary codes</span></li><li><span class="topic-number" aria-hidden="true">12</span><span class="topic-name">Responsibility for your future</span></li></ol>
 
     <h3 class="label">Development Team</h3>
     <ul  class="development-team"><li><div class="profile-picture">
@@ -84,6 +84,7 @@
   <div class="assessments">
     <h3 class="label">Assessments</h3>
     <ol><li>
+        <span class="assessment-number">Assessment 1</span>
         <h4 class="assessment-name">Research on Sustainable Development Goals</h4>
         <h5 class="assessment-type">
           
@@ -92,8 +93,9 @@
         </h5>
         <p class="assessment-description">Learners conduct an individual research project focusing on how specific projects contribute to the UN&#39;s Sustainable Development Goals (SDGs)
 </p>
-        <h4 class="assessment-weight">30%</h4>
+        <p class="assessment-weight"><span>30%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 2</span>
         <h4 class="assessment-name">Case Analysis</h4>
         <h5 class="assessment-type">
           
@@ -101,8 +103,9 @@
           
         </h5>
         <p class="assessment-description">This assessment involves a detailed analysis of a case study that highlights the complexities of international business expansion. Learners focus on cultural differences, human resource management, and ethical considerations within global market settings. Learners have a chance to develop their analytical and communication skills by engaging with real-world business scenarios and applying theoretical concepts to identify strategic solutions.</p>
-        <h4 class="assessment-weight">30%</h4>
+        <p class="assessment-weight"><span>30%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 3</span>
         <h4 class="assessment-name">Business Advisory Report</h4>
         <h5 class="assessment-type">
           
@@ -111,8 +114,9 @@
         </h5>
         <p class="assessment-description">Learners prepare a Business Advisory Report for an international firm facing a critical threat or opportunity in its external environment. Learners must unpack the situation, conduct a detailed analysis and provide strategic recommendations.
 </p>
-        <h4 class="assessment-weight">30%</h4>
+        <p class="assessment-weight"><span>30%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 4</span>
         <h4 class="assessment-name">Group Discussion</h4>
         <h5 class="assessment-type">
           
@@ -120,7 +124,7 @@
           
         </h5>
         <p class="assessment-description">Learners share their recommended solutions and justifications and provide feedback to their peers on their work and how theu have understood the issues discussed.</p>
-        <h4 class="assessment-weight">10%</h4>
+        <p class="assessment-weight"><span>10%</span><span class="visually-hidden"> of final grade</span></p>
       </li></ol>
   </div><div class="snapshots">
     <h3 class="label">Planning</h3>
@@ -215,7 +219,6 @@
 
   <div class="learning-resources media-carousel-container">
     <h3 class="label">Learning Resources</h3>
-      
  
     <ul class="list" id="mediaCarousel"><li class="media IFRAME">
 
@@ -277,12 +280,23 @@
 
         </section>
                 <div class="responsive-iframe-container interactive"><iframe loading="lazy" class="lti-embed" width="100%" height="800" title="Locus of control self-assessment" src="https://mediaproduction.adelaide.edu.au/oua-interactives/#/locusofcontrol" frameborder="0"></iframe></div></li></ul>
-      <ul class="carousel-indicators" id="carouselIndicators"></ul>
-  </div>
-
-
-
-</main>
+    <div class="carousel-controls">
+      <button type="button" class="carousel-nav prev" onclick="navigateCarousel(-1)" aria-label="Previous resource">&larr;</button>
+      <div class="carousel-indicators" id="carouselIndicators"></div>
+      <span class="carousel-count" id="carouselCount" aria-live="polite"></span>
+      <button type="button" class="carousel-nav next" onclick="navigateCarousel(1)" aria-label="Next resource">&rarr;</button>
+    </div>
+  </div><nav class="course-pager" aria-label="Course navigation">
+    <a class="pager-prev" href="/uoa-online/courses/strategic-management/">
+      <span class="pager-label">&larr; Previous course</span>
+      <span class="pager-title">Strategic Management</span>
+    </a>
+    <a class="pager-all" href="/uoa-online/courses/" id="backToCourses">All courses</a>
+    <a class="pager-next" href="/uoa-online/courses/health-technology-assessment/">
+      <span class="pager-label">Next course &rarr;</span>
+      <span class="pager-title">Health Technology Assessment</span>
+    </a>
+  </nav></main>
 
 <script>
 // For Snapshots overlay
@@ -364,92 +378,83 @@ document.addEventListener('keydown', function(e) {
 </script>
 
 <script>
-// For media Carousel
-const carousel = document.getElementById('mediaCarousel');
-const indicators = document.getElementById('carouselIndicators');
-const items = carousel.querySelectorAll('li.media');
-let currentIndex = 0;
+// For media carousel
+(function () {
+  const carousel = document.getElementById('mediaCarousel');
+  if (!carousel) return;
+  const indicators = document.getElementById('carouselIndicators');
+  const count = document.getElementById('carouselCount');
+  const items = carousel.querySelectorAll('li.media');
+  const prev = document.querySelector('.carousel-nav.prev');
+  const next = document.querySelector('.carousel-nav.next');
+  let currentIndex = 0;
 
-// Create indicators
-items.forEach((item, index) => {
-  const button = document.createElement('button');
-  button.setAttribute('aria-label', `Go to slide ${index + 1}`);
-  button.onclick = () => scrollToItem(index);
-  if (index === 0) button.classList.add('active');
-  indicators.appendChild(button);
-});
+  if (items.length < 2) {
+    document.querySelector('.carousel-controls').hidden = true;
+  }
 
-function updateIndicators() {
-  const buttons = indicators.querySelectorAll('button');
-  buttons.forEach((btn, index) => {
-    btn.classList.toggle('active', index === currentIndex);
+  items.forEach((item, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', `Go to resource ${index + 1}`);
+    button.onclick = () => scrollToItem(index);
+    indicators.appendChild(button);
   });
-  
-  // Update nav button states
-  document.querySelector('.carousel-nav.prev').disabled = currentIndex === 0;
-  document.querySelector('.carousel-nav.next').disabled = currentIndex === items.length - 1;
-}
 
-function scrollToItem(index) {
-  currentIndex = Math.max(0, Math.min(index, items.length - 1));
-  items[currentIndex].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
-  updateIndicators();
-}
+  function updateIndicators() {
+    indicators.querySelectorAll('button').forEach((btn, index) => {
+      btn.classList.toggle('active', index === currentIndex);
+    });
+    if (prev) prev.disabled = currentIndex === 0;
+    if (next) next.disabled = currentIndex === items.length - 1;
+    if (count) count.textContent = `${currentIndex + 1} of ${items.length}`;
+  }
 
-function navigateCarousel(direction) {
-  scrollToItem(currentIndex + direction);
-}
-
-// Detect scroll position for indicators
-let scrollTimeout;
-carousel.addEventListener('scroll', () => {
-  clearTimeout(scrollTimeout);
-  scrollTimeout = setTimeout(() => {
-    const scrollLeft = carousel.scrollLeft;
-    const itemWidth = items[0].offsetWidth;
-    currentIndex = Math.round(scrollLeft / itemWidth);
+  function scrollToItem(index) {
+    currentIndex = Math.max(0, Math.min(index, items.length - 1));
+    // Scroll the carousel sideways only, so the page itself never jumps
+    carousel.scrollTo({ left: items[currentIndex].offsetLeft - carousel.offsetLeft, behavior: 'smooth' });
     updateIndicators();
-  }, 100);
-});
+  }
 
-// Keyboard navigation
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'ArrowLeft') navigateCarousel(-1);
-  if (e.key === 'ArrowRight') navigateCarousel(1);
-});
+  window.navigateCarousel = function (direction) { scrollToItem(currentIndex + direction); };
 
-// Initialize
-updateIndicators();
+  let scrollTimeout;
+  carousel.addEventListener('scroll', () => {
+    clearTimeout(scrollTimeout);
+    scrollTimeout = setTimeout(() => {
+      currentIndex = Math.round(carousel.scrollLeft / items[0].offsetWidth);
+      updateIndicators();
+    }, 100);
+  });
+
+  // Arrow keys move the carousel only when the snapshot viewer is closed
+  document.addEventListener('keydown', (e) => {
+    if (document.getElementById('snapshotPopover').classList.contains('active')) return;
+    if (/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
+    if (e.key === 'ArrowLeft') navigateCarousel(-1);
+    if (e.key === 'ArrowRight') navigateCarousel(1);
+  });
+
+  updateIndicators();
+})();
+
+// "All courses" returns to the filtered list when the visitor came from it
+(function () {
+  const back = document.getElementById('backToCourses');
+  if (!back) return;
+  back.addEventListener('click', (e) => {
+    try {
+      const ref = new URL(document.referrer);
+      if (ref.origin === location.origin && ref.pathname.endsWith('/courses/')) {
+        e.preventDefault();
+        location.href = ref.href;
+      }
+    } catch (err) {}
+  });
+})();
 </script>
 
-<script> 
-document.addEventListener('DOMContentLoaded', function() {
-  const carouselContainer = document.querySelector('.learning-resources.media-carousel-container');
-  
-  if (carouselContainer) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting && entry.intersectionRatio > 0.1) {
-          // Calculate bottom of element
-          const rect = carouselContainer.getBoundingClientRect();
-          const elementBottom = window.scrollY + rect.bottom;
-          
-          // Scroll so the bottom of the element is at the bottom of viewport
-          window.scrollTo({
-            top: elementBottom - window.innerHeight,
-            behavior: 'smooth'
-          });
-        }
-      });
-    }, {
-      threshold: [0.50], // Trigger when 10% visible
-      rootMargin: '0px'
-    });
-    
-    observer.observe(carouselContainer);
-  }
-});
-</script>  
 
     </body>
 </html>

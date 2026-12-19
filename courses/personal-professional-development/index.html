@@ -58,7 +58,7 @@
 
   <div class="course-information">
     <h3 class="label">Topics</h3>
-    <ul class="topics"><li>What is Personal Professional Development? </li><li>Ethics </li><li>Ethical Decision-Making </li><li>Skills to help you develop self-awareness in personal and professional contexts </li><li>Managing work groups and teams </li><li>Professional Development </li><li>What is professional identity? </li><li>Personal branding as a professional </li><li>Coping with stress in the workplace </li><li>The importance of diversity and innovation in the workplace </li><li>The impact of teamwork in the workplace </li><li>Collaboration and teamwork </li></ul>
+    <ol class="topics"><li><span class="topic-number" aria-hidden="true">01</span><span class="topic-name">What is Personal Professional Development?</span></li><li><span class="topic-number" aria-hidden="true">02</span><span class="topic-name">Ethics</span></li><li><span class="topic-number" aria-hidden="true">03</span><span class="topic-name">Ethical Decision-Making</span></li><li><span class="topic-number" aria-hidden="true">04</span><span class="topic-name">Skills to help you develop self-awareness in personal and professional contexts</span></li><li><span class="topic-number" aria-hidden="true">05</span><span class="topic-name">Managing work groups and teams</span></li><li><span class="topic-number" aria-hidden="true">06</span><span class="topic-name">Professional Development</span></li><li><span class="topic-number" aria-hidden="true">07</span><span class="topic-name">What is professional identity?</span></li><li><span class="topic-number" aria-hidden="true">08</span><span class="topic-name">Personal branding as a professional</span></li><li><span class="topic-number" aria-hidden="true">09</span><span class="topic-name">Coping with stress in the workplace</span></li><li><span class="topic-number" aria-hidden="true">10</span><span class="topic-name">The importance of diversity and innovation in the workplace</span></li><li><span class="topic-number" aria-hidden="true">11</span><span class="topic-name">The impact of teamwork in the workplace</span></li><li><span class="topic-number" aria-hidden="true">12</span><span class="topic-name">Collaboration and teamwork</span></li></ol>
 
     <h3 class="label">Development Team</h3>
     <ul  class="development-team"><li><div class="profile-picture">
@@ -89,6 +89,7 @@
   <div class="assessments">
     <h3 class="label">Assessments</h3>
     <ol><li>
+        <span class="assessment-number">Assessment 1</span>
         <h4 class="assessment-name">Professional ethical behaviour statement</h4>
         <h5 class="assessment-type">
           
@@ -96,8 +97,9 @@
           
         </h5>
         <p class="assessment-description">This assessment helps learners develop an understanding of ethical behaviour in an entrepreneurial business context.</p>
-        <h4 class="assessment-weight">20%</h4>
+        <p class="assessment-weight"><span>20%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 2</span>
         <h4 class="assessment-name">Personal professional development plan</h4>
         <h5 class="assessment-type">
           
@@ -105,8 +107,9 @@
           
         </h5>
         <p class="assessment-description">These three tasks aim to provide learners with a self-assessment to determine their potential areas of development as a professional person. The Personal Professional Development Action Plan that aims to help them set career goals, create strategies to improving your knowledge and skills, and uncover resources to help reach their goals.</p>
-        <h4 class="assessment-weight">25%</h4>
+        <p class="assessment-weight"><span>25%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 3</span>
         <h4 class="assessment-name">Personal and professional development learning portfolio</h4>
         <h5 class="assessment-type">
           
@@ -114,8 +117,9 @@
           
         </h5>
         <p class="assessment-description">Developing a personal and professional portfolio learners make connections between people, networks, professional communities, skills, and further professional development.</p>
-        <h4 class="assessment-weight">30%</h4>
+        <p class="assessment-weight"><span>30%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 4</span>
         <h4 class="assessment-name">Cooperative learning - Problem solution</h4>
         <h5 class="assessment-type">
           
@@ -123,7 +127,7 @@
           
         </h5>
         <p class="assessment-description">This assessment challenges learners to work cooperatively to develop possible solutions to challenges. Using the discussion tool, learners are asked to develop sustainable pratcices and learn to cooperate effectively in the process.</p>
-        <h4 class="assessment-weight">25%</h4>
+        <p class="assessment-weight"><span>25%</span><span class="visually-hidden"> of final grade</span></p>
       </li></ol>
   </div><div class="snapshots">
     <h3 class="label">Planning</h3>
@@ -325,7 +329,6 @@
 
   <div class="learning-resources media-carousel-container">
     <h3 class="label">Learning Resources</h3>
-      
  
     <ul class="list" id="mediaCarousel"><li class="media YOUTUBE">
 
@@ -405,12 +408,23 @@
         </section><div class="responsive-iframe-container">
                 <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/LNwvVP68Kq0" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
               </div></li></ul>
-      <ul class="carousel-indicators" id="carouselIndicators"></ul>
-  </div>
-
-
-
-</main>
+    <div class="carousel-controls">
+      <button type="button" class="carousel-nav prev" onclick="navigateCarousel(-1)" aria-label="Previous resource">&larr;</button>
+      <div class="carousel-indicators" id="carouselIndicators"></div>
+      <span class="carousel-count" id="carouselCount" aria-live="polite"></span>
+      <button type="button" class="carousel-nav next" onclick="navigateCarousel(1)" aria-label="Next resource">&rarr;</button>
+    </div>
+  </div><nav class="course-pager" aria-label="Course navigation">
+    <a class="pager-prev" href="/uoa-online/courses/managing-organisations-and-people/">
+      <span class="pager-label">&larr; Previous course</span>
+      <span class="pager-title">Managing Organisations and People</span>
+    </a>
+    <a class="pager-all" href="/uoa-online/courses/" id="backToCourses">All courses</a>
+    <a class="pager-next" href="/uoa-online/courses/health-and-illness-in-populations/">
+      <span class="pager-label">Next course &rarr;</span>
+      <span class="pager-title">Health and Illness in Populations</span>
+    </a>
+  </nav></main>
 
 <script>
 // For Snapshots overlay
@@ -492,92 +506,83 @@ document.addEventListener('keydown', function(e) {
 </script>
 
 <script>
-// For media Carousel
-const carousel = document.getElementById('mediaCarousel');
-const indicators = document.getElementById('carouselIndicators');
-const items = carousel.querySelectorAll('li.media');
-let currentIndex = 0;
+// For media carousel
+(function () {
+  const carousel = document.getElementById('mediaCarousel');
+  if (!carousel) return;
+  const indicators = document.getElementById('carouselIndicators');
+  const count = document.getElementById('carouselCount');
+  const items = carousel.querySelectorAll('li.media');
+  const prev = document.querySelector('.carousel-nav.prev');
+  const next = document.querySelector('.carousel-nav.next');
+  let currentIndex = 0;
 
-// Create indicators
-items.forEach((item, index) => {
-  const button = document.createElement('button');
-  button.setAttribute('aria-label', `Go to slide ${index + 1}`);
-  button.onclick = () => scrollToItem(index);
-  if (index === 0) button.classList.add('active');
-  indicators.appendChild(button);
-});
+  if (items.length < 2) {
+    document.querySelector('.carousel-controls').hidden = true;
+  }
 
-function updateIndicators() {
-  const buttons = indicators.querySelectorAll('button');
-  buttons.forEach((btn, index) => {
-    btn.classList.toggle('active', index === currentIndex);
+  items.forEach((item, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', `Go to resource ${index + 1}`);
+    button.onclick = () => scrollToItem(index);
+    indicators.appendChild(button);
   });
-  
-  // Update nav button states
-  document.querySelector('.carousel-nav.prev').disabled = currentIndex === 0;
-  document.querySelector('.carousel-nav.next').disabled = currentIndex === items.length - 1;
-}
 
-function scrollToItem(index) {
-  currentIndex = Math.max(0, Math.min(index, items.length - 1));
-  items[currentIndex].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
-  updateIndicators();
-}
+  function updateIndicators() {
+    indicators.querySelectorAll('button').forEach((btn, index) => {
+      btn.classList.toggle('active', index === currentIndex);
+    });
+    if (prev) prev.disabled = currentIndex === 0;
+    if (next) next.disabled = currentIndex === items.length - 1;
+    if (count) count.textContent = `${currentIndex + 1} of ${items.length}`;
+  }
 
-function navigateCarousel(direction) {
-  scrollToItem(currentIndex + direction);
-}
-
-// Detect scroll position for indicators
-let scrollTimeout;
-carousel.addEventListener('scroll', () => {
-  clearTimeout(scrollTimeout);
-  scrollTimeout = setTimeout(() => {
-    const scrollLeft = carousel.scrollLeft;
-    const itemWidth = items[0].offsetWidth;
-    currentIndex = Math.round(scrollLeft / itemWidth);
+  function scrollToItem(index) {
+    currentIndex = Math.max(0, Math.min(index, items.length - 1));
+    // Scroll the carousel sideways only, so the page itself never jumps
+    carousel.scrollTo({ left: items[currentIndex].offsetLeft - carousel.offsetLeft, behavior: 'smooth' });
     updateIndicators();
-  }, 100);
-});
+  }
 
-// Keyboard navigation
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'ArrowLeft') navigateCarousel(-1);
-  if (e.key === 'ArrowRight') navigateCarousel(1);
-});
+  window.navigateCarousel = function (direction) { scrollToItem(currentIndex + direction); };
 
-// Initialize
-updateIndicators();
+  let scrollTimeout;
+  carousel.addEventListener('scroll', () => {
+    clearTimeout(scrollTimeout);
+    scrollTimeout = setTimeout(() => {
+      currentIndex = Math.round(carousel.scrollLeft / items[0].offsetWidth);
+      updateIndicators();
+    }, 100);
+  });
+
+  // Arrow keys move the carousel only when the snapshot viewer is closed
+  document.addEventListener('keydown', (e) => {
+    if (document.getElementById('snapshotPopover').classList.contains('active')) return;
+    if (/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
+    if (e.key === 'ArrowLeft') navigateCarousel(-1);
+    if (e.key === 'ArrowRight') navigateCarousel(1);
+  });
+
+  updateIndicators();
+})();
+
+// "All courses" returns to the filtered list when the visitor came from it
+(function () {
+  const back = document.getElementById('backToCourses');
+  if (!back) return;
+  back.addEventListener('click', (e) => {
+    try {
+      const ref = new URL(document.referrer);
+      if (ref.origin === location.origin && ref.pathname.endsWith('/courses/')) {
+        e.preventDefault();
+        location.href = ref.href;
+      }
+    } catch (err) {}
+  });
+})();
 </script>
 
-<script> 
-document.addEventListener('DOMContentLoaded', function() {
-  const carouselContainer = document.querySelector('.learning-resources.media-carousel-container');
-  
-  if (carouselContainer) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting && entry.intersectionRatio > 0.1) {
-          // Calculate bottom of element
-          const rect = carouselContainer.getBoundingClientRect();
-          const elementBottom = window.scrollY + rect.bottom;
-          
-          // Scroll so the bottom of the element is at the bottom of viewport
-          window.scrollTo({
-            top: elementBottom - window.innerHeight,
-            behavior: 'smooth'
-          });
-        }
-      });
-    }, {
-      threshold: [0.50], // Trigger when 10% visible
-      rootMargin: '0px'
-    });
-    
-    observer.observe(carouselContainer);
-  }
-});
-</script>  
 
     </body>
 </html>

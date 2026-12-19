@@ -50,7 +50,7 @@
 
   <div class="course-information">
     <h3 class="label">Topics</h3>
-    <ul class="topics"><li>Integrated Marketing Communication </li><li>Persuasion and Targeting </li><li>Establishing Objectives and Budgeting for IMC Campaigns </li><li>Developing Creative Strategies </li><li>Media Planning and Analysis </li><li>Broadcast Media and Print and Support Media </li><li>Digital Marketing </li><li>Social Media Marketing </li><li>Direct Marketing and Sales Promotion </li><li>Personal Selling and Relationship Marketing </li><li>Marketing Public Relations and Sponsorship Marketing </li><li>Evaluating IMC </li></ul>
+    <ol class="topics"><li><span class="topic-number" aria-hidden="true">01</span><span class="topic-name">Integrated Marketing Communication</span></li><li><span class="topic-number" aria-hidden="true">02</span><span class="topic-name">Persuasion and Targeting</span></li><li><span class="topic-number" aria-hidden="true">03</span><span class="topic-name">Establishing Objectives and Budgeting for IMC Campaigns</span></li><li><span class="topic-number" aria-hidden="true">04</span><span class="topic-name">Developing Creative Strategies</span></li><li><span class="topic-number" aria-hidden="true">05</span><span class="topic-name">Media Planning and Analysis</span></li><li><span class="topic-number" aria-hidden="true">06</span><span class="topic-name">Broadcast Media and Print and Support Media</span></li><li><span class="topic-number" aria-hidden="true">07</span><span class="topic-name">Digital Marketing</span></li><li><span class="topic-number" aria-hidden="true">08</span><span class="topic-name">Social Media Marketing</span></li><li><span class="topic-number" aria-hidden="true">09</span><span class="topic-name">Direct Marketing and Sales Promotion</span></li><li><span class="topic-number" aria-hidden="true">10</span><span class="topic-name">Personal Selling and Relationship Marketing</span></li><li><span class="topic-number" aria-hidden="true">11</span><span class="topic-name">Marketing Public Relations and Sponsorship Marketing</span></li><li><span class="topic-number" aria-hidden="true">12</span><span class="topic-name">Evaluating IMC</span></li></ol>
 
     <h3 class="label">Development Team</h3>
     <ul  class="development-team"><li><div class="profile-picture">
@@ -76,6 +76,7 @@
   <div class="assessments">
     <h3 class="label">Assessments</h3>
     <ol><li>
+        <span class="assessment-number">Assessment 1</span>
         <h4 class="assessment-name">Marketing Audit</h4>
         <h5 class="assessment-type">
           
@@ -84,8 +85,9 @@
         </h5>
         <p class="assessment-description">In this task learners are asked to identify relevant and non-relevant information concerning integrated marketing communication activities. Learners are asked to collate relevant marketing information from multiple sources, discuss factors contributing to the overall success or failure of a brand’s marketing activities, identify potential areas for success, and clearly communicate their findings.
 </p>
-        <h4 class="assessment-weight">30%</h4>
+        <p class="assessment-weight"><span>30%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 2</span>
         <h4 class="assessment-name">Marketing Communications Brief</h4>
         <h5 class="assessment-type">
           
@@ -94,8 +96,9 @@
         </h5>
         <p class="assessment-description">Learners are asked to prepare a clear marketing communications brief by establishing a marketing communications objective and conducting research to support the brief.
 </p>
-        <h4 class="assessment-weight">30%</h4>
+        <p class="assessment-weight"><span>30%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 3</span>
         <h4 class="assessment-name">Marketing Communications Plan</h4>
         <h5 class="assessment-type">
           
@@ -104,7 +107,7 @@
         </h5>
         <p class="assessment-description">In this task learners develop a marketing communications plan for a chosen brand, product or service. They are required to develop an integrated marketing communications campaign, coordinate multiple marketing activities in support of a common objective, and present this campaign in a clear, professional manner.
 </p>
-        <h4 class="assessment-weight">40%</h4>
+        <p class="assessment-weight"><span>40%</span><span class="visually-hidden"> of final grade</span></p>
       </li></ol>
   </div><div class="snapshots">
     <h3 class="label">Snapshots</h3>
@@ -145,7 +148,6 @@
 
   <div class="learning-resources media-carousel-container">
     <h3 class="label">Learning Resources</h3>
-      
  
     <ul class="list" id="mediaCarousel"><li class="media IMG">
 
@@ -165,12 +167,23 @@
                 <figure>
                     <img src="/uoa-online/images/resources/MCDW_M7_0066_Consumer decision journey.png" alt="Mckinsey&#39;s &quot;Consumer decision journey&quot;" title="Mckinsey&#39;s &quot;Consumer decision journey&quot;">
                 </figure></li></ul>
-      <ul class="carousel-indicators" id="carouselIndicators"></ul>
-  </div>
-
-
-
-</main>
+    <div class="carousel-controls">
+      <button type="button" class="carousel-nav prev" onclick="navigateCarousel(-1)" aria-label="Previous resource">&larr;</button>
+      <div class="carousel-indicators" id="carouselIndicators"></div>
+      <span class="carousel-count" id="carouselCount" aria-live="polite"></span>
+      <button type="button" class="carousel-nav next" onclick="navigateCarousel(1)" aria-label="Next resource">&rarr;</button>
+    </div>
+  </div><nav class="course-pager" aria-label="Course navigation">
+    <a class="pager-prev" href="/uoa-online/courses/knowing-what-works/">
+      <span class="pager-label">&larr; Previous course</span>
+      <span class="pager-title">Knowing What Works</span>
+    </a>
+    <a class="pager-all" href="/uoa-online/courses/" id="backToCourses">All courses</a>
+    <a class="pager-next" href="/uoa-online/courses/strategic-management/">
+      <span class="pager-label">Next course &rarr;</span>
+      <span class="pager-title">Strategic Management</span>
+    </a>
+  </nav></main>
 
 <script>
 // For Snapshots overlay
@@ -252,92 +265,83 @@ document.addEventListener('keydown', function(e) {
 </script>
 
 <script>
-// For media Carousel
-const carousel = document.getElementById('mediaCarousel');
-const indicators = document.getElementById('carouselIndicators');
-const items = carousel.querySelectorAll('li.media');
-let currentIndex = 0;
+// For media carousel
+(function () {
+  const carousel = document.getElementById('mediaCarousel');
+  if (!carousel) return;
+  const indicators = document.getElementById('carouselIndicators');
+  const count = document.getElementById('carouselCount');
+  const items = carousel.querySelectorAll('li.media');
+  const prev = document.querySelector('.carousel-nav.prev');
+  const next = document.querySelector('.carousel-nav.next');
+  let currentIndex = 0;
 
-// Create indicators
-items.forEach((item, index) => {
-  const button = document.createElement('button');
-  button.setAttribute('aria-label', `Go to slide ${index + 1}`);
-  button.onclick = () => scrollToItem(index);
-  if (index === 0) button.classList.add('active');
-  indicators.appendChild(button);
-});
+  if (items.length < 2) {
+    document.querySelector('.carousel-controls').hidden = true;
+  }
 
-function updateIndicators() {
-  const buttons = indicators.querySelectorAll('button');
-  buttons.forEach((btn, index) => {
-    btn.classList.toggle('active', index === currentIndex);
+  items.forEach((item, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', `Go to resource ${index + 1}`);
+    button.onclick = () => scrollToItem(index);
+    indicators.appendChild(button);
   });
-  
-  // Update nav button states
-  document.querySelector('.carousel-nav.prev').disabled = currentIndex === 0;
-  document.querySelector('.carousel-nav.next').disabled = currentIndex === items.length - 1;
-}
 
-function scrollToItem(index) {
-  currentIndex = Math.max(0, Math.min(index, items.length - 1));
-  items[currentIndex].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
-  updateIndicators();
-}
+  function updateIndicators() {
+    indicators.querySelectorAll('button').forEach((btn, index) => {
+      btn.classList.toggle('active', index === currentIndex);
+    });
+    if (prev) prev.disabled = currentIndex === 0;
+    if (next) next.disabled = currentIndex === items.length - 1;
+    if (count) count.textContent = `${currentIndex + 1} of ${items.length}`;
+  }
 
-function navigateCarousel(direction) {
-  scrollToItem(currentIndex + direction);
-}
-
-// Detect scroll position for indicators
-let scrollTimeout;
-carousel.addEventListener('scroll', () => {
-  clearTimeout(scrollTimeout);
-  scrollTimeout = setTimeout(() => {
-    const scrollLeft = carousel.scrollLeft;
-    const itemWidth = items[0].offsetWidth;
-    currentIndex = Math.round(scrollLeft / itemWidth);
+  function scrollToItem(index) {
+    currentIndex = Math.max(0, Math.min(index, items.length - 1));
+    // Scroll the carousel sideways only, so the page itself never jumps
+    carousel.scrollTo({ left: items[currentIndex].offsetLeft - carousel.offsetLeft, behavior: 'smooth' });
     updateIndicators();
-  }, 100);
-});
+  }
 
-// Keyboard navigation
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'ArrowLeft') navigateCarousel(-1);
-  if (e.key === 'ArrowRight') navigateCarousel(1);
-});
+  window.navigateCarousel = function (direction) { scrollToItem(currentIndex + direction); };
 
-// Initialize
-updateIndicators();
+  let scrollTimeout;
+  carousel.addEventListener('scroll', () => {
+    clearTimeout(scrollTimeout);
+    scrollTimeout = setTimeout(() => {
+      currentIndex = Math.round(carousel.scrollLeft / items[0].offsetWidth);
+      updateIndicators();
+    }, 100);
+  });
+
+  // Arrow keys move the carousel only when the snapshot viewer is closed
+  document.addEventListener('keydown', (e) => {
+    if (document.getElementById('snapshotPopover').classList.contains('active')) return;
+    if (/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
+    if (e.key === 'ArrowLeft') navigateCarousel(-1);
+    if (e.key === 'ArrowRight') navigateCarousel(1);
+  });
+
+  updateIndicators();
+})();
+
+// "All courses" returns to the filtered list when the visitor came from it
+(function () {
+  const back = document.getElementById('backToCourses');
+  if (!back) return;
+  back.addEventListener('click', (e) => {
+    try {
+      const ref = new URL(document.referrer);
+      if (ref.origin === location.origin && ref.pathname.endsWith('/courses/')) {
+        e.preventDefault();
+        location.href = ref.href;
+      }
+    } catch (err) {}
+  });
+})();
 </script>
 
-<script> 
-document.addEventListener('DOMContentLoaded', function() {
-  const carouselContainer = document.querySelector('.learning-resources.media-carousel-container');
-  
-  if (carouselContainer) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting && entry.intersectionRatio > 0.1) {
-          // Calculate bottom of element
-          const rect = carouselContainer.getBoundingClientRect();
-          const elementBottom = window.scrollY + rect.bottom;
-          
-          // Scroll so the bottom of the element is at the bottom of viewport
-          window.scrollTo({
-            top: elementBottom - window.innerHeight,
-            behavior: 'smooth'
-          });
-        }
-      });
-    }, {
-      threshold: [0.50], // Trigger when 10% visible
-      rootMargin: '0px'
-    });
-    
-    observer.observe(carouselContainer);
-  }
-});
-</script>  
 
     </body>
 </html>

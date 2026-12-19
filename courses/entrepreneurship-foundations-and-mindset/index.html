@@ -51,7 +51,7 @@
 
   <div class="course-information">
     <h3 class="label">Topics</h3>
-    <ul class="topics"><li>The foundational elements to establishing an entrepreneurial mindset </li><li>Ideas and opportunities </li><li>Problem and customer confirmation </li><li>From ideation to validation </li><li>Lean start-up </li><li>Legal and regulatory requirements for a new venture </li><li>Stage 1 and Stage 2 of the risk management process </li><li>Stage 3 to Stage 6 of the risk management process </li><li>The Business Model and Resources </li><li>Feasibility Report (A-C) </li><li>Feasibility Report (D-G) </li><li>The Final Preparation </li></ul>
+    <ol class="topics"><li><span class="topic-number" aria-hidden="true">01</span><span class="topic-name">The foundational elements to establishing an entrepreneurial mindset</span></li><li><span class="topic-number" aria-hidden="true">02</span><span class="topic-name">Ideas and opportunities</span></li><li><span class="topic-number" aria-hidden="true">03</span><span class="topic-name">Problem and customer confirmation</span></li><li><span class="topic-number" aria-hidden="true">04</span><span class="topic-name">From ideation to validation</span></li><li><span class="topic-number" aria-hidden="true">05</span><span class="topic-name">Lean start-up</span></li><li><span class="topic-number" aria-hidden="true">06</span><span class="topic-name">Legal and regulatory requirements for a new venture</span></li><li><span class="topic-number" aria-hidden="true">07</span><span class="topic-name">Stage 1 and Stage 2 of the risk management process</span></li><li><span class="topic-number" aria-hidden="true">08</span><span class="topic-name">Stage 3 to Stage 6 of the risk management process</span></li><li><span class="topic-number" aria-hidden="true">09</span><span class="topic-name">The Business Model and Resources</span></li><li><span class="topic-number" aria-hidden="true">10</span><span class="topic-name">Feasibility Report (A-C)</span></li><li><span class="topic-number" aria-hidden="true">11</span><span class="topic-name">Feasibility Report (D-G)</span></li><li><span class="topic-number" aria-hidden="true">12</span><span class="topic-name">The Final Preparation</span></li></ol>
 
     <h3 class="label">Development Team</h3>
     <ul  class="development-team"><li><div class="profile-picture">
@@ -82,6 +82,7 @@
   <div class="assessments">
     <h3 class="label">Assessments</h3>
     <ol><li>
+        <span class="assessment-number">Assessment 1</span>
         <h4 class="assessment-name">Entrepreneurial charachterisitics and behaviours</h4>
         <h5 class="assessment-type">
           
@@ -89,8 +90,9 @@
           
         </h5>
         <p class="assessment-description">Learners complete a short report that identifies common characteristics and behaviours of entrepreneurs. They use this information to discuss the characteristics and behaviours theuy need to develop for their own entrepreneurial mindset.</p>
-        <h4 class="assessment-weight">15%</h4>
+        <p class="assessment-weight"><span>15%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 2</span>
         <h4 class="assessment-name">Concept statement</h4>
         <h5 class="assessment-type">
           
@@ -98,8 +100,9 @@
           
         </h5>
         <p class="assessment-description">Learners will conduct research to confirm they have identified a problem and to come up with a concept statement that clearly articulates how you would solve the problem with a hypothetical business opportunity.</p>
-        <h4 class="assessment-weight">20%</h4>
+        <p class="assessment-weight"><span>20%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 3</span>
         <h4 class="assessment-name">Risk Assessment</h4>
         <h5 class="assessment-type">
           
@@ -107,8 +110,9 @@
           
         </h5>
         <p class="assessment-description">Learners identify potential internal and external risks to their hypothetical business opportunity and determine an appropriate response to the risks.</p>
-        <h4 class="assessment-weight">30%</h4>
+        <p class="assessment-weight"><span>30%</span><span class="visually-hidden"> of final grade</span></p>
       </li><li>
+        <span class="assessment-number">Assessment 4</span>
         <h4 class="assessment-name">Feasibility Report</h4>
         <h5 class="assessment-type">
           
@@ -116,7 +120,7 @@
           
         </h5>
         <p class="assessment-description">By conducting a thorough Feasibility Report learners can identify whether their hypothetical business opportunity is a viable business venture. This report focusses on their ability to analyse the business in context and success is based on this rather than the viability of their venture.</p>
-        <h4 class="assessment-weight">35%</h4>
+        <p class="assessment-weight"><span>35%</span><span class="visually-hidden"> of final grade</span></p>
       </li></ol>
   </div><div class="snapshots">
     <h3 class="label">Snapshots</h3>
@@ -197,7 +201,6 @@
 
   <div class="learning-resources media-carousel-container">
     <h3 class="label">Learning Resources</h3>
-      
  
     <ul class="list" id="mediaCarousel"><li class="media YOUTUBE">
 
@@ -207,12 +210,23 @@
         </section><div class="responsive-iframe-container">
                 <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/n8t5llT0BEg" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
               </div></li></ul>
-      <ul class="carousel-indicators" id="carouselIndicators"></ul>
-  </div>
-
-
-
-</main>
+    <div class="carousel-controls">
+      <button type="button" class="carousel-nav prev" onclick="navigateCarousel(-1)" aria-label="Previous resource">&larr;</button>
+      <div class="carousel-indicators" id="carouselIndicators"></div>
+      <span class="carousel-count" id="carouselCount" aria-live="polite"></span>
+      <button type="button" class="carousel-nav next" onclick="navigateCarousel(1)" aria-label="Next resource">&rarr;</button>
+    </div>
+  </div><nav class="course-pager" aria-label="Course navigation">
+    <a class="pager-prev" href="/uoa-online/courses/business-lifecycles/">
+      <span class="pager-label">&larr; Previous course</span>
+      <span class="pager-title">Business Lifecycles</span>
+    </a>
+    <a class="pager-all" href="/uoa-online/courses/" id="backToCourses">All courses</a>
+    <a class="pager-next" href="/uoa-online/courses/managing-organisations-and-people/">
+      <span class="pager-label">Next course &rarr;</span>
+      <span class="pager-title">Managing Organisations and People</span>
+    </a>
+  </nav></main>
 
 <script>
 // For Snapshots overlay
@@ -294,92 +308,83 @@ document.addEventListener('keydown', function(e) {
 </script>
 
 <script>
-// For media Carousel
-const carousel = document.getElementById('mediaCarousel');
-const indicators = document.getElementById('carouselIndicators');
-const items = carousel.querySelectorAll('li.media');
-let currentIndex = 0;
+// For media carousel
+(function () {
+  const carousel = document.getElementById('mediaCarousel');
+  if (!carousel) return;
+  const indicators = document.getElementById('carouselIndicators');
+  const count = document.getElementById('carouselCount');
+  const items = carousel.querySelectorAll('li.media');
+  const prev = document.querySelector('.carousel-nav.prev');
+  const next = document.querySelector('.carousel-nav.next');
+  let currentIndex = 0;
 
-// Create indicators
-items.forEach((item, index) => {
-  const button = document.createElement('button');
-  button.setAttribute('aria-label', `Go to slide ${index + 1}`);
-  button.onclick = () => scrollToItem(index);
-  if (index === 0) button.classList.add('active');
-  indicators.appendChild(button);
-});
+  if (items.length < 2) {
+    document.querySelector('.carousel-controls').hidden = true;
+  }
 
-function updateIndicators() {
-  const buttons = indicators.querySelectorAll('button');
-  buttons.forEach((btn, index) => {
-    btn.classList.toggle('active', index === currentIndex);
+  items.forEach((item, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', `Go to resource ${index + 1}`);
+    button.onclick = () => scrollToItem(index);
+    indicators.appendChild(button);
   });
-  
-  // Update nav button states
-  document.querySelector('.carousel-nav.prev').disabled = currentIndex === 0;
-  document.querySelector('.carousel-nav.next').disabled = currentIndex === items.length - 1;
-}
 
-function scrollToItem(index) {
-  currentIndex = Math.max(0, Math.min(index, items.length - 1));
-  items[currentIndex].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
-  updateIndicators();
-}
+  function updateIndicators() {
+    indicators.querySelectorAll('button').forEach((btn, index) => {
+      btn.classList.toggle('active', index === currentIndex);
+    });
+    if (prev) prev.disabled = currentIndex === 0;
+    if (next) next.disabled = currentIndex === items.length - 1;
+    if (count) count.textContent = `${currentIndex + 1} of ${items.length}`;
+  }
 
-function navigateCarousel(direction) {
-  scrollToItem(currentIndex + direction);
-}
-
-// Detect scroll position for indicators
-let scrollTimeout;
-carousel.addEventListener('scroll', () => {
-  clearTimeout(scrollTimeout);
-  scrollTimeout = setTimeout(() => {
-    const scrollLeft = carousel.scrollLeft;
-    const itemWidth = items[0].offsetWidth;
-    currentIndex = Math.round(scrollLeft / itemWidth);
+  function scrollToItem(index) {
+    currentIndex = Math.max(0, Math.min(index, items.length - 1));
+    // Scroll the carousel sideways only, so the page itself never jumps
+    carousel.scrollTo({ left: items[currentIndex].offsetLeft - carousel.offsetLeft, behavior: 'smooth' });
     updateIndicators();
-  }, 100);
-});
+  }
 
-// Keyboard navigation
-document.addEventListener('keydown', (e) => {
-  if (e.key === 'ArrowLeft') navigateCarousel(-1);
-  if (e.key === 'ArrowRight') navigateCarousel(1);
-});
+  window.navigateCarousel = function (direction) { scrollToItem(currentIndex + direction); };
 
-// Initialize
-updateIndicators();
+  let scrollTimeout;
+  carousel.addEventListener('scroll', () => {
+    clearTimeout(scrollTimeout);
+    scrollTimeout = setTimeout(() => {
+      currentIndex = Math.round(carousel.scrollLeft / items[0].offsetWidth);
+      updateIndicators();
+    }, 100);
+  });
+
+  // Arrow keys move the carousel only when the snapshot viewer is closed
+  document.addEventListener('keydown', (e) => {
+    if (document.getElementById('snapshotPopover').classList.contains('active')) return;
+    if (/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) return;
+    if (e.key === 'ArrowLeft') navigateCarousel(-1);
+    if (e.key === 'ArrowRight') navigateCarousel(1);
+  });
+
+  updateIndicators();
+})();
+
+// "All courses" returns to the filtered list when the visitor came from it
+(function () {
+  const back = document.getElementById('backToCourses');
+  if (!back) return;
+  back.addEventListener('click', (e) => {
+    try {
+      const ref = new URL(document.referrer);
+      if (ref.origin === location.origin && ref.pathname.endsWith('/courses/')) {
+        e.preventDefault();
+        location.href = ref.href;
+      }
+    } catch (err) {}
+  });
+})();
 </script>
 
-<script> 
-document.addEventListener('DOMContentLoaded', function() {
-  const carouselContainer = document.querySelector('.learning-resources.media-carousel-container');
-  
-  if (carouselContainer) {
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting && entry.intersectionRatio > 0.1) {
-          // Calculate bottom of element
-          const rect = carouselContainer.getBoundingClientRect();
-          const elementBottom = window.scrollY + rect.bottom;
-          
-          // Scroll so the bottom of the element is at the bottom of viewport
-          window.scrollTo({
-            top: elementBottom - window.innerHeight,
-            behavior: 'smooth'
-          });
-        }
-      });
-    }, {
-      threshold: [0.50], // Trigger when 10% visible
-      rootMargin: '0px'
-    });
-    
-    observer.observe(carouselContainer);
-  }
-});
-</script>  
 
     </body>
 </html>
