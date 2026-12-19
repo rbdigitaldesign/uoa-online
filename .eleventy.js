@@ -53,6 +53,16 @@ module.exports = function (eleventyConfig) {
     return [words.slice(0, n).join(" "), words.slice(n).join(" ")];
   });
 
+  // Design review: a small "Have your say" badge that links a section to its decision
+  eleventyConfig.addShortcode("reviewBadge", function(id) {
+    const review = require("./src/_data/review.json");
+    if (!review.enabled) return "";
+    const d = review.decisions.find(x => x.id === id);
+    if (!d) return "";
+    const n = review.decisions.indexOf(d) + 1;
+    return `<a class="review-badge" href="/uoa-online/design-review/#${d.id}" title="Team design review: ${d.title}"><span class="review-badge-dot" aria-hidden="true"></span>Decision ${n}: have your say</a>`;
+  });
+
   // To identify any image type:
   eleventyConfig.addFilter("isImage", function(value) {
   if (!value) return false;

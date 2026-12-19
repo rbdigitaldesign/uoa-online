@@ -6,6 +6,7 @@ layout: base.njk
   <h1>{{ title | safe }} </h1>
     {{ content | replace("<p><img", "<figure><img") | replace("></p>", "></figure>") | safe }}
 
+  <p>{% reviewBadge "d13" %}</p>
   <ul class="tools">
     {%- for item in tool -%}
     <li{% if item.image %} class="has-image" style="background-image: url('{{ '/images/tools/' | url }}{{ item.image }}?v={{ buildTime }}');"{% endif %}>

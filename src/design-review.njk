@@ -1,0 +1,68 @@
+---
+layout: base.njk
+title: Design review
+permalink: /design-review/
+---
+<main class="review-page">
+  <section class="review-intro">
+    <p class="eyebrow">Team design review</p>
+    <h1>Help shape how this site looks and works</h1>
+    <p class="lede">Tim built this site and its content system, which has let all of us add our courses. This review is a chance for everyone in the team to have a say in how the site looks and works, in the same collaborative way we developed the courses.</p>
+    <p>Rich has drafted some changes to the styling and layout. They are suggestions, not decisions. For each section below you can compare Tim's original design with the proposed version, then vote to:</p>
+    <ul class="review-options">
+      <li><strong>Keep the original</strong> design</li>
+      <li><strong>Use the proposed</strong> design</li>
+      <li><strong>Do something different</strong> as a team, and tell us your idea</li>
+    </ul>
+    <p>Everyone's votes and comments will be collated and shared back with the team. If nobody has a strong view on a section, Tim and Rich will talk it through and agree what stays or changes.</p>
+    <div class="review-actions">
+      {%- if review.formUrl %}
+      <a class="button button-dark" href="{{ review.formUrl }}" target="_blank" rel="noopener">Have your say (Google Form)</a>
+      {%- else %}
+      <span class="button button-disabled" aria-disabled="true">Voting form opens soon</span>
+      {%- endif %}
+      <a class="button button-outline-dark" href="{{ review.originalSite }}/" target="_blank" rel="noopener">Open Tim's original site</a>
+    </div>
+    <p class="review-note">You'll see a red <span class="review-badge review-badge-sample"><span class="review-badge-dot"></span>Decision</span> marker on each section of the site that's up for a vote. In the previews below, videos and interactives don't load, so they show as blank areas.</p>
+  </section>
+
+  <ol class="review-decisions">
+    {%- for d in review.decisions %}
+    <li class="review-decision" id="{{ d.id }}">
+      <div class="review-decision-head">
+        <span class="review-number">{{ loop.index }}</span>
+        <div>
+          <h2>{{ d.title }}</h2>
+          <p class="review-where">{{ d.where }}</p>
+        </div>
+      </div>
+      <div class="review-compare{% if d.mobile %} is-mobile{% endif %}">
+        <figure>
+          <figcaption><span class="tag tag-original">Original</span> Tim's design</figcaption>
+          {%- set origImg = 'images/review/' + d.id + '-original.jpg' %}
+          {%- if d.id != 'd11' %}
+          <a href="{{ '/' | url }}{{ origImg }}" target="_blank"><img src="{{ '/' | url }}{{ origImg }}" alt="Original design: {{ d.title }}" loading="lazy"></a>
+          {%- else %}
+          <div class="review-empty">Not in the original design</div>
+          {%- endif %}
+          <p>{{ d.original }}</p>
+          <a class="review-live" href="{{ review.originalSite }}{{ d.page }}" target="_blank" rel="noopener">See it live on Tim's site</a>
+        </figure>
+        <figure>
+          <figcaption><span class="tag tag-proposed">Proposed</span> Rich's suggestion</figcaption>
+          <a href="{{ '/' | url }}images/review/{{ d.id }}-proposed.jpg" target="_blank"><img src="{{ '/' | url }}images/review/{{ d.id }}-proposed.jpg" alt="Proposed design: {{ d.title }}" loading="lazy"></a>
+          <p>{{ d.proposed }}</p>
+          <a class="review-live" href="{{ d.page | url }}">See it live on this site</a>
+        </figure>
+      </div>
+      <p class="review-vote">
+        {%- if review.formUrl %}
+        <a href="{{ review.formUrl }}" target="_blank" rel="noopener">Vote on decision {{ loop.index }} in the form</a>
+        {%- else %}
+        Voting form opens soon
+        {%- endif %}
+      </p>
+    </li>
+    {%- endfor %}
+  </ol>
+</main>

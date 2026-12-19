@@ -35,6 +35,16 @@
           </ul>
         </nav>  
 
+        {%- if review.enabled and page.url != '/design-review/' %}
+        <div class="review-banner" role="region" aria-label="Design review">
+          <p><strong>Design review open.</strong> Help the team decide how this site should look. Sections marked <span class="review-badge-dot" aria-hidden="true"></span> are up for a vote.</p>
+          <div class="review-banner-links">
+            <a href="{{ '/design-review/' | url }}">Compare and vote</a>
+            <a href="{{ review.originalSite }}{{ page.url }}" target="_blank" rel="noopener">View this page in Tim's original design</a>
+          </div>
+        </div>
+        {%- endif %}
+
         {{ content | safe }}
 
     </body>

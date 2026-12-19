@@ -21,7 +21,7 @@ layout: base.njk
 
 <main class="course">
   <div class="course-team">
-    <h3 class="label">The people behind this course</h3>
+    <h3 class="label">The people behind this course</h3>{% reviewBadge "d5" %}
     <ul  class="development-team">
       {%-for member in Team -%}
 <li>
@@ -44,7 +44,7 @@ layout: base.njk
     <h3 class="label">Course Description</h3>
     <p>{{ Description | nl2br |safe }}</p>
 
-    <h3 class="label">Learning Outcomes</h3>
+    <h3 class="label">Learning Outcomes</h3>{% reviewBadge "d6" %}
     <p class="clo-stem">On successful completion of this course, students will be able to:</p>
     <ol class="clos">
       {%-for item in CLOs -%}
@@ -59,7 +59,7 @@ layout: base.njk
   </div>
 
   <div class="course-information">
-    <h3 class="label">Topics</h3>
+    <h3 class="label">Topics</h3>{% reviewBadge "d7" %}
     <ol class="topics">
         {%-for topic in Topics -%}
         <li><span class="topic-number" aria-hidden="true">{{ ("0" + loop.index) if loop.index < 10 else loop.index }}</span><span class="topic-name">{{ topic | trim }}</span></li>
@@ -72,7 +72,7 @@ layout: base.njk
   </div>
 
   <div class="assessments">
-    <h3 class="label">Assessments</h3>
+    <h3 class="label">Assessments</h3>{% reviewBadge "d8" %}
     <ol>
       {%-for assignment in Assessments -%}
       <li>
@@ -97,7 +97,7 @@ layout: base.njk
 {%-if Planning and Planning != "" -%}
 
 <div class="snapshots">
-    <h3 class="label">Planning</h3>
+    <h3 class="label">Planning</h3>{% reviewBadge "d9" %}
     <ul>
         {%-for item in Planning-%}
         <li class="miro">
@@ -161,7 +161,7 @@ layout: base.njk
 </div>
 
   <div class="learning-resources media-carousel-container">
-    <h3 class="label">Learning Resources</h3>
+    <h3 class="label">Learning Resources</h3>{% reviewBadge "d10" %}
  
     <ul class="list" id="mediaCarousel">
       {%- for media in Media-%}
@@ -249,6 +249,7 @@ layout: base.njk
   {%- set idx = position[0] -%}
   {%- set prevCourse = orderedCourses[idx - 1] if idx > 0 else orderedCourses[orderedCourses | length - 1] -%}
   {%- set nextCourse = orderedCourses[idx + 1] if idx < (orderedCourses | length - 1) else orderedCourses[0] -%}
+  <div class="pager-review">{% reviewBadge "d11" %}</div>
   <nav class="course-pager" aria-label="Course navigation">
     <a class="pager-prev" href="{{ prevCourse.url | url }}">
       <span class="pager-label">&larr; Previous course</span>
