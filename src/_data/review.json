@@ -108,6 +108,15 @@
       "short": "previous and next course links"
     },
     {
+      "id": "d15",
+      "title": "People page tiles",
+      "page": "/people/",
+      "where": "People page",
+      "original": "Square-cornered photo tiles for each person in the team groups.",
+      "proposed": "Photo tiles with rounded corners, matching the course tiles on the Courses page.",
+      "short": "rounded people tiles"
+    },
+    {
       "id": "d13",
       "title": "Tools page",
       "page": "/tools/",

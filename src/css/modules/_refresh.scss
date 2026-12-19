@@ -1947,3 +1947,9 @@ ol.plos {
 @media (prefers-reduced-motion: reduce) {
    .vote-progress { animation: none; transition: none; }
 }
+
+/* People page: tiles rounded to match the course tiles */
+ul.team-list li {
+   border-radius: var(--radius);
+   overflow: hidden;
+}

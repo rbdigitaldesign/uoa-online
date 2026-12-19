@@ -70,11 +70,17 @@
             var v = state.votes[id];
             if (!v || v.sent || !formReady()) return;
             var e = REVIEW.form.entries, de = e.decisions && e.decisions[id];
-            if (!de) return;
+            if (!de && !e.other) return;
             var body = new URLSearchParams();
             body.append(e.name, state.name || 'Not given');
-            body.append(de.choice, CHOICE_TEXT[v.choice]);
-            if (v.comment) body.append(de.comment, v.comment);
+            if (de) {
+              body.append(de.choice, CHOICE_TEXT[v.choice]);
+              if (v.comment) body.append(de.comment, v.comment);
+            } else {
+              // No question for this decision in the form yet: record it in the "anything else" field
+              var dd = decisions.find(function (x) { return x.id === id; }) || { title: id };
+              body.append(e.other, '[' + dd.title + '] ' + CHOICE_TEXT[v.choice] + (v.comment ? ' | Comment: ' + v.comment : ''));
+            }
             if (REVIEW.form.pageHistory) body.append('pageHistory', REVIEW.form.pageHistory);
             fetch(REVIEW.form.action, { method: 'POST', mode: 'no-cors', body: body })
               .then(function () { state.votes[id].sent = true; save(state); refreshCards(); })
@@ -152,6 +158,7 @@
             if (id === 'd11') return document.querySelector('.course-pager') || p;
             if (id === 'd4') return (p && p.previousElementSibling) || p;
             if (id === 'd12' || id === 'd13') return card.previousElementSibling || p;
+            if (id === 'd15') return document.querySelector('ul.team-list') || p;
             return p;
           }
           function placePop(card) {
