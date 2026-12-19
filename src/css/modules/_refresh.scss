@@ -560,23 +560,18 @@ ul.tools li {
    overflow: hidden;
 
    &.has-image {
-      background-size: cover;
-      background-position: top center;
+      background-color: var(--primary-default);
+      background-repeat: no-repeat;
+      background-size: 4.5rem 4.5rem;
+      background-position: 1.25rem 1.25rem;
       background-blend-mode: normal;
+      transition: background-color .2s, transform .2s;
 
-      &::before {
-         content: '';
-         position: absolute;
-         inset: 0;
-         background: linear-gradient(to top, rgba(16, 37, 53, .95) 15%, rgba(16, 37, 53, .55) 70%, rgba(16, 37, 53, .35));
-         transition: background .2s;
+      &:hover {
+         background-color: var(--secondary-default) !important;
+         background-blend-mode: normal !important;
+         transform: translateY(-2px);
       }
-
-      &:hover::before {
-         background: linear-gradient(to top, rgba(0, 90, 156, .95) 20%, rgba(0, 90, 156, .6));
-      }
-
-      &:hover { background-blend-mode: normal !important; }
    }
 
    h3, p { position: relative; margin: .25rem 0; }
