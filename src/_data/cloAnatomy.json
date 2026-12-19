@@ -1,10 +1,928 @@
 {
-  "_note": "Hand-marked parts of course learning outcomes, keyed by course page slug, then CLO number. Each part must join back into the CLO text exactly.",
+  "_note": "Hand-marked parts of course learning outcomes, keyed by course page slug, then CLO number. Verb + content + context must join back into the CLO text exactly.",
+  "business-lifecycles": {
+    "1": {
+      "verb": "Describe",
+      "content": "the different stages of the lifecycle of a business and explain the role and interrelated nature of the major business disciplines (entrepreneurship, strategy, marketing, finance, accounting, management & law) required",
+      "context": "to lead a business through its lifecycle stages."
+    },
+    "2": {
+      "verb": "Apply",
+      "content": "concepts from the major business disciplines, analyse information and make decisions holistically",
+      "context": "to lead a business through its lifecycle stages."
+    },
+    "3": {
+      "verb": "Reflect",
+      "content": "on the interpersonal skills and processes required",
+      "context": "to work effectively in a team environment."
+    }
+  },
+  "entrepreneurship-foundations-and-mindset": {
+    "1": {
+      "verb": "Identify",
+      "content": "the difference between an idea and an opportunity.",
+      "context": ""
+    },
+    "2": {
+      "verb": "Assess",
+      "content": "the potential of an opportunity and determine its viability",
+      "context": "for practical, social and commercial implications."
+    },
+    "3": {
+      "verb": "Examine",
+      "content": "entrepreneurial behaviour & characteristics",
+      "context": "associated with successful entrepreneurship."
+    },
+    "4": {
+      "verb": "Illustrate",
+      "content": "how to attract resources including finances",
+      "context": "to exploit an identified opportunity."
+    },
+    "5": {
+      "verb": "Identify",
+      "content": "how to manage intellectual property, legal structures, ethical issues and risks",
+      "context": "of a new venture."
+    },
+    "6": {
+      "verb": "Prepare",
+      "content": "a feasibility report",
+      "context": "for an identified opportunity to assess its feasibility and sustainability."
+    }
+  },
+  "managing-organisations-and-people": {
+    "1": {
+      "verb": "Demonstrate",
+      "content": "foundational knowledge of the diversity of management thinking.",
+      "context": ""
+    },
+    "2": {
+      "verb": "Autonomously and collaboratively analyse, evaluate, synthesise and apply",
+      "content": "knowledge",
+      "context": "in a timely fashion from a wide inquiry of a variety of sources."
+    },
+    "3": {
+      "verb": "Demonstrate",
+      "content": "awareness of research",
+      "context": "as a source of contested and uncertain knowledge."
+    },
+    "4": {
+      "verb": "Effectively communicate",
+      "content": "their findings",
+      "context": "independently and as part of a group using an evolving variety of media."
+    }
+  },
+  "personal-professional-development": {
+    "1": {
+      "verb": "Analyse",
+      "content": "your personal professional development",
+      "context": "using professional reflective practices."
+    },
+    "2": {
+      "verb": "Explain",
+      "content": "the role of ethics",
+      "context": "in professions."
+    },
+    "3": {
+      "verb": "Analyse and represent",
+      "content": "your personal professional learning ecosystem",
+      "context": "(incorporating formal and informal sources of learning."
+    },
+    "4": {
+      "verb": "Reflect",
+      "content": "on the nature of their involvement",
+      "context": "in cooperative learning processes."
+    }
+  },
+  "health-and-illness-in-populations": {
+    "1": {
+      "verb": "Identify",
+      "content": "major causes of morbidity (sickness) and mortality (deaths)",
+      "context": "in Australia and globally."
+    },
+    "2": {
+      "verb": "Describe",
+      "content": "public health problems and how they are measured",
+      "context": "using basic epidemiological terminology and calculations."
+    },
+    "3": {
+      "verb": "Evaluate",
+      "content": "how social determinants and other risk factors for communicable and chronic disease influence personal and population health.",
+      "context": ""
+    },
+    "4": {
+      "verb": "Describe",
+      "content": "the basic principles and salient features of health promotion and disease prevention",
+      "context": "to improve population health."
+    },
+    "5": {
+      "verb": "Evaluate",
+      "content": "the roles and functions of policies and diverse stakeholders, including in government departments and health systems,",
+      "context": "in defining, influencing and responding to public health issues."
+    },
+    "6": {
+      "verb": "Identify",
+      "content": "ethical and economic issues associated",
+      "context": "with policies and interventions aimed at improving health."
+    },
+    "7": {
+      "verb": "Identify, critique, synthesise, report and reference",
+      "content": "appropriate public health literature.",
+      "context": ""
+    },
+    "8": {
+      "verb": "Participate constructively,",
+      "content": "as an individual or within groups, in learning activities.",
+      "context": ""
+    }
+  },
+  "international-business-environments": {
+    "1": {
+      "verb": "Understand and apply",
+      "content": "appropriate frameworks",
+      "context": "to analyse the international business environment."
+    },
+    "2": {
+      "verb": "Recognise and use",
+      "content": "relevant analytical tools",
+      "context": "to address issues of importance to international business practice."
+    },
+    "3": {
+      "verb": "Critically evaluate",
+      "content": "relevant international business literature.",
+      "context": ""
+    },
+    "4": {
+      "verb": "Determine",
+      "content": "how the international business environment influences business practice.",
+      "context": ""
+    }
+  },
+  "introduction-to-marketing": {
+    "1": {
+      "verb": "Understand",
+      "content": "the importance of being marketing oriented",
+      "context": "in business practice."
+    },
+    "2": {
+      "verb": "Evaluate",
+      "content": "market conditions and customers needs",
+      "context": "when forming marketing strategies."
+    },
+    "3": {
+      "verb": "Describe",
+      "content": "a range of common strategies",
+      "context": "for use with each of the various Marketing mix tools: product, pricing, promotion and distribution."
+    },
+    "4": {
+      "verb": "Recommend and justify",
+      "content": "an appropriate mix of such strategies",
+      "context": "to form a cohesive overall strategy to address given marketing tasks or situations."
+    },
+    "5": {
+      "verb": "Use",
+      "content": "examples from current events and real-world marketing situations",
+      "context": "to apply, illustrate and discuss different marketing strategies."
+    }
+  },
+  "introductory-accounting": {
+    "1": {
+      "verb": "Explain",
+      "content": "the key concepts",
+      "context": "that underpin the preparation of general-purpose financial statements."
+    },
+    "2": {
+      "verb": "Analyse and interpret",
+      "content": "financial statements.",
+      "context": ""
+    },
+    "3": {
+      "verb": "Evaluate",
+      "content": "the accounting information needs of management.",
+      "context": ""
+    },
+    "4": {
+      "verb": "Understand and apply",
+      "content": "key principles of budgeting.",
+      "context": ""
+    },
+    "5": {
+      "verb": "Apply",
+      "content": "various management accounting techniques",
+      "context": "to analyse decisions faced by management"
+    }
+  },
+  "data-analytics-1": {
+    "1": {
+      "verb": "Apply correctly",
+      "content": "a variety of statistical techniques, both descriptive and inferential.",
+      "context": ""
+    },
+    "2": {
+      "verb": "Interpret, in plain language,",
+      "content": "the application and outcomes of statistical techniques.",
+      "context": ""
+    },
+    "3": {
+      "verb": "Interpret",
+      "content": "computer output and use it",
+      "context": "to solve problems."
+    },
+    "4": {
+      "verb": "Recognise",
+      "content": "inappropriate use or interpretation of statistics",
+      "context": "in other courses, in the media and in life in general and comment critically on the appropriateness of this use of statistics."
+    }
+  },
+  "introduction-to-health-ethics": {
+    "1": {
+      "verb": "Analyse",
+      "content": "ethical problems",
+      "context": "in health care practice and policy."
+    },
+    "2": {
+      "verb": "Explain",
+      "content": "relevant ethical theories and concepts.",
+      "context": ""
+    },
+    "3": {
+      "verb": "Synthesise",
+      "content": "relevant information and ideas.",
+      "context": ""
+    },
+    "4": {
+      "verb": "Critique",
+      "content": "arguments",
+      "context": "using evidence and theory."
+    },
+    "5": {
+      "verb": "Defend",
+      "content": "a proposed course of action.",
+      "context": ""
+    }
+  },
+  "international-business-operation": {
+    "1": {
+      "verb": "Apply",
+      "content": "theoretical concepts and analytical tools",
+      "context": "to analyse cross-border business scenarios."
+    },
+    "2": {
+      "verb": "Identify",
+      "content": "opportunities and risks entailed",
+      "context": "in various internationalisation decisions."
+    },
+    "3": {
+      "verb": "Appreciate and explain",
+      "content": "the complexity of international business operations.",
+      "context": ""
+    },
+    "4": {
+      "verb": "Communicate",
+      "content": "analytical findings",
+      "context": "in relation to international business operations of a firm."
+    }
+  },
+  "international-trade-strategies-and-opportunities": {
+    "1": {
+      "verb": "Analyse",
+      "content": "new opportunities",
+      "context": "in international trade, such as global supply and value chains, investment agreements, trade in services, competition policy and regional economic integration."
+    },
+    "2": {
+      "verb": "Critically examine",
+      "content": "the operation and application of regional economic integration tools",
+      "context": "such as international trade agreements in a practical context and from a sectoral aspect."
+    },
+    "3": {
+      "verb": "Analyse",
+      "content": "the practical aspects of international trade including the entering of export markets, financing and export assistance, legal regulations and documentation",
+      "context": "as well as government controls such as SPS biosecurity and customs."
+    },
+    "4": {
+      "verb": "Debate",
+      "content": "of how international trade agreements influence the development and adaptation of Australian trade policy",
+      "context": "through domestic legislation."
+    },
+    "5": {
+      "verb": "Apply",
+      "content": "effective oral presentation and writing/research skills",
+      "context": "in the construction of policy argument, trade negotiation and analysis on international trade and domestic policy issues."
+    }
+  },
+  "business-information-systems-and-management": {
+    "1": {
+      "verb": "Source, validate, use, and manage",
+      "content": "relevant and appropriate information",
+      "context": "for ethical and effective decision-making and problem-solving, applying systems thinking skills and techniques."
+    },
+    "2": {
+      "verb": "Analyse",
+      "content": "the technology needs required",
+      "context": "to support a business and liaise effectively with technology personnel for acquisition, maintenance, and business support."
+    },
+    "3": {
+      "verb": "Use",
+      "content": "basic/intermediate spreadsheet skills",
+      "context": "effectively for information management and decision-making."
+    },
+    "4": {
+      "verb": "Be able to explain",
+      "content": "the use of databases",
+      "context": "for information management and decision-making, and demonstrate a fundamental grasp of the principles of database design."
+    },
+    "5": {
+      "verb": "Assess",
+      "content": "the quality of information solutions",
+      "context": "to business problems, applying systems thinking skills and techniques."
+    }
+  },
+  "health-economics": {
+    "1": {
+      "verb": "Describe",
+      "content": "the fundamental concepts of economics.",
+      "context": ""
+    },
+    "2": {
+      "verb": "Relate",
+      "content": "economic principles",
+      "context": "to the healthcare industry."
+    },
+    "3": {
+      "verb": "Explain",
+      "content": "the economic rationale behind various health policies.",
+      "context": ""
+    },
+    "4": {
+      "verb": "Understand",
+      "content": "economic principles",
+      "context": "such as demand and supply, elasticity, market failure and regulation."
+    },
+    "5": {
+      "verb": "Understand",
+      "content": "the fundamentals of health economic evaluation, particularly cost-effectiveness analysis.",
+      "context": ""
+    }
+  },
+  "social-foundations-of-health": {
+    "1": {
+      "verb": "Analyse",
+      "content": "health narratives",
+      "context": "using the sociological imagination framework."
+    },
+    "2": {
+      "verb": "Demonstrate",
+      "content": "a critical understanding of the historical positioning of Indigenous people",
+      "context": "in Australian society."
+    },
+    "3": {
+      "verb": "Demonstrate",
+      "content": "a critical understanding of the key social and cultural determinants affecting the health of Indigenous people",
+      "context": "in Australia."
+    },
+    "4": {
+      "verb": "Apply",
+      "content": "social and cultural determinants of health frameworks",
+      "context": "to Indigenous health contexts."
+    },
+    "5": {
+      "verb": "Apply and critique",
+      "content": "theoretical and practical approaches",
+      "context": "to social and behavioural change in contemporary health contexts."
+    }
+  },
+  "building-and-managing-brands": {
+    "1": {
+      "verb": "Discuss",
+      "content": "the role of branding",
+      "context": "in creating strong brands"
+    },
+    "2": {
+      "verb": "Identify and explain",
+      "content": "strategies",
+      "context": "that build brand equity"
+    },
+    "3": {
+      "verb": "Demonstrate",
+      "content": "how knowledge of branding can be applied",
+      "context": "to marketing"
+    },
+    "4": {
+      "verb": "Display",
+      "content": "critical thinking and problem-solving skills",
+      "context": ""
+    },
+    "5": {
+      "verb": "Gain, evaluate, and synthesise",
+      "content": "information and existing knowledge",
+      "context": "from a number of sources and experiences"
+    },
+    "6": {
+      "verb": "Prepare",
+      "content": "a professional, logical and coherent brand development report",
+      "context": "within a specific context."
+    }
+  },
+  "business-operations-management": {
+    "1": {
+      "verb": "Describe",
+      "content": "the fundamentals of operations management.",
+      "context": ""
+    },
+    "2": {
+      "verb": "Apply",
+      "content": "quantitative and qualitative analysis techniques",
+      "context": "to improve understanding of operations."
+    },
+    "3": {
+      "verb": "Identify and employ",
+      "content": "appropriate operations and project management tools.",
+      "context": ""
+    },
+    "4": {
+      "verb": "Understand and develop",
+      "content": "performance metrics",
+      "context": "for improvement of operations."
+    },
+    "5": {
+      "verb": "Independently and as part of a group, effectively communicate",
+      "content": "the results of analysis of operations.",
+      "context": ""
+    }
+  },
+  "human-resource-management": {
+    "1": {
+      "verb": "Recognise and discuss",
+      "content": "the critical role that effective people management plays in building and maintaining competitive advantage",
+      "context": "in contemporary organisations."
+    },
+    "2": {
+      "verb": "Demonstrate",
+      "content": "an understanding of basic HR functions, and the theories, concepts, models and methods",
+      "context": "that inform HR practice."
+    },
+    "3": {
+      "verb": "Apply",
+      "content": "HRM concepts and technical knowledge",
+      "context": "to the analysis of HRM problems, cases and issues."
+    },
+    "4": {
+      "verb": "Write",
+      "content": "a research report",
+      "context": "that demonstrates an effective synthesis of research findings with relevant research literature."
+    },
+    "5": {
+      "verb": "Recognise and demonstrate",
+      "content": "the behaviours and attitudes required",
+      "context": "for effective teamwork."
+    }
+  },
+  "international-trade-negotiations-and-agreements": {
+    "1": {
+      "verb": "Evaluate",
+      "content": "the impacts of trade",
+      "context": "in the contemporary world by examining the roles of global institutions in multilateral trading systems, analysing the economic benefits derived from trade, or assessing the social factors affected by trade."
+    },
+    "2": {
+      "verb": "Explain",
+      "content": "the components of international trade",
+      "context": "by examining historic and contemporary examples."
+    },
+    "3": {
+      "verb": "Analyse",
+      "content": "the influence of key actors and institutions on multilateral trade,",
+      "context": "considering their roles, motivations, and impact on trade policy outcomes."
+    },
+    "4": {
+      "verb": "Critically examine",
+      "content": "the practical implementation and application of multilateral trade",
+      "context": "in real-world contexts, considering their effectiveness, challenges, and potential benefits."
+    },
+    "5": {
+      "verb": "Demonstrate",
+      "content": "effective skills",
+      "context": "in writing, research, and presentation to construct well-founded policy arguments and analyses on international trade issues."
+    }
+  },
+  "environmental-and-occupational-health": {
+    "1": {
+      "verb": "Describe",
+      "content": "the nature of environmental health hazards and the ways in which they impinge",
+      "context": "upon communities and occupational groups."
+    },
+    "2": {
+      "verb": "Outline",
+      "content": "the types of factors that influence the distribution of health disorders,",
+      "context": "within an exposed population."
+    },
+    "3": {
+      "verb": "Explain",
+      "content": "'risk'",
+      "context": "as a central concept in describing, evaluating and managing EOH problems."
+    },
+    "4": {
+      "verb": "Describe",
+      "content": "the roles and relationships of key disciplines (including epidemiology, toxicology, occupational and environmental hygiene and ergonomics)",
+      "context": "in the prevention, investigation and management of EOH problems."
+    }
+  },
+  "health-care-systems-structure-policy-and-people": {
+    "1": {
+      "verb": "Demonstrate understanding and analyse",
+      "content": "current public health issues and controversies and critique the different public policy responses to health issues",
+      "context": "within Australia and internationally."
+    },
+    "2": {
+      "verb": "Demonstrate understanding of, and describe how,",
+      "content": "the Australian health care system works.\"",
+      "context": ""
+    },
+    "3": {
+      "verb": "Review and critique",
+      "content": "public health policies and strategies.",
+      "context": ""
+    },
+    "4": {
+      "verb": "Map",
+      "content": "patient journeys",
+      "context": "through different parts of the health system, including acute care, primary care, rural health services and Indigenous health services."
+    },
+    "5": {
+      "verb": "Develop",
+      "content": "specific oral and written communications, informed by appropriate evidence,",
+      "context": "to effectively communicate health care issues and research results to policy makers."
+    }
+  },
+  "managing-conflicts-and-change": {
+    "1": {
+      "verb": "Explain",
+      "content": "the causes of conflict",
+      "context": "in organisations, and different mechanisms for conflict management and resolution."
+    },
+    "2": {
+      "verb": "Critically analyse",
+      "content": "different frameworks and methods of organisational change.",
+      "context": ""
+    },
+    "3": {
+      "verb": "Assess",
+      "content": "the major processes and practices",
+      "context": "that underlie successful and unsuccessful change."
+    },
+    "4": {
+      "verb": "Diagnose",
+      "content": "the dynamics of environmental and organisational change.",
+      "context": ""
+    },
+    "5": {
+      "verb": "Apply",
+      "content": "conflict and change management concepts and theories",
+      "context": "to real-world situations."
+    }
+  },
+  "marketing-to-the-world": {
+    "1": {
+      "verb": "Apply",
+      "content": "basic international marketing theories and concepts",
+      "context": "to understand the environment."
+    },
+    "2": {
+      "verb": "Undertake",
+      "content": "strategic business analysis",
+      "context": "in order to develop appropriate international marketing objectives and strategies."
+    },
+    "3": {
+      "verb": "Identify, analyse, and evaluate",
+      "content": "data information and evidence",
+      "context": "related to international business opportunities and threats relevant in the current world."
+    },
+    "4": {
+      "verb": "Communicate, clarify, discuss",
+      "content": "with peer audiences relevant topics",
+      "context": "in a professional setting and work in a team reflected in assessment activities."
+    },
+    "5": {
+      "verb": "Produce",
+      "content": "a report considering the marketing of a business",
+      "context": "to consumers or business customers in different cultural and international contexts with consideration of ethical conduct."
+    }
+  },
+  "systems-thinking-for-a-complex-world": {
+    "1": {
+      "verb": "Combine",
+      "content": "the elements of complexity and systems with the role of connectedness",
+      "context": "to gain a better insight into local and global issues."
+    },
+    "2": {
+      "verb": "Discriminate",
+      "content": "between the structural components of systems and how they shape system behaviour.",
+      "context": ""
+    },
+    "3": {
+      "verb": "Choose",
+      "content": "appropriate system locations",
+      "context": "to intervene when system change is required."
+    },
+    "4": {
+      "verb": "Ccompare and resolve",
+      "content": "the archetypal patterns of systems dynamics",
+      "context": "that may give rise to unintended consequences of systems interventions."
+    },
+    "5": {
+      "verb": "Propose",
+      "content": "systems interventions",
+      "context": "in an insightful way within identified boundaries."
+    },
+    "6": {
+      "verb": "Diagnose",
+      "content": "uncertain, messy systems environments and the issues",
+      "context": "that emerge from complex living systems."
+    }
+  },
+  "doing-business-in-health": {
+    "1": {
+      "verb": "Identify",
+      "content": "the key players involved",
+      "context": "in the planning, delivery and maintenance of healthcare in Australia"
+    },
+    "2": {
+      "verb": "Identify",
+      "content": "the significant issues driving the demand for healthcare",
+      "context": "including demographic, epidemiological and social factors."
+    },
+    "3": {
+      "verb": "Analyse",
+      "content": "the main problems facing the delivery of safe and sustainable healthcare",
+      "context": "for the Australian population."
+    },
+    "4": {
+      "verb": "Examine",
+      "content": "various financial, technological, governance, and social propositions",
+      "context": "to address the challenges facing the Australian healthcare system."
+    },
+    "5": {
+      "verb": "Apply",
+      "content": "a sustainable business framework",
+      "context": "to address the problems facing a mid-size health service."
+    }
+  },
+  "health-promotions-iii": {
+    "1": {
+      "verb": "Evaluate and critique",
+      "content": "major approaches",
+      "context": "to health promotion (e.g. policy, behaviour change, community engagement, advocacy and social marketing)."
+    },
+    "2": {
+      "verb": "Critically explain",
+      "content": "the historical, social and political context of major health promotion programs and theories,",
+      "context": "including the Ottawa Charter."
+    },
+    "3": {
+      "verb": "Apply",
+      "content": "major approaches to health promotion policy and theory",
+      "context": "to contemporary public health issues such as alcohol consumption, problem gambling and obesity."
+    },
+    "4": {
+      "verb": "Critically assess",
+      "content": "the applicability of major health promotion theories and strategies",
+      "context": "in vulnerable communities, including persons of low socio-economic status, Indigenous Australians, and refugees."
+    },
+    "5": {
+      "verb": "Identify and describe",
+      "content": "the key challenges facing health promotion programs",
+      "context": "in both developed and developing country context."
+    }
+  },
+  "internationalisation-of-smes": {
+    "1": {
+      "verb": "Describe",
+      "content": "the economic importance and the need for SME internationalisation",
+      "context": "in today’s globalised environment."
+    },
+    "2": {
+      "verb": "Identify and analyse",
+      "content": "the micro-foundation of SME internationalisation",
+      "context": "including attitudes, mindsets and cognitive approaches associated with exploring international opportunities."
+    },
+    "3": {
+      "verb": "Evaluate",
+      "content": "the social, political, economic, cultural and ethical challenges of the internationalisation process, and design appropriate responses",
+      "context": "to overcome these challenges."
+    },
+    "4": {
+      "verb": "Devise",
+      "content": "strategies",
+      "context": "for SMEs to acquire knowledge, partnerships, and networks for creating value internationally."
+    }
+  },
+  "knowing-what-works": {
+    "1": {
+      "verb": "Explain",
+      "content": "major evaluation approaches and their limitations",
+      "context": "for a range of health interventions."
+    },
+    "2": {
+      "verb": "Demonstrate",
+      "content": "self-awareness",
+      "context": "in relation to the knowledge and skills required for evaluation."
+    },
+    "3": {
+      "verb": "Understand",
+      "content": "basic health economic concepts,",
+      "context": "as relevant to the context of the evaluation of a program."
+    },
+    "4": {
+      "verb": "Identify",
+      "content": "data sources, data collection and data analysis processes",
+      "context": "commonly used in evaluation."
+    },
+    "5": {
+      "verb": "Design",
+      "content": "a basic evaluation plan",
+      "context": "for a health intervention, demonstrating awareness of conceptual and practical issues."
+    }
+  },
+  "marketing-communications-in-a-digital-world": {
+    "1": {
+      "verb": "Apply",
+      "content": "basic communication theories and concepts",
+      "context": "to understand the business environment for a company and understand marketing communication activities."
+    },
+    "2": {
+      "verb": "Undertake",
+      "content": "analysis",
+      "context": "to develop appropriate marketing communication objectives for a specified target market, considering a range of media and methods available to marketers."
+    },
+    "3": {
+      "verb": "Identify, analyse and evaluate",
+      "content": "data and information based on evidence",
+      "context": "to develop a relevant marketing communications brief and audit."
+    },
+    "4": {
+      "verb": "Show",
+      "content": "analysis",
+      "context": "indicating critical thinking and consideration of ethical implications."
+    }
+  },
+  "strategic-management": {
+    "1": {
+      "verb": "Critically analyse",
+      "content": "the internal and external environments",
+      "context": "in which businesses operate and assess their significance for future initiatives."
+    },
+    "2": {
+      "verb": "Apply",
+      "content": "understanding of the theories, concepts and tools",
+      "context": "that support strategic management in organisations."
+    },
+    "3": {
+      "verb": "Individually and collaboratively evaluate and synthesise",
+      "content": "information and existing knowledge",
+      "context": "from numerous sources and experiences."
+    },
+    "4": {
+      "verb": "Apply",
+      "content": "appropriate tools, theories and concepts",
+      "context": "to analyse strategic issues in organizations and to develop potential implementation options."
+    }
+  },
   "corporate-responsibility-for-global-business": {
     "1": {
       "verb": "Apply",
       "content": "critical and analytical thinking skills",
       "context": "to problems and dilemmas in global corporate responsibility."
+    },
+    "2": {
+      "verb": "Develop",
+      "content": "applied research skills",
+      "context": "to address a practical problem in global corporate responsibility, specifically through problem framing, literature research, data collection, analysis and interpretation, and the formulation of managerial recommendations."
+    },
+    "3": {
+      "verb": "Engage in and contribute",
+      "content": "to online discussions",
+      "context": "to foster understanding and application of team skills and collaborative practices within the context of global corporate responsibility."
+    },
+    "4": {
+      "verb": "Synthesise",
+      "content": "knowledge and skills",
+      "context": "from international business, accounting, finance, marketing, and management to inform decisions and strategies in corporate responsibility."
+    },
+    "5": {
+      "verb": "Develop",
+      "content": "argumentation skills",
+      "context": "within contemporary debates in global corporate responsibility, such as the shareholder-stakeholder debate, strategic CSR, environmental and social dumping, social business, and social entrepreneurship."
+    },
+    "6": {
+      "verb": "Understand",
+      "content": "the conceptual foundations in the field of corporate responsibility",
+      "context": "and comprehend the complexity of corporate responsibility for global business."
+    }
+  },
+  "health-technology-assessment": {
+    "1": {
+      "verb": "Distinguish",
+      "content": "between major approaches",
+      "context": "to health technology assessment, as appropriate to different policy and health service contexts."
+    },
+    "2": {
+      "verb": "Conduct",
+      "content": "basic systematic searching",
+      "context": "for evidence on the safety, effectiveness and cost-effectiveness of a health technology."
+    },
+    "3": {
+      "verb": "Conduct",
+      "content": "basic critical appraisal of evidence",
+      "context": "on a health technology."
+    },
+    "4": {
+      "verb": "Demonstrate",
+      "content": "how evidence on health technologies is synthesised",
+      "context": "for policy makers."
+    },
+    "5": {
+      "verb": "Recognise",
+      "content": "the impact of ethical issues, and the importance of stakeholder involvement - including patient and public engagement -",
+      "context": "in decisions around access to, and funding of, health technologies."
+    }
+  },
+  "management-challenges-in-health": {
+    "1": {
+      "verb": "Apply",
+      "content": "core principles and approaches for designing and managing systems",
+      "context": "to health service delivery."
+    },
+    "2": {
+      "verb": "Use",
+      "content": "appropriate frameworks and tools",
+      "context": "to critique service delivery models in the broader healthcare context."
+    },
+    "3": {
+      "verb": "Analyse",
+      "content": "a healthcare transformation strategy",
+      "context": "for a healthcare organisation."
+    },
+    "4": {
+      "verb": "Apply",
+      "content": "inter-professional communication, collaboration and teamwork skills",
+      "context": "to a healthcare management problem."
+    }
+  },
+  "managing-across-cultures": {
+    "1": {
+      "verb": "Critically analyse",
+      "content": "the drivers and consequences (political, economic, socio-cultural, technological, legal and ecological) of globalisation, its impact on specific regions and the emerging concerns about its influences on countries around the world",
+      "context": ""
+    },
+    "2": {
+      "verb": "Understand and appreciate",
+      "content": "the need for ethics and social responsibility",
+      "context": "in international management, and the growing pressures on firms to act in an ethically and socially responsible manner in their global business operations."
+    },
+    "3": {
+      "verb": "Compare",
+      "content": "different theoretical approaches to the concept of culture",
+      "context": "(at national, regional and organisational levels) and implications of these differences for international and cross-cultural managers."
+    },
+    "4": {
+      "verb": "Apply",
+      "content": "theories of culture and management",
+      "context": "to address the challenges of managing individuals, groups and organisations in an increasingly diverse global context."
+    },
+    "5": {
+      "verb": "Integrate and apply",
+      "content": "the basic elements of international strategic management, including the pressures and cost/benefits of strategies",
+      "context": "that emphasise global integration versus local adaptation; evaluate the specialised strategies required for emerging economies and for international new ventures."
+    },
+    "6": {
+      "verb": "Compare and evaluate",
+      "content": "practices related to the management, motivation and leading of employees",
+      "context": "in an international and cross-cultural context"
+    }
+  },
+  "echallenge": {
+    "1": {
+      "verb": "Identify and evaluated",
+      "content": "a potential entrepreneurial or change management opportunity",
+      "context": "using a systematic process."
+    },
+    "2": {
+      "verb": "Determine",
+      "content": "a practical resourcing strategy",
+      "context": "to exploit the opportunity in an innovative manner."
+    },
+    "3": {
+      "verb": "Build",
+      "content": "an effective entrepreneurial team",
+      "context": "to develop strategies to exploit the opportunity."
+    },
+    "4": {
+      "verb": "Communicate and present",
+      "content": "the new entrepreneurial venture",
+      "context": "to relevant stakeholders, including investors.\""
+    },
+    "5": {
+      "verb": "Replicate",
+      "content": "the process of assessing the viability of entrepreneurial opportunities",
+      "context": "for future endeavours."
     }
   }
 }

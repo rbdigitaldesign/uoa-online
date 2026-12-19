@@ -55,9 +55,9 @@ layout: base.njk
       {%-for item in CLOs -%}
       {%- set parts = anatomy[loop.index] if anatomy else false -%}
       {%- if parts -%}
-      <li class="clo-anatomy" tabindex="0" aria-label="CLO {{ loop.index }}: {{ item }} Verb: {{ parts.verb }}. Content: {{ parts.content }}. Context: {{ parts.context }}">
+      <li class="clo-anatomy" tabindex="0" aria-label="CLO {{ loop.index }}: {{ item }} Verb: {{ parts.verb }}. Content: {{ parts.content }}.{% if parts.context %} Context: {{ parts.context }}{% endif %}">
         <span class="clo-code" aria-hidden="true">CLO {{ loop.index }}</span>
-        <span class="clo-text" aria-hidden="true"><span class="clo-part clo-part-verb clo-verb" data-label="Verb">{{ parts.verb }}</span> <span class="clo-part clo-part-content" data-label="Content">{{ parts.content }}</span> <span class="clo-part clo-part-context" data-label="Context">{{ parts.context }}</span></span>
+        <span class="clo-text" aria-hidden="true"><span class="clo-part clo-part-verb clo-verb" data-label="Verb">{{ parts.verb }}</span> <span class="clo-part clo-part-content" data-label="Content">{{ parts.content }}</span>{% if parts.context %} <span class="clo-part clo-part-context" data-label="Context">{{ parts.context }}</span>{% endif %}</span>
       </li>
       {%- else -%}
       {%- set clo = item | cloSplit -%}
@@ -468,25 +468,4 @@ document.addEventListener('keydown', function(e) {
 })();
 </script>
 
-<script>
-(function () {
-  /* CLO anatomy: hover on desktop, tap on touch screens, Enter/Space from the keyboard */
-  var items = document.querySelectorAll('li.clo-anatomy');
-  if (!items.length) return;
-  function toggle(li, force) {
-    var open = typeof force === 'boolean' ? force : !li.classList.contains('is-open');
-    items.forEach(function (x) { if (x !== li) x.classList.remove('is-open'); });
-    li.classList.toggle('is-open', open);
-  }
-  items.forEach(function (li) {
-    li.addEventListener('click', function () { toggle(li); });
-    li.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(li); }
-      if (e.key === 'Escape') toggle(li, false);
-    });
-  });
-  document.addEventListener('click', function (e) {
-    if (!e.target.closest('li.clo-anatomy')) items.forEach(function (x) { x.classList.remove('is-open'); });
-  });
-})();
-</script>
+
