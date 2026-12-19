@@ -20,6 +20,10 @@ layout: base.njk
 </header>
 
 <main class="course">
+  <div class="course-details">
+    <h3 class="label">Course Description</h3>
+    <p>{{ Description | nl2br |safe }}</p>
+
   <div class="course-team">
     <h3 class="label">The people behind this course</h3>
     <ul  class="development-team">
@@ -40,9 +44,6 @@ layout: base.njk
     </ul>
   </div>
 
-  <div class="course-details">
-    <h3 class="label">Course Description</h3>
-    <p>{{ Description | nl2br |safe }}</p>
 
     <h3 class="label">Learning Outcomes</h3>
     <p class="clo-stem">On successful completion of this course, students will be able to:</p>

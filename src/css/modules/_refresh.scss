@@ -1186,9 +1186,7 @@ ol.clos {
 /* ---------- Course page: people first ---------- */
 
 main .course-team {
-   grid-column: 3/5;
-   padding: 1.5rem 2ch;
-   border-bottom: 4px solid;
+   margin: 2em 0 0;
 
    .label { margin-top: 0; }
 
@@ -1234,8 +1232,6 @@ main .course-team {
 
 @media (max-width: 800px) {
    main .course-team {
-      grid-column: 2 / 3 !important;
-      padding: 1.25rem 0;
 
       ul.development-team {
          grid-template-columns: 1fr 1fr;
