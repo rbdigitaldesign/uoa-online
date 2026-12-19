@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718449185" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718799358" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -83,9 +83,12 @@
     <p>This course provides students with an in-depth exploration of corporate social responsibility and performance. Students will engage in the shareholder-stakeholder debate, the role of corporate governance in global business, the ethical foundations of corporate social responsibility, the strategic implementation of corporate social responsibility and the associated challenges. The course explores social entrepreneurship and social business worldwide.<br />
 </p>
 
-    <h3 class="label">Learning Outcomes</h3>
-    <p class="clo-stem">On successful completion of this course, students will be able to:</p>
-    <ol class="clos"><li><span class="clo-code">CLO 1</span><span class="clo-text"><strong class="clo-verb">Apply</strong> critical and analytical thinking skills to problems and dilemmas in global corporate responsibility.</span></li><li><span class="clo-code">CLO 2</span><span class="clo-text"><strong class="clo-verb">Develop</strong> applied research skills to address a practical problem in global corporate responsibility, specifically through problem framing, literature research, data collection, analysis and interpretation, and the formulation of managerial recommendations.</span></li><li><span class="clo-code">CLO 3</span><span class="clo-text"><strong class="clo-verb">Engage</strong> in and contribute to online discussions to foster understanding and application of team skills and collaborative practices within the context of global corporate responsibility.</span></li><li><span class="clo-code">CLO 4</span><span class="clo-text"><strong class="clo-verb">Synthesise</strong> knowledge and skills from international business, accounting, finance, marketing, and management to inform decisions and strategies in corporate responsibility.</span></li><li><span class="clo-code">CLO 5</span><span class="clo-text"><strong class="clo-verb">Develop</strong> argumentation skills within contemporary debates in global corporate responsibility, such as the shareholder-stakeholder debate, strategic CSR, environmental and social dumping, social business, and social entrepreneurship.</span></li><li><span class="clo-code">CLO 6</span><span class="clo-text"><strong class="clo-verb">Understand</strong> the conceptual foundations in the field of corporate responsibility and comprehend the complexity of corporate responsibility for global business.</span></li></ol>
+    <h3 class="label">Learning Outcomes</h3><p class="clo-stem">On successful completion of this course, students will be able to:</p>
+    <p class="clo-hint"><span class="clo-hint-hover">Hover over</span><span class="clo-hint-tap">Tap</span> an outcome to see how it's built: the <span class="clo-key clo-key-verb">verb</span>, the <span class="clo-key clo-key-content">content</span> and the <span class="clo-key clo-key-context">context</span>.</p>
+    <ol class="clos"><li class="clo-anatomy" tabindex="0" aria-label="CLO 1: Apply critical and analytical thinking skills to problems and dilemmas in global corporate responsibility. Verb: Apply. Content: critical and analytical thinking skills. Context: to problems and dilemmas in global corporate responsibility.">
+        <span class="clo-code" aria-hidden="true">CLO 1</span>
+        <span class="clo-text" aria-hidden="true"><span class="clo-part clo-part-verb clo-verb" data-label="Verb">Apply</span> <span class="clo-part clo-part-content" data-label="Content">critical and analytical thinking skills</span> <span class="clo-part clo-part-context" data-label="Context">to problems and dilemmas in global corporate responsibility.</span></span>
+      </li><li><span class="clo-code">CLO 2</span><span class="clo-text"><strong class="clo-verb">Develop</strong> applied research skills to address a practical problem in global corporate responsibility, specifically through problem framing, literature research, data collection, analysis and interpretation, and the formulation of managerial recommendations.</span></li><li><span class="clo-code">CLO 3</span><span class="clo-text"><strong class="clo-verb">Engage</strong> in and contribute to online discussions to foster understanding and application of team skills and collaborative practices within the context of global corporate responsibility.</span></li><li><span class="clo-code">CLO 4</span><span class="clo-text"><strong class="clo-verb">Synthesise</strong> knowledge and skills from international business, accounting, finance, marketing, and management to inform decisions and strategies in corporate responsibility.</span></li><li><span class="clo-code">CLO 5</span><span class="clo-text"><strong class="clo-verb">Develop</strong> argumentation skills within contemporary debates in global corporate responsibility, such as the shareholder-stakeholder debate, strategic CSR, environmental and social dumping, social business, and social entrepreneurship.</span></li><li><span class="clo-code">CLO 6</span><span class="clo-text"><strong class="clo-verb">Understand</strong> the conceptual foundations in the field of corporate responsibility and comprehend the complexity of corporate responsibility for global business.</span></li></ol>
     <aside class="vote-card" id="vote-d6" data-decision="d6" data-labels='{&quot;proposed&quot;:&quot;Use the suggested design&quot;,&quot;original&quot;:&quot;Keep the current design&quot;,&quot;different&quot;:&quot;Something different&quot;,&quot;none&quot;:&quot;No preference&quot;}' aria-labelledby="vote-d6-title">
   <div class="vote-head">
     <span class="vote-step">Design question 6 of 15</span>
@@ -708,6 +711,29 @@ document.addEventListener('keydown', function(e) {
         location.href = ref.href;
       }
     } catch (err) {}
+  });
+})();
+</script>
+
+<script>
+(function () {
+  /* CLO anatomy: hover on desktop, tap on touch screens, Enter/Space from the keyboard */
+  var items = document.querySelectorAll('li.clo-anatomy');
+  if (!items.length) return;
+  function toggle(li, force) {
+    var open = typeof force === 'boolean' ? force : !li.classList.contains('is-open');
+    items.forEach(function (x) { if (x !== li) x.classList.remove('is-open'); });
+    li.classList.toggle('is-open', open);
+  }
+  items.forEach(function (li) {
+    li.addEventListener('click', function () { toggle(li); });
+    li.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(li); }
+      if (e.key === 'Escape') toggle(li, false);
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('li.clo-anatomy')) items.forEach(function (x) { x.classList.remove('is-open'); });
   });
 })();
 </script>

@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718449185" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718799358" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -88,8 +88,7 @@
     <p>In today's world, good decision-making relies on data and data analysis. This course helps students develop the understanding that they will need to make informed decisions using data and to communicate the results effectively. The course introduces students in business, economics, and related disciplines to the essential concepts, tools, and methods of statistics. The focus of the course is on concepts, reasoning, interpretation and thinking rather than computation, formulae and theory. The course covers two main branches of statistics: descriptive statistics and inferential statistics. At the end of the course, students will know how to use statistics, the limitations of statistical inference and the ethics of data analysis and statistics.<br />
 </p>
 
-    <h3 class="label">Learning Outcomes</h3>
-    <p class="clo-stem">On successful completion of this course, students will be able to:</p>
+    <h3 class="label">Learning Outcomes</h3><p class="clo-stem">On successful completion of this course, students will be able to:</p>
     <ol class="clos"><li><span class="clo-code">CLO 1</span><span class="clo-text"><strong class="clo-verb">Apply</strong> correctly a variety of statistical techniques, both descriptive and inferential.</span></li><li><span class="clo-code">CLO 2</span><span class="clo-text"><strong class="clo-verb">Interpret,</strong> in plain language, the application and outcomes of statistical techniques.</span></li><li><span class="clo-code">CLO 3</span><span class="clo-text"><strong class="clo-verb">Interpret</strong> computer output and use it to solve problems.</span></li><li><span class="clo-code">CLO 4</span><span class="clo-text"><strong class="clo-verb">Recognise</strong> inappropriate use or interpretation of statistics in other courses, in the media and in life in general and comment critically on the appropriateness of this use of statistics.</span></li></ol>
     <aside class="vote-card" id="vote-d6" data-decision="d6" data-labels='{&quot;proposed&quot;:&quot;Use the suggested design&quot;,&quot;original&quot;:&quot;Keep the current design&quot;,&quot;different&quot;:&quot;Something different&quot;,&quot;none&quot;:&quot;No preference&quot;}' aria-labelledby="vote-d6-title">
   <div class="vote-head">
@@ -696,6 +695,29 @@ document.addEventListener('keydown', function(e) {
         location.href = ref.href;
       }
     } catch (err) {}
+  });
+})();
+</script>
+
+<script>
+(function () {
+  /* CLO anatomy: hover on desktop, tap on touch screens, Enter/Space from the keyboard */
+  var items = document.querySelectorAll('li.clo-anatomy');
+  if (!items.length) return;
+  function toggle(li, force) {
+    var open = typeof force === 'boolean' ? force : !li.classList.contains('is-open');
+    items.forEach(function (x) { if (x !== li) x.classList.remove('is-open'); });
+    li.classList.toggle('is-open', open);
+  }
+  items.forEach(function (li) {
+    li.addEventListener('click', function () { toggle(li); });
+    li.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(li); }
+      if (e.key === 'Escape') toggle(li, false);
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('li.clo-anatomy')) items.forEach(function (x) { x.classList.remove('is-open'); });
   });
 })();
 </script>

@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718449185" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718799358" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -83,8 +83,7 @@
     <p>This course explores approaches to managing workplace conflict and change. Students will reflect upon and develop their own conflict management skills, and practice analysing the conflict management and negotiation skills of others. The course will consider theory and research, as well as practical management tools and techniques for addressing conflict and change. Students will apply these skills and techniques to case studies and real-world scenarios in order to critically assess successful change proposals and change implementation practices.<br />
 </p>
 
-    <h3 class="label">Learning Outcomes</h3>
-    <p class="clo-stem">On successful completion of this course, students will be able to:</p>
+    <h3 class="label">Learning Outcomes</h3><p class="clo-stem">On successful completion of this course, students will be able to:</p>
     <ol class="clos"><li><span class="clo-code">CLO 1</span><span class="clo-text"><strong class="clo-verb">Explain</strong> the causes of conflict in organisations, and different mechanisms for conflict management and resolution.</span></li><li><span class="clo-code">CLO 2</span><span class="clo-text"><strong class="clo-verb">Critically analyse</strong> different frameworks and methods of organisational change.</span></li><li><span class="clo-code">CLO 3</span><span class="clo-text"><strong class="clo-verb">Assess</strong> the major processes and practices that underlie successful and unsuccessful change.</span></li><li><span class="clo-code">CLO 4</span><span class="clo-text"><strong class="clo-verb">Diagnose</strong> the dynamics of environmental and organisational change.</span></li><li><span class="clo-code">CLO 5</span><span class="clo-text"><strong class="clo-verb">Apply</strong> conflict and change management concepts and theories to real-world situations.</span></li></ol>
     <aside class="vote-card" id="vote-d6" data-decision="d6" data-labels='{&quot;proposed&quot;:&quot;Use the suggested design&quot;,&quot;original&quot;:&quot;Keep the current design&quot;,&quot;different&quot;:&quot;Something different&quot;,&quot;none&quot;:&quot;No preference&quot;}' aria-labelledby="vote-d6-title">
   <div class="vote-head">
@@ -583,6 +582,29 @@ document.addEventListener('keydown', function(e) {
         location.href = ref.href;
       }
     } catch (err) {}
+  });
+})();
+</script>
+
+<script>
+(function () {
+  /* CLO anatomy: hover on desktop, tap on touch screens, Enter/Space from the keyboard */
+  var items = document.querySelectorAll('li.clo-anatomy');
+  if (!items.length) return;
+  function toggle(li, force) {
+    var open = typeof force === 'boolean' ? force : !li.classList.contains('is-open');
+    items.forEach(function (x) { if (x !== li) x.classList.remove('is-open'); });
+    li.classList.toggle('is-open', open);
+  }
+  items.forEach(function (li) {
+    li.addEventListener('click', function () { toggle(li); });
+    li.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(li); }
+      if (e.key === 'Escape') toggle(li, false);
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('li.clo-anatomy')) items.forEach(function (x) { x.classList.remove('is-open'); });
   });
 })();
 </script>

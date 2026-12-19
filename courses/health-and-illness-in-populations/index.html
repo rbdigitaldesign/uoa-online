@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718449185" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718799358" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -108,8 +108,7 @@
     <p>Health and Illness in Populations introduces students to a population-based view of health. It draws on a range of disciplines that focus on the health of populations, including epidemiology, health promotion and disease prevention, history, politics, and ethics. The course invites students to develop a critical view of what constitutes public health issues, how they are measured, and potential responses to improve population health.<br />
 </p>
 
-    <h3 class="label">Learning Outcomes</h3>
-    <p class="clo-stem">On successful completion of this course, students will be able to:</p>
+    <h3 class="label">Learning Outcomes</h3><p class="clo-stem">On successful completion of this course, students will be able to:</p>
     <ol class="clos"><li><span class="clo-code">CLO 1</span><span class="clo-text"><strong class="clo-verb">Identify</strong> major causes of morbidity (sickness) and mortality (deaths) in Australia and globally.</span></li><li><span class="clo-code">CLO 2</span><span class="clo-text"><strong class="clo-verb">Describe</strong> public health problems and how they are measured using basic epidemiological terminology and calculations.</span></li><li><span class="clo-code">CLO 3</span><span class="clo-text"><strong class="clo-verb">Evaluate</strong> how social determinants and other risk factors for communicable and chronic disease influence personal and population health.</span></li><li><span class="clo-code">CLO 4</span><span class="clo-text"><strong class="clo-verb">Describe</strong> the basic principles and salient features of health promotion and disease prevention to improve population health.</span></li><li><span class="clo-code">CLO 5</span><span class="clo-text"><strong class="clo-verb">Evaluate</strong> the roles and functions of policies and diverse stakeholders, including in government departments and health systems, in defining, influencing and responding to public health issues.</span></li><li><span class="clo-code">CLO 6</span><span class="clo-text"><strong class="clo-verb">Identify</strong> ethical and economic issues associated with policies and interventions aimed at improving health.</span></li><li><span class="clo-code">CLO 7</span><span class="clo-text"><strong class="clo-verb">Identify,</strong> critique, synthesise, report and reference appropriate public health literature.</span></li><li><span class="clo-code">CLO 8</span><span class="clo-text"><strong class="clo-verb">Participate</strong> constructively, as an individual or within groups, in learning activities.</span></li></ol>
     <aside class="vote-card" id="vote-d6" data-decision="d6" data-labels='{&quot;proposed&quot;:&quot;Use the suggested design&quot;,&quot;original&quot;:&quot;Keep the current design&quot;,&quot;different&quot;:&quot;Something different&quot;,&quot;none&quot;:&quot;No preference&quot;}' aria-labelledby="vote-d6-title">
   <div class="vote-head">
@@ -591,6 +590,29 @@ document.addEventListener('keydown', function(e) {
         location.href = ref.href;
       }
     } catch (err) {}
+  });
+})();
+</script>
+
+<script>
+(function () {
+  /* CLO anatomy: hover on desktop, tap on touch screens, Enter/Space from the keyboard */
+  var items = document.querySelectorAll('li.clo-anatomy');
+  if (!items.length) return;
+  function toggle(li, force) {
+    var open = typeof force === 'boolean' ? force : !li.classList.contains('is-open');
+    items.forEach(function (x) { if (x !== li) x.classList.remove('is-open'); });
+    li.classList.toggle('is-open', open);
+  }
+  items.forEach(function (li) {
+    li.addEventListener('click', function () { toggle(li); });
+    li.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(li); }
+      if (e.key === 'Escape') toggle(li, false);
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('li.clo-anatomy')) items.forEach(function (x) { x.classList.remove('is-open'); });
   });
 })();
 </script>

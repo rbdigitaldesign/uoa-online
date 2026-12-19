@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718449185" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718799358" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -98,8 +98,7 @@
     <p>This course uses a life-cycle perspective of a firm to develop an understanding of the interrelated nature of the different business disciplines required to establish and grow a business successfully. Using an online business simulation game, student groups compete to grow a business in a virtual world while learning about the roles of entrepreneurship, strategy, marketing, finance, business structures, management, accounting, taxation, and exit and succession planning. The course will appeal to those interested in starting their own business, as well as to those intending to become business advisers, leaders, or policymakers.<br />
 </p>
 
-    <h3 class="label">Learning Outcomes</h3>
-    <p class="clo-stem">On successful completion of this course, students will be able to:</p>
+    <h3 class="label">Learning Outcomes</h3><p class="clo-stem">On successful completion of this course, students will be able to:</p>
     <ol class="clos"><li><span class="clo-code">CLO 1</span><span class="clo-text"><strong class="clo-verb">Describe</strong> the different stages of the lifecycle of a business and explain the role and interrelated nature of the major business disciplines (entrepreneurship, strategy, marketing, finance, accounting, management &amp; law) required to lead a business through its lifecycle stages.</span></li><li><span class="clo-code">CLO 2</span><span class="clo-text"><strong class="clo-verb">Apply</strong> concepts from the major business disciplines, analyse information and make decisions holistically to lead a business through its lifecycle stages.</span></li><li><span class="clo-code">CLO 3</span><span class="clo-text"><strong class="clo-verb">Reflect</strong> on the interpersonal skills and processes required to work effectively in a team environment.</span></li></ol>
     <aside class="vote-card" id="vote-d6" data-decision="d6" data-labels='{&quot;proposed&quot;:&quot;Use the suggested design&quot;,&quot;original&quot;:&quot;Keep the current design&quot;,&quot;different&quot;:&quot;Something different&quot;,&quot;none&quot;:&quot;No preference&quot;}' aria-labelledby="vote-d6-title">
   <div class="vote-head">
@@ -597,6 +596,29 @@ document.addEventListener('keydown', function(e) {
         location.href = ref.href;
       }
     } catch (err) {}
+  });
+})();
+</script>
+
+<script>
+(function () {
+  /* CLO anatomy: hover on desktop, tap on touch screens, Enter/Space from the keyboard */
+  var items = document.querySelectorAll('li.clo-anatomy');
+  if (!items.length) return;
+  function toggle(li, force) {
+    var open = typeof force === 'boolean' ? force : !li.classList.contains('is-open');
+    items.forEach(function (x) { if (x !== li) x.classList.remove('is-open'); });
+    li.classList.toggle('is-open', open);
+  }
+  items.forEach(function (li) {
+    li.addEventListener('click', function () { toggle(li); });
+    li.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(li); }
+      if (e.key === 'Escape') toggle(li, false);
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('li.clo-anatomy')) items.forEach(function (x) { x.classList.remove('is-open'); });
   });
 })();
 </script>

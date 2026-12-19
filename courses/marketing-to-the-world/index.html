@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718449185" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718799358" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -83,8 +83,7 @@
     <p>International marketing is a rapidly growing area within the disciplines of marketing and international business. Central to international marketing is the response of international rather than domestic buyers in the marketing environment, the types of decisions that are most feasible, and the information required for decision-making. During this course, the student will gain insights into the pressures created by the international economic, political, legal and cultural environmental influences on marketing planning. This course will enable students to learn the analytical skills required to develop international marketing plans and develop the marketing mix elements in the international environment.<br />
 </p>
 
-    <h3 class="label">Learning Outcomes</h3>
-    <p class="clo-stem">On successful completion of this course, students will be able to:</p>
+    <h3 class="label">Learning Outcomes</h3><p class="clo-stem">On successful completion of this course, students will be able to:</p>
     <ol class="clos"><li><span class="clo-code">CLO 1</span><span class="clo-text"><strong class="clo-verb">Apply</strong> basic international marketing theories and concepts to understand the environment.</span></li><li><span class="clo-code">CLO 2</span><span class="clo-text"><strong class="clo-verb">Undertake</strong> strategic business analysis in order to develop appropriate international marketing objectives and strategies.</span></li><li><span class="clo-code">CLO 3</span><span class="clo-text"><strong class="clo-verb">Identify,</strong> analyse, and evaluate data information and evidence related to international business opportunities and threats relevant in the current world.</span></li><li><span class="clo-code">CLO 4</span><span class="clo-text"><strong class="clo-verb">Communicate,</strong> clarify, discuss with peer audiences relevant topics in a professional setting and work in a team reflected in assessment activities.</span></li><li><span class="clo-code">CLO 5</span><span class="clo-text"><strong class="clo-verb">Produce</strong> a report considering the marketing of a business to consumers or business customers in different cultural and international contexts with consideration of ethical conduct.</span></li></ol>
     <aside class="vote-card" id="vote-d6" data-decision="d6" data-labels='{&quot;proposed&quot;:&quot;Use the suggested design&quot;,&quot;original&quot;:&quot;Keep the current design&quot;,&quot;different&quot;:&quot;Something different&quot;,&quot;none&quot;:&quot;No preference&quot;}' aria-labelledby="vote-d6-title">
   <div class="vote-head">
@@ -596,6 +595,29 @@ document.addEventListener('keydown', function(e) {
         location.href = ref.href;
       }
     } catch (err) {}
+  });
+})();
+</script>
+
+<script>
+(function () {
+  /* CLO anatomy: hover on desktop, tap on touch screens, Enter/Space from the keyboard */
+  var items = document.querySelectorAll('li.clo-anatomy');
+  if (!items.length) return;
+  function toggle(li, force) {
+    var open = typeof force === 'boolean' ? force : !li.classList.contains('is-open');
+    items.forEach(function (x) { if (x !== li) x.classList.remove('is-open'); });
+    li.classList.toggle('is-open', open);
+  }
+  items.forEach(function (li) {
+    li.addEventListener('click', function () { toggle(li); });
+    li.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(li); }
+      if (e.key === 'Escape') toggle(li, false);
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('li.clo-anatomy')) items.forEach(function (x) { x.classList.remove('is-open'); });
   });
 })();
 </script>

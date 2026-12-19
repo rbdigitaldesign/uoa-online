@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718449185" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718799358" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -93,8 +93,7 @@
     <p>Systematically assessing the viability of your ideas is an integral requirement for any career path - not only for those embarking an entrepreneurial career. The eChallenge is a course designed to offer students a chance to develop ideas based on their experience, develop innovative solutions using creative strategies, test ideas by interacting with customers, mentors, and industry practitioners, and finally pitch their ideas to an audience. The course is the first step into entrepreneurship for many who have gone on to great entrepreneurial endeavours, as well as an enriching personal learning experience for all.<br />
 </p>
 
-    <h3 class="label">Learning Outcomes</h3>
-    <p class="clo-stem">On successful completion of this course, students will be able to:</p>
+    <h3 class="label">Learning Outcomes</h3><p class="clo-stem">On successful completion of this course, students will be able to:</p>
     <ol class="clos"><li><span class="clo-code">CLO 1</span><span class="clo-text"><strong class="clo-verb">Identify</strong> and evaluated a potential entrepreneurial or change management opportunity using a systematic process.</span></li><li><span class="clo-code">CLO 2</span><span class="clo-text"><strong class="clo-verb">Determine</strong> a practical resourcing strategy to exploit the opportunity in an innovative manner.</span></li><li><span class="clo-code">CLO 3</span><span class="clo-text"><strong class="clo-verb">Build</strong> an effective entrepreneurial team to develop strategies to exploit the opportunity.</span></li><li><span class="clo-code">CLO 4</span><span class="clo-text"><strong class="clo-verb">Communicate</strong> and present the new entrepreneurial venture to relevant stakeholders, including investors.&quot;</span></li><li><span class="clo-code">CLO 5</span><span class="clo-text"><strong class="clo-verb">Replicate</strong> the process of assessing the viability of entrepreneurial opportunities for future endeavours.</span></li></ol>
     <aside class="vote-card" id="vote-d6" data-decision="d6" data-labels='{&quot;proposed&quot;:&quot;Use the suggested design&quot;,&quot;original&quot;:&quot;Keep the current design&quot;,&quot;different&quot;:&quot;Something different&quot;,&quot;none&quot;:&quot;No preference&quot;}' aria-labelledby="vote-d6-title">
   <div class="vote-head">
@@ -521,6 +520,29 @@ document.addEventListener('keydown', function(e) {
         location.href = ref.href;
       }
     } catch (err) {}
+  });
+})();
+</script>
+
+<script>
+(function () {
+  /* CLO anatomy: hover on desktop, tap on touch screens, Enter/Space from the keyboard */
+  var items = document.querySelectorAll('li.clo-anatomy');
+  if (!items.length) return;
+  function toggle(li, force) {
+    var open = typeof force === 'boolean' ? force : !li.classList.contains('is-open');
+    items.forEach(function (x) { if (x !== li) x.classList.remove('is-open'); });
+    li.classList.toggle('is-open', open);
+  }
+  items.forEach(function (li) {
+    li.addEventListener('click', function () { toggle(li); });
+    li.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(li); }
+      if (e.key === 'Escape') toggle(li, false);
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('li.clo-anatomy')) items.forEach(function (x) { x.classList.remove('is-open'); });
   });
 })();
 </script>

@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718449185" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718799358" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -93,8 +93,7 @@
     <p>Business Information Systems and Management is a foundation subject that provides an overview of the critical aspects of Information Management and Information Systems required in all businesses in the 21st century. While primarily a business course, the course will consider the technical aspects necessary to liaise meaningfully with IT departments and personnel. The course's focus will be on leveraging technology for business purposes. The subject covers fundamental information management skills and focuses on using information to make business decisions and solve business problems.<br />
 </p>
 
-    <h3 class="label">Learning Outcomes</h3>
-    <p class="clo-stem">On successful completion of this course, students will be able to:</p>
+    <h3 class="label">Learning Outcomes</h3><p class="clo-stem">On successful completion of this course, students will be able to:</p>
     <ol class="clos"><li><span class="clo-code">CLO 1</span><span class="clo-text"><strong class="clo-verb">Source,</strong> validate, use, and manage relevant and appropriate information for ethical and effective decision-making and problem-solving, applying systems thinking skills and techniques.</span></li><li><span class="clo-code">CLO 2</span><span class="clo-text"><strong class="clo-verb">Analyse</strong> the technology needs required to support a business and liaise effectively with technology personnel for acquisition, maintenance, and business support.</span></li><li><span class="clo-code">CLO 3</span><span class="clo-text"><strong class="clo-verb">Use</strong> basic/intermediate spreadsheet skills effectively for information management and decision-making.</span></li><li><span class="clo-code">CLO 4</span><span class="clo-text"><strong class="clo-verb">Be</strong> able to explain the use of databases for information management and decision-making, and demonstrate a fundamental grasp of the principles of database design.</span></li><li><span class="clo-code">CLO 5</span><span class="clo-text"><strong class="clo-verb">Assess</strong> the quality of information solutions to business problems, applying systems thinking skills and techniques.</span></li></ol>
     <aside class="vote-card" id="vote-d6" data-decision="d6" data-labels='{&quot;proposed&quot;:&quot;Use the suggested design&quot;,&quot;original&quot;:&quot;Keep the current design&quot;,&quot;different&quot;:&quot;Something different&quot;,&quot;none&quot;:&quot;No preference&quot;}' aria-labelledby="vote-d6-title">
   <div class="vote-head">
@@ -517,6 +516,29 @@ document.addEventListener('keydown', function(e) {
         location.href = ref.href;
       }
     } catch (err) {}
+  });
+})();
+</script>
+
+<script>
+(function () {
+  /* CLO anatomy: hover on desktop, tap on touch screens, Enter/Space from the keyboard */
+  var items = document.querySelectorAll('li.clo-anatomy');
+  if (!items.length) return;
+  function toggle(li, force) {
+    var open = typeof force === 'boolean' ? force : !li.classList.contains('is-open');
+    items.forEach(function (x) { if (x !== li) x.classList.remove('is-open'); });
+    li.classList.toggle('is-open', open);
+  }
+  items.forEach(function (li) {
+    li.addEventListener('click', function () { toggle(li); });
+    li.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(li); }
+      if (e.key === 'Escape') toggle(li, false);
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('li.clo-anatomy')) items.forEach(function (x) { x.classList.remove('is-open'); });
   });
 })();
 </script>

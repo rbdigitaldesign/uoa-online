@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718449185" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797718799358" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -83,8 +83,7 @@
     <p>In this course, students will develop their understanding of the fundamental principles, skills and practices required for international management. The course focuses on the foundations of international management, the role of culture, cross-cultural communication and negotiations, strategies and structures, and international human resource management. The course will focus on appropriate theory and aim to provide opportunities for the practical application of the main concepts covered.<br />
 </p>
 
-    <h3 class="label">Learning Outcomes</h3>
-    <p class="clo-stem">On successful completion of this course, students will be able to:</p>
+    <h3 class="label">Learning Outcomes</h3><p class="clo-stem">On successful completion of this course, students will be able to:</p>
     <ol class="clos"><li><span class="clo-code">CLO 1</span><span class="clo-text"><strong class="clo-verb">Critically analyse</strong> the drivers and consequences (political, economic, socio-cultural, technological, legal and ecological) of globalisation, its impact on specific regions and the emerging concerns about its influences on countries around the world</span></li><li><span class="clo-code">CLO 2</span><span class="clo-text"><strong class="clo-verb">Understand</strong> and appreciate the need for ethics and social responsibility in international management, and the growing pressures on firms to act in an ethically and socially responsible manner in their global business operations.</span></li><li><span class="clo-code">CLO 3</span><span class="clo-text"><strong class="clo-verb">Compare</strong> different theoretical approaches to the concept of culture (at national, regional and organisational levels) and implications of these differences for international and cross-cultural managers.</span></li><li><span class="clo-code">CLO 4</span><span class="clo-text"><strong class="clo-verb">Apply</strong> theories of culture and management to address the challenges of managing individuals, groups and organisations in an increasingly diverse global context.</span></li><li><span class="clo-code">CLO 5</span><span class="clo-text"><strong class="clo-verb">Integrate</strong> and apply the basic elements of international strategic management, including the pressures and cost/benefits of strategies that emphasise global integration versus local adaptation; evaluate the specialised strategies required for emerging economies and for international new ventures.</span></li><li><span class="clo-code">CLO 6</span><span class="clo-text"><strong class="clo-verb">Compare</strong> and evaluate practices related to the management, motivation and leading of employees in an international and cross-cultural context</span></li></ol>
     <aside class="vote-card" id="vote-d6" data-decision="d6" data-labels='{&quot;proposed&quot;:&quot;Use the suggested design&quot;,&quot;original&quot;:&quot;Keep the current design&quot;,&quot;different&quot;:&quot;Something different&quot;,&quot;none&quot;:&quot;No preference&quot;}' aria-labelledby="vote-d6-title">
   <div class="vote-head">
@@ -507,6 +506,29 @@ document.addEventListener('keydown', function(e) {
         location.href = ref.href;
       }
     } catch (err) {}
+  });
+})();
+</script>
+
+<script>
+(function () {
+  /* CLO anatomy: hover on desktop, tap on touch screens, Enter/Space from the keyboard */
+  var items = document.querySelectorAll('li.clo-anatomy');
+  if (!items.length) return;
+  function toggle(li, force) {
+    var open = typeof force === 'boolean' ? force : !li.classList.contains('is-open');
+    items.forEach(function (x) { if (x !== li) x.classList.remove('is-open'); });
+    li.classList.toggle('is-open', open);
+  }
+  items.forEach(function (li) {
+    li.addEventListener('click', function () { toggle(li); });
+    li.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(li); }
+      if (e.key === 'Escape') toggle(li, false);
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('li.clo-anatomy')) items.forEach(function (x) { x.classList.remove('is-open'); });
   });
 })();
 </script>
