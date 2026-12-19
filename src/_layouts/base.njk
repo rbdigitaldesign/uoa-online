@@ -75,6 +75,7 @@
             body.append(e.name, state.name || 'Not given');
             body.append(de.choice, CHOICE_TEXT[v.choice]);
             if (v.comment) body.append(de.comment, v.comment);
+            if (REVIEW.form.pageHistory) body.append('pageHistory', REVIEW.form.pageHistory);
             fetch(REVIEW.form.action, { method: 'POST', mode: 'no-cors', body: body })
               .then(function () { state.votes[id].sent = true; save(state); refreshCards(); })
               .catch(function () {});
@@ -127,7 +128,8 @@
                 status.textContent = '';
                 var done = card.querySelector('.vote-done');
                 if (!done) { done = document.createElement('p'); done.className = 'vote-done'; card.appendChild(done); }
-                done.innerHTML = '&#10003; You voted: <strong>' + CHOICE_SHORT[v.choice] + '</strong>' + (v.sent ? '' : (formReady() ? ' (sending…)' : ' (saved on this device until voting opens)')) + '. Tap another option to change it.';
+                var labels = {}; try { labels = JSON.parse(card.dataset.labels || '{}'); } catch (e) {}
+                done.innerHTML = '&#10003; You voted: <strong>' + (labels[v.choice] || CHOICE_SHORT[v.choice]) + '</strong>' + (v.sent ? '' : (formReady() ? ' (sending…)' : ' (saved on this device until voting opens)')) + '. Tap another option to change it.';
               }
             });
           }

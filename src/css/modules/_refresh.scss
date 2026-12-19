@@ -1661,3 +1661,33 @@ main.review-page {
    body { padding-bottom: 4.5rem; }
    .course-list-vote { grid-column: 1 / -1; }
 }
+
+/* Vote cards: explicit links to the original design */
+.vote-card {
+   .vote-links { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 .9rem; }
+
+   .vote-link {
+      display: inline-flex;
+      align-items: center;
+      gap: .3rem;
+      padding: .4rem .8rem;
+      border-radius: .4rem;
+      font-size: .82rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--secondary-default) !important;
+      background: var(--rev);
+      border: 1.5px solid var(--secondary-default);
+
+      &:hover { background: var(--secondary-default); color: var(--rev) !important; }
+
+      &.vote-link-original { color: var(--rev) !important; background: var(--primary-default); border-color: var(--primary-default); }
+   }
+}
+
+main.review-page .review-compare.is-independent {
+   grid-template-columns: minmax(0, 1fr);
+   max-width: 46rem;
+
+   .review-independent-note { font-style: italic; opacity: .85; }
+}

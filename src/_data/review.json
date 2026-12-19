@@ -7,9 +7,15 @@
       "title": "Home page",
       "page": "/",
       "where": "Home page",
-      "original": "A 'Jobs to be done' checklist showing each course's progress, with links to the media list, Box folder and issues, followed by the paper abstract and overview video.",
+      "original": "Tim's site uses the home page for the team's working 'Jobs to be done' checklist rather than a designed landing page, so this isn't a like-for-like comparison. Vote on the new home page on its own merits.",
       "proposed": "A story-led landing page: headline and buttons, project numbers, six story chapters linking to each section, the overview video and the ASCILITE paper with citation. The working checklist and internal links are removed from the home page.",
-      "short": "the home page"
+      "short": "this new home page",
+      "independent": true,
+      "choices": {
+        "proposed": "Use this home page",
+        "different": "Something different",
+        "none": "No preference"
+      }
     },
     {
       "id": "d2",
@@ -193,7 +199,8 @@
         }
       },
       "other": "entry.432401184"
-    }
+    },
+    "pageHistory": "0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15"
   },
   "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSf84EwLWBqDb9umGgOAcPU16sPyyUfQRMEbXaN5VLWqmogmDQ/viewform"
 }

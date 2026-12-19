@@ -36,6 +36,17 @@ permalink: /design-review/
           <p class="review-where">{{ d.where }}</p>
         </div>
       </div>
+      {%- if d.independent %}
+      <div class="review-compare is-independent">
+        <figure>
+          <figcaption><span class="tag tag-proposed">New</span> Rich's proposed home page</figcaption>
+          <a href="{{ '/' | url }}images/review/{{ d.id }}-proposed.jpg" target="_blank"><img src="{{ '/' | url }}images/review/{{ d.id }}-proposed.jpg" alt="Proposed home page" loading="lazy"></a>
+          <p>{{ d.proposed }}</p>
+          <p class="review-independent-note">{{ d.original }}</p>
+          <a class="review-live" href="{{ d.page | url }}">See it live on this site</a>
+        </figure>
+      </div>
+      {%- else %}
       <div class="review-compare{% if d.mobile %} is-mobile{% endif %}">
         <figure>
           <figcaption><span class="tag tag-original">Original</span> Tim's design</figcaption>
@@ -55,6 +66,7 @@ permalink: /design-review/
           <a class="review-live" href="{{ d.page | url }}">See it live on this site</a>
         </figure>
       </div>
+      {%- endif %}
       {% reviewVote d.id %}
     </li>
     {%- endfor %}
