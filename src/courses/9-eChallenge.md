@@ -95,11 +95,52 @@ Media:
     Link: 
     Description:
 Snapshot:
-  - Name: 
-    Link:
-    Description: 
+  - Name: Welcome to eChallenge
+    Link: 006_Page_orientation_welcome_to_echallenge.png
+    Description: 'The course home page pairs an Acknowledgement of Country with a video introduction from the academic director and an energetic written welcome that explains what the 12 modules involve.
+
+
+      It sets the expectation that students take an active part in building a venture.'
+    Location: https://myuni.adelaide.edu.au/courses/96761/pages/welcome-to-echallenge
+  - Name: Assessment overview
+    Link: 009_Page_orientation_assessment_overview.png
+    Description: 'A colour-coded timeline shows all four assessments against the 12 modules, including when each starts, its smaller portfolio tasks and its due date, followed by a summary of each task.
+
+
+      Seeing everything on one grid helps students plan around overlapping work.'
+    Location: https://myuni.adelaide.edu.au/courses/96761/pages/assessment-overview
+  - Name: 'Welcome to Module 3: Needs assessment and communication skills'
+    Link: 025_Page_module_3_relate_needs_assessment_and_communication_skills_welcome_to_module_3_needs_assessment_and_c.png
+    Description: 'The module opening lists the learning focus and lessons, explains the interactive session and highlights upcoming assessments with this week''s actions.
+
+
+      A repeated opening pattern tells students what to do now and how it feeds into assessment.'
+    Location: https://myuni.adelaide.edu.au/courses/96761/pages/welcome-to-module-3-needs-assessment-and-communication-skills
+  - Name: How do you develop a credible pitch?
+    Link: 062_Page_module_11_expand_pitch_coaching_lesson_11_1_how_do_you_develop_a_credible_pitch_.png
+    Description: 'The lesson links back to the course framework and builds from a 30 second pitch to 2 and 10 minute versions, with advice on delivery and questions.
+
+
+      Working up in length lets students refine the core message before adding detail.'
+    Location: https://myuni.adelaide.edu.au/courses/96761/pages/lesson-11-dot-1-how-do-you-develop-a-credible-pitch
 Jobs: 
   - Media
   - Learning Experience
+Planning:
+  - Name: Course Mapping Plan
+    Link: echallenge-course-map.jpg
+    Description: 'This course map sets out all 12 weeks of eChallenge on one view, with assessment timelines above the weekly lessons, videos, activities and workshops.
+
+
+      Colour-coded cards show the mix of activity types and how the workload builds towards the pitch.
+
+
+      It connects the Relate, Innovate, Test and Expand phases of the course framework to the sequence of weekly content.'
+  - Name: Course Catalogue
+    Link: echallenge-course-catalogue.jpg
+    Description: 'The course catalogue lists the planned content and activities week by week, showing what needs to be produced for each module.
+
+
+      It works as a shared production list for the course team.'
 ---
 
