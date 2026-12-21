@@ -363,8 +363,4 @@ Assessment design reinforces progression from analysis to synthesis. Multimedia 
 
 Weekly interactive sessions underpin the learning experience by providing structured opportunities for discussion, clarification, and peer learning. These sessions support students to interrogate assumptions, test strategic frameworks against real-world examples, and build confidence in articulating strategic recommendations.
 
-By the end of the course, students develop the capacity to view organisations through a strategic lens, critically analyse competitive environments, and contribute meaningfully to strategic decision-making in a wide range of organisational contexts.  
-  
-MiroBoards:
-
-*   Description: >- A card sort can be a valuable exercise for multiple reasons, such as familiarising participants with using Miro as a collaborative tool, aiding in the creation of a coherent module structure for a course, and facilitating a collective understanding of key themes and concepts among team members of a course build. Link: '[https://miro.com/app/board/uXjVMhHzJUc=/](https://miro.com/app/board/uXjVMhHzJUc=/)'
+By the end of the course, students develop the capacity to view organisations through a strategic lens, critically analyse competitive environments, and contribute meaningfully to strategic decision-making in a wide range of organisational contexts.
