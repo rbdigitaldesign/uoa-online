@@ -60,10 +60,10 @@ Assessments:
     Weighting: 20
     Type: Case Study
     Description: Learners produce a brief report that analyses the  internationalisation process and needs of two Australian firms, through the lens of entrepreneurship.
-  - Name: Group Presentation
-    Weighting: 5
+  - Name: Group project and presentation
+    Weighting: 35
     Type: Media Task
-    Description: Working in a group, learners conduct an in-depth analysis of the  small and medium-sized enterprise (SME) sector in a specific country in the Asia-Pacific region and propose strategies to enhance its international competitiveness.
+    Description: Working in a group, learners conduct an in-depth analysis of the  small and medium-sized enterprise (SME) sector in a specific country in the Asia-Pacific region and propose strategies to enhance its international competitiveness. The task also includes a planning document and a peer review.
   - Name: Change Implementation Executive Report
     Weighting: 35
     Type: Report
