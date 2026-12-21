@@ -97,13 +97,21 @@ Media:
 Snapshot:
   - Name: 'Lesson 5.1: Why is integrated marketing important?'
     Link: 056_Page_module_5_integrated_marketing_to_create_brand_equity_lesson_5_1_why_is_integrated_marketing_importan.png
+    Description: "The lesson asks students to revisit the marketing mix from an earlier course and introduces integrated marketing with a short external video about a car maker's customer experience.\n\nLinking back to prior learning helps students see brand building as an extension of what they already know."
   - Name: 'Lesson 4.3: Why are brand logos important?'
     Link: 048_Page_module_4_brand_elements_to_create_equity_lesson_4_3_why_are_brand_logos_important_.png
     Description: Visually rich page design
   - Name: 'Lesson 3.2: Developing a strong understanding of your competitors'
     Link: 037_Page_module_3_understanding_the_brand_offer_lesson_3_2_developing_a_strong_understanding_of_your_competit.png
-    Description: null
+    Description: "The lesson explains competitor analysis and brand positioning, using the Segway as an example of what happens when positioning is weak.\n\nA memorable product story gives students a case to test the ideas against."
 Jobs:
   - Media
   - Learning Experience
+Planning:
+  - Name: Course Catalogue
+    Link: BMB-course-catalogue.jpg
+    Description: 'This course catalogue sets out Building and Managing Brands week by week, with weekly quizzes, the mid-term quiz, group project and final report shown across the top.
+
+
+      Each week lists its lecture content, readings, tutorial activities and independent tasks, which made the existing balance of activity visible before redesign for online study.'
 ---
