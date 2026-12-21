@@ -10,11 +10,12 @@
         <meta property="og:type" content="profile">
         <meta property="og:title" content="{{ name }}: learning design portfolio">
         <meta property="og:description" content="{{ headline }}">
-        <meta property="og:url" content="{{ siteUrl }}{{ page.url }}">
+        <meta property="og:url" content="{{ siteUrl }}{{ page.url }}?view=portfolio">
         {%- if ogPerson and ogPerson.image %}
         <meta property="og:image" content="{{ siteUrl }}/images/people/{{ ogPerson.image }}">
         {%- endif %}
         <meta name="twitter:card" content="summary">
+        <script>try{if(/[?&]view=portfolio\b/.test(location.search))document.documentElement.classList.add('pf-focus')}catch(e){}</script>
         {%- endif %}
         <link rel="stylesheet" href="{{ '/css/style.css' | url }}?v={{ buildTime }}" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet">

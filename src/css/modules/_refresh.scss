@@ -2250,6 +2250,34 @@ ol.plos li.plo-anatomy { --content-bg: #d9efdf; --content-ink: #1f5130; }
 ul.team-list li { box-shadow: inset 0 -5.5rem 3.5rem -2rem rgba(10, 20, 40, .55); }
 
 /* ---------- Portfolio pages (profiles with portfolio: true) ---------- */
+/* Portfolio view (?view=portfolio): the page stands on its own, without the site chrome */
+.pf-focusbar { display: none; }
+html.pf-focus {
+   body > nav, #voteProgress, .orca-egg, .orca-hint, .orca-toast, .pf-expand { display: none !important; }
+   .pf-focusbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      grid-column: 1 / -1 !important;
+      width: 100%;
+      box-sizing: border-box;
+      padding: .55rem 4vw;
+      background: rgba(255, 255, 255, .92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid color-mix(in srgb, var(--blk) 8%, transparent);
+      font-size: .85rem;
+      a { display: inline-flex; align-items: center; gap: .45rem; color: var(--primary-default); text-decoration: none; font-weight: 600; }
+      a:hover span, a:focus-visible span { text-decoration: underline; }
+      img { height: 2rem; width: 2rem; object-fit: contain; margin: 0; }
+      svg { width: 1.05em; height: 1.05em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+   }
+   article.portfolio { padding-top: 1.5rem; }
+}
+
 article.portfolio {
    display: block !important;
    max-width: 70rem;
