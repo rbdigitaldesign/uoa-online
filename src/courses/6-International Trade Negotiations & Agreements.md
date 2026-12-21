@@ -125,6 +125,18 @@ Snapshot:
   - Name: "Lesson 3.1: Hegemony - Unipolar, Bipolar and Multipolar Worlds"
     Link: 031_Page_module_3_the_international_system_since_world_war_ii_lesson_3_1_hegemony_unipolar_bipolar_and_multip.png
     Description: "A text-led lesson on hegemony and on unipolar, bipolar and multipolar worlds, opening with guiding questions and an estimated time on task.\n\nThe structure helps students work through a dense topic in stages."
+  - Name: 'Case study: how do the G20 and the Belt and Road compare?'
+    Link: 046_Page_module_5_economic_diplomacy_lesson_5_3_case_study_g20_vs_the_belt_and_road.png
+    Description: 'A case study comparing two approaches to economic diplomacy, with a stated time on task and questions students should be able to answer.
+
+
+      Comparison pushes students to weigh strengths and limits rather than describe each alone.'
+  - Name: 'Case study: how does a country join the World Trade Organization?'
+    Link: 078_Page_module_10_negotiation_lesson_10_3_case_study_wto_accession.png
+    Description: 'The case study walks through accession to the World Trade Organization, with guiding questions and expandable sections on the benefits.
+
+
+      Following one process from start to finish makes negotiation requirements concrete.'
 Jobs:
   - Snapshots of the course
   - Learning Experience
