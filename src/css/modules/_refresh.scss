@@ -2539,6 +2539,34 @@ article.portfolio {
    .sx-title { display: block; margin-top: .5rem; font-weight: 600; font-size: .88rem; line-height: 1.35; }
    .sx-course { display: block; margin-top: .1rem; font-size: .78rem; color: var(--pf-muted); }
 
+   /* Toolkit: one dot per course */
+   .tk-intro { margin: 0 0 1rem; font-size: .88rem; color: var(--pf-muted); }
+   .tk-rows {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      li {
+         display: grid;
+         grid-template-columns: minmax(10rem, 15rem) auto 1fr;
+         gap: 1.25rem;
+         align-items: center;
+         padding: .55rem 0;
+         border-top: 1px solid var(--pf-line);
+         background: none;
+         &:first-child { border-top: 0; }
+      }
+      .tk-name { font-weight: 600; font-size: .92rem; }
+      .tk-dots { display: inline-flex; gap: .35rem; }
+      .tk-dot {
+         width: .7rem;
+         height: .7rem;
+         border-radius: 50%;
+         border: 1.5px solid color-mix(in srgb, var(--pf-ink) 35%, transparent);
+         &.on { background: var(--pf-ink); border-color: var(--pf-ink); }
+      }
+      .tk-count { font-size: .8rem; color: var(--pf-muted); }
+   }
+
    /* Courses: a résumé-style list */
    .portfolio-courses {
       list-style: none;
@@ -2577,6 +2605,7 @@ article.portfolio {
       .portfolio-section { grid-template-columns: minmax(0, 1fr); > *, > .ap-inner > * { grid-column: 1; } > h2, > .ap-inner > h2 { grid-row: auto; margin-bottom: 1rem; } }
       .sx { grid-template-columns: minmax(0, 1fr); }
       .sx-tabs { flex-direction: row; overflow-x: auto; border-left: 0; border-bottom: 1px solid var(--pf-line); button { flex: none; padding: .5rem .8rem; margin: 0 0 -1px; border-left: 0; border-bottom: 2px solid transparent; &[aria-selected="true"] { border-bottom-color: var(--pf-ink); } } }
+      .tk-rows li { grid-template-columns: minmax(0, 1fr) auto; row-gap: .3rem; .tk-name { grid-column: 1 / -1; } }
       .portfolio-courses a { grid-template-columns: 4rem minmax(0, 1fr); row-gap: .2rem; .pc-programs { grid-column: 2; } .pc-role { grid-column: 2; text-align: left; } }
    }
    @media (max-width: 40rem) {

@@ -161,6 +161,25 @@ layout: base.njk
     </section>
     {%- endif -%}
 
+    {%- set kit = collections.courses | personToolkit(name, tools) -%}
+    {%- if kit | length -%}
+    <section class="portfolio-section portfolio-toolkit">
+      <h2>Toolkit</h2>
+      <p class="tk-intro">How often each tool or format appears across {{ kit[0].total }} courses. Each dot is a course, in development order.</p>
+      <ul class="tk-rows">
+        {%- for r in kit -%}
+        <li>
+          <span class="tk-name">{{ r.name }}</span>
+          <span class="tk-dots" role="img" aria-label="Used in {{ r.count }} of {{ r.total }} courses">
+            {%- for u in r.used -%}<span class="tk-dot{% if u.on %} on{% endif %}" title="{{ u.course }}{% if not u.on %} (not used){% endif %}"></span>{%- endfor -%}
+          </span>
+          <span class="tk-count">{{ r.count }} of {{ r.total }}</span>
+        </li>
+        {%- endfor -%}
+      </ul>
+    </section>
+    {%- endif -%}
+
     <section class="portfolio-section">
       <h2>Courses</h2>
       <ol class="portfolio-courses">

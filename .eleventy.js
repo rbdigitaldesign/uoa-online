@@ -193,6 +193,27 @@ module.exports = function (eleventyConfig) {
     }).filter(Boolean);
   });
 
+  // Portfolio pages: toolkit, one dot per course, filled where the tool or format was used
+  eleventyConfig.addFilter("personToolkit", function(courses, name, extras) {
+    const mine = (courses || [])
+      .filter(c => (c.data.Team || []).some(t => t.Name === name))
+      .sort((a, b) => (Number(a.data.DevCycle) || 0) - (Number(b.data.DevCycle) || 0));
+    const nameOf = c => String(c.data.CourseName || "").trim();
+    const media = c => c.data.Media || [];
+    const rows = [
+      { name: "Video explainers", test: c => media(c).some(m => m.Type === "YOUTUBE" || m.Type === "ECHO") },
+      { name: "H5P interactives", test: c => media(c).some(m => m.Type === "H5P") },
+      { name: "Custom web interactives", test: c => media(c).some(m => m.Type === "IFRAME" && !/miro\.com/i.test(String(m.Link || ""))) },
+      { name: "Course planning artefacts", test: c => (c.data.Planning || []).length > 0 }
+    ].map(r => ({ name: r.name, used: mine.map(c => ({ course: nameOf(c), on: !!r.test(c) })) }));
+    (extras || []).forEach(x => {
+      const list = (x.courses || []).map(v => String(v).trim());
+      rows.push({ name: x.name, used: mine.map(c => ({ course: nameOf(c), on: !!x.allCourses || list.includes(nameOf(c)) })) });
+    });
+    rows.forEach(r => { r.count = r.used.filter(u => u.on).length; r.total = r.used.length; });
+    return rows.filter(r => r.count > 0).sort((a, b) => b.count - a.count);
+  });
+
   // Portfolio pages: look up each featured piece in its course's learning resources
   eleventyConfig.addFilter("portfolioItems", function(courses, featured) {
     return (featured || []).map(f => {
