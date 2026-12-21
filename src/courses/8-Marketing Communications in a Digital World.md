@@ -81,14 +81,30 @@ Media:
   - Name: Mckinsey's "Consumer decision journey"
     Type: IMG
     Link: MCDW_M7_0066_Consumer decision journey.png
+    Description: "A diagram of McKinsey's consumer decision journey, showing evaluation, purchase, the experience afterwards and the loyalty loop.\n\nThe loop helps students see that communication continues after a sale."
     Location: https://myuni.adelaide.edu.au/courses/90064/pages/lesson-7-dot-1-what-are-digitalisation-and-digital-marketing-models?module_item_id=3222751
 Snapshot:
   - Name: "Lesson 1.3: What is brand equity and how are IMC impacted by ethical concerns?"
     Link: 019_Page_module_1_integrated_marketing_communications_lesson_1_3_what_is_brand_equity_and_how_are_imc_impacte.png
+    Description: "The lesson defines brand equity, presents a consumer based framework as a diagram and asks students to reflect on brands they value.\n\nConnecting the framework to personal experience helps students remember it."
   - Name: "Lesson 4.1: What are creative marketing communications?"
     Link: 037_Page_module_4_developing_creative_strategies_lesson_4_1_what_are_creative_marketing_communications_.png
+    Description: "A table breaks a creative brief into its elements, and students then compare it with a real example brief from a company.\n\nChecking an authentic document against the structure builds a practical skill."
 Jobs:
   - Snapshots of the course
   - Media
   - Snapshots
+Planning:
+  - Name: Course Mapping Plan
+    Link: MCDW-course-map.jpg
+    Description: 'This course map shows Marketing Communications in a Digital World across the teaching weeks, moving from integrated marketing communication through media planning to evaluation.
+
+
+      The three assessments are tracked at the top, with weekly discussion and numbered lessons below.'
+  - Name: Time on task plan
+    Link: MCDW-time-on-task.jpg
+    Description: 'This chart estimates weekly study hours by activity type, including lessons, assessment homework, external reading, discussion and interactive sessions.
+
+
+      It shows heavier content early in the course and more room for assessment work later.'
 ---
