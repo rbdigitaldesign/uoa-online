@@ -89,4 +89,14 @@ Snapshot:
   - Name: "Lesson 8.3: What is the cash conversion period, and how is it calculated?"
     Link: 069_Page_module_8_working_capital_lesson_8_3_what_is_the_cash_conversion_period_and_how_is_it_calculated_.png
     Description: "complex demonstration of cash flow budgeting concept, including several worked examples, as well as opportunity for student to attempt to calculate on their own and then compare their answer."
+Planning:
+  - Name: Weekly knowledge and task plan
+    Link: IA-course-plan.jpg
+    Description: 'A planning table for Introductory Accounting maps the assessments, the knowledge students need and the tasks they will do in each of the 12 weeks.
+
+
+      Notes and questions left on the board record the team''s early thinking, including the need for an assessment before census date.
+
+
+      It shows a steady pattern of reading, quizzes and discussion, with a calculation activity added in most weeks.'
 ---
