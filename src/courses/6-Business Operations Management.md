@@ -132,6 +132,46 @@ Media:
 
       It prepares learners for the applied layout task that follows.'
     Location: https://myuni.adelaide.edu.au/courses/80195/pages/lesson-4-dot-3-layout-of-operations
+  - Name: "Worked example: designing a simple office layout"
+    Type: YOUTUBE
+    Link: aOcZ4joEHZA
+    Description: >-
+      A worked example that walks through designing a simple office layout step
+      by step, applying the principles of functional layout design covered in
+      the lesson.
+
+
+      Layout design is easier to understand when learners see each decision made
+      in sequence. Following a complete example shows how the theory turns into
+      a practical plan, and gives learners a model to follow when they design
+      layouts of their own.
+    Location: https://myuni.adelaide.edu.au/courses/80195/pages/lesson-5-dot-3-functional-layouts-design-in-detail
+  - Name: "Worked example: applying Little's Law"
+    Type: YOUTUBE
+    Link: v9XND1xY8gI
+    Description: >-
+      A worked example showing how to apply Little's Law, which links the number
+      of items in a process, the rate they flow through it and the time they
+      spend there.
+
+
+      Little's Law is a simple formula with wide uses, from queues in a café to
+      work moving through an office. Working through a calculation step by step
+      helps learners apply it with confidence to analyse and improve real
+      operations.
+    Location: https://myuni.adelaide.edu.au/courses/80195/pages/lesson-7-dot-1-littles-law
+  - Name: "Worked example: process flow (making a cup of coffee)"
+    Type: YOUTUBE
+    Link: SoyRdoRzB1E
+    Description: >-
+      A worked example that maps the process of making a cup of coffee, using a
+      familiar everyday task to show how process mapping works.
+
+
+      Starting with a process everyone knows lets learners focus on the mapping
+      technique rather than the content. Once the method is clear, they can
+      apply the same approach to more complex processes in their own workplaces.
+    Location: https://myuni.adelaide.edu.au/courses/80195/pages/lesson-6-dot-1-process-mapping
 Snapshot:
   - Name: Welcome to Business Operations Management
     Link: 006_Page_orientation_welcome_to_business_operations_management.png
