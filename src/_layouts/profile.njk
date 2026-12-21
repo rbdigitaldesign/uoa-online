@@ -180,6 +180,27 @@ layout: base.njk
     </section>
     {%- endif -%}
 
+    {%- set awards = (recognition.teamAwards or []) -%}
+    {%- if awards | length or personalRecognition | length -%}
+    <section class="portfolio-section portfolio-recognition">
+      <h2>Recognition</h2>
+      <ul class="rc-list">
+        {%- for a in awards -%}
+        <li>
+          <span class="rc-year">{{ a.year }}</span>
+          <span class="rc-text"><strong>{{ a.title }}</strong>, {{ a.body }}. Awarded to the {{ a.recipient }} {{ a.citation }}.</span>
+        </li>
+        {%- endfor -%}
+        {%- for r in personalRecognition -%}
+        <li>
+          <span class="rc-year">{{ r.year }}</span>
+          <span class="rc-text"><strong>{{ r.title }}</strong>{% if r.detail %}, {{ r.detail }}{% endif %}{% if r.link %} <a href="{{ r.link }}" target="_blank" rel="noopener">More</a>{% endif %}</span>
+        </li>
+        {%- endfor -%}
+      </ul>
+    </section>
+    {%- endif -%}
+
     <section class="portfolio-section">
       <h2>Courses</h2>
       <ol class="portfolio-courses">

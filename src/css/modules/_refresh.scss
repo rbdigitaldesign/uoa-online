@@ -2567,6 +2567,16 @@ article.portfolio {
       .tk-count { font-size: .8rem; color: var(--pf-muted); }
    }
 
+   /* Recognition */
+   .rc-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      li { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 1rem; padding: .55rem 0; border-top: 1px solid var(--pf-line); background: none; &:first-child { border-top: 0; padding-top: 0; } }
+      .rc-year { font-size: .85rem; font-weight: 700; color: var(--ib-colour); }
+      .rc-text { font-size: .92rem; line-height: 1.55; color: var(--pf-muted); strong { color: var(--pf-ink); } }
+   }
+
    /* Courses: a résumé-style list */
    .portfolio-courses {
       list-style: none;
@@ -2629,4 +2639,16 @@ article.portfolio {
       .sx-panel { margin-bottom: 1rem; break-inside: avoid; }
       * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
    }
+}
+
+/* About page: award note */
+.award-note {
+   margin: 2rem 0;
+   padding: 1.25rem 1.5rem;
+   border-left: 4px solid var(--ib-colour);
+   background: color-mix(in srgb, var(--primary-default) 4%, white);
+   border-radius: 0 var(--radius) var(--radius) 0;
+   p { margin: 0; }
+   .award-kicker { font-size: .8rem; font-weight: 700; color: var(--ib-colour); }
+   .award-title { margin: .15rem 0 .5rem; font-size: 1.15rem; font-weight: 700; color: var(--primary-default); }
 }

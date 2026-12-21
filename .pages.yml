@@ -182,6 +182,20 @@ content:
             options:
               multiple: true
               values: ['Building & Managing Brands', 'Business Information Systems & Management', 'Business Lifecycles', 'Business Operations Management', 'Corporate Responsibility for Global Business', 'Data Analytics 1', 'Doing Business in Health', 'Entrepreneurship Foundations and Mindset', 'Environmental & Occupational Health', 'Health Care Systems: Structure, Policy and People', 'Health Economics', 'Health Promotions III', 'Health Technology Assessment', 'Health and Illness in Populations', 'Human Resource Management', 'International Business Environments', 'International Business Operation', 'International Trade Strategies & Opportunities', 'International Trade: Negotiations & Agreements', 'Internationalisation of SMEs', 'Introduction to Health Ethics', 'Introduction to Marketing', 'Introductory Accounting', 'Knowing What Works', 'Management Challenges in Health', 'Managing Across Cultures', 'Managing Conflicts & Change', 'Managing Organisations and People', 'Marketing Communications in a Digital World', 'Marketing to the World', 'Personal Professional Development', 'Social Foundations of Health', 'Strategic Management', 'Systems Thinking for a Complex World', 'eChallenge']
+      - name: personalRecognition
+        label: Recognition (your own)
+        description: Awards, fellowships, presentations or credentials. Team awards such as the DASE Collaboration Award show automatically.
+        type: object
+        list:
+          max: 10
+          collapsible:
+            collapsed: true
+            summary: "{fields.year} {fields.title}"
+        fields:
+          - { name: year, label: Year, type: string }
+          - { name: title, label: Title, type: string }
+          - { name: detail, label: Detail (optional), type: string }
+          - { name: link, label: Link (optional), type: string }
       - name: body
         label: Bio text (About the work)
         type: rich-text

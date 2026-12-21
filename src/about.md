@@ -19,6 +19,12 @@ The central task was to build the university’s internal capacity for online co
 
 A **learning design** team was established to work across the project and work with staff from two faculties to develop the courses.This central team were supported by a **project team**, **media team** and staff from the **learning futures** portfolio. 
 
+<aside class="award-note" aria-label="Recognition">
+<p class="award-kicker">Recognition</p>
+<p class="award-title">DASE Collaboration Award, 2023</p>
+<p>In December 2023 the OUA Project Team received the Division of Academic and Student Engagement Collaboration Award, "for demonstrating cooperation between departments to deliver results for the Division or the University". The certificate was signed by Professor Jennie Shaw, Deputy Vice-Chancellor and Vice-President (Academic), in the tenth year of the DASE awards.</p>
+</aside>
+
 This video is full of reflection and insights by the team into the work involved across the project and the methods developed to get the job done. We discuss the importance of teamwork and creating a team culture that fosters collaboration and learns in order to adapt and change when required. 
 
 https://youtu.be/lhXJx7BUwf0
