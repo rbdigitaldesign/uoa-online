@@ -188,7 +188,8 @@ layout: base.njk
         {%- for a in awards -%}
         <li>
           <span class="rc-year">{{ a.year }}</span>
-          <span class="rc-text"><strong>{{ a.title }}</strong>, {{ a.body }}. Awarded to the {{ a.recipient }} {{ a.citation }}.</span>
+          <span class="rc-text"><strong>{{ a.title }}</strong>, {{ a.body }}. Awarded to the {{ a.recipient }} {{ a.citation }}.{% if a.image %} <a href="{{ ('/images/recognition/' + a.image) | url }}">View certificate</a>{% endif %}</span>
+          {%- if a.thumb -%}<a class="rc-thumb" href="{{ ('/images/recognition/' + a.image) | url }}"><img src="{{ ('/images/recognition/' + a.thumb) | url }}" alt="{{ a.alt }}" loading="lazy"></a>{%- endif -%}
         </li>
         {%- endfor -%}
         {%- for r in personalRecognition -%}

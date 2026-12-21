@@ -2572,9 +2572,10 @@ article.portfolio {
       list-style: none;
       padding: 0;
       margin: 0;
-      li { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 1rem; padding: .55rem 0; border-top: 1px solid var(--pf-line); background: none; &:first-child { border-top: 0; padding-top: 0; } }
+      li { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr) auto; gap: 1rem; align-items: start; padding: .55rem 0; border-top: 1px solid var(--pf-line); background: none; &:first-child { border-top: 0; padding-top: 0; } }
       .rc-year { font-size: .85rem; font-weight: 700; color: var(--ib-colour); }
-      .rc-text { font-size: .92rem; line-height: 1.55; color: var(--pf-muted); strong { color: var(--pf-ink); } }
+      .rc-text { font-size: .92rem; line-height: 1.55; color: var(--pf-muted); strong { color: var(--pf-ink); } a { color: var(--pf-ink); white-space: nowrap; } }
+      .rc-thumb img { display: block; width: 5.5rem; height: auto; border: 1px solid var(--pf-line); border-radius: 4px; box-shadow: 0 1px 4px rgba(0, 0, 0, .08); }
    }
 
    /* Courses: a résumé-style list */
@@ -2615,6 +2616,7 @@ article.portfolio {
       .portfolio-section { grid-template-columns: minmax(0, 1fr); > *, > .ap-inner > * { grid-column: 1; } > h2, > .ap-inner > h2 { grid-row: auto; margin-bottom: 1rem; } }
       .sx { grid-template-columns: minmax(0, 1fr); }
       .sx-tabs { flex-direction: row; overflow-x: auto; border-left: 0; border-bottom: 1px solid var(--pf-line); button { flex: none; padding: .5rem .8rem; margin: 0 0 -1px; border-left: 0; border-bottom: 2px solid transparent; &[aria-selected="true"] { border-bottom-color: var(--pf-ink); } } }
+      .rc-list li { grid-template-columns: 3.5rem minmax(0, 1fr); .rc-thumb { grid-column: 2; } }
       .tk-rows li { grid-template-columns: minmax(0, 1fr) auto; row-gap: .3rem; .tk-name { grid-column: 1 / -1; } }
       .portfolio-courses a { grid-template-columns: 4rem minmax(0, 1fr); row-gap: .2rem; .pc-programs { grid-column: 2; } .pc-role { grid-column: 2; text-align: left; } }
    }
@@ -2643,6 +2645,7 @@ article.portfolio {
 
 /* About page: award note */
 .award-note {
+   display: flow-root;
    margin: 2rem 0;
    padding: 1.25rem 1.5rem;
    border-left: 4px solid var(--ib-colour);
@@ -2651,4 +2654,11 @@ article.portfolio {
    p { margin: 0; }
    .award-kicker { font-size: .8rem; font-weight: 700; color: var(--ib-colour); }
    .award-title { margin: .15rem 0 .5rem; font-size: 1.15rem; font-weight: 700; color: var(--primary-default); }
+   .award-photo {
+      float: right;
+      margin: 0 0 .75rem 1.5rem;
+      img { display: block; width: 9rem; height: auto; border: 1px solid #dfe3e8; border-radius: 4px; box-shadow: 0 2px 8px rgba(0, 0, 0, .1); transition: transform .15s; }
+      &:hover img, &:focus-visible img { transform: translateY(-2px); }
+   }
+   @media (max-width: 40rem) { .award-photo { float: none; margin: 0 0 1rem; } }
 }
