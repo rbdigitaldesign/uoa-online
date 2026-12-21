@@ -84,17 +84,33 @@ Media:
 Snapshot:
   - Name: "Lesson 4.1: What are the major theories of international trade?"
     Link: 045_Page_module_4_theoretical_foundations_of_international_business_lesson_4_1_what_are_the_major_theories_of.png
-    Description: 
+    Description: "The lesson opens with a question about well-known global firms, sets up questions the module will answer and uses a short external video before the theory.\n\nStarting from familiar brands gives students a way into abstract trade theories."
   - Name: "Lesson 5.1: What is culture?"
     Link: "054_Page_module_5_the_cultural_environment_of_international_business_lesson_5_1_what_is_culture_.png"
-    Description: 
+    Description: "Students are asked to find population figures for several countries before reading about the elements of culture and a model of cultural dimensions.\n\nA quick task surfaces assumptions before the content."
   - Name: "Lesson 10.2: What are the risks and challenges of emerging markets?"
     Link: "107_Page_module_10_understanding_emerging_markets_lesson_10_2_what_are_the_risks_and_challenges_of_emerging_m.png"
-    Description: 
+    Description: "The lesson pairs risks in emerging markets with a matching activity in which students connect a company's actions to the challenges they addressed.\n\nApplying ideas to one company makes strategy concrete."
   - Name: "Lesson 11.1: What is sustainability?"
     Link: "114_Page_module_11_sustainability_in_global_business_lesson_11_1_what_is_sustainability_.png"
-    Description: 
+    Description: "A short definition panel frames managing for sustainability, followed by the reasons it matters and a case example that runs through the module.\n\nOne continuing example links the lessons together."
   - Name: "Lesson 11.2: What is the triple bottom line?"
     Link: "117_Page_module_11_sustainability_in_global_business_lesson_11_2_what_is_the_triple_bottom_line_.png"
-    Description: 
+    Description: "A three circle diagram introduces people, planet and profit, then students search two organisations' statements for evidence of sustainable practice.\n\nThe task moves students from naming a model to using it."
+Planning:
+  - Name: Course Mapping Plan
+    Link: IBE-course-map.jpg
+    Description: 'This course map shows the new design for International Business Environments across 12 weeks, with assessments at the top and lesson clusters for each week below.
+
+
+      Weeks follow a similar shape, which gives students a predictable rhythm.
+
+
+      The map also records interactive sessions and wrap-up activities for each week.'
+  - Name: Course Catalogue
+    Link: IBE-course-catalogue.jpg
+    Description: 'The course catalogue records the content and activities in the existing course, week by week.
+
+
+      Comparing it with the new course map shows how much was restructured.'
 ---
