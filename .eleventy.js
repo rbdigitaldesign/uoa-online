@@ -120,8 +120,11 @@ module.exports = function (eleventyConfig) {
       .map(c => {
         const m = (c.data.Team || []).find(t => t.Name === name);
         if (!m) return null;
+        const cname = String(c.data.CourseName || "").trim();
         return {
-          name: String(c.data.CourseName || "").trim(),
+          name: cname,
+          slug: cname.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""),
+          programCodes: (c.data.Programs || []).map(p => String(p).toLowerCase()),
           url: c.url,
           role: m.Role,
           involvement: m.Involvement,
@@ -144,8 +147,13 @@ module.exports = function (eleventyConfig) {
       if (!m) return null;
       const typeLabels = { YOUTUBE: "Video", H5P: "Interactive", IFRAME: "Interactive", ECHO: "Video", IMG: "Image" };
       const desc = String(m.Description || "").split(/\n\s*\n/)[0].replace(/\s+/g, " ").trim();
+      const cname = String(c.data.CourseName || "").trim();
       return {
         name: m.Name,
+        kind: m.Type === "YOUTUBE" || m.Type === "ECHO" ? "video" : (m.Type === "IMG" ? "image" : "interactive"),
+        thumb: f.thumb || "",
+        slug: cname.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""),
+        programCodes: (c.data.Programs || []).map(p => String(p).toLowerCase()),
         type: typeLabels[m.Type] || "Resource",
         youtube: m.Type === "YOUTUBE" ? m.Link : null,
         why: f.why || "",

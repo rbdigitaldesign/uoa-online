@@ -11,12 +11,14 @@ headline: Learning designer who turns complex business and health content into s
 featured:
   - course: Strategic Management
     item: Strategic Decision-Making Simulation
+    thumb: tesla-storyboard.jpg
     why: A branching scenario that puts students in the CEO's chair at Tesla, storyboarded in Miro before it was built.
   - course: Systems Thinking for a Complex World
     item: Fixes that fail archetype
     why: One of a consistent series of systems archetype explainers, designed as a repeatable media pattern.
   - course: Corporate Responsibility for Global Business
     item: Sustainable Development Goals explorer
+    thumb: sdg-explorer.jpg
     why: A custom interactive built with the media team to explore the SDGs as a connected system.
   - course: Introduction to Marketing
     item: "Scenario and debrief: segmentation"
@@ -26,6 +28,7 @@ featured:
     why: A narrative hook that makes hypothesis testing concrete through a courtroom analogy.
   - course: Personal Professional Development
     item: The Work-life Balance Wheel
+    thumb: work-life-wheel.jpg
     why: A reflective self-assessment that turns course concepts towards the learner's own practice.
 ---
 For three years, I had the privilege of designing learning across a diverse portfolio of OUA courses alongside an extraordinary team known as the Orca Pod, part of the Learning Enhancement Innovation division at the University of Adelaide. The name fit us perfectly. Orcas move with precision, communicate constantly, and rely on collective intelligence to navigate vast and unpredictable waters. That was how we worked. No one operated alone. Ideas surfaced, circled, and strengthened through shared effort.
