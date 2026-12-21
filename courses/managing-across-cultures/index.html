@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797819835012" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797820990307" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -811,12 +811,13 @@ document.addEventListener('keydown', function(e) {
   /* Orca emoji artwork (Google Noto Emoji, Apache 2.0), stored in the repo so it shows on every device */
   var ORCA_SRC = '/uoa-online/images/orca.png';
   function orcaSvg() { return '<img class="orca-emoji" src="' + ORCA_SRC + '" alt="">'; }
+  /* Each orca hides in a different way: sitting on an edge, peeking out of a tile, tucked in a corner */
   var SPOTS = [
-    { id: 'home',    path: '/',          sel: '.home-story .chapters > li:last-child p' },
-    { id: 'about',   path: '/about/',    sel: 'main article p:last-of-type' },
-    { id: 'people',  path: '/people/',   sel: 'main h2:last-of-type' },
-    { id: 'process', path: '/process/',  sel: '#course-development-workflow' },
-    { id: 'tools',   path: '/tools/',    sel: 'main article p:last-of-type' }
+    { id: 'home',    path: '/',         sel: '.home-video .video-frame',           place: 'video-corner' },
+    { id: 'about',   path: '/about/',   sel: 'main article blockquote',            place: 'quote-corner' },
+    { id: 'people',  path: '/people/',  sel: 'ul.team-list:last-of-type > li:nth-child(7)', place: 'tile-peek' },
+    { id: 'process', path: '/process/', sel: 'main article figure',                place: 'figure-drift' },
+    { id: 'tools',   path: '/tools/',   sel: 'ul.tools > li:last-of-type',           place: 'card-surface' }
   ];
   var KEY = 'orcaPod', TOTAL = SPOTS.length;
   function found() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } }
@@ -842,7 +843,8 @@ document.addEventListener('keydown', function(e) {
   egg.setAttribute('aria-label', 'A hidden orca. Press to say hello.');
   egg.title = 'Orca emoji: Google Noto Emoji, Apache 2.0';
   egg.innerHTML = orcaSvg();
-  host.appendChild(document.createTextNode(' '));
+  egg.classList.add('orca-at-' + spot.place);
+  if (getComputedStyle(host).position === 'static') host.style.position = 'relative';
   host.appendChild(egg);
 
   function toast(msg) {
@@ -868,7 +870,8 @@ document.addEventListener('keydown', function(e) {
     a.onfinish = function () { o.remove(); };
   }
 
-  egg.addEventListener('click', function () {
+  egg.addEventListener('click', function (ev) {
+    ev.preventDefault(); ev.stopPropagation();
     var list = found(), isNew = list.indexOf(spot.id) === -1;
     if (isNew) { list.push(spot.id); save(list); }
     egg.classList.add('is-found');
