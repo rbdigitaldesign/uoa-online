@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797816404676" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797819682929" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -810,6 +810,80 @@ document.addEventListener('keydown', function(e) {
     });
   });
   document.addEventListener('click', function (e) { if (!e.target.closest('.clo-anatomy')) closeAll(); });
+})();
+</script>
+<script>
+(function () {
+  /* Easter egg: five orcas hidden around the site, for the Orca Pod. */
+  /* Orca emoji artwork (Google Noto Emoji, Apache 2.0), stored in the repo so it shows on every device */
+  var ORCA_SRC = '/uoa-online/images/orca.png';
+  function orcaSvg() { return '<img class="orca-emoji" src="' + ORCA_SRC + '" alt="">'; }
+  var SPOTS = [
+    { id: 'home',    path: '/',          sel: '.home-story .chapters > li:last-child p' },
+    { id: 'about',   path: '/about/',    sel: 'main article p:last-of-type' },
+    { id: 'people',  path: '/people/',   sel: 'main h2:last-of-type' },
+    { id: 'process', path: '/process/',  sel: '#course-development-workflow' },
+    { id: 'tools',   path: '/tools/',    sel: 'main article p:last-of-type' }
+  ];
+  var KEY = 'orcaPod', TOTAL = SPOTS.length;
+  function found() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } }
+  function save(list) { try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) {} }
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var here = location.pathname.replace(/^\/uoa-online/, '') || '/';
+  var spot = SPOTS.filter(function (s) { return s.path === here; })[0];
+  if (!spot) return;
+  var host = document.querySelector(spot.sel);
+  if (!host) return;
+
+  var egg = document.createElement('button');
+  egg.type = 'button';
+  egg.className = 'orca-egg' + (found().indexOf(spot.id) > -1 ? ' is-found' : '');
+  egg.setAttribute('aria-label', 'A hidden orca. Press to say hello.');
+  egg.title = 'Orca emoji: Google Noto Emoji, Apache 2.0';
+  egg.innerHTML = orcaSvg();
+  host.appendChild(document.createTextNode(' '));
+  host.appendChild(egg);
+
+  function toast(msg) {
+    var old = document.querySelector('.orca-toast'); if (old) old.remove();
+    var t = document.createElement('div');
+    t.className = 'orca-toast'; t.setAttribute('role', 'status'); t.textContent = msg;
+    var cr = document.createElement('small'); cr.textContent = 'Orca emoji: Google Noto Emoji, Apache 2.0'; t.appendChild(cr);
+    document.body.appendChild(t);
+    setTimeout(function () { t.classList.add('is-leaving'); }, 3600);
+    setTimeout(function () { t.remove(); }, 4100);
+  }
+  function leap(delay, height, size) {
+    if (calm) return;
+    var o = document.createElement('div');
+    o.className = 'orca-leap'; o.style.width = (size || 100) + 'px'; o.innerHTML = orcaSvg();
+    document.body.appendChild(o);
+    var h = height || 45;
+    var a = o.animate([
+      { transform: 'translate(105vw, 12vh) rotate(38deg)' },
+      { transform: 'translate(45vw, -' + h + 'vh) rotate(0deg)', offset: .5 },
+      { transform: 'translate(-20vw, 12vh) rotate(-38deg)' }
+    ], { duration: 2000, delay: delay || 0, easing: 'cubic-bezier(.35,.1,.65,.9)', fill: 'both' });
+    a.onfinish = function () { o.remove(); };
+  }
+
+  egg.addEventListener('click', function () {
+    var list = found(), isNew = list.indexOf(spot.id) === -1;
+    if (isNew) { list.push(spot.id); save(list); }
+    egg.classList.add('is-found');
+    var n = list.length;
+    if (n >= TOTAL && isNew) {
+      toast('You found the whole Orca Pod! All ' + TOTAL + ' orcas are home.');
+      for (var i = 0; i < TOTAL; i++) leap(i * 260, 30 + (i % 3) * 12, 70 + (i % 2) * 30);
+    } else if (isNew) {
+      leap(0);
+      toast('You found an orca! ' + n + ' of ' + TOTAL + ' in the Orca Pod.');
+    } else {
+      leap(0);
+      toast(n >= TOTAL ? 'The whole pod says hello again.' : 'Already found this one. ' + n + ' of ' + TOTAL + ' so far.');
+    }
+  });
 })();
 </script>
 </body>
