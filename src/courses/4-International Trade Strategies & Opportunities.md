@@ -94,12 +94,13 @@ Assessments:
     Description: This policy brief requires learners to advocate and argue for trade
       and investment approaches to use in negotiations with other countries.
 Media:
-  - Name: "'Trade through colonisation' H5P map "
-    Type: H5P
-    Link: https://adelaideuniversity.box.com/s/igrubzszc1sp1skhkh6lym65blrveb1p
+  - Name: Trade through colonisation map
+    Type: IFRAME
+    Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/trade-through-colonisation-map
     Description: Brief interactive map demonstrating the history and expansion of
       global trade. Demonstrates some of the precise illustrative work done by
       the media team.
+    Location: https://myuni.adelaide.edu.au/courses/80193/pages/lesson-1-dot-2-a-brief-history-of-global-trade
 Snapshot:
   - Name: "The Big Mac Index "
     Link: https://adelaideuniversity.box.com/s/y83hjdph33v2jvtuaoqh1rc0f16txl1e
