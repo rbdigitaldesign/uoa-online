@@ -104,6 +104,18 @@ Snapshot:
   - Name: 'Lesson 3.2: Developing a strong understanding of your competitors'
     Link: 037_Page_module_3_understanding_the_brand_offer_lesson_3_2_developing_a_strong_understanding_of_your_competit.png
     Description: "The lesson explains competitor analysis and brand positioning, using the Segway as an example of what happens when positioning is weak.\n\nA memorable product story gives students a case to test the ideas against."
+  - Name: Why is brand awareness important?
+    Link: 027_Page_module_2_developing_brand_equity_lesson_2_2_what_is_the_importance_of_brand_awareness_.png
+    Description: 'The lesson separates brand recognition from brand recall, adds readings and then uses an advertisement to examine how one brand builds recall.
+
+
+      Applying the terms to a well-known brand helps students keep them distinct.'
+  - Name: How can digital communication build and manage brands?
+    Link: 077_Page_module_7_harnessing_digital_communication_to_build_equity_lesson_7_2_how_can_you_use_digital_communi.png
+    Description: 'Each digital communication method is explained beside an image, giving a scannable overview of social media, email, influencer and content marketing.
+
+
+      Consistent blocks make the options easy to compare.'
 Jobs:
   - Media
   - Learning Experience
