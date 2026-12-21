@@ -97,6 +97,7 @@ Media:
     Type: IMG
     Link: DBH_M1_0005_The structure of the Australian healthcare system since
       2020.png
+    Description: "A diagram of how parliaments, ministers, councils, regulators and services connect in the Australian health system, with arrows for hierarchy, negotiation and funding.\n\nSeeing the relationships in one place helps students follow who is responsible for what."
     Location: https://myuni.adelaide.edu.au/courses/90115/pages/lesson-1-dot-2-how-does-the-australian-healthcare-system-work?module_item_id=3226250
   - Name: "Mixed Model "
     Type: ECHO
@@ -105,10 +106,14 @@ Media:
 Snapshot:
   - Name: "Lesson 2.1: How has the healthcare system evolved in Australia?"
     Link: 023_Page_module_2_healthcare_system_design_lesson_2_1_how_has_the_healthcare_system_evolved_in_australia_.png
+    Description: "The lesson explains why health systems are reformed and uses a colour coded table to show which levels of government fund, regulate and deliver each area.\n\nThe table turns a complicated split of responsibilities into something students can scan and compare."
   - Name: "Lesson 3.1: How do we define health and disease?"
     Link: 029_Page_module_3_healthcare_business_drivers_lesson_3_1_how_do_we_define_health_and_disease_.png
+    Description: "Definitions of health and disease are followed by a short video with focus questions that students answer in their reflective journal.\n\nThe questions direct attention while watching and feed into assessment."
   - Name: "Lesson 4.1: How do Indigenous health services work?"
     Link: 034_Page_module_4_determinants_of_health_business_lesson_4_1_how_do_indigenous_health_services_work_.png
+    Description: "The lesson introduces Aboriginal Community Controlled Health Organisations, then gives the background on why they are needed, with links to readings and programs.\n\nHearing the reasons alongside the service model helps students understand why community control matters."
   - Name: "Lesson 8.3: What does healthcare leadership look like?"
     Link: 064_Page_module_8_health_leadership_lesson_8_3_what_does_healthcare_leadership_look_like_.png
+    Description: "Students match leadership styles to types of employee before checking their answers against a video, then reflect on the model in their journal.\n\nPredicting first and then critiquing the model encourages students to question theory as well as learn it."
 ---
