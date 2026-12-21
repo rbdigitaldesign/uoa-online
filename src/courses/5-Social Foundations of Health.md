@@ -115,6 +115,24 @@ Snapshot:
     Description: Well designed interactive session
   - Name: "Lesson 1.5: How are sociological and social problems different?"
     Link: 021_Page_module_1_introduction_to_sociology_lesson_1_5_how_are_sociological_and_social_problems_different_.png
+  - Name: When are assessments due?
+    Link: 009_Page_orientation_assessment_overview.png
+    Description: 'An assessment timeline shows when each task starts and is due across the 12 modules, followed by task summaries.
+
+
+      The visual timeline helps students see overlapping deadlines early.'
+  - Name: How can behaviour change models help health professionals?
+    Link: 062_Page_module_5_behaviour_change_lesson_5_4_what_are_behaviour_change_models_.png
+    Description: 'The lesson introduces behaviour change models with a University video on their use in health work, then explains why behaviour matters for health outcomes.
+
+
+      The professional framing shows students where the theory is used.'
+  - Name: What are the ethical considerations in social marketing?
+    Link: 076_Page_module_6_media_social_marketing_lesson_6_4_what_are_the_ethical_considerations_in_social_marketing_.png
+    Description: 'The lesson sets out concerns about campaigns that focus on individual behaviour and asks students to weigh them against structural approaches.
+
+
+      A direct question invites students to take and defend a position.'
 Planning:
   - Name: Course Catalogue
     Link: SFH-course-catalogue.jpg
