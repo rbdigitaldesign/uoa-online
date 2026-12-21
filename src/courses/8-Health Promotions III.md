@@ -123,6 +123,18 @@ Snapshot:
   - Name: "Lesson 10.3: How to Evaluate a Strategy"
     Link: 065_Page_module_10_health_promotion_monitoring_and_evaluation_lesson_10_3_how_to_evaluate_a_strategy.png
     Description: "An evaluation cycle diagram and reference table set out the steps and standards, followed by key evaluation questions.\n\nStudents can use the page as a checklist when planning an evaluation of their own."
+  - Name: What approaches are there to co-design?
+    Link: 039_Page_module_5_community_engagement_and_co_design_lesson_5_2_approaches_to_co_design.png
+    Description: 'The lesson explains co-design with stakeholders, sets a reading and then checks understanding with an embedded question set.
+
+
+      Immediate checks help students confirm the ideas before applying them.'
+  - Name: 'Case study: how can a project support the safety of new arrivals?'
+    Link: 040_Page_module_5_community_engagement_and_co_design_lesson_5_3_case_study_new_arrivals_safety_project.png
+    Description: 'Students reflect on the challenges of a new arrival before reading about a real safety project and its final evaluation report.
+
+
+      Starting with empathy frames how students judge the program design.'
 Jobs:
   - Snapshots of the course
   - Learning Experience
