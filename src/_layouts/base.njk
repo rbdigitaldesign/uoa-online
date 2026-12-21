@@ -3,7 +3,19 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>{{ title }}</title>
+        <title>{% if portfolio %}{{ name }} · Portfolio · UoA Online{% else %}{{ title }}{% endif %}</title>
+        {%- if portfolio -%}
+        {%- set ogPerson = people.teamMembers | find("name", name) %}
+        <meta name="description" content="{{ headline }}">
+        <meta property="og:type" content="profile">
+        <meta property="og:title" content="{{ name }}: learning design portfolio">
+        <meta property="og:description" content="{{ headline }}">
+        <meta property="og:url" content="{{ siteUrl }}{{ page.url }}">
+        {%- if ogPerson and ogPerson.image %}
+        <meta property="og:image" content="{{ siteUrl }}/images/people/{{ ogPerson.image }}">
+        {%- endif %}
+        <meta name="twitter:card" content="summary">
+        {%- endif %}
         <link rel="stylesheet" href="{{ '/css/style.css' | url }}?v={{ buildTime }}" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet">
         {%- if useOUACSS -%}

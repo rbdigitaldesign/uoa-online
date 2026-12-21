@@ -2,6 +2,102 @@
 layout: base.njk
 ---
 <main>
+{%- if portfolio -%}
+{%- set personData = people.teamMembers | find("name", name) -%}
+{%- set myCourses = collections.courses | personCourses(name) -%}
+{%- set picks = collections.courses | portfolioItems(featured) -%}
+{%- set programSet = [] -%}
+{%- for c in myCourses -%}{%- for p in c.programs -%}{%- if p not in programSet -%}{%- set _ = programSet.push(p) -%}{%- endif -%}{%- endfor -%}{%- endfor -%}
+{%- set resourceTotal = 0 -%}
+{%- for c in myCourses -%}{%- set resourceTotal = resourceTotal + c.resources -%}{%- endfor -%}
+  <article class="portfolio" data-share-url="{{ siteUrl }}{{ page.url }}">
+    <div class="portfolio-hero">
+      {%- if personData and personData.image -%}
+      <img class="portfolio-photo" src="{{ ('/images/people/' + personData.image) | url }}" alt="">
+      {%- endif -%}
+      <div class="portfolio-intro">
+        <p class="portfolio-kicker">Portfolio</p>
+        <h1>{{ name }}</h1>
+        <p class="portfolio-role">{% if roles is iterable and roles is not string %}{{ roles | join(" & ") }}{% else %}{{ roles }}{% endif %}</p>
+        {%- if headline -%}<p class="portfolio-headline">{{ headline }}</p>{%- endif -%}
+        <div class="portfolio-actions" aria-label="Share this portfolio">
+          <button type="button" class="pf-btn pf-copy">Copy link</button>
+          <a class="pf-btn" href="https://www.linkedin.com/sharing/share-offsite/?url={{ (siteUrl + page.url) | urlencode }}" target="_blank" rel="noopener">Share on LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+          <button type="button" class="pf-btn pf-print">Save as PDF</button>
+          <span class="pf-status" role="status" aria-live="polite"></span>
+        </div>
+        <ul class="portfolio-links">
+          {%- if linkedin -%}<li><a href="{{ linkedin }}" target="_blank" rel="noopener">LinkedIn</a></li>{%- endif -%}
+          {%- if website -%}<li><a href="{{ website }}" target="_blank" rel="noopener">Website</a></li>{%- endif -%}
+          {%- if email -%}<li><a href="mailto:{{ email }}?subject=Your%20UoA%20Online%20portfolio">Email</a></li>{%- endif -%}
+        </ul>
+      </div>
+    </div>
+
+    <dl class="portfolio-stats">
+      <div><dt>Courses</dt><dd>{{ myCourses | length }}</dd></div>
+      <div><dt>Degree programs</dt><dd>{{ programSet | length }}</dd></div>
+      <div><dt>Learning resources showcased</dt><dd>{{ resourceTotal }}</dd></div>
+    </dl>
+
+    {%- if picks | length -%}
+    <section class="portfolio-section">
+      <h2>Selected work</h2>
+      <ul class="portfolio-work">
+        {%- for w in picks -%}
+        <li>
+          <a href="{{ w.courseUrl | url }}">
+            <div class="pw-media{% if not w.youtube %} pw-media-plain{% endif %}">
+              {%- if w.youtube -%}<img src="https://i.ytimg.com/vi/{{ w.youtube }}/hqdefault.jpg" alt="" loading="lazy">{%- endif -%}
+              <span class="pw-type">{{ w.type }}</span>
+            </div>
+            <h3>{{ w.name }}</h3>
+            <p class="pw-course">{{ w.course }}</p>
+            <p class="pw-why">{{ w.why or w.description }}</p>
+          </a>
+        </li>
+        {%- endfor -%}
+      </ul>
+    </section>
+    {%- endif -%}
+
+    <section class="portfolio-section">
+      <h2>Courses</h2>
+      <ol class="portfolio-courses">
+        {%- for c in myCourses -%}
+        <li>
+          <a href="{{ c.url | url }}">
+            <span class="pc-cycle">Cycle {{ c.cycle }}</span>
+            <h3>{{ c.name }}</h3>
+            <p>{{ c.involvement }} {{ c.role | lower }}{% if c.programs | length %} · {{ c.programs | join(", ") }}{% endif %}</p>
+          </a>
+        </li>
+        {%- endfor -%}
+      </ol>
+    </section>
+
+    <section class="portfolio-section portfolio-story">
+      <h2>About the work</h2>
+      {{ content | safe }}
+    </section>
+
+    <p class="portfolio-foot">Part of <a href="{{ '/' | url }}">UoA Online</a>, the Adelaide University showcase of the Open Universities Australia course builds. <a href="{{ '/people/' | url }}">See everyone who worked on the project</a>.</p>
+  </article>
+  <script>
+  (function () {
+    var root = document.querySelector('.portfolio');
+    if (!root) return;
+    var url = root.getAttribute('data-share-url');
+    var status = root.querySelector('.pf-status');
+    root.querySelector('.pf-copy').addEventListener('click', function () {
+      var done = function () { status.textContent = 'Link copied'; setTimeout(function () { status.textContent = ''; }, 2500); };
+      if (navigator.clipboard) { navigator.clipboard.writeText(url).then(done, function () { status.textContent = url; }); }
+      else { status.textContent = url; }
+    });
+    root.querySelector('.pf-print').addEventListener('click', function () { window.print(); });
+  })();
+  </script>
+{%- else -%}
   <article class="profile">
     <h1>{{ name | safe }}</h1>
     <small>
@@ -80,4 +176,5 @@ layout: base.njk
 
   </section>
   </article>
+{%- endif -%}
 </main>

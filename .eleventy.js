@@ -108,6 +108,54 @@ module.exports = function (eleventyConfig) {
   return md.render(value);
 });
 
+  // Portfolio pages: absolute site address for share links and preview cards.
+  // Works on any fork: the GitHub Action sets GITHUB_REPOSITORY (owner/repo).
+  const siteOwner = (process.env.GITHUB_REPOSITORY || "rbdigitaldesign/uoa-online").split("/")[0];
+  eleventyConfig.addGlobalData("siteUrl", `https://${siteOwner}.github.io/uoa-online`);
+
+  // Portfolio pages: the courses a person is named on, with their role on each
+  eleventyConfig.addFilter("personCourses", function(courses, name) {
+    const programNames = { IB: "International Business", HSM: "Health Services Management" };
+    return (courses || [])
+      .map(c => {
+        const m = (c.data.Team || []).find(t => t.Name === name);
+        if (!m) return null;
+        return {
+          name: String(c.data.CourseName || "").trim(),
+          url: c.url,
+          role: m.Role,
+          involvement: m.Involvement,
+          cycle: c.data.DevCycle,
+          programs: (c.data.Programs || []).map(p => programNames[p] || p),
+          resources: (c.data.Media || []).length,
+          snapshots: (c.data.Snapshot || []).length
+        };
+      })
+      .filter(Boolean)
+      .sort((a, b) => (a.cycle || 0) - (b.cycle || 0) || a.name.localeCompare(b.name));
+  });
+
+  // Portfolio pages: look up each featured piece in its course's learning resources
+  eleventyConfig.addFilter("portfolioItems", function(courses, featured) {
+    return (featured || []).map(f => {
+      const c = (courses || []).find(x => String(x.data.CourseName || "").trim() === f.course);
+      if (!c) return null;
+      const m = (c.data.Media || []).find(x => String(x.Name || "").trim() === f.item);
+      if (!m) return null;
+      const typeLabels = { YOUTUBE: "Video", H5P: "Interactive", IFRAME: "Interactive", ECHO: "Video", IMG: "Image" };
+      const desc = String(m.Description || "").split(/\n\s*\n/)[0].replace(/\s+/g, " ").trim();
+      return {
+        name: m.Name,
+        type: typeLabels[m.Type] || "Resource",
+        youtube: m.Type === "YOUTUBE" ? m.Link : null,
+        why: f.why || "",
+        description: desc,
+        course: f.course,
+        courseUrl: c.url
+      };
+    }).filter(Boolean);
+  });
+
   // Create a filter to limit number of characters
   eleventyConfig.addFilter("limit", function(value, length) {
   if (!value) return '';
