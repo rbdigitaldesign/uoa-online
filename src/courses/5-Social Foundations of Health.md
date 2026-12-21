@@ -92,6 +92,7 @@ Media:
   - Name: Behaviour Change Models in Public Health Campaigns.
     Type: ECHO
     Link: "https://echo360.net.au/ui/player/7da29f06-28aa-4c02-aed0-eb092bd94179?secureLinkAccessDataId=11db8bdf-feb0-43bf-bc6b-8d30c4464311&autoplay=false&automute=false"
+    Description: "A video on behaviour change models used in public health campaigns, placed in the lesson on social marketing.\n\nIt helps students connect the theory of behaviour change with the design of real campaigns."
     Location: "https://myuni.adelaide.edu.au/courses/86610/pages/lesson-6-dot-3-what-is-social-marketing?module_item_id=3078016"
   - Name: Structural behavioural change continuum
     Type: IMG
@@ -114,5 +115,15 @@ Snapshot:
     Description: Well designed interactive session
   - Name: "Lesson 1.5: How are sociological and social problems different?"
     Link: 021_Page_module_1_introduction_to_sociology_lesson_1_5_how_are_sociological_and_social_problems_different_.png
+Planning:
+  - Name: Course Catalogue
+    Link: SFH-course-catalogue.jpg
+    Description: 'This course catalogue captures the face to face version of Social Foundations of Health before it was redesigned for online study.
+
+
+      Assessments are tracked across the top, with the content and activities for each week listed underneath.
+
+
+      The detail helped the team decide what to keep, what to turn into online activities and how to sequence the sociology and Indigenous health topics.'
 ---
 
