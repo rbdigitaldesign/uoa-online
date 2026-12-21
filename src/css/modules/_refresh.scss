@@ -2244,3 +2244,4 @@ ol.plos li.plo-anatomy { --content-bg: #d9efdf; --content-ink: #1f5130; }
 .orca-egg[class*="orca-at-"]:hover, .orca-egg[class*="orca-at-"]:focus-visible { opacity: 1; }
 .orca-at-figure-drift:hover { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) { .orca-at-figure-drift { animation: none; } }
+.orca-at-deep-corner { right: .35rem; bottom: .3rem; font-size: .95rem; opacity: .16; }
