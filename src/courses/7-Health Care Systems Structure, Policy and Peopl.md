@@ -84,10 +84,14 @@ Assessments:
   - Name: Policy brief
     Weighting: 30
     Type:
-      - Media Task
       - Critical Analysis
     Description: >-
-      Learners are asked to produce a policy brief for the Health Minister, providing information and a policy recommendation. They are then asked to present this information as a pitch through a 5 minute presentation.
+      Learners are asked to produce a policy brief for the Health Minister, providing information and a policy recommendation.
+  - Name: Pitch presentation
+    Weighting: 15
+    Type: Media Task
+    Description: >-
+      Learners present the information and recommendation from their policy brief as a pitch through a 5 minute presentation.
 Media:
   - Name: History of public health
     Type: H5P
