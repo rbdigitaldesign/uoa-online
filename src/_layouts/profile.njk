@@ -34,10 +34,28 @@ layout: base.njk
       </div>
     </div>
 
-    <dl class="portfolio-stats">
-      <div><dt>Courses</dt><dd>{{ myCourses | length }}</dd></div>
-      <div><dt>Degree programs</dt><dd>{{ programSet | length }}</dd><span class="ps-chips">{% for p in programSet %}<span class="chip {{ 'chip-hsm' if 'Health' in p else 'chip-ib' }}">{{ p }}</span>{% endfor %}</span></div>
-      <div><dt>Learning resources showcased</dt><dd>{{ resourceTotal }}</dd></div>
+    {%- set snap = collections.courses | personSnapshot(name) -%}
+    <dl class="portfolio-snapshot" aria-label="Snapshot">
+      <div>
+        <dd>{{ snap.courses }}</dd>
+        <dt>courses{% if snap.leads == snap.courses %} as lead{% endif %} {{ (roles[0] if (roles is iterable and roles is not string) else roles) | lower }}</dt>
+        {%- if snap.cycleFrom -%}<p>Development cycles {{ snap.cycleFrom }} to {{ snap.cycleTo }}</p>{%- endif -%}
+      </div>
+      <div>
+        <dd>{{ snap.programs | length }}</dd>
+        <dt>degree programs</dt>
+        <p class="ps-tags">{% for p in snap.programs %}<span class="ps-tag ps-{{ p }}">{{ 'International Business' if p == 'ib' else 'Health Services Management' }}</span>{% endfor %}</p>
+      </div>
+      <div>
+        <dd>{{ snap.authors }}</dd>
+        <dt>academics partnered with</dt>
+        <p>Course authors, in a wider team of {{ snap.colleagues }} colleagues</p>
+      </div>
+      <div>
+        <dd>{{ snap.resources }}</dd>
+        <dt>learning resources on the site</dt>
+        <p>{{ snap.videos }} videos · {{ snap.interactives }} interactives{% if snap.other %} · {{ snap.other }} {{ "image" if snap.other == 1 else "images" }}{% endif %}</p>
+      </div>
     </dl>
 
     {%- if picks | length -%}

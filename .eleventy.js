@@ -138,6 +138,36 @@ module.exports = function (eleventyConfig) {
       .sort((a, b) => (a.cycle || 0) - (b.cycle || 0) || a.name.localeCompare(b.name));
   });
 
+  // Portfolio pages: a snapshot of a person's contribution, from the course data
+  eleventyConfig.addFilter("personSnapshot", function(courses, name) {
+    const mine = (courses || []).filter(c => (c.data.Team || []).some(t => t.Name === name));
+    const leads = mine.filter(c => (c.data.Team || []).some(t => t.Name === name && t.Involvement === "Lead")).length;
+    const cycles = mine.map(c => Number(c.data.DevCycle)).filter(n => !isNaN(n));
+    const colleagues = new Set(), authors = new Set(), programs = new Set();
+    let videos = 0, interactives = 0, other = 0;
+    mine.forEach(c => {
+      (c.data.Team || []).forEach(t => {
+        if (!t.Name || t.Name === name) return;
+        colleagues.add(t.Name);
+        if (t.Role === "Course Author") authors.add(t.Name);
+      });
+      (c.data.Programs || []).forEach(p => programs.add(String(p).toLowerCase()));
+      (c.data.Media || []).forEach(m => {
+        if (m.Type === "YOUTUBE" || m.Type === "ECHO") videos++;
+        else if (m.Type === "H5P" || m.Type === "IFRAME") interactives++;
+        else other++;
+      });
+    });
+    return {
+      courses: mine.length, leads,
+      cycleFrom: cycles.length ? Math.min(...cycles) : null,
+      cycleTo: cycles.length ? Math.max(...cycles) : null,
+      programs: Array.from(programs),
+      colleagues: colleagues.size, authors: authors.size,
+      resources: videos + interactives + other, videos, interactives, other
+    };
+  });
+
   // Portfolio pages: look up each featured piece in its course's learning resources
   eleventyConfig.addFilter("portfolioItems", function(courses, featured) {
     return (featured || []).map(f => {
