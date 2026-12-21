@@ -102,6 +102,7 @@ Media:
   - Name: "Mixed Model "
     Type: ECHO
     Link: https://echo360.net.au/media/4bc4561f-4742-4342-8886-60029ba63ce1/public
+    Description: "A video on the mixed model of healthcare financing, placed in the lesson on how healthcare systems are financed.\n\nIt helps students see how public and private funding work together."
     Location: https://myuni.adelaide.edu.au/courses/90115/pages/lesson-5-dot-1-how-are-healthcare-systems-financed?module_item_id=3243765
 Snapshot:
   - Name: "Lesson 2.1: How has the healthcare system evolved in Australia?"

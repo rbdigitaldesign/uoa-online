@@ -109,12 +109,14 @@ Media:
   - Name: Breast cancer treatment timeline
     Type: H5P
     Link: https://adelaide.h5p.com/lti/549493/content/1291927018096750739
+    Description: "An interactive timeline of breast cancer treatment.\n\nMoving through the changes over time helps students consider how social and historical context shapes health care."
 Snapshot:
   - Name: "Lesson 2.6: Interactive session"
     Link: 035_Page_module_2_historical_cultural_impacts_on_health_lesson_2_6_interactive_session.png
     Description: Well designed interactive session
   - Name: "Lesson 1.5: How are sociological and social problems different?"
     Link: 021_Page_module_1_introduction_to_sociology_lesson_1_5_how_are_sociological_and_social_problems_different_.png
+    Description: "The lesson compares sociological problems and social problems in a two column table, then applies the difference to the COVID-19 pandemic.\n\nA side by side comparison helps students separate two ideas that are easy to confuse."
   - Name: When are assessments due?
     Link: 009_Page_orientation_assessment_overview.png
     Description: 'An assessment timeline shows when each task starts and is due across the 12 modules, followed by task summaries.
