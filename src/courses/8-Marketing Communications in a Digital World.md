@@ -90,6 +90,18 @@ Snapshot:
   - Name: "Lesson 4.1: What are creative marketing communications?"
     Link: 037_Page_module_4_developing_creative_strategies_lesson_4_1_what_are_creative_marketing_communications_.png
     Description: "A table breaks a creative brief into its elements, and students then compare it with a real example brief from a company.\n\nChecking an authentic document against the structure builds a practical skill."
+  - Name: When are assessments due?
+    Link: 009_Page_orientation_assessment_overview.png
+    Description: 'The assessment overview shows the three tasks against the course timeline with a summary of each.
+
+
+      An early view of the whole workload supports planning.'
+  - Name: What are digitalisation and digital marketing models?
+    Link: 056_Page_module_7_digital_marketing_lesson_7_1_what_are_digitalisation_and_digital_marketing_models_.png
+    Description: 'An image of familiar apps leads into how digital media changes marketing communication and where established models still apply.
+
+
+      Connecting new channels to known frameworks supports transfer.'
 Jobs:
   - Snapshots of the course
   - Media
