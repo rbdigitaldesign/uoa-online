@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Courses</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797820990307" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797823995026" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -922,7 +922,9 @@
     { id: 'about',   path: '/about/',   sel: 'main article blockquote',            place: 'quote-corner' },
     { id: 'people',  path: '/people/',  sel: 'ul.team-list:last-of-type > li:nth-child(7)', place: 'tile-peek' },
     { id: 'process', path: '/process/', sel: 'main article figure',                place: 'figure-drift' },
-    { id: 'tools',   path: '/tools/',   sel: 'ul.tools > li:last-of-type',           place: 'card-surface' }
+    { id: 'tools',   path: '/tools/',   sel: 'ul.tools > li:last-of-type',           place: 'card-surface' },
+    /* The hard one: tiny and faint, in one course page out of 35 */
+    { id: 'course',  path: '/courses/systems-thinking-for-a-complex-world/', sel: 'main .assessments', place: 'deep-corner' }
   ];
   var KEY = 'orcaPod', TOTAL = SPOTS.length;
   function found() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } }
