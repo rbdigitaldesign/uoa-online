@@ -71,13 +71,80 @@ Assessments:
     Weighting: 30
     Type: Media Task
     Description: Learners demonstrate their ability to design an innovative information systems solution for an organisation and communicate it to the management team of that organisation.
-Media: 
-  - Name: 
-    Type: 
-    Link: 
-    Description:
+Media:
+  - Name: Applying Porter's five forces
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291867401920030529/embed
+    Description: 'Students drag five short scenarios about computer retail in one local area onto the matching competitive force.
+
+
+      This matters because learners have to recognise each force in an everyday situation, not just recall its name.
+
+
+      Keeping all five scenarios in the same market lets students see how the forces act on one business at once.'
+    Location: https://myuni.adelaide.edu.au/courses/80192/pages/lesson-1-dot-4-what-is-competitive-advantage
+  - Name: 'Rest Care medical records: designing database tables'
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291892622989460999/embed
+    Description: 'Students place primary keys, foreign keys and other attributes into a table structure for a medical records database.
+
+
+      This matters because it turns database terms into design decisions about how records relate to one another.
+
+
+      The activity is laid out as a grid, so the structure of the finished database is visible while students build it.'
+    Location: https://myuni.adelaide.edu.au/courses/80192/pages/lesson-2-dot-2-what-is-a-database
 Snapshot:
-  - Name: 
-    Link:
-    Description: 
+  - Name: Welcome to Business Information Systems and Management
+    Link: 006_Page_orientation_welcome_to_business_information_systems_and_management.png
+    Description: 'The course home page opens with an Acknowledgement of Kaurna Country, followed by a short video introduction from a course author with a downloadable transcript.
+
+
+      A personal welcome and a text alternative for the video give online learners a clear and accessible way into the course.'
+    Location: https://myuni.adelaide.edu.au/courses/80192/pages/welcome-to-business-information-systems-and-management
+  - Name: 'Discussion: How do organisations use business intelligence?'
+    Link: 027_Discussion_module_2_data_and_business_intelligence_discussion_business_intelligence.png
+    Description: 'Students find at least two scholarly or practitioner examples of organisations using business intelligence, then post what problem each solved and how.
+
+
+      The task asks learners to locate their own evidence, which builds research skills and gives the group a wider pool of examples to compare.'
+    Location: https://myuni.adelaide.edu.au/courses/80192/discussion_topics/799308
+  - Name: What are the seven phases in the systems development process?
+    Link: 042_Page_module_5_systems_development_lesson_5_2_what_are_the_seven_phases_in_the_systems_development_process.png
+    Description: 'This lesson introduces the systems development life cycle and uses a colour-coded table to line its phases up against the project life cycle.
+
+
+      Placing the two cycles side by side helps students see how technical and project management work relate.'
+    Location: https://myuni.adelaide.edu.au/courses/80192/pages/lesson-5-dot-2-what-are-the-seven-phases-in-the-systems-development-process
+  - Name: 'Discussion: Develop your own phishing scam'
+    Link: 058_Discussion_module_7_information_system_security_discussion_develop_your_own_phishing_scam.png
+    Description: 'Students read how to recognise a phishing email, write a mock scam of their own and ask peers to critique it.
+
+
+      Taking the attacker''s point of view in a clearly framed educational exercise makes warning signs more memorable.'
+    Location: https://myuni.adelaide.edu.au/courses/80192/discussion_topics/825891
+  - Name: How can ethical analysis and data governance be applied in practice?
+    Link: 074_Page_module_9_ethics_privacy_and_social_issues_lesson_9_2_case_study.png
+    Description: 'Students apply a five-step ethical analysis framework to a shortage of protective equipment, then work through a fictionalised hospital data governance case.
+
+
+      Expert responses are hidden until opened, so learners can attempt each analysis before comparing their thinking.'
+    Location: https://myuni.adelaide.edu.au/courses/80192/pages/lesson-9-dot-2-case-study
+  - Name: 'Discussion: GlobeCorp fictionalised case study'
+    Link: 084_Discussion_module_10_business_information_system_management_discussion_globecorp_fictionalised_case_study.png
+    Description: 'Four questions ask students to judge a technology project, its fit with organisational strategy and the effect of a data breach on a third-party provider.
+
+
+      The case draws several course topics together and invites constructive peer feedback.'
+    Location: https://myuni.adelaide.edu.au/courses/80192/discussion_topics/818074
+Planning:
+  - Name: Course Mapping Plan
+    Link: BISM-course-map.jpg
+    Description: 'This course map sets out the full teaching period for Business Information Systems and Management on one view, with assessment timelines above the weekly plan.
+
+
+      Rows beneath record what students need for each assessment and the lessons and activities planned for each module.
+
+
+      Seeing assessment timing next to weekly content helps the team check that students meet each idea before they are assessed on it.'
 ---
