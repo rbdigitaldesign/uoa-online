@@ -176,7 +176,17 @@ module.exports = function (eleventyConfig) {
       const pools = [["Media", "learning resource"], ["Planning", "planning"], ["Snapshot", "snapshot"]];
       for (const [key, kind] of pools) {
         const m = (c.data[key] || []).find(x => String(x.Name || "").trim() === e.item);
-        if (m) return { name: m.Name, kind, course: e.course, url: c.url + (key === "Planning" ? "#planning" : "") };
+        if (m) {
+          const slug = String(e.course).toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+          const local = key !== "Media" && m.Link && !/^https?:/.test(m.Link) ? m.Link : "";
+          const label = key === "Planning" ? "Planning" : key === "Snapshot" ? "Snapshot" : ({ YOUTUBE: "Video", ECHO: "Video", H5P: "Interactive", IFRAME: "Interactive", IMG: "Image" }[m.Type] || "Resource");
+          return {
+            name: m.Name, kind, label, course: e.course, slug,
+            url: c.url + (key === "Planning" ? "#planning" : ""),
+            youtube: m.Type === "YOUTUBE" ? m.Link : null,
+            image: e.thumb ? "/images/portfolio/" + e.thumb : (local ? (key === "Planning" ? "/images/miro/" + local : "/images/pages/" + local) : "")
+          };
+        }
       }
       return null;
     }).filter(Boolean);

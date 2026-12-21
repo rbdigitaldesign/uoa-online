@@ -45,6 +45,7 @@ skills:
     evidence:
       - course: Strategic Management
         item: Strategic Decision-Making Simulation
+        thumb: tesla-storyboard.jpg
       - course: Introduction to Marketing
         item: "Scenario and debrief: segmentation"
   - name: Interactive design in H5P
@@ -75,6 +76,7 @@ skills:
     evidence:
       - course: Personal Professional Development
         item: The Work-life Balance Wheel
+        thumb: work-life-wheel.jpg
       - course: Corporate Responsibility for Global Business
         item: Locus of control self-assessment
   - name: Making quantitative concepts accessible

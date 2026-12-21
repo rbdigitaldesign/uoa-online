@@ -65,17 +65,23 @@ layout: base.njk
       </div>
     </section>
 
+{%- set apIcons = ['<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" class="fill"/></svg>','<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="10" width="8" height="11" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/></svg>','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5" opacity=".5"/></svg>','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 2.5 20.5 6 17 9.5"/><path d="M3.5 11V9a3 3 0 0 1 3-3h14"/><path d="M7 21.5 3.5 18 7 14.5"/><path d="M20.5 13v2a3 3 0 0 1-3 3h-14"/></svg>'] -%}
     {%- if approach | length -%}
     <section class="portfolio-section portfolio-approach">
-      <h2>How I approach design problems</h2>
-      <ol>
-        {%- for step in approach -%}
-        <li>
-          <h3>{{ step.title }}</h3>
-          <p>{{ step.text }}</p>
-        </li>
-        {%- endfor -%}
-      </ol>
+      <div class="ap-inner">
+        <p class="ap-kicker">Design approach</p>
+        <h2>How I approach design problems</h2>
+        <ol class="ap-path">
+          {%- for step in approach -%}
+          <li class="{{ 'ap-ib' if loop.index0 % 2 == 0 else 'ap-hsm' }}">
+            <span class="ap-node">{{ apIcons[loop.index0 % 4] | safe }}</span>
+            <span class="ap-num">{{ "0" if loop.index < 10 }}{{ loop.index }}</span>
+            <h3>{{ step.title }}</h3>
+            <p>{{ step.text }}</p>
+          </li>
+          {%- endfor -%}
+        </ol>
+      </div>
     </section>
     {%- endif -%}
 
@@ -110,24 +116,41 @@ layout: base.njk
 
     {%- if skills | length -%}
     <section class="portfolio-section portfolio-skills">
-      <h2>Skills and methods</h2>
-      <ul>
+      <p class="ap-kicker">Skills and methods</p>
+      <h2>What I bring, with the evidence</h2>
+      <div class="sx" data-sx>
+        <div class="sx-tabs" role="tablist" aria-label="Skills">
+          {%- for sk in skills -%}
+          {%- set ev = collections.courses | skillEvidence(sk.evidence) -%}
+          <button type="button" role="tab" id="sx-tab-{{ loop.index }}" aria-controls="sx-panel-{{ loop.index }}" aria-selected="{{ 'true' if loop.first else 'false' }}" tabindex="{{ '0' if loop.first else '-1' }}">
+            <span class="sx-name">{{ sk.name }}</span>
+            <span class="sx-count">{{ ev | length }} {{ 'example' if ev | length == 1 else 'examples' }}</span>
+          </button>
+          {%- endfor -%}
+        </div>
         {%- for sk in skills -%}
         {%- set ev = collections.courses | skillEvidence(sk.evidence) -%}
-        <li>
+        <div class="sx-panel" role="tabpanel" id="sx-panel-{{ loop.index }}" aria-labelledby="sx-tab-{{ loop.index }}"{% if not loop.first %} hidden{% endif %}>
           <h3>{{ sk.name }}</h3>
-          {%- if sk.summary -%}<p>{{ sk.summary }}</p>{%- endif -%}
-          {%- if ev | length -%}
-          <p class="sk-seen">Seen in:</p>
-          <ul class="sk-evidence">
+          {%- if sk.summary -%}<p class="sx-summary">{{ sk.summary }}</p>{%- endif -%}
+          <ul class="sx-evidence">
             {%- for e in ev -%}
-            <li><a href="{{ e.url | url }}">{{ e.name }}</a> <span>{{ e.course }}</span></li>
+            {%- set banner = e.slug + '.png' -%}
+            <li>
+              <a href="{{ e.url | url }}">
+                <span class="sx-thumb" style="--bg: url('{% bgImageUrlShort banner, 400 %}');">
+                  {%- if e.image -%}<img src="{{ e.image | url }}" alt="" loading="lazy">{%- elif e.youtube -%}<img src="https://i.ytimg.com/vi/{{ e.youtube }}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">{%- endif -%}
+                  <span class="sx-label">{{ e.label }}</span>
+                </span>
+                <span class="sx-title">{{ e.name }}</span>
+                <span class="sx-course">{{ e.course }}</span>
+              </a>
+            </li>
             {%- endfor -%}
           </ul>
-          {%- endif -%}
-        </li>
+        </div>
         {%- endfor -%}
-      </ul>
+      </div>
     </section>
     {%- endif -%}
 
@@ -164,6 +187,30 @@ layout: base.njk
       else { status.textContent = url; }
     });
     root.querySelector('.pf-print').addEventListener('click', function () { window.print(); });
+    var sx = root.querySelector('[data-sx]');
+    if (sx) {
+      var tabs = Array.prototype.slice.call(sx.querySelectorAll('[role="tab"]'));
+      var show = function (t, focus) {
+        tabs.forEach(function (x) {
+          var on = x === t;
+          x.setAttribute('aria-selected', on ? 'true' : 'false');
+          x.tabIndex = on ? 0 : -1;
+          document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+        });
+        if (focus) t.focus();
+      };
+      tabs.forEach(function (t, i) {
+        t.addEventListener('click', function () { show(t); });
+        t.addEventListener('keydown', function (e) {
+          var k = e.key, n = null;
+          if (k === 'ArrowDown' || k === 'ArrowRight') n = tabs[(i + 1) % tabs.length];
+          if (k === 'ArrowUp' || k === 'ArrowLeft') n = tabs[(i - 1 + tabs.length) % tabs.length];
+          if (k === 'Home') n = tabs[0];
+          if (k === 'End') n = tabs[tabs.length - 1];
+          if (n) { e.preventDefault(); show(n, true); }
+        });
+      });
+    }
   })();
   </script>
 {%- else -%}
