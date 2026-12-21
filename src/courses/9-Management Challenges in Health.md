@@ -59,17 +59,17 @@ Assessments:
       - Report
     Description: "Learners develop a report analysing a successful transformational change within a healthcare organisation."
   - Name: "Case analysis and recommendations"
-    Weighting: 20
+    Weighting: 25
     Type: 
       - Report
     Description: "Learners analyse an *unsuccessful* transformational change within a healthcare organisation. They are asked to critique the strategy that led to the failure of the transformational change, make recommendations and propose an implementation plan."
   - Name: "Case analysis and recommendations"
-    Weighting: 20
+    Weighting: 15
     Type: 
       - Presentation
     Description: "Learners present their recommendations for implementing a successful transformational management strategy."
   - Name: "Responses to selection criteria, role play job interview"
-    Weighting: 30
+    Weighting: 35
     Type: 
       - Short Response Questions
       - Interview
