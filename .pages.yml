@@ -110,31 +110,9 @@ content:
             type: text
             options:
               rows: 3
-      - name: featured
-        label: Selected work
-        description: Pick learning resources from your courses. The name must match the resource name on the course page exactly.
-        type: object
-        list:
-          max: 9
-          collapsible:
-            collapsed: true
-            summary: "{index}. {fields.item}"
-        fields:
-          - name: course
-            label: Course
-            type: select
-            options:
-              values: ["Building & Managing Brands", "Business Information Systems & Management", "Business Lifecycles", "Business Operations Management", "Corporate Responsibility for Global Business", "Data Analytics 1", "Doing Business in Health", "Entrepreneurship Foundations and Mindset", "Environmental & Occupational Health", "Health Care Systems: Structure, Policy and People", "Health Economics", "Health Promotions III", "Health Technology Assessment", "Health and Illness in Populations", "Human Resource Management", "International Business Environments", "International Business Operation", "International Trade Strategies & Opportunities", "International Trade: Negotiations & Agreements", "Internationalisation of SMEs", "Introduction to Health Ethics", "Introduction to Marketing", "Introductory Accounting", "Knowing What Works", "Management Challenges in Health", "Managing Across Cultures", "Managing Conflicts & Change", "Managing Organisations and People", "Marketing Communications in a Digital World", "Marketing to the World", "Personal Professional Development", "Social Foundations of Health", "Strategic Management", "Systems Thinking for a Complex World", "eChallenge"]
-          - { name: item, label: Resource name (as on the course page), type: string }
-          - name: why
-            label: Why it's worth seeing
-            type: text
-            options:
-              rows: 2
-          - { name: thumb, label: Thumbnail file name (optional, from images/portfolio), type: string }
       - name: skills
         label: Skills and methods
-        description: Each skill links to the work that shows it.
+        description: Your showcase. Each skill shows its examples as cards, so choose your strongest pieces here.
         type: object
         list:
           max: 8
@@ -163,6 +141,12 @@ content:
                 options:
                   values: ["Building & Managing Brands", "Business Information Systems & Management", "Business Lifecycles", "Business Operations Management", "Corporate Responsibility for Global Business", "Data Analytics 1", "Doing Business in Health", "Entrepreneurship Foundations and Mindset", "Environmental & Occupational Health", "Health Care Systems: Structure, Policy and People", "Health Economics", "Health Promotions III", "Health Technology Assessment", "Health and Illness in Populations", "Human Resource Management", "International Business Environments", "International Business Operation", "International Trade Strategies & Opportunities", "International Trade: Negotiations & Agreements", "Internationalisation of SMEs", "Introduction to Health Ethics", "Introduction to Marketing", "Introductory Accounting", "Knowing What Works", "Management Challenges in Health", "Managing Across Cultures", "Managing Conflicts & Change", "Managing Organisations and People", "Marketing Communications in a Digital World", "Marketing to the World", "Personal Professional Development", "Social Foundations of Health", "Strategic Management", "Systems Thinking for a Complex World", "eChallenge"]
               - { name: item, label: Resource, planning or snapshot name (as on the course page), type: string }
+              - name: why
+                label: Why it's worth seeing (optional)
+                description: One line shown under the example. Leave empty to use the start of the resource's own description.
+                type: text
+                options:
+                  rows: 2
               - { name: thumb, label: Thumbnail file name (optional, from images/portfolio), type: string }
       - name: tools
         label: Toolkit (extra tools)

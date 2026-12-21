@@ -180,8 +180,10 @@ module.exports = function (eleventyConfig) {
           const slug = String(e.course).toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
           const local = key !== "Media" && m.Link && !/^https?:/.test(m.Link) ? m.Link : "";
           const label = key === "Planning" ? "Planning" : key === "Snapshot" ? "Snapshot" : ({ YOUTUBE: "Video", ECHO: "Video", H5P: "Interactive", IFRAME: "Interactive", IMG: "Image" }[m.Type] || "Resource");
+          const firstPara = String(m.Description || "").split(/\n\s*\n/)[0].replace(/\s+/g, " ").trim();
+          const note = e.why || (firstPara.length > 120 ? firstPara.slice(0, firstPara.lastIndexOf(" ", 117)) + "…" : firstPara);
           return {
-            name: m.Name, kind, label, course: e.course, slug,
+            name: m.Name, kind, label, course: e.course, slug, note,
             url: c.url + (key === "Planning" ? "#planning" : ""),
             youtube: m.Type === "YOUTUBE" ? m.Link : null,
             image: e.thumb ? "/images/portfolio/" + e.thumb : (local ? (key === "Planning" ? "/images/miro/" + local : "/images/pages/" + local) : "")

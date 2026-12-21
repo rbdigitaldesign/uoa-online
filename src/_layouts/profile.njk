@@ -5,7 +5,6 @@ layout: base.njk
 {%- if portfolio -%}
 {%- set personData = people.teamMembers | find("name", name) -%}
 {%- set myCourses = collections.courses | personCourses(name) -%}
-{%- set picks = collections.courses | portfolioItems(featured) -%}
 {%- set programSet = [] -%}
 {%- for c in myCourses -%}{%- for p in c.programs -%}{%- if p not in programSet -%}{%- set _ = programSet.push(p) -%}{%- endif -%}{%- endfor -%}{%- endfor -%}
 {%- set resourceTotal = 0 -%}
@@ -93,68 +92,42 @@ layout: base.njk
     </section>
     {%- endif -%}
 
-    {%- if picks | length -%}
-    <section class="portfolio-section">
-      <h2>Selected work</h2>
-      <ul class="portfolio-work">
-        {%- for w in picks -%}
-        {%- set banner = w.slug + '.png' -%}
-        <li class="pw-{{ w.kind }} {{ 'is-both' if (w.programCodes | length > 1) else ('is-hsm' if w.programCodes[0] == 'hsm' else 'is-ib') }}">
-          <a href="{{ w.courseUrl | url }}">
-            <div class="pw-media" style="--bg: url('{% bgImageUrlShort banner, 400 %}');">
-              {%- if w.thumb -%}
-              <img src="{{ ('/images/portfolio/' + w.thumb) | url }}" alt="" loading="lazy">
-              {%- elif w.youtube -%}
-              <img src="https://i.ytimg.com/vi/{{ w.youtube }}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">
-              {%- endif -%}
-              <span class="pw-icon">{% if w.kind == 'video' %}<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8.5v7l6-3.5z" class="fill"/></svg>{% else %}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-.5a6 6 0 0 1-4.7-2.3L5 15.5a1.6 1.6 0 0 1 2.4-2.1L9 15"/></svg>{% endif %}</span>
-              <span class="pw-type">{{ w.type }}</span>
-            </div>
-            <div class="pw-body">
-              <p class="pw-course">{{ w.course }}</p>
-              <h3>{{ w.name }}</h3>
-              <p class="pw-why">{{ w.why or w.description }}</p>
-            </div>
-          </a>
-        </li>
-        {%- endfor -%}
-      </ul>
-    </section>
-    {%- endif -%}
+
 
     {%- if skills | length -%}
     <section class="portfolio-section portfolio-skills">
       <h2>Skills and methods</h2>
       <div class="sx" data-sx>
-        <div class="sx-tabs" role="tablist" aria-label="Skills">
-          {%- for sk in skills -%}
-          {%- set ev = collections.courses | skillEvidence(sk.evidence) -%}
-          <button type="button" role="tab" id="sx-tab-{{ loop.index }}" aria-controls="sx-panel-{{ loop.index }}" aria-selected="{{ 'true' if loop.first else 'false' }}" tabindex="{{ '0' if loop.first else '-1' }}">
-            <span class="sx-name">{{ sk.name }}</span>
-            <span class="sx-count">{{ ev | length }} {{ 'example' if ev | length == 1 else 'examples' }}</span>
-          </button>
-          {%- endfor -%}
-        </div>
         {%- for sk in skills -%}
         {%- set ev = collections.courses | skillEvidence(sk.evidence) -%}
-        <div class="sx-panel" role="tabpanel" id="sx-panel-{{ loop.index }}" aria-labelledby="sx-tab-{{ loop.index }}"{% if not loop.first %} hidden{% endif %}>
-          <h3>{{ sk.name }}</h3>
-          {%- if sk.summary -%}<p class="sx-summary">{{ sk.summary }}</p>{%- endif -%}
-          <ul class="sx-evidence">
-            {%- for e in ev -%}
-            {%- set banner = e.slug + '.png' -%}
-            <li>
-              <a href="{{ e.url | url }}">
-                <span class="sx-thumb" style="--bg: url('{% bgImageUrlShort banner, 400 %}');">
-                  {%- if e.image -%}<img src="{{ e.image | url }}" alt="" loading="lazy">{%- elif e.youtube -%}<img src="https://i.ytimg.com/vi/{{ e.youtube }}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">{%- endif -%}
-                  <span class="sx-label">{{ e.label }}</span>
-                </span>
-                <span class="sx-title">{{ e.name }}</span>
-                <span class="sx-course">{{ e.course }}</span>
-              </a>
-            </li>
-            {%- endfor -%}
-          </ul>
+        <div class="sx-item">
+          <button type="button" class="sx-head" id="sx-head-{{ loop.index }}" aria-controls="sx-panel-{{ loop.index }}" aria-expanded="{{ 'true' if loop.first else 'false' }}">
+            <span class="sx-name">{{ sk.name }}</span>
+            <span class="sx-count">{{ ev | length }} {{ 'example' if ev | length == 1 else 'examples' }}</span>
+            <svg class="sx-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="sx-panel" id="sx-panel-{{ loop.index }}" role="region" aria-labelledby="sx-head-{{ loop.index }}"{% if not loop.first %} hidden{% endif %}>
+            <h3>{{ sk.name }}</h3>
+            {%- if sk.summary -%}<p class="sx-summary">{{ sk.summary }}</p>{%- endif -%}
+            <ul class="sx-evidence">
+              {%- for e in ev -%}
+              {%- set banner = e.slug + '.png' -%}
+              <li class="sx-{{ 'video' if e.label == 'Video' else 'other' }}">
+                <a href="{{ e.url | url }}">
+                  <span class="sx-thumb" style="--bg: url('{% bgImageUrlShort banner, 400 %}');">
+                    {%- if e.image -%}<img src="{{ e.image | url }}" alt="" loading="lazy">{%- elif e.youtube -%}<img src="https://i.ytimg.com/vi/{{ e.youtube }}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">{%- endif -%}
+                    <span class="sx-label">{{ e.label }}</span>
+                  </span>
+                  <span class="sx-text">
+                    <span class="sx-course">{{ e.course }}</span>
+                    <span class="sx-title">{{ e.name }}</span>
+                    {%- if e.note -%}<span class="sx-note">{{ e.note }}</span>{%- endif -%}
+                  </span>
+                </a>
+              </li>
+              {%- endfor -%}
+            </ul>
+          </div>
         </div>
         {%- endfor -%}
       </div>
@@ -258,27 +231,30 @@ layout: base.njk
     if (exit) exit.addEventListener('click', function (e) { e.preventDefault(); setFocus(false); });
     var sx = root.querySelector('[data-sx]');
     if (sx) {
-      var tabs = Array.prototype.slice.call(sx.querySelectorAll('[role="tab"]'));
-      var show = function (t, focus) {
-        tabs.forEach(function (x) {
-          var on = x === t;
-          x.setAttribute('aria-selected', on ? 'true' : 'false');
-          x.tabIndex = on ? 0 : -1;
-          document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
-        });
-        if (focus) t.focus();
+      var heads = Array.prototype.slice.call(sx.querySelectorAll('.sx-head'));
+      var mobile = window.matchMedia('(max-width: 48rem)');
+      var setOpen = function (h, open) {
+        h.setAttribute('aria-expanded', open ? 'true' : 'false');
+        document.getElementById(h.getAttribute('aria-controls')).hidden = !open;
       };
-      tabs.forEach(function (t, i) {
-        t.addEventListener('click', function () { show(t); });
-        t.addEventListener('keydown', function (e) {
-          var k = e.key, n = null;
-          if (k === 'ArrowDown' || k === 'ArrowRight') n = tabs[(i + 1) % tabs.length];
-          if (k === 'ArrowUp' || k === 'ArrowLeft') n = tabs[(i - 1 + tabs.length) % tabs.length];
-          if (k === 'Home') n = tabs[0];
-          if (k === 'End') n = tabs[tabs.length - 1];
-          if (n) { e.preventDefault(); show(n, true); }
+      heads.forEach(function (h, i) {
+        h.addEventListener('click', function () {
+          var isOpen = h.getAttribute('aria-expanded') === 'true';
+          if (isOpen && !mobile.matches) return;
+          heads.forEach(function (x) { setOpen(x, x === h && !isOpen); });
+          if (mobile.matches && !isOpen && h.getBoundingClientRect().top < 0) h.scrollIntoView({ block: 'start' });
+        });
+        h.addEventListener('keydown', function (e) {
+          var n = null;
+          if (e.key === 'ArrowDown') n = heads[(i + 1) % heads.length];
+          if (e.key === 'ArrowUp') n = heads[(i - 1 + heads.length) % heads.length];
+          if (n) { e.preventDefault(); n.focus(); }
         });
       });
+      var ensureOne = function () {
+        if (!mobile.matches && !heads.some(function (h) { return h.getAttribute('aria-expanded') === 'true'; })) setOpen(heads[0], true);
+      };
+      if (mobile.addEventListener) mobile.addEventListener('change', ensureOne);
     }
   })();
   </script>
