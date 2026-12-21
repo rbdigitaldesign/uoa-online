@@ -120,6 +120,18 @@ Snapshot:
       marketing?"
     Link: 045_Page_module_6_ethical_and_environmental_factors_lesson_6_1_how_does_the_ethical_environment_affect_intern.png
     Description: "A clickable graphic sets out the sources of ethical behaviour, followed by a company case and a question with analysis revealed after submission.\n\nStudents commit to an answer before comparing it with the lecturer's view."
+  - Name: When are assessments due?
+    Link: 009_Page_orientation_assessment_overview.png
+    Description: 'A timeline maps weekly discussions and the major tasks against the 12 modules.
+
+
+      Students can see when work overlaps and plan ahead.'
+  - Name: 'Case study: should a technology company enter esports?'
+    Link: 075_Page_module_11_interpreting_current_events_lesson_11_1_case_study_1.png
+    Description: 'Students take the role of an international marketing consultant advising on gaming and esports for a new headset, drawing on earlier modules.
+
+
+      A realistic brief asks them to combine concepts from across the course.'
 Jobs:
   - Val to check through course
   - Write up Learning Experience
