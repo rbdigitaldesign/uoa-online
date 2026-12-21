@@ -106,15 +106,34 @@ Media:
 Snapshot:
   - Name: "4.1.3: The basic marketing mix (product and place)"
     Link: 076_Page_module_4_developing_a_marketing_plan_4_1_3_the_basic_marketing_mix_product_and_place_.png
+    Description: "The page uses a marketing mix diagram as a running signpost, highlighting the element being discussed before explaining it in the teaching voice of the course.\n\nRepeating one graphic with a changing highlight keeps students oriented across several lessons."
   - Name: "5.1.4: The balance sheet"
     Link: 092_Page_module_5_using_accounting_information_to_assess_financial_performance_and_position_5_1_4_the_balance.png
+    Description: "The balance sheet is introduced through a large colour-coded accounting equation and a yes or no decision diagram for what counts as an asset.\n\nThe visuals turn a definition into steps students can apply."
   - Name: "5.3.1: The four key financial ratios"
     Link: 103_Page_module_5_using_accounting_information_to_assess_financial_performance_and_position_5_3_1_the_four_ke.png
+    Description: "A summary graphic groups the financial ratio formulas by the question each one answers, followed by a numbered list of the four purposes.\n\nOrganising formulas by purpose helps students choose the right one."
   - Name: "6.1.3: Debt and equity financing"
     Link: 116_Page_module_6_financing_a_business_6_1_3_debt_and_equity_financing.png
+    Description: "Paired seesaw diagrams contrast high equity with high debt financing and list the consequences of each.\n\nMirrored visuals make the trade-off easy to compare."
   - Name: "7.2.3: Strategy options for global businesses"
     Link: 139_Page_module_7_strategies_for_growth_products_distribution_channels_and_international_markets_7_2_3_strate.png
+    Description: "Simple world map diagrams show the direction of goods for exporting, importing and other global strategies, each with a short example.\n\nA consistent visual key helps students tell the strategies apart."
   - Name: "11.1.5: Enacting a successful turnaround to renew the business"
     Link: 206_Page_module_11_maturity_and_exit_renewal_versus_failure_sale_versus_succession_11_1_5_enacting_a_successf.png
+    Description: "A process diagram maps the path from distress to recovery, explained in four stages and followed by a knowledge check that links back to an earlier case video.\n\nThe check connects a late module to earlier learning."
+Planning:
+  - Name: Proposed course structure
+    Link: BL-course-structure.jpg
+    Description: 'This board sets out the proposed 12 weeks of Business Lifecycles, with each week broken into lessons built around a guiding question and colour-coded activity cards.
+
+
+      Seeing every lesson side by side helps the team check the balance of content and activities across the lifecycle stages.'
+  - Name: Weekly knowledge and task plan
+    Link: BL-weekly-plan.jpg
+    Description: 'An earlier planning table records, for each week, the assessments due, what students should know and what they need to do.
+
+
+      Separating knowledge from tasks is a simple way to align weekly activity with the assessments before pages are built.'
 ---
 The course was purposefully designed to balance learning theoretical concepts and practical application, enabling learners to regularly put into practice what they've learnt to gain a deeper understanding. Teams are established and use an online business simulation game called **_Mike's Bikes_**. They compete with other teams to make key decisions to grow a virtual business. This framework allows students to learn and practice the roles that entrepreneurship, strategy, marketing, accounting, finance and management play in creating a sustainable business. The simulator provides students with a safe space to experiement and learn from any mistakes they make. 
