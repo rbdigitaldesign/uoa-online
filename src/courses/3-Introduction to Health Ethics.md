@@ -72,4 +72,56 @@ Jobs:
   - Learning Experience
   - Assessment Details
   - Snapshots Missing
+Snapshot:
+  - Name: Welcome to Introduction to Health Ethics
+    Link: 006_Page_orientation_welcome_to_introduction_to_health_ethics.png
+    Description: 'The course home page opens with an Acknowledgement of Kaurna Country and a video introduction from the course author, then explains how to work through the 12 modules.
+
+
+      Setting out the weekly rhythm of lessons, readings, discussions and interactive sessions up front helps online learners plan their time before they start.'
+    Location: https://myuni.adelaide.edu.au/courses/80191/pages/welcome-to-introduction-to-health-ethics
+  - Name: 'Discussion 4.2: AHPRA and informed consent'
+    Link: 056_Discussion_module_4_respect_for_autonomy_discussion_4_2_ahpra_and_informed_consent.png
+    Description: 'Students compare how AHPRA and other professional codes of conduct treat informed consent, then respond to a peer.
+
+
+      The activity moves from ethical principle to professional practice, using focused questions to structure the discussion.'
+    Location: https://myuni.adelaide.edu.au/courses/80191/discussion_topics/778564
+  - Name: What is the significance of assisted reproduction technologies?
+    Link: 064_Page_module_5_ethical_issues_at_the_beginning_of_life_lesson_5_2_what_is_the_significance_of_assisted_rep.png
+    Description: 'This lesson defines assisted reproductive technologies and then asks whether their use should be an option or an obligation, drawing on the views of moral philosophers.
+
+
+      A content warning, definition boxes and reflective questions support students as they work through a sensitive and contested topic.'
+    Location: https://myuni.adelaide.edu.au/courses/80191/pages/lesson-5-dot-2-what-is-the-significance-of-assisted-reproduction-technologies
+  - Name: Why does the ethics of resource allocation matter?
+    Link: 102_Page_module_9_ethics_of_resource_allocation_lesson_9_1_why_does_the_ethics_of_resource_allocation_matter_.png
+    Description: 'The lesson introduces levels of resource allocation and prioritisation, then uses an elective surgery case study from New Zealand to show how a policy can produce unintended results.
+
+
+      Connecting theory to the decisions health service managers make keeps the ethics practical and relevant.'
+    Location: https://myuni.adelaide.edu.au/courses/80191/pages/lesson-9-dot-1-why-does-the-ethics-of-resource-allocation-matter
+  - Name: What is the TRIPs Agreement?
+    Link: 129_Page_module_11_big_pharma_and_ownership_of_knowledge_lesson_11_4_what_is_the_trips_agreement_.png
+    Description: 'This lesson explains the Trade-Related Intellectual Property Rights agreement and asks students to weigh its effect on access to medicines, with India''s generic drug industry as a worked example.
+
+
+      A short video and optional readings give students more than one perspective before they form their own view.'
+    Location: https://myuni.adelaide.edu.au/courses/80191/pages/lesson-11-dot-4-what-is-the-trips-agreement
+Planning:
+  - Name: Course Mapping Plan
+    Link: IHE-course-map.jpg
+    Description: 'This course map sets out all 12 weeks of Introduction to Health Ethics on one view. Four assessment timelines sit across the top, showing when each task starts and when it is due: the policy review, critical incident review, essay plan and essay.
+
+
+      Below them, rows record the required knowledge, skills and support for each assessment, followed by weekly topics, objectives and the lessons, discussions, readings and interactive sessions in each module.
+
+
+      Seeing assessment preparation next to weekly content makes it easier to check that students meet each idea and skill before they are assessed on it.'
+  - Name: Course Catalogue
+    Link: IHE-course-catalogue.jpg
+    Description: 'The course catalogue is an inventory of the existing on-campus course, including lectures, tutorials, assessments and resources, organised week by week.
+
+
+      Auditing what already existed gave the design team a shared starting point for deciding what to keep, rework or replace for fully online study.'
 ---
