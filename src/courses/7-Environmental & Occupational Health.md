@@ -115,19 +115,30 @@ Snapshot:
     Description: "A good example of a standard lesson page - but particularly, well-written, reference but engaging page of standard old course content. Demonstrates the use of humour and visual material to illustrate key concepts."
   - Name: 'Lesson 2.2: What is the Health Hazard Management framework?'
     Link: 023_Page_module_2_the_health_hazard_management_framework_lesson_2_2_what_is_the_health_hazard_management_fram.png
-    Description: 
+    Description: "A clickable diagram sets out anticipation, recognition, evaluation and control, followed by an explanation and example for each stage.\n\nStudents get one framework they can return to throughout the course."
   - Name: 'Lesson 3.2: Who is the older worker?'
     Link: 030_Page_module_3_different_workers_different_risks_lesson_3_2_who_is_the_older_worker_.png
-    Description:
+    Description: "The lesson compares Australian population pyramids from two periods to show why the workforce is ageing.\n\nStarting with data helps students see why the topic matters for workplace design."
   - Name: 'Lesson 5.3: Noise'
     Link: 046_Page_module_5_physical_hazards_lesson_5_3_noise.png
+    Description: "The lesson points students to the Australian standard on occupational noise, then explains sound as a pressure wave with a diagram.\n\nStudents meet the professional reference alongside the underlying science."
     Descruption: 
   - Name: 'Lesson 10.2: How do air pollutants impact health?'
     Link: 081_Page_module_10_0_air_and_infection_lesson_10_2_how_do_air_pollutants_impact_health_.png
-    Description:
+    Description: "A local news story and an investigation task sit ahead of the explanation of how air pollutants affect health.\n\nReal cases give students a reason to read the detail on particle size and health effects."
 Jobs:
   - Media
   - Learning Experience
   - Media
+Planning:
+  - Name: Course Mapping Plan
+    Link: EOH-course-map.jpg
+    Description: 'This course map shows Environmental and Occupational Health across the teaching weeks, moving from occupational health and hazard management into environmental health risk assessment.
+
+
+      Assessments are tracked at the top, including the knowledge checks, two scenario tasks and the major written report, with lesson questions and activities grouped under each week.
+
+
+      The map makes the link between the two halves of the course visible and shows where each scenario draws on earlier learning.'
 ---
 
