@@ -73,20 +73,26 @@ Media:
   - Name: null
     Type: 
     Link: MCC_M0051_Prioritisation matrix demonstration.mp4
+    Description: "A demonstration video of how to use a prioritisation matrix.\n\nWatching the tool applied step by step helps students use it in their own change planning."
   - Name: null
     Link: MCC_M0053_Forcefield analysis demonstration.mp4
+    Description: "A demonstration video of a force field analysis, which weighs the forces for and against a change.\n\nIt models the method before students try it themselves."
   - Name: null
     Type:
     Link: MCC_M0044_Stakeholder mapping demonstration.mp4
+    Description: "A demonstration video of stakeholder mapping.\n\nStudents see how people affected by a change can be placed and prioritised."
   - Name: null
     Type:
     Link: MCC_M0052_Ishikawa diagram demonstration.mp4
+    Description: "A demonstration video of an Ishikawa, or fishbone, diagram.\n\nIt shows students how to organise possible causes of a problem before choosing a response."
   - Name: null
     Type:
     Link: MCC_M0049_Root cause analysis.mp4
+    Description: "A video on root cause analysis.\n\nIt encourages students to look past symptoms when diagnosing the need for change."
   - Name: null
     Type: 
     Link: 'MCC_M0054_Issues, positions, interests, and target points.mp4'
+    Description: "A video explaining issues, positions, interests and target points in negotiation.\n\nSeparating these ideas helps students prepare for a negotiation and analyse one they observe."
 Snapshot:
   - Name: "Lesson 2.3: What does negotiation look like?"
     Link: 033_Page_module_2_negotiation_lesson_2_3_what_does_negotiation_look_like_.png
@@ -102,5 +108,12 @@ Snapshot:
     Link: 124_Page_module_11_varieties_of_change_choice_change_management_model_lesson_11_2_what_is_the_choice_manageme.png
     Description: "Co-designed images to help explain and link the choice and change process  with worked examples, and inforgraphics to demonstrate the process better,
       as well as it's links to earlier management leadership framework model."
+Planning:
+  - Name: Course Mapping Plan
+    Link: MCC-course-map.jpg
+    Description: 'This course map shows Managing Conflicts and Change across the teaching weeks, starting with conflict and negotiation and moving into organisational change.
+
+
+      The four assessments are tracked at the top, with lesson clusters for each week below, so the team could check that practice activities lead into the related assessment.'
 ---
 
