@@ -100,8 +100,27 @@ Snapshot:
     Description: "An end of module review allows students to check their understanding of the concepts and ideas covered thoughout the course content. It provide a formative learning opportunity for learners to check their own progress and revise areas they are struggling with."
   - Name: Lesson 8.1 What are ethical values and how do they shape public health issues?
     Link: 082_Page_module_8_weighing_up_population_health_against_values_and_vested_interests_lesson_8_1_what_are_ethic.png
+    Description: "The lesson introduces values as a way to think about public health ethics, summarising three ethical theories in a shaded panel before looking at individual, institutional and cultural values.\n\nA compact comparison gives students language to use in later debate."
   - Name: Module 9 interactive session overview
     Link: 093_Page_module_9_evaluating_public_health_interventions_and_programs_to_understand_if_they_work_module_9_int.png
+    Description: "The page explains how the live session works, how to take part if students cannot attend and what to prepare, linking to a summary of their review question responses.\n\nClear preparation steps help students arrive with something to discuss."
   - Name: Lesson 10.1 How can you calculate measures of association between exposures and health outcomes?
     Link: 098_Page_module_10_using_epidemiology_to_tell_compelling_stories_with_data_lesson_10_1_how_can_you_calculate_.png
+    Description: "The lesson opens with questions about risk, asks students what stories a graph of hospitalisation rates can tell and follows with a video walking through it.\n\nStarting with real data gives the calculations a purpose."
+Planning:
+  - Name: Course Mapping Plan
+    Link: HIP-course-map.jpg
+    Description: 'This course map lays out all 12 weeks of Health and Illness in Populations, with assessment timelines above columns of lessons, media and activities.
+
+
+      A repeated set of cards at the foot of each week shows a consistent pattern of review and interactive sessions.
+
+
+      The map helps the team see where each assessment is prepared for.'
+  - Name: Course Catalogue
+    Link: HIP-course-catalogue.jpg
+    Description: 'The course catalogue lists existing content and activities week by week in colour-coded cards, with assessment points marked above.
+
+
+      It served as the inventory the new design was planned from.'
 ---
