@@ -75,7 +75,49 @@ Media:
     Link: 
     Description:
 Snapshot:
-  - Name: 
-    Link:
-    Description: 
+  - Name: What is culture?
+    Link: 023_Page_module_2_comparing_cultures_lesson_2_1_what_is_culture_.png
+    Description: 'The lesson opens with a short video in which the instructor tells a personal story, then presents a visual definition of culture and reflective questions.
+
+
+      Leading with a story gives students a concrete example before they meet the formal definitions.'
+    Location: https://myuni.adelaide.edu.au/courses/88423/pages/lesson-2-dot-1-what-is-culture
+  - Name: How can I improve my cross-cultural communication skills?
+    Link: 043_Page_module_4_cross_cultural_communication_lesson_4_3_1_case_study_strategies_for_communicating_across_cu.png
+    Description: 'A hypothetical case follows a regional manager and a multicultural sales team, with a short profile of each person.
+
+
+      Students judge what the manager does well and poorly, practising communication concepts on a realistic situation.'
+    Location: https://myuni.adelaide.edu.au/courses/88423/pages/lesson-4-dot-3-1-case-study-strategies-for-communicating-across-cultures
+  - Name: 'Discussion: Do societies become less secular as economies develop?'
+    Link: 054_Discussion_module_6_cultural_values_discussion_6_3_inglehart_welzel_world_cultural_map.png
+    Description: 'Students explore current and past versions of the Inglehart-Welzel cultural map, then argue a position with examples and exceptions.
+
+
+      Working from real comparative data encourages evidence-based claims about culture.'
+    Location: https://myuni.adelaide.edu.au/courses/88423/discussion_topics/871415
+  - Name: 'Discussion: How should multicultural teams be managed?'
+    Link: 072_Discussion_module_9_teams_and_negotiations_discussion_9_2_how_should_multicultural_teams_be_managed_.png
+    Description: 'Students take the role of a newly appointed team leader and propose how to address dysfunction in a multicultural team.
+
+
+      The role gives learners a reason to turn the lesson reading into actions.'
+    Location: https://myuni.adelaide.edu.au/courses/88423/discussion_topics/877309
+  - Name: How does self-awareness assist in becoming a culturally intelligent leader?
+    Link: 076_Page_module_10_developing_cross_cultural_intelligence_lesson_10_1_how_does_self_awareness_assist_in_becom.png
+    Description: 'The lesson combines an opening video story with the instructor''s own account of learning through reflective practice.
+
+
+      Sharing a personal example models the reflection that students are asked to practise.'
+    Location: https://myuni.adelaide.edu.au/courses/88423/pages/lesson-10-dot-1-how-does-self-awareness-assist-in-becoming-a-culturally-intelligent-leader
+Planning:
+  - Name: Course Mapping Plan
+    Link: MAC-course-map.jpg
+    Description: 'This course map sets out all 12 weeks of Managing Across Cultures on one view, with assessment timelines across the top and each module''s lessons, readings, discussions and interactive sessions below.
+
+
+      Colour-coded cards show the rhythm of activity types from week to week.
+
+
+      The map helps the team see how cultural frameworks introduced early are revisited in later modules.'
 ---
