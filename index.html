@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>The University of Adelaide — *Online*</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797719562002" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797816404676" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -26,7 +26,8 @@
         </nav>  
 
 
-        <main class="home">
+        
+<main class="home">
 
   <section class="home-hero has-photo has-video">
     <video class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"
@@ -46,21 +47,12 @@
     <p class="hero-credit hero-credit-todo">Placeholder image. Reminder: get a licensed image from Marketing.</p>
   </section>
 
-  <section class="home-stats" aria-label="The project in numbers">
-    <ul>
-      <li><span class="stat">2</span><span class="stat-label">fully online degrees</span></li>
-      <li><span class="stat">35</span><span class="stat-label">courses showcased</span></li>
-      <li><span class="stat">9</span><span class="stat-label">development cycles of 16 weeks</span></li>
-      <li><span class="stat">84</span><span class="stat-label">people involved</span></li>
-    </ul>
-  </section>
 
   <section class="home-story" id="story">
     <h2 class="section-title">The story</h2>
 
     <ol class="chapters">
       <li>
-        <span class="chapter-number" aria-hidden="true">01</span>
         <div>
           <h3>The challenge</h3>
           <p>In 2021 the University partnered with Open Universities Australia to open high-quality online study to a wider community of learners. Students would study asynchronously over 12-week trimesters, while the courses were still being built.</p>
@@ -68,7 +60,6 @@
         </div>
       </li>
       <li>
-        <span class="chapter-number" aria-hidden="true">02</span>
         <div>
           <h3>Two programs, one shared spine</h3>
           <p>The Bachelor of International Business and the Bachelor of Health Service Management share a spine of foundational business courses, plus open enrolment courses anyone can take.</p>
@@ -76,7 +67,6 @@
         </div>
       </li>
       <li>
-        <span class="chapter-number" aria-hidden="true">03</span>
         <div>
           <h3>A process built for complexity</h3>
           <p>Linear, transactional approaches couldn't keep pace with the interconnected challenges of pedagogy, technology, quality and commercial realities. The team developed a flexible workflow, from scope to delivery, that became a foundation for the University's wider practice.</p>
@@ -84,7 +74,6 @@
         </div>
       </li>
       <li>
-        <span class="chapter-number" aria-hidden="true">04</span>
         <div>
           <h3>Tools that opened up collaboration</h3>
           <p>Visual course maps in Miro, a shared vocabulary of learning types and patterns, and the Smart Storyboard authoring tool shifted the focus from a minimum viable product to maximum value.</p>
@@ -92,7 +81,6 @@
         </div>
       </li>
       <li>
-        <span class="chapter-number" aria-hidden="true">05</span>
         <div>
           <h3>The courses</h3>
           <p>Each course page shows the learning outcomes, assessments, planning artefacts, snapshots of the learning experience and a selection of learning resources.</p>
@@ -100,7 +88,6 @@
         </div>
       </li>
       <li>
-        <span class="chapter-number" aria-hidden="true">06</span>
         <div>
           <h3>The people</h3>
           <p>Learning designers, digital education developers, media producers, program coordinators, course authors and project managers all shaped the work.</p>
@@ -188,93 +175,6 @@
     });
   });
 
-  /* Stats: each number animates in turn, with its own effect */
-  var section = document.querySelector('.home-stats');
-  var stats = section ? Array.prototype.slice.call(section.querySelectorAll('.stat')) : [];
-  if (!stats.length) return;
-  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-  var targets = stats.map(function (el) { return parseInt(el.textContent, 10); });
-  stats.forEach(function (el, i) {
-    el.setAttribute('aria-label', targets[i]);
-    el.classList.add('stat-anim', 'stat-waiting');
-    el.textContent = '0';
-  });
-
-  function tween(ms, ease, onStep, done) {
-    var start = null;
-    function f(ts) {
-      if (start === null) start = ts;
-      var p = Math.min((ts - start) / ms, 1);
-      onStep(ease(p));
-      if (p < 1) requestAnimationFrame(f); else if (done) done();
-    }
-    requestAnimationFrame(f);
-  }
-  var easeOut = function (p) { return 1 - Math.pow(1 - p, 3); };
-
-  /* 1. Slot roll: digits spin past like a slot machine and land */
-  function slot(el, n, done) {
-    el.classList.remove('stat-waiting');
-    var reel = document.createElement('span');
-    reel.className = 'stat-reel';
-    var spins = 3, seq = [];
-    for (var r = 0; r < spins; r++) for (var d = 0; d <= 9; d++) seq.push(d);
-    for (var k = 0; k <= n; k++) seq.push(k);
-    reel.innerHTML = seq.map(function (d) { return '<span>' + d + '</span>'; }).join('');
-    el.textContent = '';
-    var win = document.createElement('span');
-    win.className = 'stat-window';
-    win.appendChild(reel);
-    el.appendChild(win);
-    var steps = seq.length - 1;
-    tween(1300, easeOut, function (p) {
-      reel.style.transform = 'translateY(' + (-p * steps * 1.15) + 'em)';
-    }, function () { el.textContent = n; done(); });
-  }
-
-  /* 2. Count up smoothly */
-  function count(el, n, done) {
-    el.classList.remove('stat-waiting');
-    tween(1200, easeOut, function (p) { el.textContent = Math.round(n * p); }, done);
-  }
-
-  /* 3. Tick through each cycle with a pop */
-  function tick(el, n, done) {
-    el.classList.remove('stat-waiting');
-    var i = 0;
-    (function next() {
-      i++;
-      el.textContent = i;
-      el.classList.remove('stat-pop'); void el.offsetWidth; el.classList.add('stat-pop');
-      if (i < n) setTimeout(next, 130); else setTimeout(done, 250);
-    })();
-  }
-
-  /* 4. Scramble then settle, coming into focus */
-  function focusIn(el, n, done) {
-    el.classList.remove('stat-waiting');
-    el.classList.add('stat-focus');
-    var digits = String(n).length;
-    tween(1100, function (p) { return p; }, function (p) {
-      if (p < 0.75) {
-        var v = ''; for (var d = 0; d < digits; d++) v += Math.floor(Math.random() * 10);
-        el.textContent = v;
-      } else el.textContent = n;
-    }, function () { el.textContent = n; el.classList.remove('stat-focus'); done(); });
-  }
-
-  var effects = [slot, count, tick, focusIn];
-  function play(i) {
-    if (i >= stats.length) return;
-    effects[i % effects.length](stats[i], targets[i], function () { setTimeout(function () { play(i + 1); }, 150); });
-  }
-
-  if (!('IntersectionObserver' in window)) { play(0); return; }
-  var io = new IntersectionObserver(function (entries) {
-    if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); play(0); }
-  }, { threshold: 0.4 });
-  io.observe(section);
 })();
 </script>
 
@@ -303,7 +203,7 @@
         </div>
         <script>
         (function () {
-          var REVIEW = {"enabled":true,"originalSite":"https://timklapdor.github.io/uoa-online","decisions":[{"id":"d1","title":"Home page","page":"/","where":"Home page","original":"The current site uses the home page for the team's working 'Jobs to be done' checklist rather than a designed landing page, so this isn't a like-for-like comparison. Vote on the suggested home page on its own merits.","proposed":"A story-led landing page: headline and buttons, project numbers, six story chapters linking to each section, the overview video and the ASCILITE paper with citation. The working checklist and internal links are removed from the home page.","short":"this new home page","independent":true,"choices":{"proposed":"Use this home page","different":"Something different","none":"No preference"}},{"id":"d12","title":"Programs page","page":"/programs/","where":"Programs page","original":"Both programs in the same neutral style, with taglines in grey quote boxes.","proposed":"Health Service Management in a light blue card and International Business in a red card, with italic taglines, numbered PLO badges styled like the course learning outcomes, and a button to each program's courses.","short":"the programs page"},{"id":"d3","title":"Course filters","page":"/courses/","where":"Courses page","original":"Rows of standard buttons for programs, development cycles and lead designers.","proposed":"Rounded filter chips, with program colour dots and each lead designer's photo. A count shows how many courses match, and the chosen filter is remembered when you press Back.","short":"the course filters"},{"id":"d4","title":"Course tile colours","page":"/courses/","where":"Courses page","original":"All course tiles are red, and they turn blue on hover or tap.","proposed":"Tiles take the colour of the program you filter by: light blue for Health Service Management, red for International Business. Each tile shows its development cycle, and tiles keep their colour on hover or tap.","short":"the course tile colours"},{"id":"d5","title":"The people behind each course","page":"/courses/health-economics/","where":"Course pages","original":"The development team is listed in the right-hand column, below the topics.","proposed":"The team appears first, straight under the course title, as cards with photo, name, role and involvement.","short":"putting the people first"},{"id":"d6","title":"Learning outcomes","page":"/courses/health-economics/","where":"Course pages","original":"A bulleted list of outcomes.","proposed":"Numbered CLO badges, the standard 'On successful completion…' stem and the action verb highlighted.","short":"the learning outcomes style"},{"id":"d7","title":"Topics","page":"/courses/health-economics/","where":"Course pages","original":"A plain list of topic names.","proposed":"A numbered list (01, 02…) with dividers.","short":"the topics list"},{"id":"d8","title":"Assessments","page":"/courses/health-economics/","where":"Course pages","original":"Large outlined boxes with the assessment name, type, description and a large weighting at the bottom.","proposed":"Smaller cards with an 'Assessment 1' label, the type, the description and a weighting badge in the corner.","short":"the assessment cards"},{"id":"d9","title":"Planning thumbnails","page":"/courses/health-economics/","where":"Course pages","original":"Miro thumbnails keep the image's proportions, so tall course maps show as a thin strip.","proposed":"Thumbnails fill their box and show the top of each Miro board.","short":"the planning thumbnails"},{"id":"d10","title":"Learning resources","page":"/courses/health-economics/","where":"Course pages","original":"A sideways carousel with the description above each resource. The page scrolls itself back to the carousel when it comes into view.","proposed":"Each resource reads top to bottom: type label, title, the video or interactive, then the description with Read more. Arrow buttons and a counter move between resources, and the page no longer scrolls itself.","short":"the learning resources layout"},{"id":"d11","title":"Moving between courses","page":"/courses/health-economics/","where":"Course pages","original":"No links between courses; visitors return to the Courses page.","proposed":"Previous and next course links at the bottom of each course, plus a link back to the filtered course list.","short":"previous and next course links"},{"id":"d15","title":"People page tiles","page":"/people/","where":"People page","original":"Square-cornered photo tiles for each person in the team groups.","proposed":"Photo tiles with rounded corners, matching the course tiles on the Courses page.","short":"rounded people tiles"},{"id":"d13","title":"Tools page","page":"/tools/","where":"Tools page","original":"Plain navy tiles with the tool name and description.","proposed":"Navy tiles with a simple icon for each tool and a touch of colour.","short":"the tools page"},{"id":"d14","title":"QA rubric","page":"/q-and-a/","where":"QA Assessment page","original":"A placeholder note: 'INSERT IMAGE or LINK TO RUBRIC'.","proposed":"The Online Course Assessment Tool rubric added, with each principle in an expandable box and the four levels side by side. (This is content as well as style, so it also needs the site owner's OK.)","short":"adding the QA rubric"},{"id":"d2","title":"Layout on phones","page":"/courses/health-economics/","where":"Every page, on a phone","mobile":true,"original":"The desktop layout narrows to fit, so course pages keep two columns side by side and the menu wraps over three lines.","proposed":"One column on phones, a single-row menu, filter chips that scroll sideways, two-across course tiles and team cards, and learning resources listed top to bottom.","short":"the phone layout"}],"form":{"action":"https://docs.google.com/forms/d/e/1FAIpQLSf84EwLWBqDb9umGgOAcPU16sPyyUfQRMEbXaN5VLWqmogmDQ/formResponse","entries":{"name":"entry.302074845","decisions":{"d1":{"choice":"entry.1000836505","comment":"entry.137062818"},"d12":{"choice":"entry.86734219","comment":"entry.1004287412"},"d3":{"choice":"entry.1037042216","comment":"entry.1141431833"},"d4":{"choice":"entry.246493741","comment":"entry.1808826451"},"d5":{"choice":"entry.732378104","comment":"entry.1130214820"},"d6":{"choice":"entry.1820232328","comment":"entry.1556178136"},"d7":{"choice":"entry.165018079","comment":"entry.1061571835"},"d8":{"choice":"entry.966976335","comment":"entry.422376393"},"d9":{"choice":"entry.798644208","comment":"entry.1714459393"},"d10":{"choice":"entry.2005884521","comment":"entry.89840169"},"d11":{"choice":"entry.1988279630","comment":"entry.1595454542"},"d15":{"choice":"entry.2033950971","comment":"entry.1697597872"},"d13":{"choice":"entry.1823375122","comment":"entry.692326269"},"d14":{"choice":"entry.318357805","comment":"entry.1840237504"},"d2":{"choice":"entry.391020432","comment":"entry.411793571"}},"other":"entry.432401184"},"pageHistory":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16"},"formUrl":"https://docs.google.com/forms/d/e/1FAIpQLSf84EwLWBqDb9umGgOAcPU16sPyyUfQRMEbXaN5VLWqmogmDQ/viewform"};
+          var REVIEW = {"enabled":true,"originalSite":"https://timklapdor.github.io/uoa-online","decisions":[{"id":"d1","title":"Home page","page":"/","where":"Home page","original":"The current site uses the home page for the team's working 'Jobs to be done' checklist rather than a designed landing page, so this isn't a like-for-like comparison. Vote on the suggested home page on its own merits.","proposed":"A story-led landing page: headline and buttons, six short story sections linking to each part of the site, the overview video and the ASCILITE paper with citation. The working checklist and internal links are removed from the home page.","short":"this new home page","independent":true,"choices":{"proposed":"Use this home page","different":"Something different","none":"No preference"}},{"id":"d12","title":"Programs page","page":"/programs/","where":"Programs page","original":"Both programs in the same neutral style, with taglines in grey quote boxes.","proposed":"Health Service Management in a light blue card and International Business in a red card, with italic taglines, numbered PLO badges styled like the course learning outcomes, and a button to each program's courses.","short":"the programs page"},{"id":"d3","title":"Course filters","page":"/courses/","where":"Courses page","original":"Rows of standard buttons for programs, development cycles and lead designers.","proposed":"Rounded filter chips, with program colour dots and each lead designer's photo. A count shows how many courses match, and the chosen filter is remembered when you press Back.","short":"the course filters"},{"id":"d4","title":"Course tile colours","page":"/courses/","where":"Courses page","original":"All course tiles are red, and they turn blue on hover or tap.","proposed":"Tiles take the colour of the program you filter by: light blue for Health Service Management, red for International Business. Each tile shows its development cycle, and tiles keep their colour on hover or tap.","short":"the course tile colours"},{"id":"d5","title":"The people behind each course","page":"/courses/health-economics/","where":"Course pages","original":"The development team is listed in the right-hand column, below the topics.","proposed":"The team appears first, straight under the course title, as cards with photo, name, role and involvement.","short":"putting the people first"},{"id":"d6","title":"Learning outcomes","page":"/courses/health-economics/","where":"Course pages","original":"A bulleted list of outcomes.","proposed":"Numbered CLO badges, the standard 'On successful completion…' stem and the action verb highlighted.","short":"the learning outcomes style"},{"id":"d7","title":"Topics","page":"/courses/health-economics/","where":"Course pages","original":"A plain list of topic names.","proposed":"A numbered list (01, 02…) with dividers.","short":"the topics list"},{"id":"d8","title":"Assessments","page":"/courses/health-economics/","where":"Course pages","original":"Large outlined boxes with the assessment name, type, description and a large weighting at the bottom.","proposed":"Smaller cards with an 'Assessment 1' label, the type, the description and a weighting badge in the corner.","short":"the assessment cards"},{"id":"d9","title":"Planning thumbnails","page":"/courses/health-economics/","where":"Course pages","original":"Miro thumbnails keep the image's proportions, so tall course maps show as a thin strip.","proposed":"Thumbnails fill their box and show the top of each Miro board.","short":"the planning thumbnails"},{"id":"d10","title":"Learning resources","page":"/courses/health-economics/","where":"Course pages","original":"A sideways carousel with the description above each resource. The page scrolls itself back to the carousel when it comes into view.","proposed":"Each resource reads top to bottom: type label, title, the video or interactive, then the description with Read more. Arrow buttons and a counter move between resources, and the page no longer scrolls itself.","short":"the learning resources layout"},{"id":"d11","title":"Moving between courses","page":"/courses/health-economics/","where":"Course pages","original":"No links between courses; visitors return to the Courses page.","proposed":"Previous and next course links at the bottom of each course, plus a link back to the filtered course list.","short":"previous and next course links"},{"id":"d15","title":"People page tiles","page":"/people/","where":"People page","original":"Square-cornered photo tiles for each person in the team groups.","proposed":"Photo tiles with rounded corners, matching the course tiles on the Courses page.","short":"rounded people tiles"},{"id":"d13","title":"Tools page","page":"/tools/","where":"Tools page","original":"Plain navy tiles with the tool name and description.","proposed":"Navy tiles with a simple icon for each tool and a touch of colour.","short":"the tools page"},{"id":"d14","title":"QA rubric","page":"/q-and-a/","where":"QA Assessment page","original":"A placeholder note: 'INSERT IMAGE or LINK TO RUBRIC'.","proposed":"The Online Course Assessment Tool rubric added, with each principle in an expandable box and the four levels side by side. (This is content as well as style, so it also needs the site owner's OK.)","short":"adding the QA rubric"},{"id":"d2","title":"Layout on phones","page":"/courses/health-economics/","where":"Every page, on a phone","mobile":true,"original":"The desktop layout narrows to fit, so course pages keep two columns side by side and the menu wraps over three lines.","proposed":"One column on phones, a single-row menu, filter chips that scroll sideways, two-across course tiles and team cards, and learning resources listed top to bottom.","short":"the phone layout"}],"form":{"action":"https://docs.google.com/forms/d/e/1FAIpQLSf84EwLWBqDb9umGgOAcPU16sPyyUfQRMEbXaN5VLWqmogmDQ/formResponse","entries":{"name":"entry.302074845","decisions":{"d1":{"choice":"entry.1000836505","comment":"entry.137062818"},"d12":{"choice":"entry.86734219","comment":"entry.1004287412"},"d3":{"choice":"entry.1037042216","comment":"entry.1141431833"},"d4":{"choice":"entry.246493741","comment":"entry.1808826451"},"d5":{"choice":"entry.732378104","comment":"entry.1130214820"},"d6":{"choice":"entry.1820232328","comment":"entry.1556178136"},"d7":{"choice":"entry.165018079","comment":"entry.1061571835"},"d8":{"choice":"entry.966976335","comment":"entry.422376393"},"d9":{"choice":"entry.798644208","comment":"entry.1714459393"},"d10":{"choice":"entry.2005884521","comment":"entry.89840169"},"d11":{"choice":"entry.1988279630","comment":"entry.1595454542"},"d15":{"choice":"entry.2033950971","comment":"entry.1697597872"},"d13":{"choice":"entry.1823375122","comment":"entry.692326269"},"d14":{"choice":"entry.318357805","comment":"entry.1840237504"},"d2":{"choice":"entry.391020432","comment":"entry.411793571"}},"other":"entry.432401184"},"pageHistory":"0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16"},"formUrl":"https://docs.google.com/forms/d/e/1FAIpQLSf84EwLWBqDb9umGgOAcPU16sPyyUfQRMEbXaN5VLWqmogmDQ/viewform"};
           var KEY = 'uoaDesignReview';
           // The form's answer options match these labels word for word (set per question in review.json)
           var DEFAULT_LABELS = { proposed: 'Use the suggested design', original: 'Keep the current design', different: 'Something different', none: 'No preference' };
