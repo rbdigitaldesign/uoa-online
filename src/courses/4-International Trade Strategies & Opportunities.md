@@ -106,6 +106,30 @@ Snapshot:
     Description: This page outlines how much of global society functions as a class
       of consumers, by using McDonald's ubiquitous 'Big Mac' product to
       illustrate differences in price across nations.
+  - Name: When are assessments due and what do they involve?
+    Link: 009_Page_orientation_assessment_overview.png
+    Description: 'The assessment overview summarises each task with its weighting, due date and what students will produce.
+
+
+      Seeing all tasks together helps students plan their study from the start.'
+  - Name: What are the benefits of trade?
+    Link: 016_Page_module_1_introduction_to_the_global_trading_system_lesson_1_1_what_are_the_benefits_of_trade_.png
+    Description: 'The first lesson asks students what their own country trades before explaining why countries trade, using everyday examples.
+
+
+      Starting with a familiar question draws out what students already know.'
+  - Name: How ready is a business to export?
+    Link: 049_Page_module_5_identifying_export_opportunities_from_trade_agreements_lesson_5_1_export_readiness.png
+    Description: 'A University video on finding export opportunities in trade agreements sits alongside practical preparations for entering export markets.
+
+
+      The lesson links agreement text to decisions a business has to make.'
+  - Name: What would a carbon border tax mean for trade?
+    Link: 093_Page_module_11_competition_policy_and_international_trade_lesson_11_6_case_study_carbon_border_tax.png
+    Description: 'A case study on the European Union''s carbon border adjustment mechanism, with an explanation, a diagram of effects and a video discussion.
+
+
+      A current policy lets students apply trade concepts to a live issue.'
 Planning:
   - Name: Course Catalogue
     Link: ITSO-course-catalogue.jpg
