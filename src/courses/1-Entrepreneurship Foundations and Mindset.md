@@ -128,4 +128,15 @@ Planning:
 
       The assessments step from problem statement to feasibility pitch, so the table shows how each week''s tasks build towards the next submission.'
 ---
-This course provides a general overview of entrepreneurship and to understand the entrepreneurial mindset. The course is designed to be skills centric and focussed on practical activities that enable learners to develop skills to create their own entrepreneurial career path. A key feature of the experience is journey of fictional students Abbey and Eduardo, who provide an ongoing _worked example_ throughout the course, helping to explain, demonstrate and set expectations for learners and their work.
+
+This course provides a general overview of entrepreneurship and helps learners understand and develop an entrepreneurial mindset. It is designed to be skills-centred and focused on practical activities that enable learners to develop the skills to create their own entrepreneurial career path.
+
+A key feature of the experience is the journey of two fictional students, Abbey and Eduardo, who provide an ongoing _worked example_ throughout the course. Their journey helps to explain and demonstrate each step, and sets clear expectations for learners and their own work.
+
+The course is built around a single hypothetical business opportunity that each learner develops from start to finish. The 12 modules follow the path of a real venture: from the foundations of an entrepreneurial mindset, to finding ideas and opportunities, confirming the problem and the customer, validating a concept, and lean start-up methods, then on to legal and regulatory requirements, risk management and the business model.
+
+Each assessment builds on the one before. Learners begin with a short report on the characteristics and behaviours of entrepreneurs and how they can apply them to their own mindset. They then write a problem statement and a concept statement for their opportunity, assess its internal and external risks using a risk register, and finally decide whether it is viable in a feasibility report.
+
+The module structure is closely aligned to this sequence. Modules 7 and 8 work through the stages of the risk management process as learners complete their risk register, and Modules 10 and 11 are organised around the sections of the feasibility report template, so the content arrives just as learners need it. Module 12 is set aside for final preparation.
+
+Weekly online sessions, recorded for those who cannot attend, give learners the chance to discuss their progress with the course author and their peers. The result is a course in which learning and assessment are the same journey, giving learners a realistic experience of taking an idea from concept to a reasoned decision.

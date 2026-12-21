@@ -124,3 +124,13 @@ Planning:
 
       It served as the inventory the new design was planned from.'
 ---
+
+Health and Illness in Populations introduces learners to thinking about health from a population perspective. Across 12 modules, it moves from detecting, measuring and preventing health problems, to the factors that determine health, health promotion, policy and legislation, and finally the evidence and evaluation needed to judge whether public health interventions work.
+
+The course was designed for learners with a wide range of backgrounds, so each module builds a clear picture of one part of public health before connecting it to the next. A dedicated module on improving the health of Aboriginal and Torres Strait Islander peoples addresses the historical and contemporary issues that continue to affect health and wellbeing, and introduces the government departments that make up the Australian health care system.
+
+The assessments place learners in an authentic professional role. In the report, learners act as a project officer for SA Health, reviewing the evidence for a health condition that could become a National Health Priority Area and making a recommendation to a review committee. In the presentation that follows, the committee has accepted that recommendation, and learners propose how to intervene to improve the health priority they chose. Carrying one scenario across both tasks lets learners apply epidemiology, prevention, health promotion and policy to the same real issue in depth.
+
+Knowledge is also checked through three timed quizzes on epidemiology and prevention, determinants and policy, and evidence and evaluation, with a practice quiz beforehand so learners know what to expect. Visual explanations, such as the stages of the demographic transition and the levels of prevention across the course of a disease, make key models easier to grasp.
+
+Each module closes with a live interactive session where learners can share their work, discuss the week's ideas with peers and the tutor, and ask questions. Together, these elements give learners a grounded understanding of population health and the confidence to apply it in practice.

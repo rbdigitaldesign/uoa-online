@@ -136,4 +136,13 @@ Planning:
 
       Separating knowledge from tasks is a simple way to align weekly activity with the assessments before pages are built.'
 ---
-The course was purposefully designed to balance learning theoretical concepts and practical application, enabling learners to regularly put into practice what they've learnt to gain a deeper understanding. Teams are established and use an online business simulation game called **_Mike's Bikes_**. They compete with other teams to make key decisions to grow a virtual business. This framework allows students to learn and practice the roles that entrepreneurship, strategy, marketing, accounting, finance and management play in creating a sustainable business. The simulator provides students with a safe space to experiement and learn from any mistakes they make. 
+
+Business Lifecycles takes a lifecycle view of a business to show how the different business disciplines connect when establishing and growing a venture. Across 12 modules, learners follow a business from the landscape and new venture creation, through strategy, marketing, accounting, financing and growth, to law, tax and, finally, maturity and exit.
+
+The course was purposefully designed to balance theoretical concepts with practical application, so learners regularly put what they have learnt into practice. Teams are established and use an online business simulation game, **_Mike's Bikes_**, competing with other teams to make key decisions that grow a virtual bike business. From Module 5 to Module 10, groups meet regularly to make weekly decisions aimed at increasing shareholder wealth. The simulation lets learners practise the roles that entrepreneurship, strategy, marketing, accounting, finance and management play in creating a sustainable business, and gives them a safe space to experiment and learn from their mistakes.
+
+Teamwork is designed in, not assumed. Each group starts by writing a Team Expectations Agreement in Module 4, and learners then write three individual reflections: on that agreement, on one specific experience in their group, and on their overall learning. These journal entries make the interpersonal side of running a business visible and assessable, alongside the group's simulation results.
+
+Knowledge is checked steadily rather than all at once. Short quizzes at the end of each module help learners track their understanding, with practice quizzes in the first two modules before graded quizzes begin in Module 3. A weekly interactive session gives learners time to meet their peers, discuss concepts and ask questions.
+
+The course ends with a group presentation, recorded with voice-over or video, in which each team explains why it finished where it did in the simulation and what it learnt about working together. Bringing results, reflection and theory together in this way reinforces the course's central idea: that a business succeeds through the interplay of its disciplines, not any one of them alone.

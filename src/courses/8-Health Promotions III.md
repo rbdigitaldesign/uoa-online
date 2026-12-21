@@ -140,3 +140,15 @@ Jobs:
   - Learning Experience
   - Media
 ---
+
+Health Promotion III explores the theory and practice of health promotion and its relationship with health service management, building the skills that effective health promotion practitioners need.
+
+The 12 modules begin with the foundational concepts of health promotion and the Ottawa Charter, and the social determinants of health. They then cover models of behaviour change, health promotion strategies, community engagement and co-design, and health promotion in Aboriginal communities. Later modules look at settings-based approaches, including the workplace, before turning to planning, monitoring and evaluation, and the place of health promotion in the health system. The final module is set aside for reflection.
+
+Key models are made visual and memorable, with resources such as a timeline of the Ottawa Charter, Arnstein's ladder of participation, the Health Promoting Schools framework and the Total Worker Health model. These help learners compare approaches and see how theory applies in real settings.
+
+The assessments build on each other across the semester. A quiz early on checks understanding of the foundations. In an essay, learners describe and critique the major approaches to health promotion for a specific condition in a particular population. A report then brings the semester's learning together, as learners revisit their earlier work and reflect on their plan in light of current policy and program approaches.
+
+The course ends with a Pecha Kucha presentation in the final live session. In this short, image-led format, learners share their reflections, experiences and understanding of health promotion with their peers. It is an engaging way to close the course, asking learners to distil what they have learnt into a clear, concise message, much as they would when advocating for health promotion in practice.
+
+Weekly interactive sessions support discussion and connection throughout, helping learners link health promotion theory with their own professional contexts.

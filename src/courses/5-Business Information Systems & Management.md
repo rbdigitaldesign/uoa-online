@@ -148,3 +148,13 @@ Planning:
 
       Seeing assessment timing next to weekly content helps the team check that students meet each idea before they are assessed on it.'
 ---
+
+Business Information Systems and Management gives learners a foundation in the information systems and information management that every modern business relies on. It is primarily a business course, but it also covers enough of the technical side to help learners work meaningfully with IT departments and staff.
+
+Across 12 modules, learners explore business information systems, data and business intelligence, systems thinking, planning and developing systems, e-business, security, strategy, ethics and privacy, and social media in the enterprise. Content is grounded in organisational contexts, with worked examples such as applying Porter's five forces and designing database tables for a medical records system.
+
+The assessments follow one organisation through the life of a systems project. Learners first analyse a case study, identifying the problems with the organisation's information systems, its stakeholders and the core business issues. In a later report, they present a business requirements analysis to the organisation's Chief Information Officer, choosing suitable IT solutions for the problems they found. Finally, they record a pitch to management, with slides, proposing a new information system design. Because each task builds on the one before, learners experience the full journey from diagnosing a problem to making the case for a solution.
+
+A separate task builds practical, hands-on skills. Learners prepare data in Microsoft Excel, load it into the Power BI service and create visualisations, presenting their work in a report for managers. This gives learners direct experience of the tools used to turn data into business insight.
+
+Weekly interactive sessions give learners the chance to bring their activity responses, discuss concepts with peers and ask questions. The overall experience balances business thinking with technical understanding, preparing learners to take part confidently in decisions about technology in their own organisations.

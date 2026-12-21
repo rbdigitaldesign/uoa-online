@@ -118,3 +118,13 @@ Snapshot:
     Link: 064_Page_module_8_health_leadership_lesson_8_3_what_does_healthcare_leadership_look_like_.png
     Description: "Students match leadership styles to types of employee before checking their answers against a video, then reflect on the model in their journal.\n\nPredicting first and then critiquing the model encourages students to question theory as well as learn it."
 ---
+
+Doing Business in Health gives learners an overview of the Australian health system and how different providers work together to deliver primary, secondary and tertiary care. It explores how public and private providers approach doing business, the funding models that shape the sector, and the leadership and change management needed to keep health services safe and sustainable.
+
+The 12 modules start broad and narrow down. Learners begin with how healthcare systems work in general, then focus on the Australian system and a state system. They go on to system design, business drivers, financing, the healthcare workforce and leadership, before working through current business challenges, reform and change management.
+
+The assessments are written as authentic workplace documents. Learners first produce a comparative analysis of the range of health services available and how demographics and health needs affect them. Next, they write an executive briefing paper on delivering safe and sustainable care to regional and rural Australians. They then write a business case and record a three-minute elevator pitch seeking a specific amount of funding from the Department of Health, practising the skills needed to win support for a health initiative.
+
+Reflection runs through the whole course. Learners keep a reflective journal with an entry every fortnight, guided by prompts in the modules, and submit it in Weeks 4 and 8 for feedback only. At the end, they evaluate their journal and turn what they have learnt into a short briefing paper on how a health organisation can adapt to changing pressures. This gives reflection a clear purpose and connects personal learning to organisational practice.
+
+A course introduction explains how business knowledge matters to leaders in health care, and weekly interactive sessions support discussion and questions. The result is a course that helps learners see health care as both a public good and a business that has to be managed well.

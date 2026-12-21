@@ -114,3 +114,13 @@ Planning:
 
       Comparing it with the new course map shows how much was restructured.'
 ---
+
+International Business Environment introduces learners to the forces that shape business across borders. Its 12 modules cover why and how firms go international, globalisation, ethics and corporate social responsibility, the theories behind international trade, and the cultural, political, legal, financial and economic environments of other countries, ending with emerging markets and sustainability.
+
+Each module opens with the questions learners will be able to answer by the end of it, so every lesson has a clear purpose. Content is kept practical and connected to real organisations, with visual explanations such as the impacts of globalisation and the evolution of government trade interventions.
+
+A central design feature is the way small, regular activities lead into the larger assessments. Throughout the course, learners contribute to graded discussions, and each one is explicitly linked to a later task. Discussions on political systems, the legal environment and economic freedom, for example, each build one element of the PESTLE framework that learners later use to scan foreign markets. An ethical framework introduced through a case study is applied again in later modules.
+
+The major assessments form one connected scenario. Learners first respond to prompts that ask them to apply core concepts to real situations. They then record a presentation arguing whether a selected company should expand internationally. In the next task, the investors have given the go-ahead, and learners analyse the attractiveness of three potential markets. Finally, they scan and compare those markets in a report and recommend where the company should go. Each step builds on the last, so learners move from understanding theory to making a reasoned business recommendation.
+
+Weekly interactive sessions give learners the chance to discuss ideas, test their thinking and ask questions. The result is a course where frameworks are not learnt in isolation, but practised repeatedly until learners can use them with confidence in a realistic international business decision.

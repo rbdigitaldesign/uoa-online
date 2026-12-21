@@ -121,3 +121,13 @@ Planning:
 
       The map helps the team see how cultural frameworks introduced early are revisited in later modules.'
 ---
+
+Managing Across Cultures gives learners an understanding of the fundamental principles and practices of international management, with culture at its centre. The course covers the foundations of international management, cross-cultural communication and negotiation, multinational strategies and structures, and international human resource management.
+
+The 12 modules move from globalisation and multiculturalism and ways of comparing cultures, to cross-cultural leadership, communication and decision making. Learners then explore cultural values, ethics, motivation, teams and negotiation, and how to develop cultural intelligence, before looking at entrepreneurship and innovation across cultures. The final module looks to the future of the field, gives learners time to reflect on their learning, and celebrates the end of the course.
+
+The assessments are designed around realistic professional tasks. Learners begin with a graded discussion in which they critically analyse a text, respond to a question and reply to a peer, practising cross-cultural dialogue from the start. They then record an eight-minute advisory video, with slides, for an Australian about to take up an expatriate country manager role in another country, advising them on the cultural differences they will face.
+
+The final assessment is in two linked parts. First, learners analyse the diversity and inclusion and anti-bribery policies of an Australian organisation, identifying the ethical conflicts that may arise across cultures. Then they recommend how far the organisation should standardise or localise those policies as it moves into international markets. Working with real policies helps learners see how cultural understanding translates into practical organisational decisions.
+
+Each module builds on the last and is aligned with the timing of the assessments, and weekly interactive sessions give learners the chance to discuss ideas and perspectives with their peers. The result is a course that develops both understanding of culture and the practical judgement to manage across it.

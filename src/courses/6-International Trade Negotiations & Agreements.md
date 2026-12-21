@@ -149,3 +149,13 @@ Planning:
 
       Assessment lines show when each task is introduced and when it is due, so the workload can be checked before the course is built.'
 ---
+
+International Trade: Negotiations and Agreements builds learners' understanding of the core principles of international trade and the politics behind it. Learners develop critical and creative thinking, apply theory, compare historical and contemporary trade agreements, and evaluate trade policy and the actions of governments.
+
+The 12 modules move from international relations theory and the relationship between politics, trade and power, through the international system since the Second World War and international political economy, to economic diplomacy, international bodies, trade policy, global value chains, negotiation and strategic alliances. The course ends by looking at change and continuity in the global trading system.
+
+History is made visible through a series of timelines, including the international system since 1945, the Silk Road, the formation of the European Union and the formation of ASEAN. These help learners place agreements and institutions in context and see how today's trade relationships developed.
+
+The assessments ask learners to step into realistic roles. In the first, they explain a major event, such as the Bretton Woods Agreement or the Belt and Road Initiative, from both Realist and Liberal perspectives. Later, they take the position of a state on a Belt and Road route deciding whether to accept China's invitation to join. Towards the end of the course, they design a global value chain for a business built on one of a nation's key imports or exports, and act as a country's Minister of Trade deciding whether to accept a trade agreement and what changes it would need. These scenarios turn abstract theory into decisions learners must justify.
+
+Regular quizzes help learners consolidate key concepts as they go, and a weekly interactive session gives them time to discuss ideas with peers and the course author. Together, these elements give learners a practical, well-rounded view of how international trade is negotiated and governed.
