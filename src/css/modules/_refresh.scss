@@ -2671,9 +2671,18 @@ article.portfolio {
       &:hover img, &:focus-visible img { transform: translateY(-2px); }
    }
    @media (max-width: 40rem) {
-      padding: 1rem 1.1rem;
-      .award-photo { margin: 0 0 .5rem 1rem; img { width: 5.25rem; } }
-      .award-title { font-size: 1.05rem; }
+      padding: 1rem 1.1rem 1.1rem;
+      &:has(.award-photo) {
+         display: grid;
+         grid-template-columns: auto minmax(0, 1fr);
+         column-gap: .9rem;
+         align-items: center;
+         > .award-photo { grid-column: 1; grid-row: 1 / span 2; float: none; margin: 0; img { width: 3.5rem; } }
+         > .award-kicker, > .award-title { grid-column: 2; }
+         > .award-title { margin-bottom: 0; }
+         > p:last-child { grid-column: 1 / -1; margin-top: .85rem; }
+      }
+      .award-title { font-size: 1.05rem; line-height: 1.3; }
       p:last-child { font-size: .95rem; line-height: 1.55; }
    }
 }
