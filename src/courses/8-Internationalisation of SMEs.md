@@ -93,10 +93,25 @@ Media:
 Snapshot:
   - Name: Introduction and team agreement activity
     Link: 015_Page_orientation_introduction_and_team_agreement_activity_publish_if_required.png
+    Description: "An orientation page that contrasts group work with teamwork and asks each team to complete an expectations agreement.\n\nAgreeing roles and processes early can reduce problems in the group assessment."
   - Name: "Lesson 1.1: What is an SME and why are they important?"
     Link: 018_Page_module_1_the_role_of_smes_and_the_entrepreneur_in_a_globalised_world_lesson_1_1_what_is_an_sme_and_w.png
+    Description: "Students first write their own characteristics of a small or medium enterprise, then watch a video comparing formal definitions.\n\nAsking for a view first makes the differences between definitions more meaningful."
 Jobs:
   - Media
   - Snapshots of the course
   - Learning Experience
+Planning:
+  - Name: Course Mapping Plan
+    Link: ISME-course-map.jpg
+    Description: 'This course map shows Internationalisation of SMEs across the teaching weeks, from the role of small firms and entrepreneurs through to social and digital entrepreneurship.
+
+
+      Assessments are tracked at the top, and each week is planned as a set of lessons with pre-class activities, readings and case studies.'
+  - Name: Course Catalogue
+    Link: ISME-course-catalogue.jpg
+    Description: 'The course catalogue records the content and activities of the existing course, week by week, including case studies, pre-class tasks and links to source material.
+
+
+      It was the starting point for deciding what to carry into the online design.'
 ---
