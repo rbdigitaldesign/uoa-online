@@ -146,10 +146,13 @@ Media:
 Snapshot:
   - Name: "Lesson 2.5: What is a logic model?"
     Link: 033_Page_module_2_lesson_2_5_what_is_a_logic_model_.png
+    Description: "The lesson sets several definitions of a logic model side by side and then summarises what one should show.\n\nComparing definitions helps students find the common idea before they build a model of their own."
   - Name: "Lesson 5.1: What is the role of economic evaluations in health?"
     Link: 058_Page_module_5_lesson_5_1_what_is_the_role_of_economic_evaluations_in_health_.png
+    Description: "An introduction that defines economics, health economics and resources before explaining why economic evaluation matters.\n\nSettling the vocabulary first supports students who are new to economics."
   - Name: "Lesson 7.4: How do we generate results for an SRoI?"
     Link: 081_Page_module_7_lesson_7_4_how_do_we_generate_results_for_an_sroi_.png
+    Description: "A stage tracker shows where students are in the social return on investment process, followed by a worked sequence for calculating impact and the adjustments to apply.\n\nThe tracker and numbered steps break a technical stage into manageable parts."
 Jobs:
   - Snapshots of the course
   - Media
