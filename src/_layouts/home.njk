@@ -1,8 +1,6 @@
 ---
 layout: base.njk
 ---
-{%- set courseCount = collections.courses | length -%}
-{%- set peopleCount = people.teamMembers | length -%}
 
 <main class="home">
 
@@ -24,21 +22,12 @@ layout: base.njk
     <p class="hero-credit hero-credit-todo">Placeholder image. Reminder: get a licensed image from Marketing.</p>
   </section>
 
-  <section class="home-stats" aria-label="The project in numbers">
-    <ul>
-      <li><span class="stat">2</span><span class="stat-label">fully online degrees</span></li>
-      <li><span class="stat">{{ courseCount }}</span><span class="stat-label">courses showcased</span></li>
-      <li><span class="stat">9</span><span class="stat-label">development cycles of 16 weeks</span></li>
-      <li><span class="stat">{{ peopleCount }}</span><span class="stat-label">people involved</span></li>
-    </ul>
-  </section>
 
   <section class="home-story" id="story">
     <h2 class="section-title">The story</h2>
 
     <ol class="chapters">
       <li>
-        <span class="chapter-number" aria-hidden="true">01</span>
         <div>
           <h3>The challenge</h3>
           <p>In 2021 the University partnered with Open Universities Australia to open high-quality online study to a wider community of learners. Students would study asynchronously over 12-week trimesters, while the courses were still being built.</p>
@@ -46,7 +35,6 @@ layout: base.njk
         </div>
       </li>
       <li>
-        <span class="chapter-number" aria-hidden="true">02</span>
         <div>
           <h3>Two programs, one shared spine</h3>
           <p>The Bachelor of International Business and the Bachelor of Health Service Management share a spine of foundational business courses, plus open enrolment courses anyone can take.</p>
@@ -54,7 +42,6 @@ layout: base.njk
         </div>
       </li>
       <li>
-        <span class="chapter-number" aria-hidden="true">03</span>
         <div>
           <h3>A process built for complexity</h3>
           <p>Linear, transactional approaches couldn't keep pace with the interconnected challenges of pedagogy, technology, quality and commercial realities. The team developed a flexible workflow, from scope to delivery, that became a foundation for the University's wider practice.</p>
@@ -62,7 +49,6 @@ layout: base.njk
         </div>
       </li>
       <li>
-        <span class="chapter-number" aria-hidden="true">04</span>
         <div>
           <h3>Tools that opened up collaboration</h3>
           <p>Visual course maps in Miro, a shared vocabulary of learning types and patterns, and the Smart Storyboard authoring tool shifted the focus from a minimum viable product to maximum value.</p>
@@ -70,7 +56,6 @@ layout: base.njk
         </div>
       </li>
       <li>
-        <span class="chapter-number" aria-hidden="true">05</span>
         <div>
           <h3>The courses</h3>
           <p>Each course page shows the learning outcomes, assessments, planning artefacts, snapshots of the learning experience and a selection of learning resources.</p>
@@ -78,7 +63,6 @@ layout: base.njk
         </div>
       </li>
       <li>
-        <span class="chapter-number" aria-hidden="true">06</span>
         <div>
           <h3>The people</h3>
           <p>Learning designers, digital education developers, media producers, program coordinators, course authors and project managers all shaped the work.</p>
@@ -149,93 +133,6 @@ layout: base.njk
     });
   });
 
-  /* Stats: each number animates in turn, with its own effect */
-  var section = document.querySelector('.home-stats');
-  var stats = section ? Array.prototype.slice.call(section.querySelectorAll('.stat')) : [];
-  if (!stats.length) return;
-  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-  var targets = stats.map(function (el) { return parseInt(el.textContent, 10); });
-  stats.forEach(function (el, i) {
-    el.setAttribute('aria-label', targets[i]);
-    el.classList.add('stat-anim', 'stat-waiting');
-    el.textContent = '0';
-  });
-
-  function tween(ms, ease, onStep, done) {
-    var start = null;
-    function f(ts) {
-      if (start === null) start = ts;
-      var p = Math.min((ts - start) / ms, 1);
-      onStep(ease(p));
-      if (p < 1) requestAnimationFrame(f); else if (done) done();
-    }
-    requestAnimationFrame(f);
-  }
-  var easeOut = function (p) { return 1 - Math.pow(1 - p, 3); };
-
-  /* 1. Slot roll: digits spin past like a slot machine and land */
-  function slot(el, n, done) {
-    el.classList.remove('stat-waiting');
-    var reel = document.createElement('span');
-    reel.className = 'stat-reel';
-    var spins = 3, seq = [];
-    for (var r = 0; r < spins; r++) for (var d = 0; d <= 9; d++) seq.push(d);
-    for (var k = 0; k <= n; k++) seq.push(k);
-    reel.innerHTML = seq.map(function (d) { return '<span>' + d + '</span>'; }).join('');
-    el.textContent = '';
-    var win = document.createElement('span');
-    win.className = 'stat-window';
-    win.appendChild(reel);
-    el.appendChild(win);
-    var steps = seq.length - 1;
-    tween(1300, easeOut, function (p) {
-      reel.style.transform = 'translateY(' + (-p * steps * 1.15) + 'em)';
-    }, function () { el.textContent = n; done(); });
-  }
-
-  /* 2. Count up smoothly */
-  function count(el, n, done) {
-    el.classList.remove('stat-waiting');
-    tween(1200, easeOut, function (p) { el.textContent = Math.round(n * p); }, done);
-  }
-
-  /* 3. Tick through each cycle with a pop */
-  function tick(el, n, done) {
-    el.classList.remove('stat-waiting');
-    var i = 0;
-    (function next() {
-      i++;
-      el.textContent = i;
-      el.classList.remove('stat-pop'); void el.offsetWidth; el.classList.add('stat-pop');
-      if (i < n) setTimeout(next, 130); else setTimeout(done, 250);
-    })();
-  }
-
-  /* 4. Scramble then settle, coming into focus */
-  function focusIn(el, n, done) {
-    el.classList.remove('stat-waiting');
-    el.classList.add('stat-focus');
-    var digits = String(n).length;
-    tween(1100, function (p) { return p; }, function (p) {
-      if (p < 0.75) {
-        var v = ''; for (var d = 0; d < digits; d++) v += Math.floor(Math.random() * 10);
-        el.textContent = v;
-      } else el.textContent = n;
-    }, function () { el.textContent = n; el.classList.remove('stat-focus'); done(); });
-  }
-
-  var effects = [slot, count, tick, focusIn];
-  function play(i) {
-    if (i >= stats.length) return;
-    effects[i % effects.length](stats[i], targets[i], function () { setTimeout(function () { play(i + 1); }, 150); });
-  }
-
-  if (!('IntersectionObserver' in window)) { play(0); return; }
-  var io = new IntersectionObserver(function (entries) {
-    if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); play(0); }
-  }, { threshold: 0.4 });
-  io.observe(section);
 })();
 </script>
 

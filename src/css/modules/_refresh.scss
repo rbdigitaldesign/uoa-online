@@ -2102,3 +2102,65 @@ ol.plos li.plo-anatomy { --content-bg: #d9efdf; --content-ink: #1f5130; }
 .plo-hint .clo-key-content { color: #1f5130; background: #d9efdf; }
 /* PLO legend matches the highlight: capability in the program's own colour */
 .plo-hint .clo-key-verb { background: color-mix(in srgb, var(--program), black 30%); }
+
+/* ---------------------------------------------------------------
+   Home page, plainer editorial look (Dec 2026)
+   No numbers, no card grid, no pill buttons or arrow links.
+   --------------------------------------------------------------- */
+.home-hero .eyebrow {
+   text-transform: none;
+   letter-spacing: 0;
+   font-size: 1rem;
+   font-weight: 600;
+}
+.home-hero, .home-hero .lede { text-shadow: 0 1px 2px rgba(0, 0, 0, .35); }
+
+.home .button { border-radius: 3px; }
+
+.home-story .chapters {
+   display: block;
+   max-width: 62rem;
+   border-top: 2px solid var(--primary-default);
+
+   & > li {
+      display: grid;
+      grid-template-columns: minmax(12rem, 18rem) minmax(0, 1fr);
+      column-gap: 2.5rem;
+      padding: 1.4rem 0;
+      background: none;
+      box-shadow: none;
+      border-radius: 0;
+      border-top: 0;
+      border-bottom: 1px solid color-mix(in srgb, var(--primary-default), white 78%);
+   }
+   & > li > div { display: contents; }
+   h3 { grid-column: 1; grid-row: 1 / span 2; margin: 0; font-size: 1.25rem; line-height: 1.25; }
+   p { grid-column: 2; margin: 0 0 .5rem; font-size: 1rem; max-width: 40rem; }
+   .chapter-link { grid-column: 2; justify-self: start; padding-top: 0; margin-top: 0; }
+}
+.chapter-link {
+   text-decoration: underline;
+   text-underline-offset: .2em;
+   text-decoration-thickness: 1px;
+   &::after { content: none; }
+   &:hover { text-decoration-thickness: 2px; }
+}
+@media (max-width: 700px) {
+   .home-story .chapters > li { grid-template-columns: minmax(0, 1fr); padding: 1.1rem 0; }
+   .home-story .chapters h3, .home-story .chapters p, .home-story .chapters .chapter-link { grid-column: 1; grid-row: auto; }
+   .home-story .chapters h3 { margin-bottom: .4rem; }
+}
+
+.paper-card {
+   border-left: 0;
+   border-top: 2px solid var(--primary-default);
+   border-radius: 0;
+   box-shadow: none;
+   background: none;
+   padding: 1.25rem 0 0;
+
+   .paper-venue { text-transform: none; letter-spacing: 0; font-size: .9rem; }
+}
+.home-story .chapters p { font-size: 1rem; }
+.home-story .chapters .chapter-link { font-size: 1rem; font-weight: 600; }
+.paper-citation span { text-transform: none !important; letter-spacing: 0 !important; font-size: .85rem; }
