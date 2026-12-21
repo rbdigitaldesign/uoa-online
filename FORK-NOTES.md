@@ -16,3 +16,4 @@ Six small orcas are hidden around the site: on the corner of the Home page video
 - Share buttons: copy link, LinkedIn share, Save as PDF (print styles hide the navigation).
 - LinkedIn preview tags use `siteUrl`, worked out from GITHUB_REPOSITORY in .eleventy.js, so it is correct on Tim's repo after the merge too.
 - Profiles without `portfolio: true` keep Tim's original layout.
+- 22 Dec: portfolio fields added to the Profiles form in .pages.yml (portfolio switch, headline, approach steps, selected work, skills with evidence). Course is a dropdown; resource names are typed and must match the course page. The build logs a "[portfolio]" warning when one doesn't match.

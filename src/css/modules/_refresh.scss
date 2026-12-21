@@ -2499,9 +2499,7 @@ article.portfolio {
 
    /* Design approach: a connected path on a navy band */
    .portfolio-approach {
-      margin-left: calc(-4vw);
-      margin-right: calc(-4vw);
-      padding: 2.5rem 4vw 2.75rem;
+      padding: 2.25rem 2rem 2.5rem;
       background: var(--primary-default);
       color: #fff;
       border-radius: var(--radius);
@@ -2645,6 +2643,7 @@ article.portfolio {
    @media (max-width: 40rem) {
       .portfolio-hero { grid-template-columns: minmax(0, 1fr) !important; gap: 1rem; padding: 1.25rem; }
       .portfolio-photo { width: 7rem; height: 7rem; }
+      .portfolio-approach { padding: 1.75rem 1.25rem 2rem; }
       .ap-path { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; &::before { top: 1.75rem; bottom: 1.75rem; left: 1.7rem; right: auto; width: 2px; height: auto; background: linear-gradient(180deg, var(--ib-colour), var(--hsm-tint)); } li { padding-left: 4.75rem; min-height: 3.5rem; } .ap-node { position: absolute; left: 0; top: 0; } .ap-num { margin-top: 0; font-size: 1.6rem; } }
       .sx { grid-template-columns: minmax(0, 1fr); }
       .sx-tabs { flex-direction: row; overflow-x: auto; padding-bottom: .25rem; button { flex: none; flex-direction: column; gap: .1rem; border-left: 0; border-bottom: 3px solid transparent; &[aria-selected="true"] { border-bottom-color: var(--ib-colour); } } }

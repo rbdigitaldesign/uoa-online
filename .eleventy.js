@@ -171,8 +171,8 @@ module.exports = function (eleventyConfig) {
   // Portfolio pages: link each skill to the pieces of work that show it
   eleventyConfig.addFilter("skillEvidence", function(courses, evidence) {
     return (evidence || []).map(e => {
-      const c = (courses || []).find(x => String(x.data.CourseName || "").trim() === e.course);
-      if (!c) return null;
+      const c = (courses || []).find(x => String(x.data.CourseName || "").trim() === String(e.course || "").trim());
+      if (!c) { console.warn(`[portfolio] Skill evidence: course not found: "${e.course}"`); return null; }
       const pools = [["Media", "learning resource"], ["Planning", "planning"], ["Snapshot", "snapshot"]];
       for (const [key, kind] of pools) {
         const m = (c.data[key] || []).find(x => String(x.Name || "").trim() === e.item);
@@ -188,6 +188,7 @@ module.exports = function (eleventyConfig) {
           };
         }
       }
+      console.warn(`[portfolio] Skill evidence: "${e.item}" not found in ${e.course} (check it matches the name on the course page)`);
       return null;
     }).filter(Boolean);
   });
@@ -195,10 +196,10 @@ module.exports = function (eleventyConfig) {
   // Portfolio pages: look up each featured piece in its course's learning resources
   eleventyConfig.addFilter("portfolioItems", function(courses, featured) {
     return (featured || []).map(f => {
-      const c = (courses || []).find(x => String(x.data.CourseName || "").trim() === f.course);
-      if (!c) return null;
-      const m = (c.data.Media || []).find(x => String(x.Name || "").trim() === f.item);
-      if (!m) return null;
+      const c = (courses || []).find(x => String(x.data.CourseName || "").trim() === String(f.course || "").trim());
+      if (!c) { console.warn(`[portfolio] Selected work: course not found: "${f.course}"`); return null; }
+      const m = (c.data.Media || []).find(x => String(x.Name || "").trim() === String(f.item || "").trim());
+      if (!m) { console.warn(`[portfolio] Selected work: "${f.item}" not found in ${f.course} (check it matches the resource name on the course page)`); return null; }
       const typeLabels = { YOUTUBE: "Video", H5P: "Interactive", IFRAME: "Interactive", ECHO: "Video", IMG: "Image" };
       const desc = String(m.Description || "").split(/\n\s*\n/)[0].replace(/\s+/g, " ").trim();
       const cname = String(c.data.CourseName || "").trim();
