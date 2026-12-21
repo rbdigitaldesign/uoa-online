@@ -94,8 +94,50 @@ Media:
     Link: 
     Description:
 Snapshot:
-  - Name: 
-    Link:
-    Description: 
+  - Name: Welcome to Human Resource Management
+    Link: 006_Page_orientation_welcome_to_human_resource_management.png
+    Description: 'The home page opens with an Acknowledgement of Kaurna Country and a video introduction from the course author with a transcript, then explains how to work through the 12 modules.
+
+
+      A clear starting button leads new students into orientation, which lowers the effort of knowing where to begin.'
+    Location: https://myuni.adelaide.edu.au/courses/86261/pages/welcome-to-human-resource-management
+  - Name: When are assessments due, and how do they line up with the modules?
+    Link: 009_Page_orientation_assessment_overview.png
+    Description: 'A colour-coded timeline shows when weekly quizzes, reflections and larger tasks start and fall due, followed by a summary of each assessment.
+
+
+      Marking both start and due points helps students plan longer tasks alongside weekly ones.'
+    Location: https://myuni.adelaide.edu.au/courses/86261/pages/assessment-overview
+  - Name: What is strategic human resource management?
+    Link: 016_Page_module_1_the_evolution_of_strategic_human_resource_management_lesson_1_1_what_is_strategic_human_res.png
+    Description: 'A short video introduces the idea, followed by a brief history and an interactive timeline of strategic human resource management in Australia.
+
+
+      Moving from video to text to timeline gives students several ways into the same foundation concept.'
+    Location: https://myuni.adelaide.edu.au/courses/86261/pages/lesson-1-dot-1-what-is-strategic-human-resource-management-or-shrm
+  - Name: What is human resource planning?
+    Link: 044_Page_module_4_human_resource_planning_lesson_4_1_what_is_human_resource_planning_or_hrp_.png
+    Description: 'The lesson links human resource planning to business strategy using a flow diagram, a short video and a definition box.
+
+
+      Diagrams with numbered captions make the relationships between planning steps easier to follow and refer to.'
+    Location: https://myuni.adelaide.edu.au/courses/86261/pages/lesson-4-dot-1-what-is-human-resource-planning-or-hrp
+  - Name: How do employers find good employees, and vice versa?
+    Link: 062_Page_module_6_recruitment_and_selection_lesson_6_1_how_do_employers_find_good_employees_and_vice_versa_.png
+    Description: 'The recruitment module opens with the challenge of finding the right fit, a video from the course author and the factors behind filling a vacancy.
+
+
+      Framing the topic from both the employer''s and the applicant''s side keeps it grounded in experience students recognise.'
+    Location: https://myuni.adelaide.edu.au/courses/86261/pages/lesson-6-dot-1-how-do-employers-find-good-employees-and-vice-versa
+Planning:
+  - Name: Course Mapping Plan
+    Link: HRM-course-map.jpg
+    Description: 'This course map sets out all 12 weeks of Human Resource Management on one view, with assessment timelines across the top and every module''s lessons and activities below.
+
+
+      Colour-coded cards show how content, discussion, practice and interactive sessions are spread across the course.
+
+
+      Planning at this level helps the team see where weekly quizzes and reflections support the larger tasks.'
 ---
 
