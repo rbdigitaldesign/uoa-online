@@ -8,10 +8,11 @@
         <meta property="og:type" content="profile">
         <meta property="og:title" content="Rich Bartlett: learning design portfolio">
         <meta property="og:description" content="Learning designer who turns complex business and health content into scenario-led, interactive online learning. Lead learning designer on eight fully online courses across the International Business and Health Services Management degrees.">
-        <meta property="og:url" content="https://rbdigitaldesign.github.io/uoa-online/people/rich-bartlett/">
+        <meta property="og:url" content="https://rbdigitaldesign.github.io/uoa-online/people/rich-bartlett/?view=portfolio">
         <meta property="og:image" content="https://rbdigitaldesign.github.io/uoa-online/images/people/rich-bartlett.jpg">
         <meta name="twitter:card" content="summary">
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797860578486" />
+        <script>try{if(/[?&]view=portfolio\b/.test(location.search))document.documentElement.classList.add('pf-focus')}catch(e){}</script>
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797860949705" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -33,13 +34,18 @@
         </nav>  
 
 
-        <main><article class="portfolio" data-share-url="https://rbdigitaldesign.github.io/uoa-online/people/rich-bartlett/">
+        <main><div class="pf-focusbar">
+    <a class="pf-focus-home" href="/uoa-online/"><img src="/uoa-online/images/Icon.svg" alt=""><span>UoA Online</span></a>
+    <a class="pf-focus-exit" href="/uoa-online/people/rich-bartlett/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/></svg><span>View on the full site</span></a>
+  </div>
+  <article class="portfolio" data-share-url="https://rbdigitaldesign.github.io/uoa-online/people/rich-bartlett/?view=portfolio" data-full-url="/uoa-online/people/rich-bartlett/">
     <div class="portfolio-hero"><img class="portfolio-photo" src="/uoa-online/images/people/rich-bartlett.jpg" alt=""><div class="portfolio-intro">
         <p class="portfolio-kicker">Learning design portfolio</p>
         <h1>Rich Bartlett</h1>
         <p class="portfolio-role">Learning Designer</p><p class="portfolio-headline">Learning designer who turns complex business and health content into scenario-led, interactive online learning. Lead learning designer on eight fully online courses across the International Business and Health Services Management degrees.</p><div class="portfolio-actions">
           <button type="button" class="pf-btn pf-btn-main pf-copy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span>Copy link</span></button>
-          <a class="pf-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Frbdigitaldesign.github.io%2Fuoa-online%2Fpeople%2Frich-bartlett%2F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="3"/><path d="M7.5 10v6.5M7.5 7.3v.2M11.5 16.5V10m0 3a2.6 2.6 0 0 1 5 0v3.5"/></svg><span>Share on LinkedIn</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+          <a class="pf-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Frbdigitaldesign.github.io%2Fuoa-online%2Fpeople%2Frich-bartlett%2F%3Fview%3Dportfolio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="3"/><path d="M7.5 10v6.5M7.5 7.3v.2M11.5 16.5V10m0 3a2.6 2.6 0 0 1 5 0v3.5"/></svg><span>Share on LinkedIn</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+          <button type="button" class="pf-btn pf-expand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg><span>Portfolio view</span></button>
           <button type="button" class="pf-btn pf-print"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5"/><path d="M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/></svg><span>Save as PDF</span></button>
           <span class="pf-status" role="status" aria-live="polite"></span>
         </div>
@@ -374,6 +380,19 @@
       else { status.textContent = url; }
     });
     root.querySelector('.pf-print').addEventListener('click', function () { window.print(); });
+    var html = document.documentElement;
+    var setFocus = function (on) {
+      html.classList.toggle('pf-focus', on);
+      try {
+        var u = new URL(location.href);
+        if (on) u.searchParams.set('view', 'portfolio'); else u.searchParams.delete('view');
+        history.replaceState(null, '', u.pathname + u.search + u.hash);
+      } catch (e) {}
+      window.scrollTo(0, 0);
+    };
+    root.querySelector('.pf-expand').addEventListener('click', function () { setFocus(true); });
+    var exit = document.querySelector('.pf-focus-exit');
+    if (exit) exit.addEventListener('click', function (e) { e.preventDefault(); setFocus(false); });
     var sx = root.querySelector('[data-sx]');
     if (sx) {
       var tabs = Array.prototype.slice.call(sx.querySelectorAll('[role="tab"]'));
