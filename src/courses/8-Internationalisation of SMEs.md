@@ -97,6 +97,18 @@ Snapshot:
   - Name: "Lesson 1.1: What is an SME and why are they important?"
     Link: 018_Page_module_1_the_role_of_smes_and_the_entrepreneur_in_a_globalised_world_lesson_1_1_what_is_an_sme_and_w.png
     Description: "Students first write their own characteristics of a small or medium enterprise, then watch a video comparing formal definitions.\n\nAsking for a view first makes the differences between definitions more meaningful."
+  - Name: What are market entry strategies for SMEs?
+    Link: 055_Page_module_5_international_strategies_for_smes_lesson_5_1_what_are_market_entry_strategies_for_smes_.png
+    Description: 'Plain explanations and a table of entry strategies show the options open to smaller firms, followed by the factors that shape the choice.
+
+
+      The table gives students a quick reference for case work.'
+  - Name: Where can SMEs find funding?
+    Link: 063_Page_module_6_funding_and_support_for_the_global_firm_lesson_6_1_what_are_the_typical_sources_of_funding_.png
+    Description: 'The lesson explains why smaller firms need extra finance, then maps sources of equity and debt in a single graphic.
+
+
+      Sorting sources visually helps students compare who provides what.'
 Jobs:
   - Media
   - Snapshots of the course
