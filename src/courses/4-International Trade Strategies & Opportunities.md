@@ -116,5 +116,14 @@ Planning:
 
 
       It gave the team a clear starting point for spreading an intensive course across a longer online study period.'
+  - Name: Course Catalogue
+    Link: ITSO-course-catalogue.jpg
+    Description: 'This course catalogue records the content of the existing International Trade Strategies and Opportunities course before it was redesigned for online study.
+
+
+      The early modules show quizzes, lectures, readings and group work, and large notes set out the content of the e-learning material on regional trade agreements, the World Trade Organization, trade creation, terms of trade and dumping.
+
+
+      It gave the team a clear starting point for spreading an intensive course across a longer online study period.'
 ---
 Note: After course development, a thorough review found an unfortunate number of instances where textbook material had been replicated without citation or reference. This warranted a comprehensive review and edit before rollout to students.
