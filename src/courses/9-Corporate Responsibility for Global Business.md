@@ -195,19 +195,6 @@ Media:
       good example of inquiry-led design, scaffolding independent research into
       a clear structure that also prepares learners for the written assessment.
     Location: https://myuni.adelaide.edu.au/courses/96762/pages/lesson-5-dot-3-what-are-the-sustainability-efforts-of-international-trade-organisations-on-global-businesses
-  - Name: Bribery and corruption in international business
-    Type: YOUTUBE
-    Link: MjJO2GPqYQg
-    Description: >-
-      A bespoke explainer on bribery and corruption in international business,
-      originally produced for International Business Operation and reused here
-      to review governance, ethics and culture.
-
-
-      Reusing media across the program kept key concepts consistent for learners
-      moving between courses, and let this course revisit prior knowledge before
-      building on it.
-    Location: https://myuni.adelaide.edu.au/courses/96762/pages/lesson-4-dot-1-concepts-review-governance-ethics-and-culture
   - Name: Locus of control self-assessment
     Type: IFRAME
     Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/locusofcontrol
