@@ -2164,3 +2164,58 @@ ol.plos li.plo-anatomy { --content-bg: #d9efdf; --content-ink: #1f5130; }
 .home-story .chapters p { font-size: 1rem; }
 .home-story .chapters .chapter-link { font-size: 1rem; font-weight: 600; }
 .paper-citation span { text-transform: none !important; letter-spacing: 0 !important; font-size: .85rem; }
+
+/* Easter egg: the Orca Pod */
+.orca-egg {
+   display: inline-block;
+   margin: 0 0 0 .25em;
+   font-size: 1em;
+   line-height: 1;
+   padding: 0;
+   border: 0;
+   background: none;
+   vertical-align: -.05em;
+   cursor: pointer;
+   opacity: .45;
+   transition: opacity .3s ease;
+   .orca-emoji { display: block; width: 1.25em; height: 1.25em; }
+   &:hover, &:focus-visible { opacity: 1; animation: orcaBob .9s ease-in-out infinite; }
+   &:focus-visible { outline: 2px solid var(--primary-default); outline-offset: 3px; border-radius: 3px; }
+   &.is-found { opacity: .8; }
+}
+@keyframes orcaBob {
+   0%, 100% { transform: translateY(0) rotate(0); }
+   30% { transform: translateY(-2px) rotate(-6deg); }
+   70% { transform: translateY(1px) rotate(4deg); }
+}
+.orca-leap {
+   position: fixed;
+   left: 0;
+   bottom: 0;
+   z-index: 9999;
+   pointer-events: none;
+   line-height: 1;
+   .orca-emoji { display: block; width: 100%; height: auto; filter: drop-shadow(0 4px 6px rgba(0, 0, 0, .2)); }
+}
+.orca-toast {
+   position: fixed;
+   left: 50%;
+   bottom: 1.5rem;
+   z-index: 10000;
+   transform: translateX(-50%);
+   padding: .7rem 1.1rem;
+   border-radius: 6px;
+   background: #111a22;
+   color: #fff;
+   font-weight: 600;
+   box-shadow: 0 6px 20px rgba(0, 0, 0, .25);
+   animation: orcaToastIn .3s ease-out;
+   transition: opacity .4s ease, transform .4s ease;
+   &.is-leaving { opacity: 0; transform: translate(-50%, 8px); }
+   small { display: block; margin-top: .2rem; font-weight: 400; font-size: .7rem; opacity: .7; }
+}
+@keyframes orcaToastIn { from { opacity: 0; transform: translate(-50%, 8px); } }
+@media (prefers-reduced-motion: reduce) {
+   .orca-egg:hover, .orca-egg:focus-visible { animation: none; }
+   .orca-toast { animation: none; }
+}
