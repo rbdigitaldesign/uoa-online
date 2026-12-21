@@ -87,6 +87,7 @@ Media:
   - Name: Timeline - History of the Ottawa Charter
     Type: H5P
     Link: https://adelaide.h5p.com/lti/760885/content/1292103371506062839
+    Description: "An interactive timeline of the history of the Ottawa Charter.\n\nMoving through events in order helps students see how ideas about health promotion developed."
     Location: https://myuni.adelaide.edu.au/courses/90116/pages/lesson-1-dot-1-the-ottawa-charter-for-health-promotion?module_item_id=3224921
   - Name: Stanford Cardiovascular Disease Prevention Programs
     Type: ECHO
@@ -98,24 +99,30 @@ Media:
   - Name: Arnstein's Ladder
     Type: IMG
     Link: HP3_0039_Arnsteins Ladder 1909.png
+    Description: "A graphic of Arnstein's ladder of citizen participation, from manipulation up to citizen control.\n\nThe ladder gives students a simple test for how much say a community really has in a program."
     Location: https://myuni.adelaide.edu.au/courses/90116/pages/lesson-5-dot-1-community-engagement-in-health-promotion?module_item_id=3245054
   - Name: " HPS Framework"
     Type: IMG
     Link: HP3_M7_0041_Health Promoting Schools Framework.png
+    Description: "A graphic of the Health Promoting Schools framework, pairing its three overlapping areas with the steps for putting it into practice.\n\nStudents can see both what a whole school approach covers and how to plan one."
     Location: https://myuni.adelaide.edu.au/courses/90116/pages/lesson-7-dot-2-comparing-health-promotion-strategies?module_item_id=3247940
   - Name: Total Worker Health model and Hierarchy of Controls
     Type: IMG
     Link: HP3_M8_0047_Hierarchy of controls.png
+    Description: "An inverted pyramid showing the hierarchy of controls, from elimination as most effective to personal protective equipment as least.\n\nThe shape makes the order of preference easy to remember."
     Location: https://myuni.adelaide.edu.au/courses/90116/pages/lesson-8-dot-2-implementing-workplace-health-promotion?module_item_id=3252442
   - Name: Characteristics of a walkable environment
     Type: IMG
     Link: HP3_M9_0058_Characteristics of a walkable environment.png
+    Description: "A graphic naming the features of a walkable environment, such as connected, legible, accessible and safe.\n\nStudents can use the features to assess places they know."
     Location: https://myuni.adelaide.edu.au/courses/90116/pages/lesson-9-dot-2-the-south-australian-walking-strategy?module_item_id=3289674
 Snapshot:
   - Name: "Lesson 1.1: The Ottawa Charter for Health Promotion"
     Link: 018_Page_module_1_key_concepts_in_health_promotion_lesson_1_1_the_ottawa_charter_for_health_promotion.png
+    Description: "The opening lesson previews the history and principles of the Ottawa Charter, shows the original charter graphic and defines health promotion.\n\nStarting with the source document gives students a shared reference point for the course."
   - Name: "Lesson 10.3: How to Evaluate a Strategy"
     Link: 065_Page_module_10_health_promotion_monitoring_and_evaluation_lesson_10_3_how_to_evaluate_a_strategy.png
+    Description: "An evaluation cycle diagram and reference table set out the steps and standards, followed by key evaluation questions.\n\nStudents can use the page as a checklist when planning an evaluation of their own."
 Jobs:
   - Snapshots of the course
   - Learning Experience
