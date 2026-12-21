@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797819682929" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797819835012" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -1026,6 +1026,13 @@ document.addEventListener('keydown', function(e) {
   function found() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } }
   function save(list) { try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) {} }
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Home page hint shows progress */
+  var hintCount = document.querySelector('.orca-hint-count');
+  if (hintCount) {
+    var have = found().length;
+    if (have) hintCount.textContent = have >= TOTAL ? ' You found the whole pod!' : ' You\'ve found ' + have + ' of ' + TOTAL + '.';
+  }
 
   var here = location.pathname.replace(/^\/uoa-online/, '') || '/';
   var spot = SPOTS.filter(function (s) { return s.path === here; })[0];
