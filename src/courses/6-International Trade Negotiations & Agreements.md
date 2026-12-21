@@ -96,6 +96,7 @@ Media:
   - Name: The international system since 1945
     Type: ECHO
     Link: https://echo360.net.au/ui/player/568ecc76-f2f8-4b64-95f1-caf40b3c67bc?secureLinkAccessDataId=9a2f366e-f483-45bc-b138-0167136c68e2&autoplay=false&automute=false
+    Description: "A video on the international system since 1945, supporting the module on the post war order.\n\nIt gives students a chronological frame before they look at theories and institutions."
     Location: https://myuni.adelaide.edu.au/courses/86391/pages/lesson-3-dot-3-the-international-system-since-1945?module_item_id=3116869
   - Name: Formation of the European Union - Timeline
     Type: H5P
@@ -105,22 +106,34 @@ Media:
   - Name: ITNA_M2_0032_Silk Road Timeline
     Type: H5P
     Link: https://h5p.org/h5p/embed/1555678
+    Description: "An interactive timeline of the Silk Road, used with the case study on China.\n\nStudents can move through events in order and see how historical trade routes relate to current policy."
     Location: https://myuni.adelaide.edu.au/courses/86391/pages/lesson-2-dot-2-case-study-china-and-the-silk-road?module_item_id=3111541
   - Name: Formation of the European union timeline
     Type: H5P
     Link: https://h5p.org/h5p/embed/1557323
+    Description: "An interactive timeline of how the European Union formed, used with the case study on the union.\n\nThe sequence helps students see integration as a series of steps over time."
     Location: https://myuni.adelaide.edu.au/courses/86391/pages/lesson-6-dot-2-case-study-the-european-union?module_item_id=3129767
   - Name: Formation of the Association of South-East Asian Nations (ASEAN)
     Type: H5P
     Link: https://h5p.org/h5p/embed/1557325
+    Description: "An interactive timeline of how the Association of South-East Asian Nations formed.\n\nIt allows students to compare the development of a second regional body with that of the European Union."
     Location: https://myuni.adelaide.edu.au/courses/86391/pages/lesson-6-dot-3-case-study-the-association-of-south-east-asian-nations?module_item_id=3129859
 Snapshot:
   - Name: "Lesson 1.2: Power in the international system"
     Link: 019_Page_module_1_introduction_to_international_relations_lesson_1_2_power_in_the_international_system.png
+    Description: "The lesson states the time needed, lists the questions students will be able to answer and uses a short external video of a scholar explaining power.\n\nClear questions up front help students read the material with a purpose."
   - Name: "Lesson 3.1: Hegemony - Unipolar, Bipolar and Multipolar Worlds"
     Link: 031_Page_module_3_the_international_system_since_world_war_ii_lesson_3_1_hegemony_unipolar_bipolar_and_multip.png
+    Description: "A text-led lesson on hegemony and on unipolar, bipolar and multipolar worlds, opening with guiding questions and an estimated time on task.\n\nThe structure helps students work through a dense topic in stages."
 Jobs:
   - Snapshots of the course
   - Learning Experience
   - Media
+Planning:
+  - Name: Course Mapping Plan
+    Link: ITNA-course-map.jpg
+    Description: 'This course map shows the design of International Trade: Negotiations and Agreements across the teaching weeks, with the four assessments at the top and the content planned for each week below.
+
+
+      Assessment lines show when each task is introduced and when it is due, so the workload can be checked before the course is built.'
 ---
