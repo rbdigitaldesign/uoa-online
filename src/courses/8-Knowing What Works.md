@@ -153,6 +153,18 @@ Snapshot:
   - Name: "Lesson 7.4: How do we generate results for an SRoI?"
     Link: 081_Page_module_7_lesson_7_4_how_do_we_generate_results_for_an_sroi_.png
     Description: "A stage tracker shows where students are in the social return on investment process, followed by a worked sequence for calculating impact and the adjustments to apply.\n\nThe tracker and numbered steps break a technical stage into manageable parts."
+  - Name: When are assessments due?
+    Link: 009_Page_orientation_assessment_overview.png
+    Description: 'An assessment timeline links each task to the modules it covers, with summaries below.
+
+
+      Students can see how tasks build from a quiz to an evaluation plan.'
+  - Name: What is an evaluation preview?
+    Link: 038_Page_module_3_lesson_3_1_what_is_an_evaluation_preview_.png
+    Description: 'The lesson places one step of an evaluation framework in a six step graphic, then breaks it into parts using a health service scenario.
+
+
+      The graphic keeps students oriented as they work through the framework.'
 Jobs:
   - Snapshots of the course
   - Media
