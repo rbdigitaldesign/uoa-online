@@ -79,38 +79,61 @@ Media:
   - Name: The Wheel of International Marketing.
     Type: IMG
     Link: MTHW_M1_0003_The Wheel of International Marketing.png
+    Description: "A layered wheel showing the controllable firm environment inside the uncontrollable domestic and foreign environments.\n\nOne picture helps students place the forces they study across the course."
   - Name: SWOT analysis
     Type: IMG
     Link: MTHW_M1_0011_SWOT_Analysis_v2.png
+    Description: "A SWOT graphic that defines strengths, weaknesses, opportunities and threats and gives examples of each.\n\nThe examples help students separate internal factors from external ones."
   - Name: Legal systems
     Type: H5P
     Link: marketing-to-the-world-M2-2-legal.html
+    Description: "An interactive activity on how legal systems affect international marketing.\n\nStudents check their understanding within the lesson and get immediate feedback."
     Location: Local
   - Name: Hofstede's onion model
     Type: IFRAME
     Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/onion
+    Description: "An interactive version of Hofstede's onion model of culture.\n\nRevealing the layers one at a time helps students move from visible practices to underlying values."
     Location: https://myuni.adelaide.edu.au/courses/88422/pages/lesson-4-dot-1-how-do-we-conceptualise-culture-for-international-marketing?module_item_id=3201316
   - Name: Evolution of technology
     Type: H5P
     Link: marketing-to-the-world-M5-1-technology.html
+    Description: "A drag and drop activity on the evolution of technology.\n\nPlacing items in order helps students see how technology has changed what marketers can do."
     Location: Local
   - Name: INCOTERMs
     Type: IMG
     Link: MTHW_M7_0002_INCOTERMS.png
+    Description: "A chart showing how cost and risk pass from seller to buyer under each Incoterm, from factory to buyer's warehouse.\n\nThe visual makes the differences between terms much easier to compare than a list."
     Location: https://myuni.adelaide.edu.au/courses/88422/pages/lesson-7-dot-2-what-are-the-potential-modes-of-entry-to-international-markets?module_item_id=3202192
   - Name: Advantages of services over physical products
     Type: H5P
     Link: marketing-to-the-world-M9-1-physical.html
+    Description: "An activity comparing the benefits of physical products with those of services.\n\nIt prepares students to consider how marketing a service differs from marketing goods."
     Location: Local
 Snapshot:
   - Name: "Lesson 1.3: How do frameworks aid the investigation of markets?"
     Link: 017_Page_module_1_globalisation_and_international_marketing_lesson_1_3_how_do_frameworks_aid_the_investigatio.png
+    Description: "The lesson introduces analytical frameworks with a video and then works through SWOT analysis with a diagram.\n\nStudents get a method for investigating a market before they meet the detail of each factor."
   - Name: "Lesson 3.1: How can we understand economic indicators?"
     Link: 027_Page_module_3_economic_and_demographic_indicators_lesson_3_1_how_can_we_understand_economic_indicators_.png
+    Description: "A short external video introduces price and purchasing indices, followed by a reading and definitions of the main indicators.\n\nWatching, reading and then applying helps students build confidence with economic measures."
   - Name: "Lesson 6.1: How does the ethical environment affect international
       marketing?"
     Link: 045_Page_module_6_ethical_and_environmental_factors_lesson_6_1_how_does_the_ethical_environment_affect_intern.png
+    Description: "A clickable graphic sets out the sources of ethical behaviour, followed by a company case and a question with analysis revealed after submission.\n\nStudents commit to an answer before comparing it with the lecturer's view."
 Jobs:
   - Val to check through course
   - Write up Learning Experience
+Planning:
+  - Name: Course Mapping Plan
+    Link: MTTW-course-map.jpg
+    Description: 'This course map shows Marketing to the World across the teaching weeks, built around the PESTLE model and then market entry, product, price and promotion.
+
+
+      Assessments are tracked at the top with their due points, and each week is broken into lessons, activities and an interactive session.'
+  - Name: Time on task plan
+    Link: MTTW-time-on-task.jpg
+    Description: 'This chart estimates the hours a student spends each week, coloured by type of activity.
+
+
+      It shows a steady base of content, discussion, practice and interactive work, with assessment time added from week 2, so the team could check weekly workload.'
 ---
