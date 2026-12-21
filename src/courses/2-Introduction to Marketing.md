@@ -193,6 +193,23 @@ Media:
       videos listed here, using a consistent format so learners know what to
       expect each time a new framework is introduced.
     Location: https://myuni.adelaide.edu.au/courses/76552/pages/lesson-2-dot-3-how-do-businesses-analyse-their-broader-marketing-situation
+  - Name: "Scenario and debrief: segmentation"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291690298812768229/embed
+    Description: >-
+      A scenario-based writing task set in a shoe company. Learners explain the
+      concept of segmentation to their boss in about 400 words, suggest possible
+      segments in the shoe market and a segment to target, and consider whether
+      it is important to appeal to every segment. A debrief follows the
+      response.
+
+
+      Writing for a workplace audience asks learners to apply segmentation
+      rather than just define it. The realistic brief and the debrief help
+      learners connect theory to the kind of marketing decisions they will make
+      in practice, and prepare them for the applied analysis in the course
+      assessments.
+    Location: https://myuni.adelaide.edu.au/courses/76552/pages/lesson-4-dot-1-how-do-businesses-select-their-customers
 Snapshot:
   - Name: "Lesson 1.2: What are Marketing Management Philosophies?"
     Link: 017_Page_module_1_marketing_basics_lesson_1_2_what_are_marketing_management_philosophies_.png

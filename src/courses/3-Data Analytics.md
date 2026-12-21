@@ -196,6 +196,36 @@ Media:
       lessons on sampling distributions and the central limit theorem that
       follow.
     Location: https://myuni.adelaide.edu.au/courses/80190/pages/lesson-6-dot-1-what-is-a-sampling-distribution
+  - Name: "Bar and pie charts: the basics"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291811353171839889/embed
+    Description: >-
+      A 16-slide interactive presentation that walks learners through the basics
+      of charting nominal data with bar and pie charts. It explains when each
+      chart suits the data, then checks understanding with short questions along
+      the way.
+
+
+      Choosing the right chart is one of the first practical decisions learners
+      make with real data, and a poor choice can hide or distort what the data
+      shows. Building the explanation and the checks into one sequence lets
+      learners test their understanding straight away, before they produce their
+      own graphs in Excel.
+    Location: https://myuni.adelaide.edu.au/courses/80190/pages/lesson-2-dot-2-how-to-best-graph-nominal-data
+  - Name: "Impact of outliers: mean versus median"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291810358245854399/embed
+    Description: >-
+      A 16-slide interactive presentation showing how outliers pull the mean
+      while leaving the median largely unchanged. Learners work through examples
+      with built-in questions and finish with a summary.
+
+
+      Knowing which measure of central location to report is a common source of
+      misleading statistics, for example average incomes or house prices. Seeing
+      an outlier shift the mean step by step makes an abstract idea concrete,
+      and helps learners judge which measure better represents a dataset.
+    Location: https://myuni.adelaide.edu.au/courses/80190/pages/lesson-3-dot-1-what-are-the-measures-of-central-location
 Snapshot:
   - Name: What are the different types of data collection?
     Link: 021_Page_module_1_introduction_to_statistics_data_analytics_lesson_1_4_what_are_the_different_types_of_data_c.png

@@ -196,6 +196,55 @@ Media:
       prompts discussion about where similar dynamics appear in their own
       organisations.
     Location: https://myuni.adelaide.edu.au/courses/88449/pages/lesson-11-dot-3-where-can-we-see-examples-of-complex-adaptive-systems-around-us
+  - Name: "Nouns in action: systems narratives from Yellowstone"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292023914300361929/embed
+    Description: >-
+      A guided, step-by-step activity in which learners rewatch the 'Wolves'
+      video about Yellowstone National Park. They list the nouns and noun
+      phrases they hear, sort them into subsystems, and write sentences that use
+      verbs to connect elements across the system. They then reflect on how the
+      reintroduction of wolves changed the shape of the rivers, and save their
+      responses to bring to the interactive session.
+
+
+      Describing what is happening in a system, and how its parts interact, is a
+      skill learners need for every assessment in the course. Breaking it into
+      small language steps (nouns as elements, verbs as interactions) gives
+      learners a practical way into systems description, and the saved responses
+      feed straight into peer discussion.
+    Location: https://myuni.adelaide.edu.au/courses/88449/pages/lesson-1-dot-3-how-can-you-see-systems-in-the-world-around-you
+  - Name: "Understanding the equifinality spectrum"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291377774745519589/embed
+    Description: >-
+      A drag and drop activity in which learners place everyday workplace tasks,
+      such as entering data into a database or having a difficult conversation,
+      along a spectrum from no equifinality to pure equifinality.
+
+
+      Equifinality, the idea that a system can reach the same outcome by
+      different paths, is easier to grasp when applied to familiar tasks.
+      Sorting the tasks makes learners decide how many valid ways there are to
+      reach each result, and links the concept to how they plan and manage their
+      own work.
+    Location: https://myuni.adelaide.edu.au/courses/88449/pages/lesson-3-dot-7-is-there-only-one-way-for-a-system-to-produce-the-result-you-want
+  - Name: "Archetypes: intervention practice"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292055259644726309/embed
+    Description: >-
+      A structured practice activity covering ten systems archetypes, from Fixes
+      that Fail and Limits to Growth to Shifting the Burden. For each archetype,
+      learners read a short description and a real-world example, then propose
+      an intervention that considers both short-term solutions and long-term
+      impacts. Responses can be saved.
+
+
+      This activity brings the course's archetypes together near the end, so
+      learners move from recognising patterns to acting on them. Practising
+      interventions across all ten archetypes prepares learners to apply systems
+      thinking to the complex problems in their final assessment.
+    Location: https://myuni.adelaide.edu.au/courses/88449/pages/lesson-10-dot-4-interventions-based-on-systems-archetypes
 Snapshot:
   - Name: "Lesson 1.3: How can you see systems in the world around you?"
     Link: 019_Page_module_1_systems_thinking_and_complexity_lesson_1_3_how_can_you_see_systems_in_the_world_around_you_.png
