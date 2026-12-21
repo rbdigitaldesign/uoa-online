@@ -332,6 +332,13 @@
   function save(list) { try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) {} }
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* Home page hint shows progress */
+  var hintCount = document.querySelector('.orca-hint-count');
+  if (hintCount) {
+    var have = found().length;
+    if (have) hintCount.textContent = have >= TOTAL ? ' You found the whole pod!' : ' You\'ve found ' + have + ' of ' + TOTAL + '.';
+  }
+
   var here = location.pathname.replace(/^\/uoa-online/, '') || '/';
   var spot = SPOTS.filter(function (s) { return s.path === here; })[0];
   if (!spot) return;

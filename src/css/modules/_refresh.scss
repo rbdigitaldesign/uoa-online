@@ -2219,3 +2219,11 @@ ol.plos li.plo-anatomy { --content-bg: #d9efdf; --content-ink: #1f5130; }
    .orca-egg:hover, .orca-egg:focus-visible { animation: none; }
    .orca-toast { animation: none; }
 }
+.home .orca-hint {
+   margin: 0;
+   padding: 1.5rem max(4vw, calc((100vw - 70rem) / 2)) 2rem;
+   font-size: .8rem;
+   font-style: italic;
+   color: color-mix(in srgb, currentColor, transparent 45%);
+   .orca-hint-count { font-style: normal; font-weight: 600; margin-left: .25em; }
+}
