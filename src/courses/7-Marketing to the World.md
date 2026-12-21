@@ -56,7 +56,7 @@ Topics:
   - Current Events
 Assessments:
   - Name: Weekly discussions
-    Weighting: 10
+    Weighting: 20
     Type:
       - Short Response Questions
     Description: Learners are required to engage in discussions to help them develop the analytical, critical thinking, and communication skills necessary to successfully pass this course.
