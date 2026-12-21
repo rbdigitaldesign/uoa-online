@@ -88,6 +88,12 @@ content:
         type: text
         options:
           rows: 3
+      - name: shareText
+        label: LinkedIn post text (optional)
+        description: The draft post that opens when anyone clicks Share on LinkedIn, so it works best written about you rather than as 'I'. The portfolio link is added at the end automatically. Leave empty to use a standard message.
+        type: text
+        options:
+          rows: 4
       - name: approach
         label: How I approach design problems
         description: Up to four steps work best. They show as a connected path.
