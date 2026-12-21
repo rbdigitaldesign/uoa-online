@@ -62,15 +62,15 @@ Media:
   - Name: "International Business Strategy"
     Type: YOUTUBE
     Link: U00PsMcrZno
-    Description:
+    Description: "A video on international business strategy, used to support the course topic on how international firms set strategy and organise themselves.\n\nStudents can use it to connect strategic choices with the structures covered in the readings."
   - Name: "Grey Market Activity"
     Type: YOUTUBE
     Link: ivA2Vn3NjmY
-    Description:
+    Description: "A video activity on grey market activity, where goods are sold through channels the brand owner has not authorised.\n\nIt gives students a concrete problem to consider when thinking about international distribution."
   - Name: "Export Strategy"
     Type: YOUTUBE
     Link: 0P6OaWNIkaQ
-    Description:
+    Description: "A video on export strategy, supporting the module on exporting.\n\nIt helps students weigh the decisions a firm makes before selling into a foreign market."
   - Name: International strategy interview
     Type: YOUTUBE
     Link: P20VoLgyyng
@@ -78,21 +78,21 @@ Media:
   - Name: Incoterms
     Type: YOUTUBE
     Link: RWj9HE8T_oI
-    Description:
+    Description: "A video explaining Incoterms, the standard trade terms that set out the responsibilities of buyers and sellers.\n\nSeeing the terms explained in sequence helps students compare where cost and risk move between parties."
   - Name: Slider Scale Interactive
     Type: IFRAME
     Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/control-slider
-    Description:
+    Description: "A slider interactive that asks students to place their judgement on a scale of organisational control.\n\nMoving the slider encourages students to think of control as a matter of degree when comparing organisational structures."
     Location: https://myuni.adelaide.edu.au/courses/80194/pages/lesson-2-dot-6-which-organisational-structures-are-common-for-global-firms?module_item_id=2892967
   - Name: Drag and drop on FDI
     Type: H5P 
     Link: international-business-operation-M6-fdi.html
-    Description:
+    Description: "A drag and drop activity on foreign direct investment from module 6.\n\nStudents sort information into place and check their understanding straight away."
     Location: Local
   - Name: Case study drag and drop local business
     Type: H5P
     Link: international-business-operation-M6-case-study.html
-    Description:
+    Description: "A drag the words case study on horizontal and vertical integration, built around the business Aurecon.\n\nApplying the two terms to a real firm helps students tell them apart."
     Location: Local
 Snapshot:
   - Name: "Lesson 2.6 Which organisational structures are common for global firms?"
@@ -118,4 +118,14 @@ Jobs:
   - Learning Experience
   - Assessment info
   - Learning Experience
+Planning:
+  - Name: Course Catalogue
+    Link: IBO-course-catalogue.jpg
+    Description: 'This course catalogue lays out International Business Operations week by week, with assessments across the top and the content and activities for each week below.
+
+
+      Many weeks repeat a pattern of an introductory video, textbook reading, lecture, case study, discussion and quiz, followed by the concepts to be covered.
+
+
+      Mapping the content this way shows where one week is heavier than another and where material can be turned into online activities.'
 ---
