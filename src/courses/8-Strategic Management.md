@@ -125,8 +125,8 @@ Media:
       learners having the opportunity to explore different strategic options.
     Location: Local
   - Name: "Strategic Conquest: The Five Forces Unveiled"
-    Type: ECHO
-    Link: https://echo360.net.au/ui/player/de7810f4-3c02-4474-853a-f06c17f1f2bc?secureLinkAccessDataId=e44f7ed1-08b4-4b37-b762-07fbb8e9842e&autoplay=false&automute=false
+    Type: YOUTUBE
+    Link: grdun_LMp0Y
     Description: >-
       A scenario-based video that explores Porter's Five Forces, showing how
       competitive rivalry, the threat of new entrants and substitutes, and the
@@ -135,10 +135,10 @@ Media:
 
       It is one of a series of narrative explainers in the course that use a
       story to make strategic frameworks memorable.
-    Location: https://myuni.adelaide.edu.au/courses/89959/pages/lesson-2-dot-3-how-can-industry-environment-and-competitor-analysis-inform-strategic-decision-making?module_item_id=3229935
+    Location: https://myuni.adelaide.edu.au/courses/89959/pages/lesson-2-dot-3-how-can-industry-environment-and-competitor-analysis-inform-strategic-decision-making
   - Name: "Strategic Resource Management: Cultivating Organisational Capabilities"
-    Type: ECHO
-    Link: https://echo360.net.au/ui/player/70d5da6d-9797-4797-b54d-e87ff5630bf0?secureLinkAccessDataId=763536f9-afac-44ca-bdf8-16e18e07239c&autoplay=false&automute=false
+    Type: YOUTUBE
+    Link: UQb4GnKVVag
     Description: >-
       A scenario-based video on how organisations manage their resources and
       build capabilities that create competitive advantage.
@@ -168,6 +168,49 @@ Media:
       Shown alongside the finished simulation, it gives a behind-the-scenes view
       of how a complex branching scenario was planned, making the design logic
       visible to other teams who want to create their own.
+  - Name: "Navigating the new vogue: ethical AI and the future of fashion"
+    Type: YOUTUBE
+    Link: wYDrnFxGaGU
+    Description: >-
+      A short video that uses the fashion industry to explore how artificial
+      intelligence is reshaping a sector, and the ethical questions it raises
+      for business. It sits in the lesson on external environmental analysis,
+      where learners examine the segments of the general environment.
+
+
+      Technological and ethical change are easy to discuss in the abstract. A
+      familiar industry gives learners a concrete case for scanning the external
+      environment and judging how emerging trends create both opportunities and
+      risks for strategy.
+    Location: https://myuni.adelaide.edu.au/courses/89959/pages/lesson-2-dot-2-how-does-external-environmental-analysis-identify-the-segments-of-the-general-environment-in-strategic-management
+  - Name: "Aligning strategy with customer focus: the bamboo bike paradigm"
+    Type: YOUTUBE
+    Link: f7y_dlH3yQM
+    Description: >-
+      A short video built around a bamboo bike business, showing how a firm's
+      business-level strategy follows from who its customers are, what they need
+      and how the business chooses to meet those needs.
+
+
+      Linking strategy to a specific customer group helps learners see business-
+      level strategy as a set of deliberate choices rather than a label. The
+      memorable example gives them a model to apply when they analyse the
+      customer focus of the organisations in their assessments.
+    Location: https://myuni.adelaide.edu.au/courses/89959/pages/lesson-4-dot-1-how-do-business-level-strategies-align-with-customer-focus
+  - Name: "Market manoeuvres: the competitive chess game of Australian supermarkets"
+    Type: YOUTUBE
+    Link: PiiEcwIEy4k
+    Description: >-
+      A short video that frames competition between Australian supermarkets as a
+      game of chess, illustrating how firms use strategic and tactical actions
+      and how rivals respond.
+
+
+      Supermarket competition is part of learners' everyday experience, which
+      makes competitive rivalry easy to recognise. The chess framing helps
+      learners think a move ahead, anticipating competitor responses rather than
+      treating each action in isolation.
+    Location: https://myuni.adelaide.edu.au/courses/89959/pages/lesson-5-dot-3-how-do-strategic-and-tactical-actions-shape-competitive-rivalry-and-response
 Snapshot:
   - Name: >-
       Lesson 2.3: How can industry environment and competitor analysis inform

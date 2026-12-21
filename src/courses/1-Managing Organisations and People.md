@@ -178,6 +178,21 @@ Media:
       to diagnose real workplace situations. This supports applied reasoning,
       helping learners move from understanding leadership styles conceptually to
       selecting appropriate responses in practice.
+  - Name: "Determining the bargain zone"
+    Type: YOUTUBE
+    Link: RRxvnsLoOmg
+    Description: >-
+      A short video explaining the bargain zone in negotiation: the range
+      between each party's reservation point where an agreement is possible. It
+      uses drawn illustrations to show how the zone is set and how it shapes the
+      offers each side makes.
+
+
+      Negotiation is a core part of managerial communication, and the bargain
+      zone gives learners a simple, visual way to prepare for it. Understanding
+      where agreement is possible helps them plan offers and concessions with
+      purpose rather than by instinct.
+    Location: https://myuni.adelaide.edu.au/courses/69868/pages/lesson-12-dot-6-what-is-negotiation-what-could-be-an-effective-way-for-managers-to-communicate-while-negotiating
 Snapshot:
   - Name: How can you understand the stages of group development?
     Link: 075_Page_module_6_managing_work_groups_and_teams_lesson_6_2_how_can_you_understand_the_stages_of_group_develo.png
