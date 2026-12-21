@@ -15,19 +15,19 @@ layout: base.njk
     <a class="pf-focus-exit" href="{{ page.url | url }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/></svg><span>View on the full site</span></a>
   </div>
   <article class="portfolio" data-share-url="{{ siteUrl }}{{ page.url }}?view=portfolio" data-full-url="{{ page.url | url }}">
+    <button type="button" class="pf-expand" aria-label="Open portfolio view, without the site navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg><span>Portfolio view</span></button>
     <div class="portfolio-hero">
       {%- if personData and personData.image -%}
       <img class="portfolio-photo" src="{{ ('/images/people/' + personData.image) | url }}" alt="">
       {%- endif -%}
       <div class="portfolio-intro">
-        <p class="portfolio-kicker">Learning design portfolio</p>
+        <p class="portfolio-kicker">Portfolio</p>
         <h1>{{ name }}</h1>
         <p class="portfolio-role">{% if roles is iterable and roles is not string %}{{ roles | join(" & ") }}{% else %}{{ roles }}{% endif %}</p>
         {%- if headline -%}<p class="portfolio-headline">{{ headline }}</p>{%- endif -%}
         <div class="portfolio-actions">
           <button type="button" class="pf-btn pf-btn-main pf-copy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span>Copy link</span></button>
           <a class="pf-btn" href="https://www.linkedin.com/sharing/share-offsite/?url={{ (siteUrl + page.url + '?view=portfolio') | urlencode }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="3"/><path d="M7.5 10v6.5M7.5 7.3v.2M11.5 16.5V10m0 3a2.6 2.6 0 0 1 5 0v3.5"/></svg><span>Share on LinkedIn</span><span class="visually-hidden"> (opens in a new tab)</span></a>
-          <button type="button" class="pf-btn pf-expand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg><span>Portfolio view</span></button>
           <button type="button" class="pf-btn pf-print"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5"/><path d="M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/></svg><span>Save as PDF</span></button>
           <span class="pf-status" role="status" aria-live="polite"></span>
         </div>
@@ -64,7 +64,7 @@ layout: base.njk
     </dl>
 
     <section class="portfolio-section portfolio-story">
-      <h2>About the work</h2>
+      <h2>About</h2>
       <div class="ps-body">
       {{ content | safe }}
       </div>
@@ -74,7 +74,6 @@ layout: base.njk
     {%- if approach | length -%}
     <section class="portfolio-section portfolio-approach">
       <div class="ap-inner">
-        <p class="ap-kicker">Design approach</p>
         <h2>How I approach design problems</h2>
         <ol class="ap-path">
           {%- for step in approach -%}
@@ -121,8 +120,7 @@ layout: base.njk
 
     {%- if skills | length -%}
     <section class="portfolio-section portfolio-skills">
-      <p class="ap-kicker">Skills and methods</p>
-      <h2>What I bring, with the evidence</h2>
+      <h2>Skills and methods</h2>
       <div class="sx" data-sx>
         <div class="sx-tabs" role="tablist" aria-label="Skills">
           {%- for sk in skills -%}
@@ -163,13 +161,12 @@ layout: base.njk
       <h2>Courses</h2>
       <ol class="portfolio-courses">
         {%- for c in myCourses -%}
-        {%- set banner = c.slug + '.png' -%}
-        <li class="{{ 'is-both' if (c.programCodes | length > 1) else ('is-hsm' if c.programCodes[0] == 'hsm' else 'is-ib') }}" style="--bg: url('{% bgImageUrlShort banner, 400 %}');">
+        <li>
           <a href="{{ c.url | url }}">
             <span class="pc-cycle">Cycle {{ c.cycle }}</span>
-            <h3>{{ c.name }}</h3>
-            <p>{{ c.involvement }} {{ c.role | lower }}</p>
-            <span class="pc-programs">{% for p in c.programCodes %}<span class="chip chip-{{ p }}">{{ p | upper }}</span>{% endfor %}</span>
+            <span class="pc-name">{{ c.name }}</span>
+            <span class="pc-programs">{% for p in c.programCodes %}<span class="pc-dot pc-{{ p }}" title="{{ 'International Business' if p == 'ib' else 'Health Services Management' }}">{{ p | upper }}</span>{% endfor %}</span>
+            <span class="pc-role">{{ c.involvement }} {{ c.role | lower }}</span>
           </a>
         </li>
         {%- endfor -%}
