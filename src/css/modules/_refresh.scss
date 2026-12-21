@@ -2245,3 +2245,6 @@ ol.plos li.plo-anatomy { --content-bg: #d9efdf; --content-ink: #1f5130; }
 .orca-at-figure-drift:hover { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) { .orca-at-figure-drift { animation: none; } }
 .orca-at-deep-corner { right: .35rem; bottom: .3rem; font-size: .95rem; opacity: .16; }
+
+/* People tiles: soft shade behind the name so white text reads on light photos too */
+ul.team-list li { box-shadow: inset 0 -5.5rem 3.5rem -2rem rgba(10, 20, 40, .55); }
