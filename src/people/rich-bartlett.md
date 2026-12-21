@@ -30,6 +30,60 @@ featured:
     item: The Work-life Balance Wheel
     thumb: work-life-wheel.jpg
     why: A reflective self-assessment that turns course concepts towards the learner's own practice.
+approach:
+  - title: Start with what students need to be able to do
+    text: I work back from the learning outcomes and the assessment, so every activity earns its place and students can see why they are doing it.
+  - title: Make the thinking visible before building
+    text: Card sorts, course maps and storyboards in Miro let the course team shape the structure together and spot problems while they are still cheap to fix.
+  - title: Choose the format for the job
+    text: Branching scenarios for judgement, short explainers for hard concepts, self-assessments for reflection. The format follows the kind of thinking the lesson asks for.
+  - title: Design in patterns
+    text: Repeatable series, such as the systems archetype videos, keep courses consistent for students and make the build faster and easier to maintain.
+skills:
+  - name: Scenario-based learning
+    summary: Decision-making practice where students see the consequences of their choices.
+    evidence:
+      - course: Strategic Management
+        item: Strategic Decision-Making Simulation
+      - course: Introduction to Marketing
+        item: "Scenario and debrief: segmentation"
+  - name: Interactive design in H5P
+    summary: Low-stakes practice that turns abstract ideas into something students can manipulate.
+    evidence:
+      - course: Data Analytics 1
+        item: "Bar and pie charts: the basics"
+      - course: Systems Thinking for a Complex World
+        item: Understanding the equifinality spectrum
+      - course: Corporate Responsibility for Global Business
+        item: Stakeholder interest vs power grid
+  - name: Co-design and planning in Miro
+    summary: Running card sorts and storyboards with academics to build a shared course structure.
+    evidence:
+      - course: Strategic Management
+        item: Card sort exercise
+      - course: Strategic Management
+        item: "Branching scenario storyboard: Tesla strategic decision-making"
+  - name: Media design patterns
+    summary: Consistent series of short videos that scaffold a concept across a whole course.
+    evidence:
+      - course: Systems Thinking for a Complex World
+        item: Fixes that fail archetype
+      - course: Systems Thinking for a Complex World
+        item: Tragedy of the commons archetype
+  - name: Reflective and self-assessment design
+    summary: Activities that turn course concepts towards the learner's own practice and goals.
+    evidence:
+      - course: Personal Professional Development
+        item: The Work-life Balance Wheel
+      - course: Corporate Responsibility for Global Business
+        item: Locus of control self-assessment
+  - name: Making quantitative concepts accessible
+    summary: Narrative hooks and worked examples for students who find statistics daunting.
+    evidence:
+      - course: Data Analytics 1
+        item: Using statistics to explain the justice system
+      - course: Data Analytics 1
+        item: How to build a histogram
 ---
 For three years, I had the privilege of designing learning across a diverse portfolio of OUA courses alongside an extraordinary team known as the Orca Pod, part of the Learning Enhancement Innovation division at the University of Adelaide. The name fit us perfectly. Orcas move with precision, communicate constantly, and rely on collective intelligence to navigate vast and unpredictable waters. That was how we worked. No one operated alone. Ideas surfaced, circled, and strengthened through shared effort.
 

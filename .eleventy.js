@@ -168,6 +168,20 @@ module.exports = function (eleventyConfig) {
     };
   });
 
+  // Portfolio pages: link each skill to the pieces of work that show it
+  eleventyConfig.addFilter("skillEvidence", function(courses, evidence) {
+    return (evidence || []).map(e => {
+      const c = (courses || []).find(x => String(x.data.CourseName || "").trim() === e.course);
+      if (!c) return null;
+      const pools = [["Media", "learning resource"], ["Planning", "planning"], ["Snapshot", "snapshot"]];
+      for (const [key, kind] of pools) {
+        const m = (c.data[key] || []).find(x => String(x.Name || "").trim() === e.item);
+        if (m) return { name: m.Name, kind, course: e.course, url: c.url + (key === "Planning" ? "#planning" : "") };
+      }
+      return null;
+    }).filter(Boolean);
+  });
+
   // Portfolio pages: look up each featured piece in its course's learning resources
   eleventyConfig.addFilter("portfolioItems", function(courses, featured) {
     return (featured || []).map(f => {

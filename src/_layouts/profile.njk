@@ -58,6 +58,27 @@ layout: base.njk
       </div>
     </dl>
 
+    <section class="portfolio-section portfolio-story">
+      <h2>About the work</h2>
+      <div class="ps-body">
+      {{ content | safe }}
+      </div>
+    </section>
+
+    {%- if approach | length -%}
+    <section class="portfolio-section portfolio-approach">
+      <h2>How I approach design problems</h2>
+      <ol>
+        {%- for step in approach -%}
+        <li>
+          <h3>{{ step.title }}</h3>
+          <p>{{ step.text }}</p>
+        </li>
+        {%- endfor -%}
+      </ol>
+    </section>
+    {%- endif -%}
+
     {%- if picks | length -%}
     <section class="portfolio-section">
       <h2>Selected work</h2>
@@ -87,6 +108,29 @@ layout: base.njk
     </section>
     {%- endif -%}
 
+    {%- if skills | length -%}
+    <section class="portfolio-section portfolio-skills">
+      <h2>Skills and methods</h2>
+      <ul>
+        {%- for sk in skills -%}
+        {%- set ev = collections.courses | skillEvidence(sk.evidence) -%}
+        <li>
+          <h3>{{ sk.name }}</h3>
+          {%- if sk.summary -%}<p>{{ sk.summary }}</p>{%- endif -%}
+          {%- if ev | length -%}
+          <p class="sk-seen">Seen in:</p>
+          <ul class="sk-evidence">
+            {%- for e in ev -%}
+            <li><a href="{{ e.url | url }}">{{ e.name }}</a> <span>{{ e.course }}</span></li>
+            {%- endfor -%}
+          </ul>
+          {%- endif -%}
+        </li>
+        {%- endfor -%}
+      </ul>
+    </section>
+    {%- endif -%}
+
     <section class="portfolio-section">
       <h2>Courses</h2>
       <ol class="portfolio-courses">
@@ -104,10 +148,7 @@ layout: base.njk
       </ol>
     </section>
 
-    <section class="portfolio-section portfolio-story">
-      <h2>About the work</h2>
-      {{ content | safe }}
-    </section>
+
 
     <p class="portfolio-foot">Part of <a href="{{ '/' | url }}">UoA Online</a>, the Adelaide University showcase of the Open Universities Australia course builds. <a href="{{ '/people/' | url }}">See everyone who worked on the project</a>.</p>
   </article>
