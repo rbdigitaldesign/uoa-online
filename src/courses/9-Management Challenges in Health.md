@@ -74,11 +74,26 @@ Assessments:
       - Short Response Questions
       - Interview
     Description: "Learners practise responding to selection criteria for a job in health service management in order to connect the course material and the expectations of employers in the health service management industry."
-Media: 
-  - Name: 
-    Type: 
-    Link: 
-    Description:
+Media:
+  - Name: Components of a healthcare system
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292228526100126609/embed
+    Description: 'A multiple choice checklist with feedback in which students identify what makes up a healthcare system.
+
+
+      Why it matters: it checks a foundational idea at the start of the course, before later modules treat health care as a system.'
+    Location: https://myuni.adelaide.edu.au/courses/96767/pages/lesson-1-dot-1-what-are-the-fundamental-building-blocks-of-healthcare-systems
+  - Name: Healthcare system models
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292243474464214129/embed
+    Description: 'A drag and drop table in which students match four funding models to their descriptions and to the countries that use them.
+
+
+      Why it matters: comparing models side by side shows how design choices affect who pays and who has access.
+
+
+      Design approach: descriptions and examples are sorted in one view, so students compare rather than recall in isolation.'
+    Location: https://myuni.adelaide.edu.au/courses/96767/pages/lesson-1-dot-3-what-needs-to-be-considered-when-designing-healthcare-systems
 Snapshot:
   - Name: "Lesson 1.1: What are the fundamental building blocks of healthcare systems?"
     Link: 022_Page_module_1_the_healthcare_landscape_lesson_1_1_what_are_the_fundamental_building_blocks_of_healthcare_.png
@@ -89,4 +104,48 @@ Snapshot:
   - Name: "Lesson 4.3: How can healthcare leaders manage resistance to change?"
     Link: 044_Page_module_4_managing_change_in_healthcare_organisations_lesson_4_3_how_can_healthcare_leaders_manage_re.png
     Description: "Included for case study and showcase of OUA table design"
+  - Name: Welcome to Management Challenges in Health Care
+    Link: 006_Page_orientation_welcome_to_management_challenges_in_health_care.png
+    Description: 'The course home page pairs an Acknowledgement of Country with a short video introduction, a note on what to listen for, and guidance on moving through the 12 modules.
+
+
+      Framing the video before students watch it gives them a purpose.'
+    Location: https://myuni.adelaide.edu.au/courses/96767/pages/welcome-to-management-challenges-in-health-care
+  - Name: Assessment overview
+    Link: 009_Page_orientation_assessment_overview.png
+    Description: 'A timeline shows when each assessment part starts and is due across the 12 modules, followed by a summary of each task.
+
+
+      Several staged and multi-part tasks are easier to plan when shown together.'
+    Location: https://myuni.adelaide.edu.au/courses/96767/pages/assessment-overview
+  - Name: 'Discussion 8.1: Workforce development'
+    Link: 066_Discussion_module_8_workforce_development_and_performance_discussion_8_1_workforce_development.png
+    Description: 'Students watch an interview from the lesson, list areas of development raised in it, add their own suggestions and reply to a classmate.
+
+
+      A clear three-step prompt links the media to peer exchange.'
+    Location: https://myuni.adelaide.edu.au/courses/96767/discussion_topics/971538
+  - Name: 'Lesson 10.1: How do health service managers manage patient expectations?'
+    Link: 077_Page_module_10_managing_patient_expectations_lesson_10_1_how_do_health_service_managers_manage_patient_ex.png
+    Description: 'The lesson explains service encounters and their types, then asks students to recall their own best and worst experiences of a health service before an interactive session.
+
+
+      Starting from personal experience helps students connect service theory to practice.'
+    Location: https://myuni.adelaide.edu.au/courses/96767/pages/lesson-10-dot-1-how-do-health-service-managers-manage-patient-expectations
+Planning:
+  - Name: Course Mapping Plan
+    Link: mch-course-map.jpg
+    Description: 'This course map shows the 12 weeks of Management Challenges in Health Care on one board, with assessment timelines above the lessons, media, discussions and activities planned for each week.
+
+
+      Colour-coded cards show the balance of activity types.
+
+
+      The map makes it possible to check that each assessment part has teaching leading into it.'
+  - Name: Course Catalogue
+    Link: mch-course-catalogue.jpg
+    Description: 'The course catalogue records the content and activities that already existed, module by module, using the same colour coding as the course map.
+
+
+      It gives the team a starting inventory for deciding what to keep, rework or build.'
 ---
