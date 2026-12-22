@@ -2721,3 +2721,33 @@ article.portfolio {
       p:last-child { font-size: .95rem; line-height: 1.55; }
    }
 }
+
+/* Lightbox: image viewer for certificates and similar (any a[data-lightbox]) */
+html.lightbox-open { overflow: hidden; }
+.lightbox {
+  border: 0; padding: 0; margin: auto; background: transparent;
+  max-width: 100vw; max-height: 100vh; width: 100vw; height: 100vh;
+  overflow: hidden;
+  &::backdrop { background: rgba(10, 14, 20, .82); }
+  &[open] { display: flex; align-items: center; justify-content: center; animation: lb-in .18s ease-out; }
+}
+.lightbox-figure {
+  margin: 0; padding: 3.5rem 1rem 1.5rem; width: 100%; height: 100%; box-sizing: border-box;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .75rem;
+}
+.lightbox-img {
+  display: block; max-width: min(100%, 52rem); max-height: calc(100% - 3rem); width: auto; height: auto;
+  object-fit: contain; border-radius: 4px; background: #fff; box-shadow: 0 10px 40px rgba(0, 0, 0, .45);
+}
+.lightbox-caption { color: #fff; font-size: .95rem; text-align: center; }
+.lightbox-close {
+  position: fixed; top: .75rem; right: .75rem; width: 2.75rem; height: 2.75rem;
+  border: 0; border-radius: 50%; background: rgba(255, 255, 255, .15); color: #fff;
+  font-size: 1.75rem; line-height: 1; cursor: pointer;
+  &:hover { background: rgba(255, 255, 255, .28); }
+  &:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+}
+a[data-lightbox] { cursor: zoom-in; }
+@keyframes lb-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .lightbox[open] { animation: none; } }
+@media print { .lightbox { display: none !important; } }
