@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797898243593" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797900115215" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -1042,6 +1042,31 @@ document.addEventListener('keydown', function(e) {
       toast(n >= TOTAL ? 'The whole pod says hello again.' : 'Already found this one. ' + n + ' of ' + TOTAL + ' so far.');
     }
   });
+})();
+</script>
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+  <figure class="lightbox-figure">
+    <img class="lightbox-img" src="" alt="">
+    <figcaption class="lightbox-caption"></figcaption>
+  </figure>
+  <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
+</dialog>
+<script>
+(function(){
+  var dlg=document.getElementById('lightbox'); if(!dlg||!dlg.showModal) return;
+  var img=dlg.querySelector('.lightbox-img'), cap=dlg.querySelector('.lightbox-caption'), opener=null;
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[data-lightbox]'); if(!a) return;
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.button===1) return;
+    e.preventDefault(); opener=a;
+    var t=a.querySelector('img');
+    img.src=a.getAttribute('href'); img.alt=t?t.alt:(a.getAttribute('data-caption')||'');
+    cap.textContent=a.getAttribute('data-caption')||''; cap.hidden=!cap.textContent;
+    dlg.showModal(); document.documentElement.classList.add('lightbox-open');
+  });
+  dlg.querySelector('.lightbox-close').addEventListener('click',function(){dlg.close();});
+  dlg.addEventListener('click',function(e){ if(e.target===dlg||e.target.classList.contains('lightbox-figure')) dlg.close(); });
+  dlg.addEventListener('close',function(){ document.documentElement.classList.remove('lightbox-open'); img.src=''; if(opener) opener.focus(); });
 })();
 </script>
 </body>

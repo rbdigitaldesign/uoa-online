@@ -12,7 +12,7 @@
         <meta property="og:image" content="https://rbdigitaldesign.github.io/uoa-online/images/people/rich-bartlett.jpg">
         <meta name="twitter:card" content="summary">
         <script>try{if(/[?&]view=portfolio\b/.test(location.search))document.documentElement.classList.add('pf-focus')}catch(e){}</script>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797898243593" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1797900115215" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -305,7 +305,7 @@ https://rbdigitaldesign.github.io/uoa-online/people/rich-bartlett/?view=portfoli
       <h2>Recognition</h2>
       <ul class="rc-list"><li>
           <span class="rc-year">2023</span>
-          <span class="rc-text"><strong>Collaboration Award</strong>, Division of Academic and Student Engagement (DASE) Awards. Awarded to the OUA Project Team for demonstrating cooperation between departments to deliver results for the Division or the University. <a href="/uoa-online/images/recognition/dase-collaboration-award-2023.jpg">View certificate</a></span><a class="rc-thumb" href="/uoa-online/images/recognition/dase-collaboration-award-2023.jpg"><img src="/uoa-online/images/recognition/dase-collaboration-award-2023-thumb.jpg" alt="Certificate from the University of Adelaide certifying that the OUA Project Team was awarded the Division of Academic and Student Engagement Collaboration award, dated 12 December 2023" loading="lazy"></a></li></ul>
+          <span class="rc-text"><strong>Collaboration Award</strong>, Division of Academic and Student Engagement (DASE) Awards. Awarded to the OUA Project Team for demonstrating cooperation between departments to deliver results for the Division or the University. <a href="/uoa-online/images/recognition/dase-collaboration-award-2023.jpg" data-lightbox data-caption="Collaboration Award, 2023">View certificate</a></span><a class="rc-thumb" href="/uoa-online/images/recognition/dase-collaboration-award-2023.jpg" data-lightbox data-caption="Collaboration Award, 2023" aria-label="View certificate: Collaboration Award"><img src="/uoa-online/images/recognition/dase-collaboration-award-2023-thumb.jpg" alt="Certificate from the University of Adelaide certifying that the OUA Project Team was awarded the Division of Academic and Student Engagement Collaboration award, dated 12 December 2023" loading="lazy"></a></li></ul>
     </section><section class="portfolio-section">
       <h2>Courses</h2>
       <ol class="portfolio-courses"><li>
@@ -793,6 +793,31 @@ https://rbdigitaldesign.github.io/uoa-online/people/rich-bartlett/?view=portfoli
       toast(n >= TOTAL ? 'The whole pod says hello again.' : 'Already found this one. ' + n + ' of ' + TOTAL + ' so far.');
     }
   });
+})();
+</script>
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+  <figure class="lightbox-figure">
+    <img class="lightbox-img" src="" alt="">
+    <figcaption class="lightbox-caption"></figcaption>
+  </figure>
+  <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
+</dialog>
+<script>
+(function(){
+  var dlg=document.getElementById('lightbox'); if(!dlg||!dlg.showModal) return;
+  var img=dlg.querySelector('.lightbox-img'), cap=dlg.querySelector('.lightbox-caption'), opener=null;
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[data-lightbox]'); if(!a) return;
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.button===1) return;
+    e.preventDefault(); opener=a;
+    var t=a.querySelector('img');
+    img.src=a.getAttribute('href'); img.alt=t?t.alt:(a.getAttribute('data-caption')||'');
+    cap.textContent=a.getAttribute('data-caption')||''; cap.hidden=!cap.textContent;
+    dlg.showModal(); document.documentElement.classList.add('lightbox-open');
+  });
+  dlg.querySelector('.lightbox-close').addEventListener('click',function(){dlg.close();});
+  dlg.addEventListener('click',function(e){ if(e.target===dlg||e.target.classList.contains('lightbox-figure')) dlg.close(); });
+  dlg.addEventListener('close',function(){ document.documentElement.classList.remove('lightbox-open'); img.src=''; if(opener) opener.focus(); });
 })();
 </script>
 </body>
