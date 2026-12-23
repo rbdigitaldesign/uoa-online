@@ -2892,6 +2892,9 @@ ol.plos li.plo-anatomy { --verb: var(--program-ink); }
       padding: .65rem .8rem .7rem;
       font-size: 1.05rem;
       line-height: 1.25;
+      /* every panel is two lines tall, so the colour bands line up across a row */
+      min-height: calc(2 * 1.25em + 1.35rem);
+      box-sizing: border-box;
       background: var(--rev);
       border-top: 6px solid transparent;
       border-image: var(--band) 1;
@@ -3027,7 +3030,7 @@ main .learning-resources {
 
 /* Q11 Moving between courses: plain previous, next and all-courses links */
 .course-pager {
-   grid-template-columns: 1fr 1fr auto;
+   grid-template-columns: 1fr 1fr;
    align-items: start;
    gap: .5rem 2rem;
    padding: 1.5rem 2ch 3rem;
@@ -3045,7 +3048,7 @@ main .learning-resources {
       gap: .15rem;
       &:hover { background: none; color: inherit; .pager-title { text-decoration-thickness: 2px; } }
    }
-   .pager-next { text-align: left; }
+   .pager-next { text-align: right; }
    .pager-title {
       font-size: 1.05rem;
       font-weight: 600;
@@ -3064,8 +3067,6 @@ main .learning-resources {
    .course-pager {
       grid-template-columns: 1fr 1fr;
       padding: 1.25rem 0 2rem;
-      .pager-all { grid-column: 1 / -1; grid-row: auto; justify-self: start; }
-      .pager-next { text-align: right; }
    }
 }
 
@@ -3186,4 +3187,10 @@ ul.tools li { border-radius: 0; }
 }
 @media (max-width: 800px) {
    .course-search { position: static; justify-content: flex-end; margin-bottom: -.5rem; }
+}
+
+/* Course page hero: navy overlay on the banner photo, as on the home page, instead of red */
+header.course-hero { background-blend-mode: normal !important; }
+@media (max-width: 800px) {
+   #course-list li h3 { min-height: calc(3 * 1.25em + 1.35rem); }
 }

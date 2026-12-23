@@ -6,7 +6,7 @@ layout: base.njk
 {%- set courseSlug = CourseName | slugify -%}
 {%- set bannerFile = courseSlug + '.png' -%}
 
-<header style="background: url('{%-bgImageUrl bannerFile, 800-%}') no-repeat, var(--accent-default); background-size: cover; background-blend-mode: soft-light ; background-position: 55% 30%;">
+<header class="course-hero" style="background: linear-gradient(90deg, rgba(16,37,53,.92) 0%, rgba(16,37,53,.8) 50%, rgba(16,37,53,.55) 100%), url('{%-bgImageUrl bannerFile, 800-%}') no-repeat, var(--primary-default); background-size: cover; background-position: center, 55% 30%;">
   
   <h2 class="p-name course-name">{{ CourseName }}</h2>
   <div id="program-details">
@@ -277,7 +277,6 @@ layout: base.njk
       <span class="pager-label">Next course &rarr;</span>
       <span class="pager-title">{{ nextCourse.data.CourseName }}</span>
     </a>
-    <a class="pager-all" href="{{ '/courses/' | url }}" id="backToCourses">All courses</a>
   </nav>
 {%- endif -%}
 
