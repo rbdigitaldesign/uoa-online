@@ -8,10 +8,12 @@
 
 :root {
   --heading-font: Oswald;
+  // Body font set explicitly so the site looks the same on every device (design review, Dec 2026)
+  --body-font: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
 body {
-  font-family: system-ui;
+  font-family: var(--body-font);
   font-size: clamp(16px, calc(12.8px + 1vw), 20px);
 }
 

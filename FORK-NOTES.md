@@ -17,3 +17,6 @@ Six small orcas are hidden around the site: on the corner of the Home page video
 - LinkedIn preview tags use `siteUrl`, worked out from GITHUB_REPOSITORY in .eleventy.js, so it is correct on Tim's repo after the merge too.
 - Profiles without `portfolio: true` keep Tim's original layout.
 - 22 Dec: portfolio fields added to the Profiles form in .pages.yml (portfolio switch, headline, approach steps, selected work, skills with evidence). Course is a dropdown; resource names are typed and must match the course page. The build logs a "[portfolio]" warning when one doesn't match.
+
+## Design review round 1 (23 Dec 2026)
+Changes made from the first round of team votes and comments are grouped in one block at the end of _refresh.scss ("Design review, round 1"), each labelled with its review question. Template changes: plain CLO list and team-name links (course.njk), resource description above the resource and controls under the heading (course.njk), simplified course pager (course.njk), rubric tables (q-and-a.md), course name search (course-list.njk), update note on the review page. Program colours are now the course cue box colours: HSM #4bcaf0, IB #fb7024 (_colours.scss), with darker ink variants for text.

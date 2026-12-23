@@ -1,10 +1,15 @@
 // Styling refresh (fork only). Loaded after the original modules so these rules win.
 
 :root {
-   --ib-colour: var(--accent-default);   // International Business: red
-   --hsm-colour: #2e9fd6;                // Health Service Management: light blue (text-safe)
-   --hsm-tint: #4bcaf1;
-   --radius: .6rem;
+   // Program colours: the cue box colours used in the courses (design review, Dec 2026)
+   --ib-colour: var(--oua-ib);           // International Business: orange #fb7024 (fills only)
+   --hsm-colour: var(--oua-hsm);         // Health Service Management: blue #4bcaf0 (fills only)
+   --hsm-tint: var(--oua-hsm);
+   --ib-ink: #b34a0b;                    // orange dark enough for text on white (5.4:1)
+   --hsm-ink: #0b6e91;                   // blue dark enough for text on white (5.8:1)
+   --on-program: var(--primary-default); // text on a program fill: navy passes on both colours
+   // Square corners everywhere, to match the OUA visual style (filter chips stay rounded)
+   --radius: 0;
    --shadow: 0 1px 2px rgba(16, 37, 53, .08), 0 4px 14px rgba(16, 37, 53, .08);
 }
 
@@ -1095,7 +1100,7 @@ main a { overflow-wrap: anywhere; }
          align-items: center;
 
          span {
-            font-family: system-ui;
+            font-family: var(--body-font);
             font-size: .8rem;
             text-transform: none;
             opacity: .7;
@@ -1336,7 +1341,7 @@ main .course-team {
    border: 1.5px dashed var(--accent-default);
    background: var(--rev);
    color: var(--accent-default) !important;
-   font-family: system-ui, sans-serif;
+   font-family: var(--body-font);
    font-size: .75rem;
    font-weight: 700;
    letter-spacing: .02em;
@@ -1517,7 +1522,7 @@ main.review-page {
    h4 {
       margin: .2rem 0 .25rem;
       font-size: 1.05rem;
-      font-family: system-ui, sans-serif;
+      font-family: var(--body-font);
       text-transform: none;
    }
 
@@ -2751,3 +2756,434 @@ a[data-lightbox] { cursor: zoom-in; }
 @keyframes lb-in { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .lightbox[open] { animation: none; } }
 @media print { .lightbox { display: none !important; } }
+
+/* ==========================================================================
+   Design review, round 1 (23 Dec 2026)
+   Changes made in response to the team's votes and comments. Each block names
+   the review question it answers. Kept together so it is easy to review or undo.
+   ========================================================================== */
+
+/* ---------- Across the site ---------- */
+
+/* Oswald has one job: page and section headings. Numbers, badges, chips, card
+   titles and buttons use the body font. */
+#course-list li .tile-cycle,
+main ol.topics .topic-number,
+main .assessments ol li .assessment-weight,
+main .assessments ol li h4.assessment-name,
+.course-pager .pager-title,
+ol.clos .clo-code,
+ol.plos .plo-code,
+.rubric .lvl,
+.review-number {
+   font-family: var(--body-font);
+}
+
+/* Small badges follow the square corners; only the filter chips stay rounded */
+main .assessments ol li .assessment-weight,
+main .learning-resources .resource-type,
+#course-list li .tile-cycle,
+.program-pill,
+.program-card .program-card-link a,
+.home .button,
+.video-facade { border-radius: 2px; }
+
+/* Text that used the old red program colour now uses the site accent, which is text-safe */
+.portfolio .ap-num, .portfolio .rc-year, .award-note .award-kicker { color: var(--accent-default); }
+
+/* Program fills carry navy text, which passes contrast on both the blue and the orange */
+.chip.chip-ib[aria-pressed="true"], .chip.chip-hsm[aria-pressed="true"] { color: var(--on-program); }
+.chip[aria-pressed="true"].chip-ib::before, .chip[aria-pressed="true"].chip-hsm::before { background: var(--on-program); }
+.program-pill { color: var(--on-program); }
+.course header ul li.program-hsm, .course header ul li.program-ib,
+header ul li.program-hsm, header ul li.program-ib { color: var(--on-program); }
+
+/* Q1 Home page: shorter hero, and a navy overlay instead of red so the white text is easy to read */
+.home-hero { min-height: 42vh; }
+.home-hero.has-photo {
+   background-color: var(--primary-default);
+   background-image:
+      linear-gradient(90deg, rgba(16,37,53,.92) 0%, rgba(16,37,53,.82) 45%, rgba(16,37,53,.55) 75%, rgba(16,37,53,.4) 100%),
+      var(--hero-photo);
+}
+.home-hero.has-video::before {
+   background: linear-gradient(90deg, rgba(16,37,53,.92) 0%, rgba(16,37,53,.82) 45%, rgba(16,37,53,.55) 75%, rgba(16,37,53,.4) 100%);
+}
+@media (max-width: 800px) {
+   .home-hero.has-photo { background-image: linear-gradient(180deg, rgba(16,37,53,.9) 0%, rgba(16,37,53,.82) 100%), var(--hero-photo); }
+   .home-hero.has-video::before { background: linear-gradient(180deg, rgba(16,37,53,.9) 0%, rgba(16,37,53,.82) 100%); }
+}
+
+/* Q2 Programs page: no tinted blocks or boxes inside boxes, calmer colour, more space */
+.program-grid { gap: 3rem; }
+.program-card {
+   background: none;
+   border-left: 0;
+   border-top: 6px solid var(--program);
+   border-radius: 0;
+   padding: 1.25rem 0 0;
+
+   h2 { color: var(--program-ink, var(--primary-default)); }
+   blockquote p { color: var(--program-ink, var(--primary-default)); }
+   --program-ink: var(--ib-ink);
+   &.program-card-hsm { --program-ink: var(--hsm-ink); }
+
+   .program-card-link a {
+      background: var(--program);
+      color: var(--on-program);
+      font-weight: 600;
+      padding: .6rem 1.1rem;
+      transition: background-color .15s, color .15s;
+
+      &:hover { background: var(--primary-default); color: var(--rev); }
+      &:focus-visible { outline: 3px solid var(--primary-default); outline-offset: 3px; }
+   }
+}
+.plo-hint { margin: .5rem 0 1.25rem !important; }
+ol.plos {
+   gap: 0;
+   margin-bottom: 1.5rem;
+
+   li, li.plo-anatomy {
+      background: none;
+      border-left: 0;
+      border-radius: 0;
+      padding: 1.15rem 0 .65rem !important;
+      border-bottom: 1px solid color-mix(in srgb, var(--primary-default), white 85%);
+      cursor: default;
+      box-shadow: none !important;
+   }
+   li:last-child { border-bottom: 0; }
+   li.plo-anatomy.is-open, li.plo-anatomy:focus-visible { background: none; }
+   .plo-code {
+      background: none;
+      color: color-mix(in srgb, var(--primary-default), white 35%);
+      padding: 0;
+      font-size: .85rem;
+      font-weight: 600;
+   }
+   .plo-lead { color: var(--program-ink); }
+}
+ol.plos li.plo-anatomy { --verb: var(--program-ink); }
+.plo-hint .clo-key-verb { background: var(--program-ink); }
+
+/* Q4 Course tiles: photo shown clearly, title on a white panel, program colour as a band */
+#course-list li {
+   --band: linear-gradient(var(--neutral-base), var(--neutral-base));
+   --hover: color-mix(in srgb, var(--primary-default), white 90%);
+   padding: 0;
+   justify-content: flex-end;
+   overflow: hidden;
+   color: var(--primary-default);
+   text-shadow: none;
+   background-color: #dfe3e6 !important;
+   background-blend-mode: normal !important;
+
+   &.program-ib { --band: linear-gradient(var(--ib-colour), var(--ib-colour)); --hover: var(--ib-colour); }
+   &.program-hsm { --band: linear-gradient(var(--hsm-colour), var(--hsm-colour)); --hover: var(--hsm-colour); }
+   &.program-ib.program-hsm {
+      --band: linear-gradient(90deg, var(--hsm-colour) 0 50%, var(--ib-colour) 50% 100%);
+      --hover: color-mix(in srgb, var(--primary-default), white 90%);
+   }
+
+   a { display: block; }
+   h3 {
+      margin: 0;
+      padding: .65rem .8rem .7rem;
+      font-size: 1.05rem;
+      line-height: 1.25;
+      background: var(--rev);
+      border-top: 6px solid transparent;
+      border-image: var(--band) 1;
+      transition: background-color .15s;
+   }
+
+   .tile-cycle {
+      top: .5rem; right: .5rem;
+      background: rgba(255, 255, 255, .92);
+      color: var(--primary-default);
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+   }
+
+   /* Hover and tap keep the program colour (navy text passes on both colours) */
+   &:hover, &:focus-within, &:active {
+      background-color: #dfe3e6 !important;
+      background-blend-mode: normal !important;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+      h3 { background: var(--hover); }
+   }
+   &:focus-within { outline: 3px solid var(--primary-default); outline-offset: 2px; }
+}
+/* Filtered by program: every tile takes that program's colour */
+#course-list.view-hsm li { --band: linear-gradient(var(--hsm-colour), var(--hsm-colour)) !important; --hover: var(--hsm-colour) !important; }
+#course-list.view-ib li { --band: linear-gradient(var(--ib-colour), var(--ib-colour)) !important; --hover: var(--ib-colour) !important; }
+
+/* Q5 People behind each course: names link to a profile or to the courses that person led */
+main .course-team .team-name a {
+   color: inherit;
+   text-decoration: underline;
+   text-decoration-thickness: 1px;
+   text-underline-offset: .15em;
+   &:hover { text-decoration-thickness: 2px; }
+}
+
+/* Q6 Learning outcomes: a plain numbered list, numbers in grey, no boxes or highlights */
+ol.clos.clos-plain {
+   list-style: decimal;
+   display: block;
+   padding-left: 1.6rem;
+   margin: 0 0 1.75rem;
+
+   li {
+      display: list-item;
+      padding: 0 0 0 .35rem;
+      margin: 0 0 .55rem;
+      background: none;
+      border: 0;
+      border-radius: 0;
+      line-height: 1.5;
+   }
+   li::marker { color: color-mix(in srgb, var(--primary-default), white 45%); font-variant-numeric: tabular-nums; }
+}
+
+/* Q7 Topics: numbers and spacing kept, the dividing lines removed */
+main ol.topics {
+   border-top: 0;
+
+   li { border-bottom: 0; padding: .45rem 0; }
+   .topic-number {
+      color: color-mix(in srgb, var(--primary-default), white 45%);
+      font-size: .95rem;
+      font-variant-numeric: tabular-nums;
+   }
+}
+
+/* Q8 Assessments: no label above the name, no border, and cards that fill the width */
+main .assessments ol {
+   grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
+
+   li {
+      grid-template-rows: auto auto 1fr;
+      border: 0;
+      box-shadow: none;
+      background: color-mix(in srgb, var(--primary-default), white 95%);
+      padding: 1.1rem 1.25rem 1.25rem;
+
+      h4.assessment-name { grid-column: 1; grid-row: 1; align-self: center; font-size: 1.2rem; font-weight: 700; }
+      .assessment-weight { grid-row: 1; font-size: .95rem; font-weight: 700; padding: .15rem .55rem; }
+      h5.assessment-type { grid-row: 2; }
+      .assessment-description { grid-row: 3; font-size: .95rem; max-width: 65ch; }
+   }
+}
+
+/* Q9 Planning thumbnails: square corners only, so there is no border on a rounded box */
+main .snapshots ul li { border-radius: 0; }
+
+/* Q10 Learning resources: one consistent look, description before the resource,
+   controls under the heading, and no sliver of the next resource at the edge */
+main .learning-resources {
+   .carousel-controls {
+      justify-content: flex-start;
+      margin: 0 0 1.25rem;
+      gap: .75rem;
+   }
+   .carousel-nav { border-radius: 2px; }
+   .carousel-indicators button { border-radius: 2px; }
+
+   ul.list {
+      scroll-snap-type: x mandatory;
+      column-gap: 2rem;
+      scrollbar-width: none;
+      &::-webkit-scrollbar { display: none; }
+
+      & > li.media { scroll-snap-align: start; max-width: none; padding-top: 0; }
+      & > li.media > * { width: 100%; max-width: 54rem; }
+   }
+
+   .resource-type {
+      background: color-mix(in srgb, var(--primary-default), white 90%);
+      color: var(--primary-default);
+      font-size: .7rem;
+      padding: .2rem .5rem;
+   }
+   li.H5P .resource-type, li.IFRAME .resource-type, li.IMG .resource-type {
+      background: color-mix(in srgb, var(--primary-default), white 90%);
+   }
+
+   .resource-description,
+   li.H5P .resource-description, li.IFRAME .resource-description {
+      border-left: 0;
+      padding-left: 0;
+      max-width: 65ch;
+   }
+   .read-more { margin-left: 0; margin-top: -.4rem; }
+
+   .resource-media .responsive-iframe-container,
+   .resource-media .responsive-iframe-container.interactive { border-radius: 0; box-shadow: none; }
+}
+
+/* Q11 Moving between courses: plain previous, next and all-courses links */
+.course-pager {
+   grid-template-columns: 1fr 1fr auto;
+   align-items: start;
+   gap: .5rem 2rem;
+   padding: 1.5rem 2ch 3rem;
+
+   .pager-note {
+      grid-column: 1 / -1;
+      margin: 0 0 .25rem;
+      font-size: .85rem;
+      color: color-mix(in srgb, var(--primary-default), white 35%);
+   }
+
+   .pager-prev, .pager-next {
+      padding: 0;
+      border: 0;
+      gap: .15rem;
+      &:hover { background: none; color: inherit; .pager-title { text-decoration-thickness: 2px; } }
+   }
+   .pager-next { text-align: left; }
+   .pager-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: .15em;
+   }
+   .pager-label { font-size: .75rem; color: color-mix(in srgb, var(--primary-default), white 35%); }
+   .pager-all {
+      align-self: end;
+      padding: 0;
+      font-weight: 600;
+   }
+}
+@media (max-width: 700px) {
+   .course-pager {
+      grid-template-columns: 1fr 1fr;
+      padding: 1.25rem 0 2rem;
+      .pager-all { grid-column: 1 / -1; grid-row: auto; justify-self: start; }
+      .pager-next { text-align: right; }
+   }
+}
+
+/* Q12 People page tiles: square corners, as on the original design */
+ul.team-list li { border-radius: 0; }
+
+/* Q13 Tools page: square tiles (the icons are being made consistent separately) */
+ul.tools li { border-radius: 0; }
+
+/* Q14 QA rubric: each principle opens to a simple table */
+.rubric {
+   details.rubric-principle { border-radius: 0; }
+   .rubric-table-wrap { overflow-x: auto; padding: 0 1.1rem 1rem; }
+   table.rubric-table {
+      width: 100%;
+      min-width: 44rem;
+      border-collapse: collapse;
+      font-size: .85rem;
+      line-height: 1.45;
+
+      th, td {
+         text-align: left;
+         vertical-align: top;
+         padding: .7rem .75rem;
+         border-bottom: 1px solid color-mix(in srgb, var(--primary-default), white 85%);
+      }
+      thead th {
+         font-size: .8rem;
+         white-space: nowrap;
+         border-bottom: 2px solid var(--primary-default);
+         .lvl { width: 1.4rem; height: 1.4rem; font-size: .75rem; margin-right: .25rem; vertical-align: middle; }
+      }
+      tbody th { width: 22%; font-weight: 700; font-size: .9rem; line-height: 1.35; background: none; color: var(--primary-default); }
+      tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
+   }
+}
+/* On phones each criterion stacks, with the level named before each cell */
+@media (max-width: 700px) {
+   .rubric .rubric-table-wrap { padding: 0 .9rem .75rem; overflow: visible; }
+   .rubric table.rubric-table {
+      min-width: 0;
+      thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+      tr, th, td { display: block; }
+      tbody th { width: auto; padding: .9rem 0 .35rem; border-bottom: 0; }
+      tbody td { padding: .25rem 0 .5rem; border-bottom: 0; }
+      tbody td::before { content: attr(data-level); display: block; font-weight: 700; font-size: .75rem; }
+      tbody tr { border-bottom: 1px solid color-mix(in srgb, var(--primary-default), white 85%); }
+   }
+}
+
+/* Q15 Phones: learning resources stay as a slider (swipe or use the arrows) instead of a long stacked list */
+@media (max-width: 800px) {
+   main .learning-resources ul.list {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: 100%;
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+
+      & > li.media {
+         border-bottom: 0;
+         padding: 0 0 .5rem;
+         scroll-snap-align: start;
+      }
+   }
+   main .learning-resources .carousel-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem .75rem;
+      .carousel-indicators { order: 3; flex-basis: 100%; }
+   }
+}
+
+/* Review page: note about the changes since the first round */
+.review-update { background: color-mix(in srgb, var(--tertiary-default), white 85%); padding: .6rem .8rem; }
+
+/* Courses page: search by name (a quiet icon in the corner of the filters) */
+.course-filters { position: relative; }
+.course-search {
+   position: absolute;
+   bottom: -.5rem;
+   right: 0;
+   display: flex;
+   align-items: center;
+   gap: .4rem;
+   z-index: 2;
+}
+.course-search-toggle {
+   display: grid;
+   place-items: center;
+   width: 2.4rem;
+   height: 2.4rem;
+   padding: 0;
+   border: 1.5px solid color-mix(in srgb, var(--primary-default), white 70%);
+   border-radius: 50%;
+   background: var(--rev);
+   color: color-mix(in srgb, var(--primary-default), white 25%);
+   cursor: pointer;
+   &:hover, &[aria-expanded="true"] { border-color: var(--primary-default); color: var(--primary-default); }
+   &:focus-visible { outline: 3px solid var(--primary-default); outline-offset: 2px; }
+}
+.course-search-field {
+   order: -1;
+   &[hidden] { display: none; }
+   input {
+      font: inherit;
+      font-size: .9rem;
+      width: min(16rem, 60vw);
+      height: 2.4rem;
+      padding: 0 .8rem;
+      border: 1.5px solid var(--primary-default);
+      border-radius: 999px;
+      background: var(--rev);
+      color: var(--primary-default);
+      &:focus-visible { outline: 3px solid color-mix(in srgb, var(--primary-default), white 60%); outline-offset: 1px; }
+   }
+}
+@media (max-width: 800px) {
+   .course-search { position: static; justify-content: flex-end; margin-bottom: -.5rem; }
+}
