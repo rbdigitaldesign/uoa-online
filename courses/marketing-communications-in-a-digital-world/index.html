@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798025938114" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798026049617" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -538,8 +538,11 @@ document.addEventListener('keydown', function(e) {
     if (item) carousel.style.height = item.offsetHeight + 'px';
   }
   // Keep the current resource in place when the window is resized (the old pixel offset no longer lines up)
-  let resizing = false, resizeTimer;
+  let resizing = false, resizeTimer, lastWidth = carousel.clientWidth;
   function realign() {
+    // only a change of width moves the resources; height changes come from fitHeight itself
+    if (carousel.clientWidth === lastWidth) return;
+    lastWidth = carousel.clientWidth;
     resizing = true;
     const item = items[currentIndex];
     if (item) carousel.scrollTo({ left: item.offsetLeft - carousel.offsetLeft, behavior: 'auto' });
