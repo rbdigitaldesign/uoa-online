@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798031086362" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798031261124" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -990,7 +990,7 @@ document.addEventListener('keydown', function(e) {
     /* The hard one: tiny and faint, in one course page out of 35 */
     { id: 'course',  path: '/courses/systems-thinking-for-a-complex-world/', sel: 'main .assessments', place: 'deep-corner' }
   ];
-  var KEY = 'orcaPod', TOTAL = SPOTS.length;
+  var KEY = 'orcaPod', TOTAL = SPOTS.length, POD = 10, GAP = 220;
   function found() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } }
   function save(list) { try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) {} }
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1027,7 +1027,7 @@ document.addEventListener('keydown', function(e) {
     setTimeout(function () { t.classList.add('is-leaving'); }, 3600);
     setTimeout(function () { t.remove(); }, 4100);
   }
-  function leap(delay, height, size) {
+  function leap(delay, height, size, peak) {
     if (calm) return;
     var o = document.createElement('div');
     o.className = 'orca-leap'; o.style.width = (size || 100) + 'px'; o.innerHTML = orcaSvg();
@@ -1035,7 +1035,7 @@ document.addEventListener('keydown', function(e) {
     var h = height || 45;
     var a = o.animate([
       { transform: 'translate(105vw, 12vh) rotate(38deg)' },
-      { transform: 'translate(45vw, -' + h + 'vh) rotate(0deg)', offset: .5 },
+      { transform: 'translate(' + (peak || 45) + 'vw, -' + h + 'vh) rotate(0deg)', offset: .5 },
       { transform: 'translate(-20vw, 12vh) rotate(-38deg)' }
     ], { duration: 2000, delay: delay || 0, easing: 'cubic-bezier(.35,.1,.65,.9)', fill: 'both' });
     a.onfinish = function () { o.remove(); };
@@ -1055,6 +1055,12 @@ document.addEventListener('keydown', function(e) {
     if (!d.open) d.showModal();
   }
 
+  /* The finale: the 10 orcas still in the pod leap across, then the card opens */
+  function podLeap() {
+    for (var i = 0; i < POD; i++) leap(i * GAP, 28 + (i % 4) * 9, 64 + (i % 3) * 22, 30 + (i % 5) * 7);
+    setTimeout(podStory, calm ? 300 : (POD - 1) * GAP + 2000);
+  }
+
   egg.addEventListener('click', function (ev) {
     ev.preventDefault(); ev.stopPropagation();
     var list = found(), isNew = list.indexOf(spot.id) === -1;
@@ -1062,15 +1068,13 @@ document.addEventListener('keydown', function(e) {
     egg.classList.add('is-found');
     var n = list.length;
     if (n >= TOTAL && isNew) {
-      toast('You found the whole Orca Pod! All ' + TOTAL + ' orcas are home.');
-      for (var i = 0; i < TOTAL; i++) leap(i * 260, 30 + (i % 3) * 12, 70 + (i % 2) * 30);
-      setTimeout(podStory, calm ? 300 : TOTAL * 260 + 1800);
+      toast('You found all ' + TOTAL + ' hidden orcas! Here comes the whole pod.');
+      podLeap();
     } else if (isNew) {
       leap(0);
       toast('You found an orca! ' + n + ' of ' + TOTAL + ' in the Orca Pod.');
     } else if (n >= TOTAL) {
-      leap(0);
-      podStory();
+      podLeap();
     } else {
       leap(0);
       toast('Already found this one. ' + n + ' of ' + TOTAL + ' so far.');
