@@ -3623,3 +3623,18 @@ ol.clos.clos-plain li.clo-anatomy::marker { line-height: 1.75; }
 }
 /* Course header badges use the body font at every size (they had fallen back to a serif) */
 header.course-hero #program-details li, header.course-hero .dev-cycle { font-family: var(--body-font) !important; font-weight: 700; }
+/* Home page note pointing to the design review */
+.review-home-sticker {
+   max-width: min(22rem, calc(100vw - 2rem));
+   align-items: flex-start;
+   &::after { display: none; }
+   .vote-progress-main { display: flex; flex-direction: column; gap: .2rem; padding: .15rem 0; text-decoration: none; line-height: 1.35; }
+   .vote-progress-main strong { font-size: .95rem; }
+   .vote-progress-main span { font-size: .85rem; opacity: .85 !important; }
+   .vote-progress-main:hover strong { text-decoration: underline; }
+   .vote-progress-close { flex: none; width: 44px; height: 44px; font-size: 1.4rem; background: none; border: 0; cursor: pointer; }
+}
+@media (max-width: 800px) {
+   .review-home-sticker { left: 1rem; right: 1rem; bottom: 1rem; max-width: none; transform: none !important; }
+}
+@media (max-width: 800px) { .review-home-sticker .vote-progress-main span { display: block !important; } }

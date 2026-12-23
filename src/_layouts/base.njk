@@ -62,6 +62,24 @@
 
         {{ content | safe }}
 
+        {%- if review.enabled and (page.url == '/' ) %}
+        <aside class="vote-progress review-home-sticker" id="reviewHomeSticker" aria-label="Design review update">
+          <a class="vote-progress-main" href="{{ '/design-review/' | url }}">
+            <strong>Design review: thank you!</strong>
+            <span>Your feedback is in and the site has been updated. Rich will share what's changed soon. More ideas welcome until 31 January.</span>
+          </a>
+          <button type="button" class="vote-progress-close" aria-label="Hide this note">&times;</button>
+        </aside>
+        <script>
+        (function () {
+          var s = document.getElementById('reviewHomeSticker');
+          try { if (sessionStorage.getItem('reviewHomeStickerHidden')) s.hidden = true; } catch (e) {}
+          s.querySelector('.vote-progress-close').addEventListener('click', function () {
+            s.hidden = true; try { sessionStorage.setItem('reviewHomeStickerHidden', '1'); } catch (e) {}
+          });
+        })();
+        </script>
+        {%- endif %}
         {%- if review.enabled and ('design-review' in (page.url or '')) %}
         <div class="vote-progress" id="voteProgress" hidden>
           <a class="vote-progress-main" id="voteProgressMain" href="{{ '/design-review/' | url }}"></a>
