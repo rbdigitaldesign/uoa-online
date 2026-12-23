@@ -62,10 +62,20 @@ layout: base.njk
 
   <div class="course-details">
     <h3 class="label">Learning Outcomes</h3>
+    {#- Plain grey numbered list; the verb, content and context labels appear only on hover, tap or focus -#}
+    {%- set anatomy = cloAnatomy[page.fileSlug | slugify] or cloAnatomy[page.url | replace("/courses/", "") | replace("/", "")] -%}
     <p class="clo-stem">On successful completion of this course, students will be able to:</p>
+    {%- if anatomy %}
+    <p class="clo-hint"><span class="clo-hint-hover">Hover over</span><span class="clo-hint-tap">Tap</span> an outcome to see how it's built: the <span class="clo-key clo-key-verb">verb</span>, the <span class="clo-key clo-key-content">content</span> and the <span class="clo-key clo-key-context">context</span>.</p>
+    {%- endif %}
     <ol class="clos clos-plain">
       {%-for item in CLOs -%}
+      {%- set parts = anatomy[loop.index] if anatomy else false -%}
+      {%- if parts -%}
+      <li class="clo-anatomy" tabindex="0" aria-label="{{ item }} Verb: {{ parts.verb }}. Content: {{ parts.content }}.{% if parts.context %} Context: {{ parts.context }}{% endif %}"><span class="clo-text" aria-hidden="true"><span class="clo-part clo-part-verb" data-label="Verb">{{ parts.verb }}</span> <span class="clo-part clo-part-content" data-label="Content">{{ parts.content }}</span>{% if parts.context %} <span class="clo-part clo-part-context" data-label="Context">{{ parts.context }}</span>{% endif %}</span></li>
+      {%- else -%}
       <li>{{ item }}</li>
+      {%- endif -%}
       {%-endfor-%}
     </ol>
     {% reviewVote "d6" %}

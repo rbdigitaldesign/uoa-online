@@ -3349,3 +3349,35 @@ main .course-description-full > p { max-width: 95ch; font-size: 1.1rem; line-hei
 /* Portfolio accents: the site's red, so they are not mistaken for the International Business orange.
    Program dots keep the program colours. */
 .portfolio, .award-note { --pf-accent: var(--accent-default); }
+
+/* Learning outcomes (CLOs and PLOs): a calm list by default. The verb/capability, content and
+   context are labelled only on hover, tap or keyboard focus, with no animation or movement.
+   Space for the labels is always reserved, so nothing shifts when an outcome is opened. */
+ol.clos.clos-plain li.clo-anatomy,
+ol.plos li.plo-anatomy {
+   cursor: default;
+   background: none !important;
+   box-shadow: none !important;
+   padding-top: 1.1rem !important;
+   line-height: 2 !important;
+   transition: none !important;
+}
+ol.clos.clos-plain li.clo-anatomy { padding-left: .35rem !important; margin-bottom: .2rem; }
+ol.clos.clos-plain li.clo-anatomy::marker { line-height: 2; }
+.clo-anatomy .clo-part,
+.clo-anatomy .clo-part::before { transition: none !important; transform: none !important; }
+/* Default: plain text, no colour or bold */
+.clo-anatomy .clo-part-verb { font-weight: inherit; }
+ol.plos .plo-lead { color: inherit !important; font-weight: inherit; }
+ol.plos li.plo-anatomy .plo-code { font-weight: 600; }
+/* Opened: highlights and labels appear */
+.clo-anatomy.is-open, .clo-anatomy:focus-visible {
+   .clo-part-verb { font-weight: 700; }
+}
+ol.plos li.plo-anatomy.is-open .plo-lead,
+ol.plos li.plo-anatomy:focus-visible .plo-lead { color: var(--program-ink) !important; font-weight: 700; }
+.clo-anatomy { --verb: var(--primary-default); }
+ol.plos li.plo-anatomy { --verb: var(--program-ink); }
+.clo-key-verb { background: var(--primary-default); }
+.plo-hint .clo-key-verb { background: var(--program-ink); }
+.clo-hint { margin: 0 0 .5rem; }
