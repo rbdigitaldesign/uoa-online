@@ -3621,3 +3621,5 @@ ol.clos.clos-plain li.clo-anatomy::marker { line-height: 1.75; }
 @media (max-width: 800px) {
    header.course-hero #program-details .dev-cycle { height: 30px !important; line-height: 30px !important; padding-top: 0 !important; padding-bottom: 0 !important; }
 }
+/* Course header badges use the body font at every size (they had fallen back to a serif) */
+header.course-hero #program-details li, header.course-hero .dev-cycle { font-family: var(--body-font) !important; font-weight: 700; }
