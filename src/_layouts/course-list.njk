@@ -5,10 +5,18 @@ title: Courses
 
 {#- Collect lead learning designers once, so the filter chips and tiles share one list -#}
 {%- set leadDesigners = [] -%}
+{%- set courseAuthors = [] -%}
+{%- set developers = [] -%}
 {%- for item in collections.courses -%}
   {%- for member in item.data.Team -%}
     {%- if member.Role == "Learning Designer" and member.Involvement == "Lead" and member.Name not in leadDesigners -%}
       {%- set temp = leadDesigners.push(member.Name) -%}
+    {%- endif -%}
+    {%- if member.Role == "Course Author" and member.Name not in courseAuthors -%}
+      {%- set temp = courseAuthors.push(member.Name) -%}
+    {%- endif -%}
+    {%- if member.Role == "Digital Education Developer" and member.Name not in developers -%}
+      {%- set temp = developers.push(member.Name) -%}
     {%- endif -%}
   {%- endfor -%}
 {%- endfor -%}
@@ -44,13 +52,12 @@ title: Courses
     </div>
   </div>
 
-  <div class="filter-group" role="group" aria-labelledby="filter-designers">
-    <h3 id="filter-designers">Lead learning designers</h3>
-    <div class="chips designer-chips">
+{%- macro personChips(names, prefix, label) -%}
+    <div class="chips people-chips" data-people-group="{{ prefix }}"{% if prefix != 'designer' %} hidden{% endif %} role="group" aria-label="{{ label }}">
       <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
-      {%- for name in leadDesigners | sort %}
+      {%- for name in names | sort %}
         {%- set personData = people.teamMembers | find("name", name) %}
-        <button type="button" class="chip chip-person" data-filter="designer:{{ name | slugify }}" aria-pressed="false">
+        <button type="button" class="chip chip-person" data-filter="{{ prefix }}:{{ name | slugify }}" aria-pressed="false">
           {%- if personData and personData.image %}
           <img src="{{ '/images/people/' | url }}{{ personData.image }}" alt="" loading="lazy">
           {%- else %}
@@ -60,6 +67,17 @@ title: Courses
         </button>
       {%- endfor %}
     </div>
+{%- endmacro -%}
+  <div class="filter-group filter-people">
+    <h3 id="filter-designers">People</h3>
+    <div class="role-toggle" role="group" aria-label="Choose who to filter by">
+      <button type="button" class="role-tab" data-role="designer" aria-pressed="true">Lead learning designers</button>
+      <button type="button" class="role-tab" data-role="author" aria-pressed="false">Course authors</button>
+      <button type="button" class="role-tab" data-role="developer" aria-pressed="false">Digital education developers</button>
+    </div>
+    {{ personChips(leadDesigners, 'designer', 'Lead learning designers') }}
+    {{ personChips(courseAuthors, 'author', 'Course authors') }}
+    {{ personChips(developers, 'developer', 'Digital education developers') }}
   </div>
 
   <p class="filter-status" id="filterStatus" aria-live="polite"></p>
@@ -84,22 +102,27 @@ title: Courses
     {%- set courseSlug = item.data.CourseName | slugify -%}
     {%- set bannerFile = courseSlug + '.png' -%}
     {%- set leads = [] -%}
+    {%- set authors = [] -%}
+    {%- set devs = [] -%}
     {%- for member in item.data.Team -%}
       {%- if member.Role == "Learning Designer" and member.Involvement == "Lead" -%}
         {%- set temp = leads.push(member.Name | slugify) -%}
       {%- endif -%}
+      {%- if member.Role == "Course Author" -%}{%- set temp = authors.push(member.Name | slugify) -%}{%- endif -%}
+      {%- if member.Role == "Digital Education Developer" -%}{%- set temp = devs.push(member.Name | slugify) -%}{%- endif -%}
     {%- endfor -%}
       <li
         class="filterDiv show {% for program in item.data.Programs %}program-{{ program | lower }} {% endfor %}"
         data-programs="{{ item.data.Programs | join(' ') }}"
         data-cycle="{{ item.data.DevCycle }}"
         data-designers="{{ leads | join(' ') }}"
+        data-authors="{{ authors | join(' ') }}"
+        data-developers="{{ devs | join(' ') }}"
         style="background: url('{% bgImageUrlShort bannerFile, 400 %}') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="{{ item.url | url }}">
-          <h3>{{ item.data.CourseName }}</h3>
+          <h3>{{ item.data.CourseName }}<span class="tile-cycle">Cycle {{ item.data.DevCycle }}</span></h3>
         </a>
-        <span class="tile-cycle">Cycle {{ item.data.DevCycle }}</span>
    </li>
     {% endfor %}
 </ul>
@@ -119,6 +142,8 @@ title: Courses
     if (type === 'program') return (' ' + tile.dataset.programs + ' ').indexOf(' ' + value + ' ') > -1;
     if (type === 'cycle') return tile.dataset.cycle === value;
     if (type === 'designer') return (' ' + tile.dataset.designers + ' ').indexOf(' ' + value + ' ') > -1;
+    if (type === 'author') return (' ' + tile.dataset.authors + ' ').indexOf(' ' + value + ' ') > -1;
+    if (type === 'developer') return (' ' + tile.dataset.developers + ' ').indexOf(' ' + value + ' ') > -1;
     return true;
   }
 
@@ -186,7 +211,23 @@ title: Courses
     });
   }
 
+  // People: one toggle chooses which group of people the chips show
+  var roleTabs = Array.prototype.slice.call(document.querySelectorAll('.role-tab'));
+  var peopleSets = Array.prototype.slice.call(document.querySelectorAll('.people-chips'));
+  function showRole(role) {
+    roleTabs.forEach(function (t) { t.setAttribute('aria-pressed', t.dataset.role === role ? 'true' : 'false'); });
+    peopleSets.forEach(function (set) { set.hidden = set.dataset.peopleGroup !== role; });
+  }
+  roleTabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      showRole(tab.dataset.role);
+      // a person filter from another group no longer applies
+      if (/^(designer|author|developer):/.test(current) && current.split(':')[0] !== tab.dataset.role) apply('all', true);
+    });
+  });
+
   var initial = new URL(window.location.href).searchParams.get('filter');
+  if (initial && /^(author|developer):/.test(initial)) showRole(initial.split(':')[0]);
   apply(initial || 'all', true);
 })();
 </script>

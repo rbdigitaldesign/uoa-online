@@ -3218,9 +3218,9 @@ main .learning-resources .resource-description[data-clamp] {
       content: "";
       position: absolute;
       inset: 0;
-      background: rgba(16, 37, 53, .28);
-      -webkit-backdrop-filter: grayscale(.65);
-      backdrop-filter: grayscale(.65);
+      background: rgba(16, 37, 53, .14);
+      -webkit-backdrop-filter: grayscale(.35);
+      backdrop-filter: grayscale(.35);
       pointer-events: none;
       transition: background-color .2s, backdrop-filter .2s;
    }
@@ -3231,4 +3231,49 @@ main .learning-resources .resource-description[data-clamp] {
    }
    a, .tile-cycle { position: relative; z-index: 1; }
    .tile-cycle { position: absolute; }
+}
+
+/* Course tiles: the cycle sits quietly in the title panel instead of a badge on the photo */
+#course-list li h3 .tile-cycle {
+   position: static;
+   display: block;
+   margin: .2rem 0 0;
+   padding: 0;
+   background: none;
+   color: color-mix(in srgb, var(--primary-default), white 40%);
+   font-size: .75rem;
+   font-weight: 600;
+   letter-spacing: .04em;
+   text-transform: uppercase;
+   border-radius: 0;
+}
+#course-list li h3 { min-height: 5.6rem; }
+@media (max-width: 800px) { #course-list li h3 { min-height: 6.9rem; } }
+
+/* Courses page: choose which people to filter by */
+.filter-people .role-toggle {
+   display: inline-flex;
+   flex-wrap: wrap;
+   margin: 0 0 .65rem;
+   border: 1.5px solid color-mix(in srgb, var(--primary-default), white 70%);
+   border-radius: 999px;
+   overflow: hidden;
+}
+.role-tab {
+   font: inherit;
+   font-size: .85rem;
+   padding: .4rem .9rem;
+   border: 0;
+   background: var(--rev);
+   color: var(--primary-default);
+   cursor: pointer;
+   & + .role-tab { border-left: 1.5px solid color-mix(in srgb, var(--primary-default), white 70%); }
+   &[aria-pressed="true"] { background: var(--primary-default); color: var(--rev); }
+   &:hover:not([aria-pressed="true"]) { background: color-mix(in srgb, var(--primary-default), white 92%); }
+   &:focus-visible { outline: 3px solid var(--primary-default); outline-offset: -3px; }
+}
+.people-chips[hidden] { display: none !important; }
+@media (max-width: 800px) {
+   .filter-people .role-toggle { border-radius: 2px; }
+   .role-tab { font-size: .8rem; padding: .35rem .6rem; }
 }
