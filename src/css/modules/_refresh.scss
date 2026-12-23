@@ -3389,3 +3389,25 @@ ol.plos li.plo-anatomy { --verb: var(--program-ink); }
 }
 /* keep the close button in view while the card scrolls */
 .orca-story .orca-story-close { position: sticky; top: 0; float: right; margin: -1rem -1rem 0 0; z-index: 1; }
+/* Orca card fits on one screen: wider, heading beside the orca, two columns of content */
+.orca-story {
+   max-width: min(68rem, calc(100vw - 2rem));
+   max-height: calc(100vh - 2rem);
+   padding: 1.25rem 1.75rem 1rem;
+   p, li { font-size: .88rem; line-height: 1.45; }
+   h3 { margin: .9rem 0 .4rem; font-size: .95rem; }
+   .orca-story-head { display: flex; align-items: center; gap: 1rem; margin-right: 2.5rem; }
+   .orca-story-img { width: 3.25rem; }
+   h2 { margin: 0; font-size: 1.45rem; }
+   > p { margin: .6rem 0 0; }
+   ul.orca-quotes li { margin: 0 0 .3rem; }
+   li { margin: 0 0 .25rem; }
+   .orca-story-credit { margin-top: .6rem; }
+}
+@media (min-width: 860px) {
+   .orca-story .orca-story-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      column-gap: 2.25rem;
+   }
+}
