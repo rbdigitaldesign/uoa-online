@@ -54,12 +54,14 @@ layout: base.njk
     {% reviewVote "d5" %}
   </div>
 
-  <div class="course-details">
+  {#- Layout (Dec 2026): description full width, then outcomes and topics side by side, then the learning experience full width -#}
+  <div class="course-section course-description-full">
     <h3 class="label">Course Description</h3>
     <p>{{ Description | nl2br |safe }}</p>
+  </div>
 
+  <div class="course-details">
     <h3 class="label">Learning Outcomes</h3>
-    {#- Plain numbered list (design review, Dec 2026): no badges, boxes, verb highlighting or animation -#}
     <p class="clo-stem">On successful completion of this course, students will be able to:</p>
     <ol class="clos clos-plain">
       {%-for item in CLOs -%}
@@ -67,14 +69,9 @@ layout: base.njk
       {%-endfor-%}
     </ol>
     {% reviewVote "d6" %}
-
-    <h3 class="label">Learning Experience</h3>
-    {{ content | safe }}
-
   </div>
 
   <div class="course-information">
-    <div class="topics-sticky">
     <h3 class="label">Topics</h3>
     <ol class="topics">
         {%-for topic in Topics -%}
@@ -82,11 +79,11 @@ layout: base.njk
         {%-endfor-%}
     </ol>
     {% reviewVote "d7" %}
-    </div>
+  </div>
 
-
-
-
+  <div class="course-section course-experience">
+    <h3 class="label">Learning Experience</h3>
+    {{ content | safe }}
   </div>
 
   <div class="assessments">

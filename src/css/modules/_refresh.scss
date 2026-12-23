@@ -3312,11 +3312,15 @@ main .learning-resources .resource-description[data-clamp] {
    }
 }
 
-/* Course pages: the Topics list stays in view while you read the long left column,
-   so the right-hand column is used instead of sitting empty */
-@media (min-width: 801px) {
-   main .course-information .topics-sticky {
-      position: sticky;
-      top: 1.5rem;
-   }
+/* Course pages: description full width, outcomes and topics side by side, learning experience full width.
+   Full-width text keeps a comfortable line length. */
+main .course-section {
+   grid-column: 3 / 5;
+   padding: 2ch;
+   border-bottom: 4px solid;
+   > p, > ul, > ol, > h4 { max-width: 75ch; }
+}
+main .course-details, main .course-information { align-self: stretch; }
+@media (max-width: 800px) {
+   main .course-section { grid-column: 2 / 3 !important; padding: 1.25rem 0; }
 }
