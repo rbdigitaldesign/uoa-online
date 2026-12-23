@@ -12,7 +12,7 @@
         <meta property="og:image" content="https://rbdigitaldesign.github.io/uoa-online/images/people/rich-bartlett.jpg">
         <meta name="twitter:card" content="summary">
         <script>try{if(/[?&]view=portfolio\b/.test(location.search))document.documentElement.classList.add('pf-focus')}catch(e){}</script>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798031442254" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798032271917" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -815,6 +815,11 @@ https://rbdigitaldesign.github.io/uoa-online/people/rich-bartlett/?view=portfoli
       toast('Already found this one. ' + n + ' of ' + TOTAL + ' so far.');
     }
   });
+
+  /* Preview link: add ?orcapod to a page with an orca to play the finale straight away */
+  if (/[?&]orcapod\b/.test(location.search)) {
+    window.addEventListener('load', function () { setTimeout(podLeap, 600); });
+  }
 })();
 </script>
 <dialog class="orca-story" id="orcaStory" aria-labelledby="orcaStoryTitle">

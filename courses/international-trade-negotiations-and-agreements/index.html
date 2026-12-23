@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798031442254" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798032271917" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -1086,6 +1086,11 @@ document.addEventListener('keydown', function(e) {
       toast('Already found this one. ' + n + ' of ' + TOTAL + ' so far.');
     }
   });
+
+  /* Preview link: add ?orcapod to a page with an orca to play the finale straight away */
+  if (/[?&]orcapod\b/.test(location.search)) {
+    window.addEventListener('load', function () { setTimeout(podLeap, 600); });
+  }
 })();
 </script>
 <dialog class="orca-story" id="orcaStory" aria-labelledby="orcaStoryTitle">
