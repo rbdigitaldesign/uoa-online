@@ -37,7 +37,8 @@
     			  <h1 class="logo-present">{{ title }}</h1>
     			  <img src="{{ '/images/Icon.svg' | url }}" alt="UoA Online Logo">
   			  </a>
-          <ul>
+          <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="siteMenu"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span></button>
+          <ul id="siteMenu">
             <li><a href="{{ '/about/' | url }}">About</a></li>
             <li><a href="{{ '/programs/' | url }}">Programs</a></li>
             <li><a href="{{ '/courses/' | url }}">Courses</a></li>
@@ -46,12 +47,22 @@
             {# <li><a href="{{ '/pedagogy/' | url }}">Pedagogy</a></li> #}
             <li><a href="{{ '/tools/' | url }}">Tools</a></li>
           </ul>
-        </nav>  
+        </nav>
+        <script>
+        (function () {
+          var nav = document.currentScript.previousElementSibling, btn = nav.querySelector('.nav-toggle');
+          var here = location.pathname;
+          nav.querySelectorAll('ul a').forEach(function (a) { if (here.indexOf(a.getAttribute('href')) === 0) a.setAttribute('aria-current', 'page'); });
+          function set(open) { nav.classList.toggle('is-open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); btn.querySelector('.nav-toggle-label').textContent = open ? 'Close' : 'Menu'; }
+          btn.addEventListener('click', function () { set(!nav.classList.contains('is-open')); });
+          document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('is-open')) { set(false); btn.focus(); } });
+        })();
+        </script>  
 
 
         {{ content | safe }}
 
-        {%- if review.enabled %}
+        {%- if review.enabled and ('design-review' in (page.url or '')) %}
         <div class="vote-progress" id="voteProgress" hidden>
           <a class="vote-progress-main" id="voteProgressMain" href="{{ '/design-review/' | url }}"></a>
           <a class="vote-progress-all" href="{{ '/design-review/' | url }}">See all side by side</a>
