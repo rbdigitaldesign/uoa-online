@@ -8,6 +8,18 @@ permalink: /design-review/
     <p class="eyebrow">Team design review</p>
     <h1>Help shape how this site looks and works</h1>
     <p class="lede">Tim built this site and its content system, which has let all of us add our courses. This review is a chance for everyone in the team to have a say in how the site looks and works, in the same collaborative way we developed the courses.</p>
+    {%- if review.closed %}
+    <div class="review-closed" role="status">
+      <h2>Voting has closed</h2>
+      <p>Thank you to everyone who voted and commented. Your feedback has been taken on board and Rich has made several rounds of changes, so the comparisons below show the designs as they were during the review, not the live site. Rich will share an update with the team soon.</p>
+      <p>Still have an idea or spotted something? The form is closed, but you can message Rich directly until <strong>Sunday 31 January 2027</strong>.</p>
+      <div class="review-actions">
+        <a class="button button-dark" href="{{ review.contactTeams }}" target="_blank" rel="noopener">Message Rich on Teams<span class="visually-hidden"> (opens Microsoft Teams)</span></a>
+        <a class="button button-outline-dark" href="mailto:{{ review.contactEmail }}?subject=UoA%20Online%20site%20feedback">Email Rich</a>
+        <a class="button button-outline-dark" href="{{ '/' | url }}">See the live site</a>
+      </div>
+    </div>
+    {%- else %}
     <p>Below are some possible changes to the styling and layout. Nothing has been decided. For each section, compare the current design with the new one, then choose to:</p>
     <ul class="review-options">
       <li><strong>Keep</strong> the current design</li>
@@ -23,7 +35,8 @@ permalink: /design-review/
       {%- endif %}
       <a class="button button-outline-dark" href="{{ review.originalSite }}/" target="_blank" rel="noopener">Open the current site</a>
     </div>
-    <p class="review-note review-update"><strong>Update, 24 December:</strong> thank you for your votes and comments. Rich has made several rounds of changes since this review began, so the comparisons below no longer match the live site. He'll share the updates with the team soon. Until then, use the "see it live" links to see the latest version.</p>
+    {%- endif %}
+    {%- if not review.closed %}<p class="review-note review-update"><strong>Update, 24 December:</strong> thank you for your votes and comments. Rich has made several rounds of changes since this review began, so the comparisons below no longer match the live site. He'll share the updates with the team soon. Until then, use the "see it live" links to see the latest version.</p>{%- endif %}
     <p class="review-note">The previews below are still screenshots. Use the "see it live" links to try each design properly, including the videos and interactives.</p>
   </section>
 

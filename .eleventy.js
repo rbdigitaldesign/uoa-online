@@ -56,7 +56,7 @@ module.exports = function (eleventyConfig) {
   // Design review: an in-section vote card for one decision
   eleventyConfig.addShortcode("reviewVote", function(id) {
     const review = require("./src/_data/review.json");
-    if (!review.enabled) return "";
+    if (!review.enabled || review.closed) return "";
     /* Voting now lives only on the design review page: no sticky notes on the rest of the site */
     if (!((this.page && this.page.url) || "").includes("design-review")) return "";
     const i = review.decisions.findIndex(x => x.id === id);

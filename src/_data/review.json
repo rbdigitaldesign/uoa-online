@@ -1,5 +1,8 @@
 {
   "enabled": true,
+  "closed": true,
+  "contactTeams": "https://teams.microsoft.com/l/chat/0/0?users=rich.bartlett@adelaide.edu.au",
+  "contactEmail": "rich.bartlett@adelaide.edu.au",
   "originalSite": "https://timklapdor.github.io/uoa-online",
   "decisions": [
     {

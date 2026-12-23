@@ -3638,3 +3638,14 @@ header.course-hero #program-details li, header.course-hero .dev-cycle { font-fam
    .review-home-sticker { left: 1rem; right: 1rem; bottom: 1rem; max-width: none; transform: none !important; }
 }
 @media (max-width: 800px) { .review-home-sticker .vote-progress-main span { display: block !important; } }
+/* Design review: closed notice */
+.review-closed {
+   margin: 1.5rem 0;
+   padding: 1.25rem 1.5rem;
+   border-left: 6px solid var(--primary-default);
+   background: #f3f5f7;
+   h2 { margin: 0 0 .5rem; font-size: 1.35rem; }
+   p { margin: 0 0 .75rem; max-width: 70ch; }
+   .review-actions { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: .75rem; }
+}
+@media (max-width: 800px) { .review-closed .review-actions .button { width: 100%; justify-content: center; min-height: 44px; display: inline-flex; align-items: center; } }

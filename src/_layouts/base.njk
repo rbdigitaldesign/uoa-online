@@ -66,7 +66,7 @@
         <aside class="vote-progress review-home-sticker" id="reviewHomeSticker" aria-label="Design review update">
           <a class="vote-progress-main" href="{{ '/design-review/' | url }}">
             <strong>Design review: thank you!</strong>
-            <span>Your feedback is in and the site has been updated. Rich will share what's changed soon. More ideas welcome until 31 January.</span>
+            <span>Your feedback is in and the site has been updated. Rich will share what's changed soon. Voting has closed, but ideas are still welcome until 31 January: message Rich directly.</span>
           </a>
           <button type="button" class="vote-progress-close" aria-label="Hide this note">&times;</button>
         </aside>
@@ -80,7 +80,7 @@
         })();
         </script>
         {%- endif %}
-        {%- if review.enabled and ('design-review' in (page.url or '')) %}
+        {%- if review.enabled and not review.closed and ('design-review' in (page.url or '')) %}
         <div class="vote-progress" id="voteProgress" hidden>
           <a class="vote-progress-main" id="voteProgressMain" href="{{ '/design-review/' | url }}"></a>
           <a class="vote-progress-all" href="{{ '/design-review/' | url }}">See all side by side</a>
