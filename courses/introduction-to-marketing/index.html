@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798027999194" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798028139045" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -749,6 +749,19 @@ document.addEventListener('keydown', function(e) {
     });
     desc.after(btn);
   });
+
+  // Keep the resource in the same place as you move between them: every description in this
+  // course reserves the height of the tallest one (up to the clamp), so short ones leave no big gap
+  const descs = Array.prototype.slice.call(document.querySelectorAll('.learning-resources .resource-description[data-clamp]'));
+  function evenUp() {
+    descs.forEach((d) => { d.style.minHeight = ''; });
+    if (descs.length < 2) return;
+    const tallest = Math.max.apply(null, descs.map((d) => d.classList.contains('expanded') ? 0 : d.offsetHeight));
+    descs.forEach((d) => { d.style.minHeight = tallest + 'px'; });
+  }
+  evenUp();
+  window.addEventListener('resize', evenUp);
+  window.addEventListener('load', evenUp);
 })();
 
 // "All courses" returns to the filtered list when the visitor came from it
