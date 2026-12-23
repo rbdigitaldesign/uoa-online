@@ -3247,8 +3247,14 @@ main .learning-resources .resource-description[data-clamp] {
    text-transform: uppercase;
    border-radius: 0;
 }
-#course-list li h3 { min-height: 5.6rem; }
-@media (max-width: 800px) { #course-list li h3 { min-height: 6.9rem; } }
+/* Every tile and every title panel is the same height, so the colour bands line up across the whole grid
+   (room for a three-line course name plus the cycle) */
+#course-list { grid-auto-rows: 16rem; }
+#course-list li h3 { height: 6.75rem; min-height: 0; overflow: hidden; }
+@media (max-width: 800px) {
+   #course-list { grid-auto-rows: 15rem; }
+   #course-list li h3 { height: 8rem; font-size: .95rem; }
+}
 
 /* Courses page: choose which people to filter by */
 .filter-people .role-toggle {
