@@ -433,6 +433,11 @@
       toast('Already found this one. ' + n + ' of ' + TOTAL + ' so far.');
     }
   });
+
+  /* Preview link: add ?orcapod to a page with an orca to play the finale straight away */
+  if (/[?&]orcapod\b/.test(location.search)) {
+    window.addEventListener('load', function () { setTimeout(podLeap, 600); });
+  }
 })();
 </script>
 <dialog class="orca-story" id="orcaStory" aria-labelledby="orcaStoryTitle">
