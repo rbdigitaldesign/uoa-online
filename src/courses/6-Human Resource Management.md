@@ -88,11 +88,27 @@ Assessments:
       Learners prepare business report that contains targeted strategic Human
       Resource Management advice for to address issues relating to leadership
       capability, remuneration and reward, and strategic workforce planning.
-Media: 
-  - Name: 
-    Type: 
-    Link: 
-    Description:
+Media:
+  - Name: "Welcome to Human Resource Management"
+    Type: YOUTUBE
+    Link: uE_4o_y0va4
+    Description: "Course author Dev Kumaria introduces himself and the course, and sets out why managing people effectively, equitably and ethically matters more than ever.\n\nA personal welcome from the author gives online learners a sense of who is teaching them and why the course is relevant now."
+    Location: https://myuni.adelaide.edu.au/courses/86261/pages/welcome-to-human-resource-management
+  - Name: "What is strategic human resource management?"
+    Type: YOUTUBE
+    Link: c-gCeFuJIgg
+    Description: "Dev Kumaria traces how strategic HRM developed, from personnel administration through scientific management, industrial psychology and behavioural theories.\n\nThe short history gives learners a frame for the theories they meet through the rest of the course."
+    Location: https://myuni.adelaide.edu.au/courses/86261/pages/lesson-1-dot-1-what-is-strategic-human-resource-management-or-shrm
+  - Name: "Ethics and HRM"
+    Type: YOUTUBE
+    Link: tT5_vljhEZQ
+    Description: "A short video introducing ethics in human resource management and how it shows up in reward systems, performance evaluation and the design of hierarchies.\n\nIt opens the lesson's section on ethical guidelines and the ethical framework for HRM."
+    Location: https://myuni.adelaide.edu.au/courses/86261/pages/lesson-1-dot-4-what-do-shrm-professionals-do
+  - Name: "When conflict arises at work"
+    Type: YOUTUBE
+    Link: 4B6m9TDlCmE
+    Description: "An explainer on where workplace conflict comes from, how it can surface quietly through falling productivity, absenteeism or turnover, and what well-managed conflict can offer.\n\nIt opens the module on conflict and gives learners a shared starting point for the cases that follow."
+    Location: https://myuni.adelaide.edu.au/courses/86261/pages/lesson-3-dot-1-what-happens-when-conflict-occurs-in-the-workplace
 Snapshot:
   - Name: Welcome to Human Resource Management
     Link: 006_Page_orientation_welcome_to_human_resource_management.png

@@ -143,6 +143,26 @@ Media:
 
       Why it matters: recognising design is the first step in critically appraising evidence.'
     Location: https://myuni.adelaide.edu.au/courses/96766/pages/lesson-6-dot-2-how-do-we-identify-the-study-design-in-primary-research
+  - Name: "Welcome to Health Technology Assessment"
+    Type: YOUTUBE
+    Link: -65E3pq6PbU
+    Description: "Professor Tracy Merlin, primary author of the course and co-founder of Adelaide Health Technology Assessment, welcomes learners and explains what HTA is and why it matters.\n\nLearners hear from a leading practitioner in the field from their first visit."
+    Location: https://myuni.adelaide.edu.au/courses/96766/pages/welcome-to-health-technology-assessment
+  - Name: "Working with INAHTA"
+    Type: YOUTUBE
+    Link: -3_jZ_kw5B4
+    Description: "Professor Tracy Merlin, a former Chair of the International Network of Agencies for Health Technology Assessment, explains what the network is and how it grew.\n\nIt shows learners how HTA agencies collaborate across countries."
+    Location: https://myuni.adelaide.edu.au/courses/96766/pages/lesson-2-dot-1-how-is-hta-conducted-in-different-countries
+  - Name: "Interview with Adriana Platona on Australia's HTA Review"
+    Type: YOUTUBE
+    Link: k1IPq17fpLw
+    Description: "Professor Tracy Merlin talks with Adjunct Professor Adriana Platona about Australia's HTA Policy and Methods Review: why it happened, how it was run and what it means for the future.\n\nThe interview brings a current national policy change into the course through someone who worked on it."
+    Location: https://myuni.adelaide.edu.au/courses/96766/pages/lesson-3-dot-2-how-will-hta-be-done-in-australia-in-the-future-the-hta-review
+  - Name: "Communicating with decision makers and the public"
+    Type: YOUTUBE
+    Link: rB-mFd8aIOk
+    Description: "Adjunct Professor Adriana Platona shares advice on presenting HTA evidence to policy makers and the public, precisely and transparently, including what is not known.\n\nIt prepares learners for the policy brief they write in their final assessment."
+    Location: https://myuni.adelaide.edu.au/courses/96766/pages/lesson-11-dot-2-how-to-effectively-communicate-hta-findings-to-policy-makers
 Snapshot:
   - Name: Welcome to Health Technology Assessment
     Link: 006_Page_orientation_welcome_to_health_technology_assessment.png

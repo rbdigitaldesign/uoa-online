@@ -117,11 +117,11 @@ Media:
       2020.png
     Description: "A diagram of how parliaments, ministers, councils, regulators and services connect in the Australian health system, with arrows for hierarchy, negotiation and funding.\n\nSeeing the relationships in one place helps students follow who is responsible for what."
     Location: https://myuni.adelaide.edu.au/courses/90115/pages/lesson-1-dot-2-how-does-the-australian-healthcare-system-work?module_item_id=3226250
-  - Name: "Mixed Model "
-    Type: ECHO
-    Link: https://echo360.net.au/media/4bc4561f-4742-4342-8886-60029ba63ce1/public
-    Description: "A video on the mixed model of healthcare financing, placed in the lesson on how healthcare systems are financed.\n\nIt helps students see how public and private funding work together."
-    Location: https://myuni.adelaide.edu.au/courses/90115/pages/lesson-5-dot-1-how-are-healthcare-systems-financed?module_item_id=3243765
+  - Name: "The mixed model of healthcare funding"
+    Type: YOUTUBE
+    Link: qWY-LUvbKUo
+    Description: "An animated explainer of how Australia's mixed model combines public funding through Medicare and the PBS with private insurance and out-of-pocket costs.\n\nOne short animation makes a complex funding system easy to follow."
+    Location: https://myuni.adelaide.edu.au/courses/90115/pages/lesson-5-dot-1-how-are-healthcare-systems-financed
 Snapshot:
   - Name: "Lesson 2.1: How has the healthcare system evolved in Australia?"
     Link: 023_Page_module_2_healthcare_system_design_lesson_2_1_how_has_the_healthcare_system_evolved_in_australia_.png

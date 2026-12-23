@@ -69,11 +69,22 @@ Assessments:
     Type: 
       - Report
     Description: "Learners are asked to develop a report which evaluates the extent to which the company could adopt a universal versus a localised approach for diversity, inclusion and bribery policies."
-Media: 
-  - Name: 
-    Type: 
-    Link: 
-    Description:
+Media:
+  - Name: "Welcome to Managing Across Cultures"
+    Type: YOUTUBE
+    Link: 4cmXixjsR4Q
+    Description: "Course designer Sanjeev Abeynayake welcomes learners and explains how the course looks beyond surface markers of culture, such as food, to its influence on management and leadership.\n\nHe sets the tone for the course: culture is about understanding behaviour rather than predicting it, and reflective practice starts from day one."
+    Location: https://myuni.adelaide.edu.au/courses/88423/pages/welcome-to-managing-across-cultures
+  - Name: "Comparing cultures: a story from the Middle East"
+    Type: YOUTUBE
+    Link: 5olfBwOB4tA
+    Description: "Sanjeev Abeynayake recalls walking through an office with coffee during the fasting month on his first overseas assignment, and what it taught him about behaviour we take for granted.\n\nOpening the lesson with a personal story makes an abstract definition of culture concrete and memorable."
+    Location: https://myuni.adelaide.edu.au/courses/88423/pages/lesson-2-dot-1-what-is-culture
+  - Name: "Cross-cultural communication: a story from Turkey"
+    Type: YOUTUBE
+    Link: CfW38PbbyY8
+    Description: "Sanjeev Abeynayake recalls a sales meeting in Turkey where the CEO stopped to ask whether his coffee had enough sugar, and the cultural meaning he only learned afterwards.\n\nThe story is one of a series of short anecdotes the course uses to open each module."
+    Location: https://myuni.adelaide.edu.au/courses/88423/pages/lesson-4-dot-1-what-is-cross-cultural-communication
 Snapshot:
   - Name: What is culture?
     Link: 023_Page_module_2_comparing_cultures_lesson_2_1_what_is_culture_.png

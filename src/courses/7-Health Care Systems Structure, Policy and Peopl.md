@@ -122,6 +122,11 @@ Media:
 
       Breaking a long history into slides lets learners move at their own pace.'
     Location: https://myuni.adelaide.edu.au/courses/88448/pages/lesson-8-dot-1-what-is-the-role-of-public-health-within-the-health-system
+  - Name: "The National Health Reform Agreement"
+    Type: YOUTUBE
+    Link: yKlT1PmfFQE
+    Description: "Dr Andrew Gardner explains the National Health Reform Agreement, which sets out how the Australian Government and the states and territories share responsibility for public hospital services.\n\nThe video leads straight into an activity where learners pick out the responsibilities, funding arrangements and reforms in the Agreement."
+    Location: https://myuni.adelaide.edu.au/courses/88448/pages/lesson-1-dot-4-how-are-health-care-systems-governed
 Snapshot:
   - Name: 'Welcome to Health Care Systems: Structure, Policy and People'
     Link: 006_Page_orientation_welcome_to_health_care_systems_structure_policy_and_people.png

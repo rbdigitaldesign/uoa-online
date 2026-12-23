@@ -112,6 +112,16 @@ Media:
 
       Design approach: descriptions and examples are sorted in one view, so students compare rather than recall in isolation.'
     Location: https://myuni.adelaide.edu.au/courses/96767/pages/lesson-1-dot-3-what-needs-to-be-considered-when-designing-healthcare-systems
+  - Name: "Welcome to Management Challenges in Health Care"
+    Type: YOUTUBE
+    Link: jZ1pPt4wtjY
+    Description: "Dr Andrew Gardner introduces the course and his clinical and business background, and outlines its focus on systems thinking, organisational change, patient experience and knowledge management.\n\nThe welcome shows learners why leadership and strategic management matter in an industry under growing pressure."
+    Location: https://myuni.adelaide.edu.au/courses/96767/pages/welcome-to-management-challenges-in-health-care
+  - Name: "People, processes and technology"
+    Type: YOUTUBE
+    Link: P3FCGj-i5ZA
+    Description: "Dr Andrew Gardner explains how people, processes and technology shape each other in a technology-intensive industry such as health care.\n\nIt supports the lesson on the three key elements of knowledge management."
+    Location: https://myuni.adelaide.edu.au/courses/96767/pages/lesson-11-dot-1-what-are-the-three-key-elements-of-knowledge-management
 Snapshot:
   - Name: "Lesson 1.1: What are the fundamental building blocks of healthcare systems?"
     Link: 022_Page_module_1_the_healthcare_landscape_lesson_1_1_what_are_the_fundamental_building_blocks_of_healthcare_.png

@@ -172,6 +172,16 @@ Media:
       technique rather than the content. Once the method is clear, they can
       apply the same approach to more complex processes in their own workplaces.
     Location: https://myuni.adelaide.edu.au/courses/80195/pages/lesson-6-dot-1-process-mapping
+  - Name: "Applications of operations management"
+    Type: YOUTUBE
+    Link: AHIV442ewl0
+    Description: "Course author Wayne Hobbs explains why operations management matters to every organisation, and closes with a simple model for describing any operation, using a bakery as the example.\n\nLearners then apply the same model to a product or service of their own, which turns a short explainer into a first piece of analysis."
+    Location: https://myuni.adelaide.edu.au/courses/80195/pages/lesson-1-dot-1-operations-management
+  - Name: "Worked example: cell layouts"
+    Type: YOUTUBE
+    Link: UIVmeTQmhQA
+    Description: "Wayne Hobbs uses production flow analysis in Excel, rearranging a matrix of items and machines until the machines group into cells.\n\nWatching the trial and error happen on screen shows learners how the method works, including the rule that whole rows and columns must move together."
+    Location: https://myuni.adelaide.edu.au/courses/80195/pages/lesson-5-dot-2-information-and-analysis-for-the-design-of-layouts
 Snapshot:
   - Name: Welcome to Business Operations Management
     Link: 006_Page_orientation_welcome_to_business_operations_management.png
