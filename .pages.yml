@@ -256,7 +256,7 @@ content:
             label: Role
             type: select
             options:
-              values: ["Course Author", "Learning Designer", "Digital Education Developer"]
+              values: ["Course Author", "Learning Designer", "Digital Education Developer", "Media Producer"]
           - name: Involvement
             label: Involvement
             type: select

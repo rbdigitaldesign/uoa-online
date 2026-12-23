@@ -7,6 +7,7 @@ title: Courses
 {%- set leadDesigners = [] -%}
 {%- set courseAuthors = [] -%}
 {%- set developers = [] -%}
+{%- set mediaPeople = [] -%}
 {%- for item in collections.courses -%}
   {%- for member in item.data.Team -%}
     {%- if member.Role == "Learning Designer" and member.Involvement == "Lead" and member.Name not in leadDesigners -%}
@@ -17,6 +18,9 @@ title: Courses
     {%- endif -%}
     {%- if member.Role == "Digital Education Developer" and member.Name not in developers -%}
       {%- set temp = developers.push(member.Name) -%}
+    {%- endif -%}
+    {%- if member.Role == "Media Producer" and member.Name not in mediaPeople -%}
+      {%- set temp = mediaPeople.push(member.Name) -%}
     {%- endif -%}
   {%- endfor -%}
 {%- endfor -%}
@@ -74,10 +78,16 @@ title: Courses
       <button type="button" class="role-tab" data-role="designer" aria-pressed="true">Lead learning designers</button>
       <button type="button" class="role-tab" data-role="author" aria-pressed="false">Course authors</button>
       <button type="button" class="role-tab" data-role="developer" aria-pressed="false">Digital education developers</button>
+      {%- if mediaPeople | length %}
+      <button type="button" class="role-tab" data-role="media" aria-pressed="false">Media production</button>
+      {%- endif %}
     </div>
     {{ personChips(leadDesigners, 'designer', 'Lead learning designers') }}
     {{ personChips(courseAuthors, 'author', 'Course authors') }}
     {{ personChips(developers, 'developer', 'Digital education developers') }}
+    {%- if mediaPeople | length %}
+    {{ personChips(mediaPeople, 'media', 'Media production') }}
+    {%- endif %}
   </div>
 
   <p class="filter-status" id="filterStatus" aria-live="polite"></p>
@@ -104,12 +114,14 @@ title: Courses
     {%- set leads = [] -%}
     {%- set authors = [] -%}
     {%- set devs = [] -%}
+    {%- set media = [] -%}
     {%- for member in item.data.Team -%}
       {%- if member.Role == "Learning Designer" and member.Involvement == "Lead" -%}
         {%- set temp = leads.push(member.Name | slugify) -%}
       {%- endif -%}
       {%- if member.Role == "Course Author" -%}{%- set temp = authors.push(member.Name | slugify) -%}{%- endif -%}
       {%- if member.Role == "Digital Education Developer" -%}{%- set temp = devs.push(member.Name | slugify) -%}{%- endif -%}
+      {%- if member.Role == "Media Producer" -%}{%- set temp = media.push(member.Name | slugify) -%}{%- endif -%}
     {%- endfor -%}
       <li
         class="filterDiv show {% for program in item.data.Programs %}program-{{ program | lower }} {% endfor %}"
@@ -118,6 +130,7 @@ title: Courses
         data-designers="{{ leads | join(' ') }}"
         data-authors="{{ authors | join(' ') }}"
         data-developers="{{ devs | join(' ') }}"
+        data-media="{{ media | join(' ') }}"
         style="background: url('{% bgImageUrlShort bannerFile, 400 %}') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="{{ item.url | url }}">
@@ -144,6 +157,7 @@ title: Courses
     if (type === 'designer') return (' ' + tile.dataset.designers + ' ').indexOf(' ' + value + ' ') > -1;
     if (type === 'author') return (' ' + tile.dataset.authors + ' ').indexOf(' ' + value + ' ') > -1;
     if (type === 'developer') return (' ' + tile.dataset.developers + ' ').indexOf(' ' + value + ' ') > -1;
+    if (type === 'media') return (' ' + tile.dataset.media + ' ').indexOf(' ' + value + ' ') > -1;
     return true;
   }
 
@@ -222,12 +236,12 @@ title: Courses
     tab.addEventListener('click', function () {
       showRole(tab.dataset.role);
       // a person filter from another group no longer applies
-      if (/^(designer|author|developer):/.test(current) && current.split(':')[0] !== tab.dataset.role) apply('all', true);
+      if (/^(designer|author|developer|media):/.test(current) && current.split(':')[0] !== tab.dataset.role) apply('all', true);
     });
   });
 
   var initial = new URL(window.location.href).searchParams.get('filter');
-  if (initial && /^(author|developer):/.test(initial)) showRole(initial.split(':')[0]);
+  if (initial && /^(author|developer|media):/.test(initial)) showRole(initial.split(':')[0]);
   apply(initial || 'all', true);
 })();
 </script>
