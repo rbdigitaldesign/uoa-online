@@ -3451,3 +3451,9 @@ ol.plos li.plo-anatomy { --verb: var(--program-ink); }
    .orca-story .orca-story-head { gap: .5rem; margin: .4rem 3.25rem 0 .25rem; }
    .orca-story h2 { font-size: 1.15rem; }
 }
+/* Learning outcomes: no floating Verb / Content / Context tags. The legend above each list
+   explains the colours, and screen readers still get the parts from each item's aria-label. */
+.clo-anatomy .clo-part::before { content: none !important; display: none !important; }
+ol.clos.clos-plain li.clo-anatomy,
+ol.plos li.plo-anatomy { padding-top: .2rem !important; line-height: 1.75 !important; }
+ol.clos.clos-plain li.clo-anatomy::marker { line-height: 1.75; }
