@@ -3194,3 +3194,41 @@ header.course-hero { background-blend-mode: normal !important; }
 @media (max-width: 800px) {
    #course-list li h3 { min-height: calc(3 * 1.25em + 1.35rem); }
 }
+
+/* Learning resources: room for about seven lines of description on every resource, so the
+   video or interactive stays in the same place as you move between them. Read more only
+   appears when a description is longer than that (about 1 in 10). */
+main .learning-resources .resource-description[data-clamp] {
+   --desc-lines: 7;
+   min-height: calc(1.55em * var(--desc-lines) + .2rem);
+   &:not(.expanded):not(.fits) { max-height: calc(1.55em * var(--desc-lines) + .2rem); }
+}
+@media (max-width: 800px) {
+   main .learning-resources .resource-description[data-clamp] { --desc-lines: 11; }
+}
+
+/* Course tiles: one calm, muted wash over every photo (colour comes back on hover), a fine
+   border round each tile and more space between them, so the grid is easier to scan.
+   The program colour stays in the band above each title. */
+#course-list { grid-gap: 1.25rem; }
+#course-list li {
+   border: 1px solid color-mix(in srgb, var(--primary-default), white 80%);
+
+   &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(16, 37, 53, .28);
+      -webkit-backdrop-filter: grayscale(.65);
+      backdrop-filter: grayscale(.65);
+      pointer-events: none;
+      transition: background-color .2s, backdrop-filter .2s;
+   }
+   &:hover::before, &:focus-within::before {
+      background: rgba(16, 37, 53, 0);
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+   }
+   a, .tile-cycle { position: relative; z-index: 1; }
+   .tile-cycle { position: absolute; }
+}
