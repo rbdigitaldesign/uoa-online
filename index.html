@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>The University of Adelaide — *Online*</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798065399165" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798069488848" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -193,6 +193,22 @@
 })();
 </script>
 
+        <aside class="vote-progress review-home-sticker" id="reviewHomeSticker" aria-label="Design review update">
+          <a class="vote-progress-main" href="/uoa-online/design-review/">
+            <strong>Design review: thank you!</strong>
+            <span>Your feedback is in and the site has been updated. Rich will share what's changed soon. More ideas welcome until 31 January.</span>
+          </a>
+          <button type="button" class="vote-progress-close" aria-label="Hide this note">&times;</button>
+        </aside>
+        <script>
+        (function () {
+          var s = document.getElementById('reviewHomeSticker');
+          try { if (sessionStorage.getItem('reviewHomeStickerHidden')) s.hidden = true; } catch (e) {}
+          s.querySelector('.vote-progress-close').addEventListener('click', function () {
+            s.hidden = true; try { sessionStorage.setItem('reviewHomeStickerHidden', '1'); } catch (e) {}
+          });
+        })();
+        </script>
 
     <script>
 (function () {
