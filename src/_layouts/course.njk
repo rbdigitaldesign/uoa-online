@@ -35,12 +35,14 @@ layout: base.njk
     {#- Names link to a profile where one exists, otherwise to the courses they led (design review, Dec 2026) -#}
     {%- set profileUrl = false -%}
     {%- for profile in collections.people -%}{%- if profile.data.name == member.Name -%}{%- set profileUrl = profile.url -%}{%- endif -%}{%- endfor -%}
+    {%- set roleKey = {"Course Author": "author", "Digital Education Developer": "developer", "Media Producer": "media"}[member.Role] -%}
     {%- set ledCourses = false -%}
     {%- for c in collections.courses -%}{%- for m in c.data.Team -%}{%- if m.Name == member.Name and m.Role == "Learning Designer" and m.Involvement == "Lead" -%}{%- set ledCourses = true -%}{%- endif -%}{%- endfor -%}{%- endfor -%}
+    {%- if member.Role == "Learning Designer" and ledCourses -%}{%- set roleKey = "designer" -%}{%- endif -%}
     {%- if profileUrl %}
     <h4 class="team-name"><a href="{{ profileUrl | url }}">{{ member.Name }}</a></h4>
-    {%- elif ledCourses %}
-    <h4 class="team-name"><a href="{{ '/courses/' | url }}?filter=designer:{{ member.Name | slugify }}" title="Courses led by {{ member.Name }}">{{ member.Name }}</a></h4>
+    {%- elif roleKey %}
+    <h4 class="team-name"><a href="{{ '/courses/' | url }}?filter={{ roleKey }}:{{ member.Name | slugify }}" title="Courses {{ member.Name }} worked on">{{ member.Name }}</a></h4>
     {%- else %}
     <h4 class="team-name">{{ member.Name }}</h4>
     {%- endif %}

@@ -34,6 +34,24 @@ Team:
   - Name: Jack Eames
     Role: Digital Education Developer
     Involvement: Lead
+  - Name: Aaron Honson
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: Michael Brockhouse
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: Georgia Forrest
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: Hui Mu
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: Dave Johnston
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: James Donovan
+    Role: Media Producer
+    Involvement: Contributor
 CLOs:
   - >-
     Demonstrate understanding and analyse current public health issues and

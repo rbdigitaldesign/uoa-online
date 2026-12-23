@@ -40,6 +40,24 @@ Team:
   - Name: "Zac Vandersman"
     Role: "Digital Education Developer"
     Involvement: "Lead"
+  - Name: Aaron Honson
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: Michael Brockhouse
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: Georgia Forrest
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: Hui Mu
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: Dave Johnston
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: James Donovan
+    Role: Media Producer
+    Involvement: Contributor
 CLOs:
   - "Distinguish between major approaches to health technology assessment, as appropriate to different policy and health service contexts."
   - "Conduct basic systematic searching for evidence on the safety, effectiveness and cost-effectiveness of a health technology."

@@ -34,6 +34,15 @@ Team:
   - Name: Zac Vandersman
     Role: Digital Education Developer
     Involvement: Lead
+  - Name: Dave Johnston
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: James Donovan
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: Zane Roach
+    Role: Media Producer
+    Involvement: Contributor
 CLOs:
   - Evaluate the impacts of trade in the contemporary world by examining the
     roles of global institutions in multilateral trading systems, analysing the

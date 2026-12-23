@@ -40,6 +40,27 @@ Team:
   - Name: Zac Vandersman
     Role: Digital Education Developer
     Involvement: Lead
+  - Name: Aaron Honson
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: Michael Brockhouse
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: Georgia Forrest
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: Hui Mu
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: Zane Roach
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: Dave Johnston
+    Role: Media Producer
+    Involvement: Contributor
+  - Name: James Donovan
+    Role: Media Producer
+    Involvement: Contributor
 CLOs:
   - Describe the fundamental concepts of economics.
   - Relate economic principles to the healthcare industry.
