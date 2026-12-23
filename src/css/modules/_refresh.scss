@@ -3381,3 +3381,11 @@ ol.plos li.plo-anatomy { --verb: var(--program-ink); }
 .clo-key-verb { background: var(--primary-default); }
 .plo-hint .clo-key-verb { background: var(--program-ink); }
 .clo-hint { margin: 0 0 .5rem; }
+.orca-story {
+   max-height: min(88vh, 52rem);
+   overflow-y: auto;
+   ul.orca-quotes { list-style: none; padding: 0; li { font-style: italic; padding-left: .9rem; border-left: 3px solid var(--hsm-colour); margin: 0 0 .45rem; } }
+   a { color: var(--secondary-default); }
+}
+/* keep the close button in view while the card scrolls */
+.orca-story .orca-story-close { position: sticky; top: 0; float: right; margin: -1rem -1rem 0 0; z-index: 1; }
