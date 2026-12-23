@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Tools</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798026740416" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798026974406" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -33,39 +33,39 @@
 <p>This led the team to develop practical innovations that aimed to shift the focus from delivering the <em>minimum viable</em> product to instead create the <strong>maximum value</strong> through meaningful collaboration and sustainable practices. This required the development of tools and practices that opened up the possibilites for involvement and collaboration, sharing the skills, knowledge, and experience of all involved.</p>
 
 
-  <ul class="tools"><li class="has-image" style="background-image: url('/uoa-online/images/tools/online-experience.svg?v=1798026740416');">
+  <ul class="tools"><li class="has-image" style="background-image: url('/uoa-online/images/tools/online-experience.svg?v=1798026974406');">
       <h3>Online Learning Experience</h3>
       <p>The experience we wanted to create in each course.</p>
       <a href="../online-experience/"></a>
-    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/learning-types.svg?v=1798026740416');">
+    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/learning-types.svg?v=1798026974406');">
       <h3>Learning Types</h3>
       <p>A shared vocabulary to discuss and design learning.</p>
       <a href="../types/"></a>
-    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/miro.svg?v=1798026740416');">
+    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/miro.svg?v=1798026974406');">
       <h3>Miro Templates</h3>
       <p>Collaborative spaces for planninig, design and co-creation.</p>
       <a href="../miro/"></a>
-    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/learning-patterns.svg?v=1798026740416');">
+    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/learning-patterns.svg?v=1798026974406');">
       <h3>Learning Patterns</h3>
       <p>A library of common activities and scaffolding to develop lessons.</p>
       <a href="../patterns/"></a>
-    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/smart-storyboard.svg?v=1798026740416');">
+    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/smart-storyboard.svg?v=1798026974406');">
       <h3>Smart Storyboard</h3>
       <p>An authoring tool that facilitates collaborative and real-time data.</p>
       <a href="../ssb/"></a>
-    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/written-style-guide.svg?v=1798026740416');">
+    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/written-style-guide.svg?v=1798026974406');">
       <h3>Written style guide</h3>
       <p>A framework to achieve consistency and best practice.</p>
       <a href="../style-guide/"></a>
-    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/visual-style-guide.svg?v=1798026740416');">
+    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/visual-style-guide.svg?v=1798026974406');">
       <h3>Visual style guide</h3>
       <p>Unique elements that signpost the learning experience.</p>
       <a href="../styles/"></a>
-    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/qa-assessment.svg?v=1798026740416');">
+    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/qa-assessment.svg?v=1798026974406');">
       <h3>QA Assessment</h3>
       <p>Evaluating a course and ensuring a worthy experience.</p>
       <a href="../q-and-a/"></a>
-    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/reframing.svg?v=1798026740416');">
+    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/reframing.svg?v=1798026974406');">
       <h3>Reframing</h3>
       <p>Outlining our design approach across the project.</p>
       <a href="../reframe/"></a>
@@ -437,6 +437,19 @@
     a.onfinish = function () { o.remove(); };
   }
 
+  /* Once the whole pod is found: who the Orca Pod were, and a few facts about orcas */
+  function podStory() {
+    var d = document.getElementById('orcaStory');
+    if (!d || !d.showModal) return;
+    if (!d.open) d.showModal();
+  }
+  var storyDlg = document.getElementById('orcaStory');
+  if (storyDlg) {
+    storyDlg.addEventListener('click', function (e) { if (e.target === storyDlg) storyDlg.close(); });
+    var closeBtn = storyDlg.querySelector('.orca-story-close');
+    if (closeBtn) closeBtn.addEventListener('click', function () { storyDlg.close(); });
+  }
+
   egg.addEventListener('click', function (ev) {
     ev.preventDefault(); ev.stopPropagation();
     var list = found(), isNew = list.indexOf(spot.id) === -1;
@@ -446,16 +459,35 @@
     if (n >= TOTAL && isNew) {
       toast('You found the whole Orca Pod! All ' + TOTAL + ' orcas are home.');
       for (var i = 0; i < TOTAL; i++) leap(i * 260, 30 + (i % 3) * 12, 70 + (i % 2) * 30);
+      setTimeout(podStory, calm ? 300 : TOTAL * 260 + 1800);
     } else if (isNew) {
       leap(0);
       toast('You found an orca! ' + n + ' of ' + TOTAL + ' in the Orca Pod.');
+    } else if (n >= TOTAL) {
+      leap(0);
+      podStory();
     } else {
       leap(0);
-      toast(n >= TOTAL ? 'The whole pod says hello again.' : 'Already found this one. ' + n + ' of ' + TOTAL + ' so far.');
+      toast('Already found this one. ' + n + ' of ' + TOTAL + ' so far.');
     }
   });
 })();
 </script>
+<dialog class="orca-story" id="orcaStory" aria-labelledby="orcaStoryTitle">
+  <button type="button" class="orca-story-close" aria-label="Close">&times;</button>
+  <img class="orca-story-img" src="/uoa-online/images/orca.png" alt="" width="72" height="72">
+  <h2 id="orcaStoryTitle">You found the whole Orca Pod</h2>
+  <p>The Orca Pod was the name of Tim Klapdor's team of learning designers and digital education developers in the Learning Enhancement and Innovation (LEI) division at the University of Adelaide. This is the team that designed and built the courses on this site, working together like a pod.</p>
+  <h3>Some facts about orcas</h3>
+  <ul>
+    <li>Orcas live and travel in pods: close family groups, usually led by an older female.</li>
+    <li>Each pod has its own set of calls, a dialect that its members learn and share.</li>
+    <li>They hunt as a team, planning and coordinating to catch prey that no single orca could manage alone.</li>
+    <li>Despite the name "killer whale", orcas are the largest member of the dolphin family.</li>
+    <li>They are found in every ocean, from the polar seas to the tropics.</li>
+  </ul>
+  <p class="orca-story-credit">Orca emoji: Google Noto Emoji, Apache 2.0</p>
+</dialog>
 <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
   <figure class="lightbox-figure">
     <img class="lightbox-img" src="" alt="">
