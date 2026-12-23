@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Courses</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798026049617" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798026664056" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -70,6 +70,7 @@
       <button type="button" class="role-tab" data-role="designer" aria-pressed="true">Lead learning designers</button>
       <button type="button" class="role-tab" data-role="author" aria-pressed="false">Course authors</button>
       <button type="button" class="role-tab" data-role="developer" aria-pressed="false">Digital education developers</button>
+      <button type="button" class="role-tab" data-role="media" aria-pressed="false">Media production</button>
     </div>
     <div class="chips people-chips" data-people-group="designer" role="group" aria-label="Lead learning designers">
       <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
@@ -332,6 +333,37 @@
           <span class="chip-name">Zac Vandersman</span>
         </button>
     </div>
+    <div class="chips people-chips" data-people-group="media" hidden role="group" aria-label="Media production">
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="chip chip-person" data-filter="media:aaron-honson" aria-pressed="false">
+          <img src="/uoa-online/images/people/aaron-honson.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Aaron Honson</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="media:dave-johnston" aria-pressed="false">
+          <img src="/uoa-online/images/people/dave-johnston.jpg" alt="" loading="lazy">
+          <span class="chip-name">Dave Johnston</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="media:georgia-forrest" aria-pressed="false">
+          <img src="/uoa-online/images/people/georgia-forrest.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Georgia Forrest</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="media:hui-mu" aria-pressed="false">
+          <img src="/uoa-online/images/people/hui-mu.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Hui Mu</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="media:james-donovan" aria-pressed="false">
+          <img src="/uoa-online/images/people/james-donovan.jpeg" alt="" loading="lazy">
+          <span class="chip-name">James Donovan</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="media:michael-brockhouse" aria-pressed="false">
+          <img src="/uoa-online/images/people/michael-brockhouse.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Michael Brockhouse</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="media:zane-roach" aria-pressed="false">
+          <img src="/uoa-online/images/people/zane-roach.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Zane Roach</span>
+        </button>
+    </div>
   </div>
 
   <p class="filter-status" id="filterStatus" aria-live="polite"></figure>
@@ -548,7 +580,7 @@
         data-designers="rich-bartlett"
         data-authors="andrew-gardner brianna-morello camille-schubert"
         data-developers="zac-vandersman"
-        data-media=""
+        data-media="aaron-honson michael-brockhouse georgia-forrest hui-mu zane-roach dave-johnston james-donovan"
         style="background: url('../images/banners/optimized/health-economics-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/health-economics/">
@@ -576,7 +608,7 @@
         data-designers="valerie-hughes"
         data-authors="nigel-barker"
         data-developers="jack-eames"
-        data-media=""
+        data-media="aaron-honson michael-brockhouse georgia-forrest hui-mu dave-johnston james-donovan"
         style="background: url('../images/banners/optimized/building-and-managing-brands-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/building-and-managing-brands/">
@@ -618,7 +650,7 @@
         data-designers="simon-nagy"
         data-authors="vutha-hing"
         data-developers="zac-vandersman"
-        data-media=""
+        data-media="dave-johnston james-donovan zane-roach"
         style="background: url('../images/banners/optimized/international-trade-negotiations-and-agreements-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/international-trade-negotiations-and-agreements/">
@@ -646,7 +678,7 @@
         data-designers="danielle-lemieux"
         data-authors="andrew-gardner brianna-morello caroline-laurence"
         data-developers="jack-eames"
-        data-media=""
+        data-media="aaron-honson michael-brockhouse georgia-forrest hui-mu dave-johnston james-donovan"
         style="background: url('../images/banners/optimized/health-care-systems-structure-policy-and-people-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/health-care-systems-structure-policy-and-people/">
@@ -688,7 +720,7 @@
         data-designers="rich-bartlett"
         data-authors="david-pender"
         data-developers="jack-eames"
-        data-media=""
+        data-media="aaron-honson michael-brockhouse georgia-forrest hui-mu dave-johnston james-donovan"
         style="background: url('../images/banners/optimized/systems-thinking-for-a-complex-world-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/systems-thinking-for-a-complex-world/">
@@ -702,7 +734,7 @@
         data-designers="rosemarie-fonseka"
         data-authors="andrew-gardner brianna-morello athar-qureshi"
         data-developers="dalestair-kidd"
-        data-media=""
+        data-media="aaron-honson michael-brockhouse georgia-forrest hui-mu dave-johnston james-donovan"
         style="background: url('../images/banners/optimized/doing-business-in-health-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/doing-business-in-health/">
@@ -716,7 +748,7 @@
         data-designers="simon-nagy"
         data-authors="andrew-gardner carmel-williams scott-hanson-easey"
         data-developers="dalestair-kidd viviana-zuluaga"
-        data-media=""
+        data-media="aaron-honson michael-brockhouse georgia-forrest hui-mu dave-johnston james-donovan"
         style="background: url('../images/banners/optimized/health-promotions-iii-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/health-promotions-iii/">
@@ -730,7 +762,7 @@
         data-designers="kat-alchin"
         data-authors="chanaka-wijewardena"
         data-developers="alexis-milligan"
-        data-media=""
+        data-media="aaron-honson michael-brockhouse georgia-forrest hui-mu dave-johnston james-donovan"
         style="background: url('../images/banners/optimized/internationalisation-of-smes-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/internationalisation-of-smes/">
@@ -744,7 +776,7 @@
         data-designers="danielle-lemieux"
         data-authors="andrew-gardner shona-crabb david-tamblyn camille-schubert caroline-laurence"
         data-developers="viviana-zuluaga"
-        data-media=""
+        data-media="aaron-honson michael-brockhouse georgia-forrest hui-mu dave-johnston james-donovan"
         style="background: url('../images/banners/optimized/knowing-what-works-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/knowing-what-works/">
@@ -758,7 +790,7 @@
         data-designers="jonno-klynsmith"
         data-authors="wenjie-li"
         data-developers="jack-eames"
-        data-media=""
+        data-media="aaron-honson michael-brockhouse georgia-forrest hui-mu dave-johnston james-donovan"
         style="background: url('../images/banners/optimized/marketing-communications-in-a-digital-world-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/marketing-communications-in-a-digital-world/">
@@ -772,7 +804,7 @@
         data-designers="rich-bartlett"
         data-authors="devendra-kumaria"
         data-developers="zac-vandersman"
-        data-media=""
+        data-media="aaron-honson michael-brockhouse georgia-forrest hui-mu dave-johnston james-donovan"
         style="background: url('../images/banners/optimized/strategic-management-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/strategic-management/">
@@ -786,7 +818,7 @@
         data-designers="rich-bartlett"
         data-authors="hussain-rammal"
         data-developers="zac-vandersman"
-        data-media=""
+        data-media="aaron-honson michael-brockhouse georgia-forrest hui-mu dave-johnston james-donovan"
         style="background: url('../images/banners/optimized/corporate-responsibility-for-global-business-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/corporate-responsibility-for-global-business/">
@@ -800,7 +832,7 @@
         data-designers="danielle-lemieux"
         data-authors="andrew-gardner brianna-morello tracy-merlin drew-carter camille-schubert"
         data-developers="zac-vandersman"
-        data-media=""
+        data-media="aaron-honson michael-brockhouse georgia-forrest hui-mu dave-johnston james-donovan"
         style="background: url('../images/banners/optimized/health-technology-assessment-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/health-technology-assessment/">
@@ -814,7 +846,7 @@
         data-designers="rosemarie-fonseka"
         data-authors="andrew-gardner brianna-morello athar-qureshi"
         data-developers="jack-eames"
-        data-media=""
+        data-media="aaron-honson michael-brockhouse georgia-forrest hui-mu dave-johnston james-donovan"
         style="background: url('../images/banners/optimized/management-challenges-in-health-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/management-challenges-in-health/">
@@ -842,7 +874,7 @@
         data-designers="jonno-klynsmith"
         data-authors="manjula-dissanayake sabina-zeynalova andrew-gardner"
         data-developers="jack-eames"
-        data-media=""
+        data-media="aaron-honson michael-brockhouse georgia-forrest hui-mu dave-johnston james-donovan"
         style="background: url('../images/banners/optimized/echallenge-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/echallenge/">
