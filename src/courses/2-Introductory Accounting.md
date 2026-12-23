@@ -73,6 +73,11 @@ Media:
     Type: YOUTUBE
     Link: lAvUTQapi2w
     Description: "A worked example of the application of the accounting equation and the impact of different types of transactions on the balance sheet and income statement."
+  - Name: "What is the purpose of accounting?"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291716302721780689/embed
+    Description: "A one-question check at the start of the course on the purpose of accounting: to provide information that helps users make decisions.\n\nIt sets up the decision-making focus that runs through the course."
+    Location: https://myuni.adelaide.edu.au/courses/76550/pages/lesson-1-dot-1-1-how-can-i-use-accounting-information
 Snapshot:
   - Name: "Lesson 5.2: How can income statement and balance sheet transactions be captured using accounting equation techniques?"
     Link: 052_Page_module_5_accounting_equation_techniques_lesson_5_2_how_can_income_statement_and_balance_sheet_transa.png

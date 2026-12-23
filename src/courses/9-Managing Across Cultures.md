@@ -85,6 +85,26 @@ Media:
     Link: CfW38PbbyY8
     Description: "Sanjeev Abeynayake recalls a sales meeting in Turkey where the CEO stopped to ask whether his coffee had enough sugar, and the cultural meaning he only learned afterwards.\n\nThe story is one of a series of short anecdotes the course uses to open each module."
     Location: https://myuni.adelaide.edu.au/courses/88423/pages/lesson-4-dot-1-what-is-cross-cultural-communication
+  - Name: "The iceberg model of culture"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292004995103822559/embed
+    Description: "Students sort aspects of culture, such as food, dress and language, or values, beliefs and worldview, into the visible and hidden parts of an iceberg.\n\nThe activity makes the course's central idea concrete: most of what shapes behaviour sits below the surface."
+    Location: https://myuni.adelaide.edu.au/courses/88423/pages/lesson-2-dot-1-what-is-culture
+  - Name: "Hofstede's dimensions"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292029180894318059/embed
+    Description: "A quiz in which students read short workplace scenarios and identify which of Hofstede's cultural dimensions each one shows.\n\nApplying the dimensions to situations, rather than recalling definitions, checks that students can use the framework."
+    Location: https://myuni.adelaide.edu.au/courses/88423/pages/lesson-2-dot-3-theorist-number-1-hofstede
+  - Name: "Trompenaars' dimensions"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292029186779884869/embed
+    Description: "Scenario questions on Trompenaars' dimensions, with feedback explaining why each answer fits, for example why a particularist culture lets relationships shape the rules.\n\nThe detailed feedback teaches as much as the questions test."
+    Location: https://myuni.adelaide.edu.au/courses/88423/pages/lesson-2-dot-4-theorist-number-2-trompenaars
+  - Name: "High and low context cultures"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292029214312696519/embed
+    Description: "Students drag cultural types from Hofstede and Trompenaars, such as collectivist, particularistic or emotional cultures, onto a scale from low to high context.\n\nIt connects Hall's theory to the two frameworks studied before it, so the models are seen together."
+    Location: https://myuni.adelaide.edu.au/courses/88423/pages/lesson-2-dot-5-theorist-number-3-hall
 Snapshot:
   - Name: What is culture?
     Link: 023_Page_module_2_comparing_cultures_lesson_2_1_what_is_culture_.png

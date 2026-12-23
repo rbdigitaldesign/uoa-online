@@ -112,6 +112,26 @@ Media:
     Description: Nigel Barker explains the four stages of the brand value chain, and how the model can be used to create brand equity.
     Location: >-
       https://myuni.adelaide.edu.au/courses/86262/pages/lesson-2-dot-5-how-does-branding-create-value-for-the-business?module_item_id=3062200
+  - Name: "Customer-based brand equity"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291926229306488689/embed
+    Description: "A guided reflection in which students work through each level of the customer-based brand equity model, from salience to resonance, for a brand they love, then export their answers.\n\nUsing students' own favourite brand makes an abstract model personal and memorable."
+    Location: https://myuni.adelaide.edu.au/courses/86262/pages/lesson-2-dot-1-what-are-the-components-of-customer-based-brand-equity
+  - Name: "McDonald's brand associations"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291926239644757879/embed
+    Description: "Students build their own list of associations for McDonald's, choosing from words such as convenient, global, cheap or unhealthy.\n\nIt shows that a brand's image is made of many associations, positive and negative, held by customers."
+    Location: https://myuni.adelaide.edu.au/courses/86262/pages/lesson-2-dot-3-why-is-brand-image-important
+  - Name: "Satisfaction"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291934072637958929/embed
+    Description: "An interactive video on customer satisfaction, with questions along the way and a link to a real campaign to explore.\n\nThe pause points ask students to apply the idea before moving on."
+    Location: https://myuni.adelaide.edu.au/courses/86262/pages/lesson-5-dot-2-what-constitutes-a-good-product-strategy-in-branding
+  - Name: "Brand architecture quiz"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291928134340740239/embed
+    Description: "A quiz in which students classify real brand portfolios as a branded house, a house of brands or sub-branding.\n\nRecognising the strategies in familiar companies checks that students can apply the terms."
+    Location: https://myuni.adelaide.edu.au/courses/86262/pages/lesson-9-dot-1-why-do-you-need-a-brand-architecture-strategy
 Snapshot:
   - Name: 'Lesson 5.1: Why is integrated marketing important?'
     Link: 056_Page_module_5_integrated_marketing_to_create_brand_equity_lesson_5_1_why_is_integrated_marketing_importan.png

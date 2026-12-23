@@ -101,6 +101,11 @@ Media:
       global trade. Demonstrates some of the precise illustrative work done by
       the media team.
     Location: https://myuni.adelaide.edu.au/courses/80193/pages/lesson-1-dot-2-a-brief-history-of-global-trade
+  - Name: "History of the Incoterms rules"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291829448402174369/embed
+    Description: "An interactive timeline of the Incoterms rules, from the International Chamber of Commerce's first studies of trade terms to each new edition.\n\nSeeing why each edition changed helps students understand why the rules matter in contracts today."
+    Location: https://myuni.adelaide.edu.au/courses/80193/pages/lesson-8-dot-1-what-are-incoterms
 Snapshot:
   - Name: "The Big Mac Index "
     Link: https://adelaideuniversity.box.com/s/y83hjdph33v2jvtuaoqh1rc0f16txl1e

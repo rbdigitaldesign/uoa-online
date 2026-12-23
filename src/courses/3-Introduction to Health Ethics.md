@@ -72,6 +72,27 @@ Jobs:
   - Learning Experience
   - Assessment Details
   - Snapshots Missing
+Media:
+  - Name: "Identify morally relevant factors"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291812234996586579/embed
+    Description: "Dialogue cards that reveal the morally relevant factors in the lifeboat case, such as the number of lives saved, the Captain's choices and whether lots could have been drawn.\n\nStudents first list factors themselves, then turn the cards to compare their thinking."
+    Location: https://myuni.adelaide.edu.au/courses/80191/pages/lesson-1-dot-6-how-can-we-resolve-the-different-theories
+  - Name: "Moral judgements"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291812239212856129/embed
+    Description: "Students drag moral judgement words, such as character, obligations and consequences, to the factors from the lifeboat case that best match them.\n\nIt shows how each ethical theory focuses on a different kind of factor."
+    Location: https://myuni.adelaide.edu.au/courses/80191/pages/lesson-1-dot-6-how-can-we-resolve-the-different-theories
+  - Name: "Relationships reflection prompt"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291812179423897959/embed
+    Description: "A short reflection tool in which students respond to the paternalistic, consumerist and partnership models of the therapeutic relationship.\n\nReflecting on each model prepares students to compare them in the lessons that follow."
+    Location: https://myuni.adelaide.edu.au/courses/80191/pages/lesson-3-dot-3-what-are-the-three-models-of-the-therapeutic-relationship
+  - Name: "Models of relationship"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291812158702715189/embed
+    Description: "Students place the mutually passive, consumerist, partnership and paternalistic models on a grid of low and high patient and clinician control.\n\nSeeing the four models on one grid makes the differences between them clear."
+    Location: https://myuni.adelaide.edu.au/courses/80191/pages/lesson-3-dot-6-the-partnership-relationship-model
 Snapshot:
   - Name: Welcome to Introduction to Health Ethics
     Link: 006_Page_orientation_welcome_to_introduction_to_health_ethics.png

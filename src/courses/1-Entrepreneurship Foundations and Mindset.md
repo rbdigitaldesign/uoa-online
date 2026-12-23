@@ -98,6 +98,11 @@ Media:
     Type: YOUTUBE
     Link: n8t5llT0BEg
     Description: "A short video on what an entrepreneurial mindset is.\n\nWhy it matters: it introduces the central idea of the course, which students then compare with their own ways of thinking."
+  - Name: "Opportunity assessment questions"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291532261321882889/embed
+    Description: "A set of questions on what an entrepreneurial opportunity is and how it is identified and validated.\n\nImmediate feedback on each answer helps students check their understanding before applying an assessment process to their own idea."
+    Location: https://myuni.adelaide.edu.au/courses/69867/pages/lesson-5-dot-1-is-there-an-assessment-process-that-i-can-apply-to-evaluate-an-opportunity
 Snapshot:
   - Name: "Lesson 4.1: What drives people to become entrepreneurs?"
     Link: 022_Page_module_1_the_foundational_elements_to_establishing_an_entrepreneurial_mindset_lesson_4_1_what_drives.png

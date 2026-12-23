@@ -122,6 +122,26 @@ Media:
     Link: qWY-LUvbKUo
     Description: "An animated explainer of how Australia's mixed model combines public funding through Medicare and the PBS with private insurance and out-of-pocket costs.\n\nOne short animation makes a complex funding system easy to follow."
     Location: https://myuni.adelaide.edu.au/courses/90115/pages/lesson-5-dot-1-how-are-healthcare-systems-financed
+  - Name: "Outline of a healthcare system"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292088701116630039/embed
+    Description: "An image hotspot diagram of a healthcare system. Students open each part, from the socio-political environment and workforce to capital, supplies, research and health services, to see what it includes.\n\nBuilding the whole system on one screen gives students a map they return to throughout the course."
+    Location: https://myuni.adelaide.edu.au/courses/90115/pages/lesson-1-dot-1-how-do-healthcare-systems-work
+  - Name: "The six main eras of health insurance policy in Australia"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292157827204973629/embed
+    Description: "A drag and drop timeline in which students place each era of health insurance policy, from Medibank under the Whitlam Government to the restoration of Medicare, in order.\n\nOrdering the eras helps students see how today's private health insurance system came about."
+    Location: https://myuni.adelaide.edu.au/courses/90115/pages/lesson-6-dot-5-how-does-the-private-health-insurance-system-work-in-australia
+  - Name: "Leadership style review"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292167311011449449/embed
+    Description: "Students match leadership styles to employees at different stages, from new staff who need direction to fully empowered team members.\n\nApplying the styles to workplace examples turns a leadership model into a practical decision."
+    Location: https://myuni.adelaide.edu.au/courses/90115/pages/lesson-8-dot-3-what-does-healthcare-leadership-look-like
+  - Name: "Workplace intervention planner"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292169735587861659/embed
+    Description: "A guided planning tool in which students outline a workplace intervention: its purpose, the people involved, timing, goals and the process and impact measures they would use.\n\nWorking through each prompt models how planning is done in the healthcare sector, and students can export their plan."
+    Location: https://myuni.adelaide.edu.au/courses/90115/pages/lesson-11-dot-1-how-is-planning-conducted-in-the-healthcare-sector
 Snapshot:
   - Name: "Lesson 2.1: How has the healthcare system evolved in Australia?"
     Link: 023_Page_module_2_healthcare_system_design_lesson_2_1_how_has_the_healthcare_system_evolved_in_australia_.png

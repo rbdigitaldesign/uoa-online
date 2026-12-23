@@ -127,6 +127,11 @@ Media:
     Link: yKlT1PmfFQE
     Description: "Dr Andrew Gardner explains the National Health Reform Agreement, which sets out how the Australian Government and the states and territories share responsibility for public hospital services.\n\nThe video leads straight into an activity where learners pick out the responsibilities, funding arrangements and reforms in the Agreement."
     Location: https://myuni.adelaide.edu.au/courses/88448/pages/lesson-1-dot-4-how-are-health-care-systems-governed
+  - Name: "Modules 1 to 3 knowledge check"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292011068003261709/embed
+    Description: "A self-check quiz covering the first three modules, including identifying health system models such as the Beveridge, Bismarck and national health insurance models.\n\nIt gives students a chance to consolidate before moving on."
+    Location: https://myuni.adelaide.edu.au/courses/88448/pages/lesson-3-dot-6-knowledge-check
 Snapshot:
   - Name: 'Welcome to Health Care Systems: Structure, Policy and People'
     Link: 006_Page_orientation_welcome_to_health_care_systems_structure_policy_and_people.png

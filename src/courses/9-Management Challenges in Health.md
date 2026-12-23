@@ -122,6 +122,16 @@ Media:
     Link: P3FCGj-i5ZA
     Description: "Dr Andrew Gardner explains how people, processes and technology shape each other in a technology-intensive industry such as health care.\n\nIt supports the lesson on the three key elements of knowledge management."
     Location: https://myuni.adelaide.edu.au/courses/96767/pages/lesson-11-dot-1-what-are-the-three-key-elements-of-knowledge-management
+  - Name: "The building blocks of healthcare systems"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292331633418005039/embed
+    Description: "An image hotspot diagram of the building blocks of a healthcare system, from leadership and governance to health financing, with a short explanation of each.\n\nThe same diagram is reused in Modules 1 and 7, giving students a consistent reference point."
+    Location: https://myuni.adelaide.edu.au/courses/96767/pages/lesson-1-dot-1-what-are-the-fundamental-building-blocks-of-healthcare-systems
+  - Name: "VUCA examples"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292331463414331069/embed
+    Description: "Students add their own examples of volatility, uncertainty, complexity and ambiguity in the healthcare system.\n\nAsking for students' own examples connects the VUCA model to the settings they work in."
+    Location: https://myuni.adelaide.edu.au/courses/96767/pages/lesson-2-dot-3-how-do-internal-and-external-conditions-affect-the-healthcare-system
 Snapshot:
   - Name: "Lesson 1.1: What are the fundamental building blocks of healthcare systems?"
     Link: 022_Page_module_1_the_healthcare_landscape_lesson_1_1_what_are_the_fundamental_building_blocks_of_healthcare_.png

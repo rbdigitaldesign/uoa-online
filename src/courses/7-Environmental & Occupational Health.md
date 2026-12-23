@@ -109,6 +109,21 @@ Media:
       Bacteria/Viruses, Radiation, and Biomechanical.
     Location: >-
       https://myuni.adelaide.edu.au/courses/89525/pages/lesson-2-dot-1-how-do-we-identify-risks-in-the-workplace?module_item_id=3200261
+  - Name: "The health hazard management framework"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292030707601663649/embed
+    Description: "An image hotspot diagram of the framework's stages, anticipation, recognition, evaluation and control, with a short explanation of each.\n\nIt sets out the process that later modules apply to physical, chemical and biological hazards."
+    Location: https://myuni.adelaide.edu.au/courses/89525/pages/lesson-2-dot-2-what-is-the-health-hazard-management-framework
+  - Name: "Noise risk assessment: sound waves"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291142471033736599/embed
+    Description: "An interactive video on how sound waves behave, with questions that pause the video to check understanding.\n\nEmbedding questions in the video keeps students actively working through a technical topic."
+    Location: https://myuni.adelaide.edu.au/courses/89525/pages/lesson-5-dot-3-noise
+  - Name: "Match the disease to the agent"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1292043720534291329/embed
+    Description: "A drag the words activity in which students match diseases to the agents that cause them.\n\nA quick self-check before students move on to how infection spreads."
+    Location: https://myuni.adelaide.edu.au/courses/89525/pages/lesson-10-dot-4-how-does-infection-spread
 Snapshot:
   - Name: 'Lesson 1.2: What causes disease?'
     Link: 016_Page_module_1_introduction_to_occupational_health_lesson_1_2_what_causes_disease_.png

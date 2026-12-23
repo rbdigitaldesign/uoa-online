@@ -109,6 +109,11 @@ Media:
     Link: 4B6m9TDlCmE
     Description: "An explainer on where workplace conflict comes from, how it can surface quietly through falling productivity, absenteeism or turnover, and what well-managed conflict can offer.\n\nIt opens the module on conflict and gives learners a shared starting point for the cases that follow."
     Location: https://myuni.adelaide.edu.au/courses/86261/pages/lesson-3-dot-1-what-happens-when-conflict-occurs-in-the-workplace
+  - Name: "The development of HRM in Australia"
+    Type: H5P
+    Link: https://adelaide.h5p.com/content/1291919215069326659/embed
+    Description: "An interactive timeline tracing human resource management in Australia through its stages, from personnel administration in the early 1900s to strategic HRM.\n\nThe timeline gives students the historical context for the course's focus on strategic HRM."
+    Location: https://myuni.adelaide.edu.au/courses/86261/pages/lesson-1-dot-1-what-is-strategic-human-resource-management-or-shrm
 Snapshot:
   - Name: Welcome to Human Resource Management
     Link: 006_Page_orientation_welcome_to_human_resource_management.png
