@@ -3229,8 +3229,10 @@ main .learning-resources .resource-description[data-clamp] {
       -webkit-backdrop-filter: none;
       backdrop-filter: none;
    }
-   a, .tile-cycle { position: relative; z-index: 1; }
-   .tile-cycle { position: absolute; }
+   /* the link covers the whole tile (photo included); the title panel sits above the wash */
+   a { position: static; }
+   a::after { z-index: 2; }
+   h3 { position: relative; z-index: 1; }
 }
 
 /* Course tiles: the cycle sits quietly in the title panel instead of a badge on the photo */
