@@ -12,7 +12,7 @@
         <meta property="og:image" content="https://rbdigitaldesign.github.io/uoa-online/images/people/rich-bartlett.jpg">
         <meta name="twitter:card" content="summary">
         <script>try{if(/[?&]view=portfolio\b/.test(location.search))document.documentElement.classList.add('pf-focus')}catch(e){}</script>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798028589071" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798028985962" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -777,16 +777,17 @@ https://rbdigitaldesign.github.io/uoa-online/people/rich-bartlett/?view=portfoli
   }
 
   /* Once the whole pod is found: who the Orca Pod were, and a few facts about orcas */
+  /* The card's markup sits after this script, so its close handlers are attached the first time it opens */
   function podStory() {
     var d = document.getElementById('orcaStory');
     if (!d || !d.showModal) return;
+    if (!d.dataset.ready) {
+      d.dataset.ready = '1';
+      d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+      var closeBtn = d.querySelector('.orca-story-close');
+      if (closeBtn) closeBtn.addEventListener('click', function () { d.close(); });
+    }
     if (!d.open) d.showModal();
-  }
-  var storyDlg = document.getElementById('orcaStory');
-  if (storyDlg) {
-    storyDlg.addEventListener('click', function (e) { if (e.target === storyDlg) storyDlg.close(); });
-    var closeBtn = storyDlg.querySelector('.orca-story-close');
-    if (closeBtn) closeBtn.addEventListener('click', function () { storyDlg.close(); });
   }
 
   egg.addEventListener('click', function (ev) {
