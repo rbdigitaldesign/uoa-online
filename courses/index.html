@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Courses</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798025451967" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798025718338" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -64,11 +64,14 @@
       <button type="button" class="chip chip-cycle" data-filter="cycle:8" aria-pressed="false" aria-label="Cycle 8">8</button>
       <button type="button" class="chip chip-cycle" data-filter="cycle:9" aria-pressed="false" aria-label="Cycle 9">9</button>
     </div>
-  </div>
-
-  <div class="filter-group" role="group" aria-labelledby="filter-designers">
-    <h3 id="filter-designers">Lead learning designers</h3>
-    <div class="chips designer-chips">
+  </div><div class="filter-group filter-people">
+    <h3 id="filter-designers">People</h3>
+    <div class="role-toggle" role="group" aria-label="Choose who to filter by">
+      <button type="button" class="role-tab" data-role="designer" aria-pressed="true">Lead learning designers</button>
+      <button type="button" class="role-tab" data-role="author" aria-pressed="false">Course authors</button>
+      <button type="button" class="role-tab" data-role="developer" aria-pressed="false">Digital education developers</button>
+    </div>
+    <div class="chips people-chips" data-people-group="designer" role="group" aria-label="Lead learning designers">
       <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
         <button type="button" class="chip chip-person" data-filter="designer:alexis-milligan" aria-pressed="false">
           <img src="/uoa-online/images/people/alexis-milligan.jpeg" alt="" loading="lazy">
@@ -111,6 +114,224 @@
           <span class="chip-name">Valerie Hughes</span>
         </button>
     </div>
+    <div class="chips people-chips" data-people-group="author" hidden role="group" aria-label="Course authors">
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="chip chip-person" data-filter="author:andrew-gardner" aria-pressed="false">
+          <img src="/uoa-online/images/people/andrew-gardner.jpg" alt="" loading="lazy">
+          <span class="chip-name">Andrew Gardner</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:ankit-agarwal" aria-pressed="false">
+          <img src="/uoa-online/images/people/ankit-agarwal.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Ankit Agarwal</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:anton-jordaan" aria-pressed="false">
+          <img src="/uoa-online/images/people/anton-jordaan.jpg" alt="" loading="lazy">
+          <span class="chip-name">Anton Jordaan</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:athar-qureshi" aria-pressed="false">
+          <img src="/uoa-online/images/people/athar-qureshi.png" alt="" loading="lazy">
+          <span class="chip-name">Athar Qureshi</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:brianna-morello" aria-pressed="false">
+          <img src="/uoa-online/images/people/brianna-morello.jpg" alt="" loading="lazy">
+          <span class="chip-name">Brianna Morello</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:bryan-macdonald" aria-pressed="false">
+          <img src="/uoa-online/images/people/bryan-macdonald.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Bryan Macdonald</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:camille-schubert" aria-pressed="false">
+          <img src="/uoa-online/images/people/camille-schubert.jpg" alt="" loading="lazy">
+          <span class="chip-name">Camille Schubert</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:carmel-williams" aria-pressed="false">
+          <img src="/uoa-online/images/people/carmel-williams.jpg" alt="" loading="lazy">
+          <span class="chip-name">Carmel Williams</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:caroline-laurence" aria-pressed="false">
+          <img src="/uoa-online/images/people/caroline-laurence.jpg" alt="" loading="lazy">
+          <span class="chip-name">Caroline Laurence</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:catherine-chittleborough" aria-pressed="false">
+          <img src="/uoa-online/images/people/catherine-chittleborough.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Catherine Chittleborough</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:chanaka-wijewardena" aria-pressed="false">
+          <img src="/uoa-online/images/people/chanaka-wijewardena.jpg" alt="" loading="lazy">
+          <span class="chip-name">Chanaka Wijewardena</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:chris-graves" aria-pressed="false">
+          <img src="/uoa-online/images/people/chris-graves.jpg" alt="" loading="lazy">
+          <span class="chip-name">Chris Graves</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:david-pender" aria-pressed="false">
+          <img src="/uoa-online/images/people/david-pender.jpg" alt="" loading="lazy">
+          <span class="chip-name">David Pender</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:david-tamblyn" aria-pressed="false">
+          <img src="/uoa-online/images/people/david-tamblyn.jpg" alt="" loading="lazy">
+          <span class="chip-name">David Tamblyn</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:devendra-kumaria" aria-pressed="false">
+          <img src="/uoa-online/images/people/devendra-kumaria.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Devendra Kumaria</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:diana-shah" aria-pressed="false">
+          <img src="/uoa-online/images/people/diana-shah.png" alt="" loading="lazy">
+          <span class="chip-name">Diana Shah</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:drew-carter" aria-pressed="false">
+          <img src="/uoa-online/images/people/drew-carter.jpg" alt="" loading="lazy">
+          <span class="chip-name">Drew Carter</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:dylan-coleman" aria-pressed="false">
+          <img src="/uoa-online/images/people/dylan-coleman.jpg" alt="" loading="lazy">
+          <span class="chip-name">Dylan Coleman</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:emma-muhlack" aria-pressed="false">
+          <img src="/uoa-online/images/people/emma-muhlack.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Emma Muhlack</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:florian-ploeckl" aria-pressed="false">
+          <img src="/uoa-online/images/people/florian-ploeckl.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Florian Ploeckl</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:hussain-rammal" aria-pressed="false">
+          <img src="/uoa-online/images/people/hussain-rammal.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Hussain Rammal</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:janin-hentzen" aria-pressed="false">
+          <img src="/uoa-online/images/people/janin-hentzen.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Janin Hentzen</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:kym-chappell" aria-pressed="false">
+          <img src="/uoa-online/images/people/kym-chappell.jpg" alt="" loading="lazy">
+          <span class="chip-name">Kym Chappell</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:leonid-turczynowicz" aria-pressed="false">
+          <img src="/uoa-online/images/people/leonid-turczynowicz.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Leonid Turczynowicz</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:manjula-dissanayake" aria-pressed="false">
+          <img src="/uoa-online/images/people/manjula-dissanayake.jpg" alt="" loading="lazy">
+          <span class="chip-name">Manjula Dissanayake</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:margaret-scrimgeour" aria-pressed="false">
+          <img src="/uoa-online/images/people/margaret-scrimgeour.jpg" alt="" loading="lazy">
+          <span class="chip-name">Margaret Scrimgeour</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:mark-giancaspro" aria-pressed="false">
+          <img src="/uoa-online/images/people/mark-giancaspro.png" alt="" loading="lazy">
+          <span class="chip-name">Mark Giancaspro</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:max-smith" aria-pressed="false">
+          <img src="/uoa-online/images/people/max-smith.jpg" alt="" loading="lazy">
+          <span class="chip-name">Max Smith</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:mercy-oloo" aria-pressed="false">
+          <img src="/uoa-online/images/people/mercy-oloo.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Mercy Oloo</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:nadezhda-v-baryshnikova" aria-pressed="false">
+          <img src="/uoa-online/images/people/nadezhda-v-baryshnikova.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Nadezhda V. Baryshnikova</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:nathan-gray" aria-pressed="false">
+          <img src="/uoa-online/images/people/nathan-gray.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Nathan Gray</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:nigel-barker" aria-pressed="false">
+          <img src="/uoa-online/images/people/nigel-barker.jpg" alt="" loading="lazy">
+          <span class="chip-name">Nigel Barker</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:rea-bachtis" aria-pressed="false">
+          <img src="/uoa-online/images/people/rea-bachtis.png" alt="" loading="lazy">
+          <span class="chip-name">Rea Bachtis</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:rebecca-dolan" aria-pressed="false">
+          <img src="/uoa-online/images/people/rebecca-dolan.png" alt="" loading="lazy">
+          <span class="chip-name">Rebecca Dolan</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:sabina-zeynalova" aria-pressed="false">
+          <img src="/uoa-online/images/people/sabina-zeynalova.jpg" alt="" loading="lazy">
+          <span class="chip-name">Sabina Zeynalova</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:sanjeev-abeynayake" aria-pressed="false">
+          <img src="/uoa-online/images/people/sanjeev-abeynayake.webp" alt="" loading="lazy">
+          <span class="chip-name">Sanjeev Abeynayake</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:scott-hanson-easey" aria-pressed="false">
+          <img src="/uoa-online/images/people/scott-hanson-easey.jpg" alt="" loading="lazy">
+          <span class="chip-name">Scott Hanson-Easey</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:sharyn-gaskin" aria-pressed="false">
+          <img src="/uoa-online/images/people/sharyn-gaskin.jpg" alt="" loading="lazy">
+          <span class="chip-name">Sharyn Gaskin</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:shona-crabb" aria-pressed="false">
+          <img src="/uoa-online/images/people/shona-crabb.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Shona Crabb</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:stella-bachtis" aria-pressed="false">
+          <img src="/uoa-online/images/people/stella-bachtis.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Stella Bachtis</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:sylvia-villios" aria-pressed="false">
+          <img src="/uoa-online/images/people/sylvia-villios.png" alt="" loading="lazy">
+          <span class="chip-name">Sylvia Villios</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:tiffany-de-sousa-machado" aria-pressed="false">
+          <img src="/uoa-online/images/people/tiffany-de-sousa-machado.jpg" alt="" loading="lazy">
+          <span class="chip-name">Tiffany de Sousa Machado</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:tracy-merlin" aria-pressed="false">
+          <img src="/uoa-online/images/people/tracy-merlin.jpg" alt="" loading="lazy">
+          <span class="chip-name">Tracy Merlin</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:virginie-masson" aria-pressed="false">
+          <img src="/uoa-online/images/people/virginie-masson.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Virginie Masson</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:vutha-hing" aria-pressed="false">
+          <img src="/uoa-online/images/people/vutha-hing.png" alt="" loading="lazy">
+          <span class="chip-name">Vutha Hing</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:wayne-hobbs" aria-pressed="false">
+          <img src="/uoa-online/images/people/wayne-hobbs.jpg" alt="" loading="lazy">
+          <span class="chip-name">Wayne Hobbs</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:wei-li" aria-pressed="false">
+          <img src="/uoa-online/images/people/wei-li.jpg" alt="" loading="lazy">
+          <span class="chip-name">Wei Li</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="author:wenjie-li" aria-pressed="false">
+          <img src="/uoa-online/images/people/wenjie-li.jpg" alt="" loading="lazy">
+          <span class="chip-name">Wenjie Li</span>
+        </button>
+    </div>
+    <div class="chips people-chips" data-people-group="developer" hidden role="group" aria-label="Digital education developers">
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="chip chip-person" data-filter="developer:alexis-milligan" aria-pressed="false">
+          <img src="/uoa-online/images/people/alexis-milligan.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Alexis Milligan</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="developer:dalestair-kidd" aria-pressed="false">
+          <img src="/uoa-online/images/people/dalestair-kidd.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Dalestair Kidd</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="developer:jack-eames" aria-pressed="false">
+          <img src="/uoa-online/images/people/jack-eames.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Jack Eames</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="developer:viviana-zuluaga" aria-pressed="false">
+          <img src="/uoa-online/images/people/viviana-zuluaga.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Viviana Zuluaga</span>
+        </button>
+        <button type="button" class="chip chip-person" data-filter="developer:zac-vandersman" aria-pressed="false">
+          <img src="/uoa-online/images/people/zac-vandersman.jpeg" alt="" loading="lazy">
+          <span class="chip-name">Zac Vandersman</span>
+        </button>
+    </div>
   </div>
 
   <p class="filter-status" id="filterStatus" aria-live="polite"></figure>
@@ -143,420 +364,455 @@
         data-programs="IB"
         data-cycle="1"
         data-designers="andrew-beatton"
+        data-authors="chris-graves mark-giancaspro sylvia-villios rebecca-dolan"
+        data-developers=""
         style="background: url('../images/banners/optimized/business-lifecycles-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/business-lifecycles/">
-          <h3>Business Lifecycles</h3>
+          <h3>Business Lifecycles<span class="tile-cycle">Cycle 1</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 1</span>
    </li>
     <li
         class="filterDiv show program-ib program-hsm "
         data-programs="IB HSM"
         data-cycle="1"
         data-designers="sash-kertes"
+        data-authors="mercy-oloo stella-bachtis"
+        data-developers=""
         style="background: url('../images/banners/optimized/entrepreneurship-foundations-and-mindset-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/entrepreneurship-foundations-and-mindset/">
-          <h3>Entrepreneurship Foundations and Mindset </h3>
+          <h3>Entrepreneurship Foundations and Mindset <span class="tile-cycle">Cycle 1</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 1</span>
    </li>
     <li
         class="filterDiv show program-ib program-hsm "
         data-programs="IB HSM"
         data-cycle="1"
         data-designers="rich-bartlett"
+        data-authors="ankit-agarwal janin-hentzen"
+        data-developers=""
         style="background: url('../images/banners/optimized/managing-organisations-and-people-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/managing-organisations-and-people/">
-          <h3>Managing Organisations and People</h3>
+          <h3>Managing Organisations and People<span class="tile-cycle">Cycle 1</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 1</span>
    </li>
     <li
         class="filterDiv show program-ib program-hsm "
         data-programs="IB HSM"
         data-cycle="1"
         data-designers="rich-bartlett"
+        data-authors="tiffany-de-sousa-machado stella-bachtis rea-bachtis"
+        data-developers=""
         style="background: url('../images/banners/optimized/personal-professional-development-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/personal-professional-development/">
-          <h3>Personal Professional Development</h3>
+          <h3>Personal Professional Development<span class="tile-cycle">Cycle 1</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 1</span>
    </li>
     <li
         class="filterDiv show program-hsm "
         data-programs="HSM"
         data-cycle="2"
         data-designers="andrew-beatton"
+        data-authors="andrew-gardner brianna-morello catherine-chittleborough emma-muhlack dylan-coleman margaret-scrimgeour shona-crabb"
+        data-developers=""
         style="background: url('../images/banners/optimized/health-and-illness-in-populations-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/health-and-illness-in-populations/">
-          <h3>Health and Illness in Populations</h3>
+          <h3>Health and Illness in Populations<span class="tile-cycle">Cycle 2</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 2</span>
    </li>
     <li
         class="filterDiv show program-ib "
         data-programs="IB"
         data-cycle="2"
         data-designers="rosemarie-fonseka"
+        data-authors="chanaka-wijewardena"
+        data-developers=""
         style="background: url('../images/banners/optimized/international-business-environments-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/international-business-environments/">
-          <h3>International Business Environments</h3>
+          <h3>International Business Environments<span class="tile-cycle">Cycle 2</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 2</span>
    </li>
     <li
         class="filterDiv show program-ib program-hsm "
         data-programs="IB HSM"
         data-cycle="2"
         data-designers="rich-bartlett"
+        data-authors="nigel-barker"
+        data-developers=""
         style="background: url('../images/banners/optimized/introduction-to-marketing-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/introduction-to-marketing/">
-          <h3>Introduction to Marketing</h3>
+          <h3>Introduction to Marketing<span class="tile-cycle">Cycle 2</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 2</span>
    </li>
     <li
         class="filterDiv show program-ib program-hsm "
         data-programs="IB HSM"
         data-cycle="2"
         data-designers="kat-alchin"
+        data-authors="wei-li anton-jordaan"
+        data-developers=""
         style="background: url('../images/banners/optimized/introductory-accounting-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/introductory-accounting/">
-          <h3>Introductory Accounting</h3>
+          <h3>Introductory Accounting<span class="tile-cycle">Cycle 2</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 2</span>
    </li>
     <li
         class="filterDiv show program-ib program-hsm "
         data-programs="IB HSM"
         data-cycle="3"
         data-designers="rich-bartlett"
+        data-authors="virginie-masson florian-ploeckl nadezhda-v-baryshnikova"
+        data-developers=""
         style="background: url('../images/banners/optimized/data-analytics-1-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/data-analytics-1/">
-          <h3>Data Analytics 1</h3>
+          <h3>Data Analytics 1<span class="tile-cycle">Cycle 3</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 3</span>
    </li>
     <li
         class="filterDiv show program-hsm "
         data-programs="HSM"
         data-cycle="3"
         data-designers="danielle-lemieux"
+        data-authors="andrew-gardner camille-schubert brianna-morello"
+        data-developers=""
         style="background: url('../images/banners/optimized/introduction-to-health-ethics-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/introduction-to-health-ethics/">
-          <h3>Introduction to Health Ethics </h3>
+          <h3>Introduction to Health Ethics <span class="tile-cycle">Cycle 3</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 3</span>
    </li>
     <li
         class="filterDiv show program-ib "
         data-programs="IB"
         data-cycle="4"
         data-designers="kat-alchin"
+        data-authors="max-smith"
+        data-developers=""
         style="background: url('../images/banners/optimized/international-business-operation-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/international-business-operation/">
-          <h3>International Business Operation</h3>
+          <h3>International Business Operation<span class="tile-cycle">Cycle 4</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 4</span>
    </li>
     <li
         class="filterDiv show program-ib "
         data-programs="IB"
         data-cycle="4"
         data-designers="jonno-klynsmith"
+        data-authors="nathan-gray"
+        data-developers=""
         style="background: url('../images/banners/optimized/international-trade-strategies-and-opportunities-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/international-trade-strategies-and-opportunities/">
-          <h3>International Trade Strategies &amp; Opportunities </h3>
+          <h3>International Trade Strategies &amp; Opportunities <span class="tile-cycle">Cycle 4</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 4</span>
    </li>
     <li
         class="filterDiv show program-ib program-hsm "
         data-programs="IB HSM"
         data-cycle="5"
         data-designers="rosemarie-fonseka"
+        data-authors="bryan-macdonald diana-shah"
+        data-developers="jack-eames"
         style="background: url('../images/banners/optimized/business-information-systems-and-management-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/business-information-systems-and-management/">
-          <h3>Business Information Systems &amp; Management</h3>
+          <h3>Business Information Systems &amp; Management<span class="tile-cycle">Cycle 5</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 5</span>
    </li>
     <li
         class="filterDiv show program-hsm "
         data-programs="HSM"
         data-cycle="5"
         data-designers="rich-bartlett"
+        data-authors="andrew-gardner brianna-morello camille-schubert"
+        data-developers="zac-vandersman"
         style="background: url('../images/banners/optimized/health-economics-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/health-economics/">
-          <h3>Health Economics</h3>
+          <h3>Health Economics<span class="tile-cycle">Cycle 5</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 5</span>
    </li>
     <li
         class="filterDiv show program-hsm "
         data-programs="HSM"
         data-cycle="5"
         data-designers="kat-alchin"
+        data-authors="shona-crabb dylan-coleman andrew-gardner brianna-morello"
+        data-developers="alexis-milligan"
         style="background: url('../images/banners/optimized/social-foundations-of-health-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/social-foundations-of-health/">
-          <h3>Social Foundations of Health</h3>
+          <h3>Social Foundations of Health<span class="tile-cycle">Cycle 5</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 5</span>
    </li>
     <li
         class="filterDiv show program-ib "
         data-programs="IB"
         data-cycle="6"
         data-designers="valerie-hughes"
+        data-authors="nigel-barker"
+        data-developers="jack-eames"
         style="background: url('../images/banners/optimized/building-and-managing-brands-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/building-and-managing-brands/">
-          <h3>Building &amp; Managing Brands</h3>
+          <h3>Building &amp; Managing Brands<span class="tile-cycle">Cycle 6</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 6</span>
    </li>
     <li
         class="filterDiv show program-ib program-hsm "
         data-programs="IB HSM"
         data-cycle="6"
         data-designers="alexis-milligan"
+        data-authors="wayne-hobbs"
+        data-developers="alexis-milligan"
         style="background: url('../images/banners/optimized/business-operations-management-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/business-operations-management/">
-          <h3>Business Operations Management</h3>
+          <h3>Business Operations Management<span class="tile-cycle">Cycle 6</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 6</span>
    </li>
     <li
         class="filterDiv show program-ib program-hsm "
         data-programs="IB HSM"
         data-cycle="6"
         data-designers="jonno-klynsmith"
+        data-authors="devendra-kumaria"
+        data-developers="zac-vandersman"
         style="background: url('../images/banners/optimized/human-resource-management-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/human-resource-management/">
-          <h3>Human Resource Management </h3>
+          <h3>Human Resource Management <span class="tile-cycle">Cycle 6</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 6</span>
    </li>
     <li
         class="filterDiv show program-ib "
         data-programs="IB"
         data-cycle="6"
         data-designers="simon-nagy"
+        data-authors="vutha-hing"
+        data-developers="zac-vandersman"
         style="background: url('../images/banners/optimized/international-trade-negotiations-and-agreements-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/international-trade-negotiations-and-agreements/">
-          <h3>International Trade: Negotiations &amp; Agreements</h3>
+          <h3>International Trade: Negotiations &amp; Agreements<span class="tile-cycle">Cycle 6</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 6</span>
    </li>
     <li
         class="filterDiv show program-hsm "
         data-programs="HSM"
         data-cycle="7"
         data-designers="jonno-klynsmith"
+        data-authors="sharyn-gaskin leonid-turczynowicz brianna-morello"
+        data-developers="jack-eames"
         style="background: url('../images/banners/optimized/environmental-and-occupational-health-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/environmental-and-occupational-health/">
-          <h3>Environmental &amp; Occupational Health </h3>
+          <h3>Environmental &amp; Occupational Health <span class="tile-cycle">Cycle 7</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 7</span>
    </li>
     <li
         class="filterDiv show program-hsm "
         data-programs="HSM"
         data-cycle="7"
         data-designers="danielle-lemieux"
+        data-authors="andrew-gardner brianna-morello caroline-laurence"
+        data-developers="jack-eames"
         style="background: url('../images/banners/optimized/health-care-systems-structure-policy-and-people-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/health-care-systems-structure-policy-and-people/">
-          <h3>Health Care Systems: Structure, Policy and People </h3>
+          <h3>Health Care Systems: Structure, Policy and People <span class="tile-cycle">Cycle 7</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 7</span>
    </li>
     <li
         class="filterDiv show program-ib program-hsm "
         data-programs="IB HSM"
         data-cycle="7"
         data-designers="kat-alchin"
+        data-authors="devendra-kumaria"
+        data-developers="alexis-milligan"
         style="background: url('../images/banners/optimized/managing-conflicts-and-change-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/managing-conflicts-and-change/">
-          <h3>Managing Conflicts &amp; Change</h3>
+          <h3>Managing Conflicts &amp; Change<span class="tile-cycle">Cycle 7</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 7</span>
    </li>
     <li
         class="filterDiv show program-ib "
         data-programs="IB"
         data-cycle="7"
         data-designers="valerie-hughes"
+        data-authors="kym-chappell"
+        data-developers="zac-vandersman"
         style="background: url('../images/banners/optimized/marketing-to-the-world-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/marketing-to-the-world/">
-          <h3>Marketing to the World</h3>
+          <h3>Marketing to the World<span class="tile-cycle">Cycle 7</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 7</span>
    </li>
     <li
         class="filterDiv show program-ib program-hsm "
         data-programs="IB HSM"
         data-cycle="7"
         data-designers="rich-bartlett"
+        data-authors="david-pender"
+        data-developers="jack-eames"
         style="background: url('../images/banners/optimized/systems-thinking-for-a-complex-world-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/systems-thinking-for-a-complex-world/">
-          <h3>Systems Thinking for a Complex World </h3>
+          <h3>Systems Thinking for a Complex World <span class="tile-cycle">Cycle 7</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 7</span>
    </li>
     <li
         class="filterDiv show program-hsm "
         data-programs="HSM"
         data-cycle="8"
         data-designers="rosemarie-fonseka"
+        data-authors="andrew-gardner brianna-morello athar-qureshi"
+        data-developers="dalestair-kidd"
         style="background: url('../images/banners/optimized/doing-business-in-health-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/doing-business-in-health/">
-          <h3>Doing Business in Health</h3>
+          <h3>Doing Business in Health<span class="tile-cycle">Cycle 8</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 8</span>
    </li>
     <li
         class="filterDiv show program-hsm "
         data-programs="HSM"
         data-cycle="8"
         data-designers="simon-nagy"
+        data-authors="andrew-gardner carmel-williams scott-hanson-easey"
+        data-developers="dalestair-kidd viviana-zuluaga"
         style="background: url('../images/banners/optimized/health-promotions-iii-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/health-promotions-iii/">
-          <h3>Health Promotions III</h3>
+          <h3>Health Promotions III<span class="tile-cycle">Cycle 8</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 8</span>
    </li>
     <li
         class="filterDiv show program-ib "
         data-programs="IB"
         data-cycle="8"
         data-designers="kat-alchin"
+        data-authors="chanaka-wijewardena"
+        data-developers="alexis-milligan"
         style="background: url('../images/banners/optimized/internationalisation-of-smes-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/internationalisation-of-smes/">
-          <h3>Internationalisation of SMEs</h3>
+          <h3>Internationalisation of SMEs<span class="tile-cycle">Cycle 8</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 8</span>
    </li>
     <li
         class="filterDiv show program-hsm "
         data-programs="HSM"
         data-cycle="8"
         data-designers="danielle-lemieux"
+        data-authors="andrew-gardner shona-crabb david-tamblyn camille-schubert caroline-laurence"
+        data-developers="viviana-zuluaga"
         style="background: url('../images/banners/optimized/knowing-what-works-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/knowing-what-works/">
-          <h3>Knowing What Works</h3>
+          <h3>Knowing What Works<span class="tile-cycle">Cycle 8</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 8</span>
    </li>
     <li
         class="filterDiv show program-ib "
         data-programs="IB"
         data-cycle="8"
         data-designers="jonno-klynsmith"
+        data-authors="wenjie-li"
+        data-developers="jack-eames"
         style="background: url('../images/banners/optimized/marketing-communications-in-a-digital-world-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/marketing-communications-in-a-digital-world/">
-          <h3>Marketing Communications in a Digital World</h3>
+          <h3>Marketing Communications in a Digital World<span class="tile-cycle">Cycle 8</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 8</span>
    </li>
     <li
         class="filterDiv show program-ib program-hsm "
         data-programs="IB HSM"
         data-cycle="8"
         data-designers="rich-bartlett"
+        data-authors="devendra-kumaria"
+        data-developers="zac-vandersman"
         style="background: url('../images/banners/optimized/strategic-management-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/strategic-management/">
-          <h3>Strategic Management</h3>
+          <h3>Strategic Management<span class="tile-cycle">Cycle 8</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 8</span>
    </li>
     <li
         class="filterDiv show program-ib "
         data-programs="IB"
         data-cycle="9"
         data-designers="rich-bartlett"
+        data-authors="hussain-rammal"
+        data-developers="zac-vandersman"
         style="background: url('../images/banners/optimized/corporate-responsibility-for-global-business-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/corporate-responsibility-for-global-business/">
-          <h3>Corporate Responsibility for Global Business</h3>
+          <h3>Corporate Responsibility for Global Business<span class="tile-cycle">Cycle 9</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 9</span>
    </li>
     <li
         class="filterDiv show program-hsm "
         data-programs="HSM"
         data-cycle="9"
         data-designers="danielle-lemieux"
+        data-authors="andrew-gardner brianna-morello tracy-merlin drew-carter camille-schubert"
+        data-developers="zac-vandersman"
         style="background: url('../images/banners/optimized/health-technology-assessment-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/health-technology-assessment/">
-          <h3>Health Technology Assessment</h3>
+          <h3>Health Technology Assessment<span class="tile-cycle">Cycle 9</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 9</span>
    </li>
     <li
         class="filterDiv show program-hsm "
         data-programs="HSM"
         data-cycle="9"
         data-designers="rosemarie-fonseka"
+        data-authors="andrew-gardner brianna-morello athar-qureshi"
+        data-developers="jack-eames"
         style="background: url('../images/banners/optimized/management-challenges-in-health-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/management-challenges-in-health/">
-          <h3>Management Challenges in Health</h3>
+          <h3>Management Challenges in Health<span class="tile-cycle">Cycle 9</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 9</span>
    </li>
     <li
         class="filterDiv show program-ib "
         data-programs="IB"
         data-cycle="9"
         data-designers="rosemarie-fonseka"
+        data-authors="sanjeev-abeynayake"
+        data-developers="alexis-milligan"
         style="background: url('../images/banners/optimized/managing-across-cultures-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/managing-across-cultures/">
-          <h3>Managing Across Cultures</h3>
+          <h3>Managing Across Cultures<span class="tile-cycle">Cycle 9</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 9</span>
    </li>
     <li
         class="filterDiv show program-ib program-hsm "
         data-programs="IB HSM"
         data-cycle="9"
         data-designers="jonno-klynsmith"
+        data-authors="manjula-dissanayake sabina-zeynalova andrew-gardner"
+        data-developers="jack-eames"
         style="background: url('../images/banners/optimized/echallenge-400w.jpeg') no-repeat, var(--tile-colour, var(--accent-default)); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="/uoa-online/courses/echallenge/">
-          <h3>eChallenge</h3>
+          <h3>eChallenge<span class="tile-cycle">Cycle 9</span></h3>
         </a>
-        <span class="tile-cycle">Cycle 9</span>
    </li>
     
 </ul>
@@ -597,6 +853,8 @@
     if (type === 'program') return (' ' + tile.dataset.programs + ' ').indexOf(' ' + value + ' ') > -1;
     if (type === 'cycle') return tile.dataset.cycle === value;
     if (type === 'designer') return (' ' + tile.dataset.designers + ' ').indexOf(' ' + value + ' ') > -1;
+    if (type === 'author') return (' ' + tile.dataset.authors + ' ').indexOf(' ' + value + ' ') > -1;
+    if (type === 'developer') return (' ' + tile.dataset.developers + ' ').indexOf(' ' + value + ' ') > -1;
     return true;
   }
 
@@ -664,7 +922,23 @@
     });
   }
 
+  // People: one toggle chooses which group of people the chips show
+  var roleTabs = Array.prototype.slice.call(document.querySelectorAll('.role-tab'));
+  var peopleSets = Array.prototype.slice.call(document.querySelectorAll('.people-chips'));
+  function showRole(role) {
+    roleTabs.forEach(function (t) { t.setAttribute('aria-pressed', t.dataset.role === role ? 'true' : 'false'); });
+    peopleSets.forEach(function (set) { set.hidden = set.dataset.peopleGroup !== role; });
+  }
+  roleTabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      showRole(tab.dataset.role);
+      // a person filter from another group no longer applies
+      if (/^(designer|author|developer):/.test(current) && current.split(':')[0] !== tab.dataset.role) apply('all', true);
+    });
+  });
+
   var initial = new URL(window.location.href).searchParams.get('filter');
+  if (initial && /^(author|developer):/.test(initial)) showRole(initial.split(':')[0]);
   apply(initial || 'all', true);
 })();
 </script>
