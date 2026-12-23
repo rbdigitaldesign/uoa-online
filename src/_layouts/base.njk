@@ -437,9 +437,11 @@
 </script>
 <dialog class="orca-story" id="orcaStory" aria-labelledby="orcaStoryTitle">
   <button type="button" class="orca-story-close" aria-label="Close">&times;</button>
+  <div class="orca-confetti" aria-hidden="true"><span>🎉</span><span>✨</span><span>🎊</span><span>🥳</span><span>✨</span><span>🎉</span><span>🎊</span><span>✨</span></div>
   <div class="orca-story-head">
   <img class="orca-story-img" src="{{ '/images/orca.png' | url }}" alt="" width="72" height="72">
-  <h2 id="orcaStoryTitle">You found the whole Orca Pod</h2>
+  <h2 id="orcaStoryTitle"><span aria-hidden="true">🎉 </span>You found the whole Orca Pod<span aria-hidden="true"> 🎉</span></h2>
+  <img class="orca-story-img orca-story-img-flip" src="{{ '/images/orca.png' | url }}" alt="" width="72" height="72">
   </div>
   <p>The Orca Pod was the name of Tim Klapdor's team of learning designers and digital education developers in the Learning Enhancement and Innovation (LEI) division at the University of Adelaide. This is the team that designed and built the courses on this site, working together like a pod.</p>
   <div class="orca-story-cols">
