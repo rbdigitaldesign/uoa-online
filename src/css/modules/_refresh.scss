@@ -3311,3 +3311,12 @@ main .learning-resources .resource-description[data-clamp] {
       &:focus-visible { outline: 3px solid var(--primary-default); outline-offset: 2px; }
    }
 }
+
+/* Course pages: the Topics list stays in view while you read the long left column,
+   so the right-hand column is used instead of sitting empty */
+@media (min-width: 801px) {
+   main .course-information .topics-sticky {
+      position: sticky;
+      top: 1.5rem;
+   }
+}

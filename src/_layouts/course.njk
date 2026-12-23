@@ -74,6 +74,7 @@ layout: base.njk
   </div>
 
   <div class="course-information">
+    <div class="topics-sticky">
     <h3 class="label">Topics</h3>
     <ol class="topics">
         {%-for topic in Topics -%}
@@ -81,6 +82,7 @@ layout: base.njk
         {%-endfor-%}
     </ol>
     {% reviewVote "d7" %}
+    </div>
 
 
 
