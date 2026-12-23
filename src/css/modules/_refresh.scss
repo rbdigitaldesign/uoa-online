@@ -3324,3 +3324,25 @@ main .course-details, main .course-information { align-self: stretch; }
 @media (max-width: 800px) {
    main .course-section { grid-column: 2 / 3 !important; padding: 1.25rem 0; }
 }
+
+/* Learning experience: uses the full width as two newspaper-style columns, so lines stay a
+   comfortable length (about 65 to 75 characters). One column on smaller screens. */
+main .course-experience {
+   > p, > ul, > ol, > h4 { max-width: none; }
+   font-size: 1.02rem;
+   line-height: 1.65;
+   > p { margin: 0 0 1.1em; }
+}
+@media (min-width: 1000px) {
+   main .course-experience {
+      column-count: 2;
+      column-gap: 3.5rem;
+      column-rule: 1px solid color-mix(in srgb, var(--primary-default), white 85%);
+
+      > .label { column-span: all; }
+      > p { margin: 0 0 1.1em; break-inside: avoid-column; }
+      > .vote-card, > .vote-host { column-span: all; }
+   }
+}
+/* Course description: full width, a little larger, as the course's opening statement */
+main .course-description-full > p { max-width: 95ch; font-size: 1.1rem; line-height: 1.6; }
