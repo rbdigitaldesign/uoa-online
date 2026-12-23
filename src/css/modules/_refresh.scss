@@ -3200,7 +3200,6 @@ header.course-hero { background-blend-mode: normal !important; }
    appears when a description is longer than that (about 1 in 10). */
 main .learning-resources .resource-description[data-clamp] {
    --desc-lines: 7;
-   min-height: calc(1.55em * var(--desc-lines) + .2rem);
    &:not(.expanded):not(.fits) { max-height: calc(1.55em * var(--desc-lines) + .2rem); }
 }
 @media (max-width: 800px) {
