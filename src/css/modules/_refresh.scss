@@ -2435,7 +2435,7 @@ article.portfolio {
       gap: 1.75rem 2.5rem;
       li { position: relative; }
       .ap-node { display: none; }
-      .ap-num { display: block; font-size: .8rem; font-weight: 700; color: var(--ib-colour); }
+      .ap-num { display: block; font-size: .8rem; font-weight: 700; color: var(--pf-accent, var(--accent-default)); }
       h3 { margin: .25rem 0 .35rem; font-size: 1rem; line-height: 1.35; }
       p { margin: 0; font-size: .92rem; line-height: 1.55; color: var(--pf-muted); }
    }
@@ -2508,7 +2508,7 @@ article.portfolio {
       cursor: pointer;
       &:hover { color: var(--pf-ink); }
       &:focus-visible { outline: 2px solid var(--secondary-default); outline-offset: 2px; }
-      &[aria-expanded="true"] { color: var(--pf-ink); border-left-color: var(--ib-colour); .sx-name { font-weight: 700; } }
+      &[aria-expanded="true"] { color: var(--pf-ink); border-left-color: var(--pf-accent, var(--accent-default)); .sx-name { font-weight: 700; } }
    }
    .sx-name { font-size: .95rem; line-height: 1.35; }
    .sx-count { flex: none; font-size: .75rem; color: var(--pf-muted); }
@@ -2594,7 +2594,7 @@ article.portfolio {
       padding: 0;
       margin: 0;
       li { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr) auto; gap: 1rem; align-items: start; padding: .55rem 0; border-top: 1px solid var(--pf-line); background: none; &:first-child { border-top: 0; padding-top: 0; } }
-      .rc-year { font-size: .85rem; font-weight: 700; color: var(--ib-colour); }
+      .rc-year { font-size: .85rem; font-weight: 700; color: var(--pf-accent, var(--accent-default)); }
       .rc-text { font-size: .92rem; line-height: 1.55; color: var(--pf-muted); strong { color: var(--pf-ink); } a { color: var(--pf-ink); white-space: nowrap; } }
       .rc-thumb img { display: block; width: 4.75rem; height: auto; border-radius: 3px; box-shadow: 0 1px 2px rgba(0, 0, 0, .12), 0 3px 8px rgba(0, 0, 0, .06); }
    }
@@ -2644,7 +2644,7 @@ article.portfolio {
          color: var(--pf-ink);
          .sx-name { flex: 1; font-weight: 600; font-size: 1rem; }
          .sx-chev { display: block; width: 1.1rem; height: 1.1rem; stroke-width: 2; transition: transform .2s; color: var(--pf-muted); }
-         &[aria-expanded="true"] { border-left: 0; .sx-chev { transform: rotate(180deg); color: var(--ib-colour); } }
+         &[aria-expanded="true"] { border-left: 0; .sx-chev { transform: rotate(180deg); color: var(--pf-accent, var(--accent-default)); } }
       }
       .sx-panel { padding: 0 0 1.25rem; h3 { display: none; } .sx-summary { margin: 0 0 1rem; font-size: .95rem; } }
       .sx-evidence {
@@ -2688,11 +2688,11 @@ article.portfolio {
    display: flow-root;
    margin: 2rem 0;
    padding: 1.25rem 1.5rem;
-   border-left: 4px solid var(--ib-colour);
+   border-left: 4px solid var(--pf-accent, var(--accent-default));
    background: color-mix(in srgb, var(--primary-default) 4%, white);
    border-radius: 0 var(--radius) var(--radius) 0;
    p { margin: 0; }
-   .award-kicker { font-size: .8rem; font-weight: 700; color: var(--ib-colour); }
+   .award-kicker { font-size: .8rem; font-weight: 700; color: var(--pf-accent, var(--accent-default)); }
    .award-title { margin: .15rem 0 .5rem; font-size: 1.15rem; font-weight: 700; color: var(--primary-default); }
    @media (min-width: 40.01rem) {
       &:has(.award-photo) {
@@ -3346,3 +3346,7 @@ main .course-experience {
 }
 /* Course description: full width, a little larger, as the course's opening statement */
 main .course-description-full > p { max-width: 95ch; font-size: 1.1rem; line-height: 1.6; }
+
+/* Portfolio accents: the site's red, so they are not mistaken for the International Business orange.
+   Program dots keep the program colours. */
+.portfolio, .award-note { --pf-accent: var(--accent-default); }
