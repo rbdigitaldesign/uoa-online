@@ -4,7 +4,7 @@ eleventyExcludeFromCollections: true
 
 name: Christian Surname
 roles: [Learning Designer, Digital Education Developer, Project Officer, Manager Educational Design, Learning Resource Designer, Course Author, Program Coordinator, ]
-email:
+email: # firstname.lastname@adelaide.edu.au
 website:
 socials: 
 linkedin: 

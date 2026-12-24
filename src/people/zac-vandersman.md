@@ -2,6 +2,7 @@
 name: Zac Vandersman
 roles:
   - Digital Education Developer
+email: zac.vandersman@adelaide.edu.au
 portfolio: true
 headline: Digital education developer who built seven fully online courses in MyUni across the International Business and Health Services Management degrees, from H5P practice activities and interactive video to a branching strategy simulation.
 tools:
