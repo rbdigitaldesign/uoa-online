@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title></title>
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798115829497" />
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
+
+    <body>
+
+        <nav>
+			    <a href="/uoa-online/">
+    			  <h1 class="logo-present"></h1>
+    			  <img src="/uoa-online/images/Icon.svg" alt="UoA Online Logo">
+  			  </a>
+          <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="siteMenu"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span></button>
+          <ul id="siteMenu">
+            <li><a href="/uoa-online/about/">About</a></li>
+            <li><a href="/uoa-online/programs/">Programs</a></li>
+            <li><a href="/uoa-online/courses/">Courses</a></li>
+            <li><a href="/uoa-online/people/">People</a></li>
+            <li><a href="/uoa-online/process/">Process</a></li>
+            
+            <li><a href="/uoa-online/tools/">Tools</a></li>
+          </ul>
+        </nav>
+        <script>
+        (function () {
+          var nav = document.currentScript.previousElementSibling, btn = nav.querySelector('.nav-toggle');
+          var here = location.pathname;
+          nav.querySelectorAll('ul a').forEach(function (a) { if (here.indexOf(a.getAttribute('href')) === 0) a.setAttribute('aria-current', 'page'); });
+          function set(open) { nav.classList.toggle('is-open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); btn.querySelector('.nav-toggle-label').textContent = open ? 'Close' : 'Menu'; }
+          btn.addEventListener('click', function () { set(!nav.classList.contains('is-open')); });
+          document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('is-open')) { set(false); btn.focus(); } });
+        })();
+        </script>  
+
+
+        <main><article class="profile">
+    <h1>Ankit Agarwal</h1>
+    <small>
+      
+        Course Author
+      
+      </small>
+    <ul class="external"><li>
+        <a href="mailto:ankit.agarwal@adelaide.edu.au?subject=I%20read%20your%20profile%20on%20the%20UoA%20Online%20Website%20" title="Email" target="_blank">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg><span>Email</span>
+        </a>
+      </li></ul><div class="profile-picture">
+        <img src="../../images/people/ankit-agarwal.jpeg" alt="Ankit Agarwal" /> 
+    </div><section>
+    <h2>Courses worked on</h2>
+    <ul id="course-list"><li 
+        style="background: url('../../images/banners/optimized/managing-organisations-and-people-400w.jpeg') no-repeat, var(--accent-default); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
+        >
+        <a href="/uoa-online/courses/managing-organisations-and-people/">
+          <h3>Managing Organisations and People</h3> 
+        </a>
+   </li></ul>
+
+  </section>
+  </article></main>
+
+
+    <script>
+(function () {
+  /* Outcome anatomy (CLOs and PLOs): opens after the pointer rests briefly, so moving down the list stays calm.
+     Tap on touch screens; Enter or Space from the keyboard. */
+  var items = Array.prototype.slice.call(document.querySelectorAll('.clo-anatomy'));
+  if (!items.length) return;
+  var OPEN_DELAY = 350, CLOSE_DELAY = 120, openTimer = null, closeTimer = null;
+  function closeAll(except) { items.forEach(function (x) { if (x !== except) x.classList.remove('is-open'); }); }
+  function open(li) { clearTimeout(closeTimer); closeAll(li); li.classList.add('is-open'); }
+  items.forEach(function (li) {
+    li.addEventListener('pointerenter', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      clearTimeout(openTimer);
+      openTimer = setTimeout(function () { open(li); }, OPEN_DELAY);
+    });
+    li.addEventListener('pointerleave', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      clearTimeout(openTimer);
+      closeTimer = setTimeout(function () { li.classList.remove('is-open'); }, CLOSE_DELAY);
+    });
+    li.addEventListener('click', function (e) {
+      if (e.pointerType === 'mouse' && li.classList.contains('is-open')) return;
+      li.classList.contains('is-open') ? li.classList.remove('is-open') : open(li);
+    });
+    li.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); li.classList.contains('is-open') ? li.classList.remove('is-open') : open(li); }
+      if (e.key === 'Escape') li.classList.remove('is-open');
+    });
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.clo-anatomy')) closeAll(); });
+})();
+</script>
+<script>
+(function () {
+  /* Easter egg: five orcas hidden around the site, for the Orca Pod. */
+  /* Orca emoji artwork (Google Noto Emoji, Apache 2.0), stored in the repo so it shows on every device */
+  var ORCA_SRC = '/uoa-online/images/orca.png';
+  function orcaSvg() { return '<img class="orca-emoji" src="' + ORCA_SRC + '" alt="">'; }
+  /* Each orca hides in a different way: sitting on an edge, peeking out of a tile, tucked in a corner */
+  var SPOTS = [
+    { id: 'home',    path: '/',         sel: '.home-video .video-frame',           place: 'video-corner' },
+    { id: 'about',   path: '/about/',   sel: 'main article blockquote',            place: 'quote-corner' },
+    { id: 'people',  path: '/people/',  sel: 'ul.team-list:last-of-type > li:nth-child(7)', place: 'tile-peek' },
+    { id: 'process', path: '/process/', sel: 'main article .eleventy-plugin-youtube-embed', place: 'figure-drift' },
+    { id: 'tools',   path: '/tools/',   sel: 'ul.tools > li:last-of-type',           place: 'card-surface' },
+    /* The hard one: tiny and faint, in one course page out of 35 */
+    { id: 'course',  path: '/courses/systems-thinking-for-a-complex-world/', sel: 'main .assessments', place: 'deep-corner' }
+  ];
+  var KEY = 'orcaPod', TOTAL = SPOTS.length, POD = 10, GAP = 220;
+  function found() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } }
+  function save(list) { try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) {} }
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Home page hint shows progress */
+  var hintCount = document.querySelector('.orca-hint-count');
+  if (hintCount) {
+    var have = found().length;
+    if (have) hintCount.textContent = have >= TOTAL ? ' You found the whole pod!' : ' You\'ve found ' + have + ' of ' + TOTAL + '.';
+  }
+
+  var here = location.pathname.replace(/^\/uoa-online/, '') || '/';
+  var spot = SPOTS.filter(function (s) { return s.path === here; })[0];
+  if (!spot) return;
+  var host = document.querySelector(spot.sel);
+  if (!host) return;
+
+  var egg = document.createElement('button');
+  egg.type = 'button';
+  egg.className = 'orca-egg' + (found().indexOf(spot.id) > -1 ? ' is-found' : '');
+  egg.setAttribute('aria-label', 'A hidden orca. Press to say hello.');
+  egg.title = 'Orca emoji: Google Noto Emoji, Apache 2.0';
+  egg.innerHTML = orcaSvg();
+  egg.classList.add('orca-at-' + spot.place);
+  if (getComputedStyle(host).position === 'static') host.style.position = 'relative';
+  host.appendChild(egg);
+
+  function toast(msg) {
+    var old = document.querySelector('.orca-toast'); if (old) old.remove();
+    var t = document.createElement('div');
+    t.className = 'orca-toast'; t.setAttribute('role', 'status'); t.textContent = msg;
+    var cr = document.createElement('small'); cr.textContent = 'Orca emoji: Google Noto Emoji, Apache 2.0'; t.appendChild(cr);
+    document.body.appendChild(t);
+    setTimeout(function () { t.classList.add('is-leaving'); }, 3600);
+    setTimeout(function () { t.remove(); }, 4100);
+  }
+  function leap(delay, height, size, peak) {
+    if (calm) return;
+    var o = document.createElement('div');
+    o.className = 'orca-leap'; o.style.width = (size || 100) + 'px'; o.innerHTML = orcaSvg();
+    document.body.appendChild(o);
+    var h = height || 45;
+    var a = o.animate([
+      { transform: 'translate(105vw, 12vh) rotate(38deg)' },
+      { transform: 'translate(' + (peak || 45) + 'vw, -' + h + 'vh) rotate(0deg)', offset: .5 },
+      { transform: 'translate(-20vw, 12vh) rotate(-38deg)' }
+    ], { duration: 2000, delay: delay || 0, easing: 'cubic-bezier(.35,.1,.65,.9)', fill: 'both' });
+    a.onfinish = function () { o.remove(); };
+  }
+
+  /* Once the whole pod is found: who the Orca Pod were, and a few facts about orcas */
+  /* The card's markup sits after this script, so its close handlers are attached the first time it opens */
+  function podStory() {
+    var d = document.getElementById('orcaStory');
+    if (!d || !d.showModal) return;
+    if (!d.dataset.ready) {
+      d.dataset.ready = '1';
+      d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+      var closeBtn = d.querySelector('.orca-story-close');
+      if (closeBtn) closeBtn.addEventListener('click', function () { d.close(); });
+    }
+    if (!d.open) d.showModal();
+  }
+
+  /* The finale: the 10 orcas still in the pod leap across, then the card opens */
+  function podLeap() {
+    for (var i = 0; i < POD; i++) leap(i * GAP, 28 + (i % 4) * 9, 64 + (i % 3) * 22, 30 + (i % 5) * 7);
+    setTimeout(podStory, calm ? 300 : (POD - 1) * GAP + 2000);
+  }
+
+  egg.addEventListener('click', function (ev) {
+    ev.preventDefault(); ev.stopPropagation();
+    var list = found(), isNew = list.indexOf(spot.id) === -1;
+    if (isNew) { list.push(spot.id); save(list); }
+    egg.classList.add('is-found');
+    var n = list.length;
+    if (n >= TOTAL && isNew) {
+      toast('You found all ' + TOTAL + ' hidden orcas! Here comes the whole pod.');
+      podLeap();
+    } else if (isNew) {
+      leap(0);
+      toast('You found an orca! ' + n + ' of ' + TOTAL + ' in the Orca Pod.');
+    } else if (n >= TOTAL) {
+      podLeap();
+    } else {
+      leap(0);
+      toast('Already found this one. ' + n + ' of ' + TOTAL + ' so far.');
+    }
+  });
+
+  /* Preview link: add ?orcapod to a page with an orca to play the finale straight away */
+  if (/[?&]orcapod\b/.test(location.search)) {
+    window.addEventListener('load', function () { setTimeout(podLeap, 600); });
+  }
+})();
+</script>
+<dialog class="orca-story" id="orcaStory" aria-labelledby="orcaStoryTitle">
+  <button type="button" class="orca-story-close" aria-label="Close">&times;</button>
+  <div class="orca-confetti" aria-hidden="true"><span>🎉</span><span>✨</span><span>🎊</span><span>🥳</span><span>✨</span><span>🎉</span><span>🎊</span><span>✨</span></div>
+  <div class="orca-story-head">
+  <img class="orca-story-img" src="/uoa-online/images/orca.png" alt="" width="72" height="72">
+  <h2 id="orcaStoryTitle"><span aria-hidden="true">🎉 </span>You found the whole Orca Pod<span aria-hidden="true"> 🎉</span></h2>
+  <img class="orca-story-img orca-story-img-flip" src="/uoa-online/images/orca.png" alt="" width="72" height="72">
+  </div>
+  <p>The Orca Pod was the name of Tim Klapdor's team of learning designers and digital education developers in the Learning Enhancement and Innovation (LEI) division at the University of Adelaide. This is the team that designed and built the courses on this site, working together like a pod.</p>
+  <div class="orca-story-cols">
+  <div>
+  <h3>Some facts about orcas</h3>
+  <ul>
+    <li>Orcas live and travel in pods: close family groups, usually led by an older female.</li>
+    <li>Each pod has its own set of calls, a dialect that its members learn and share.</li>
+    <li>They hunt as a team, planning and coordinating to catch prey that no single orca could manage alone.</li>
+    <li>Despite the name "killer whale", orcas are the largest member of the dolphin family.</li>
+    <li>They are found in every ocean, from the polar seas to the tropics.</li>
+  </ul>
+  <h3>Orca news the pod shared</h3>
+  <ul>
+    <li><a href="https://www.iflscience.com/wearing-a-salmon-on-your-head-is-back-in-fashion-for-orcas-after-a-37-year-break-76971" target="_blank" rel="noopener">Wearing a salmon on your head is back in fashion for orcas</a> (IFLScience)</li>
+    <li><a href="https://www.abc.net.au/news/2024-05-14/why-orcas-are-ramming-boats-and-sometimes-sinking-them/103843932" target="_blank" rel="noopener">Why orcas are ramming boats, and sometimes sinking them</a> (ABC News)</li>
+    <li><a href="https://www.seattletimes.com/seattle-news/climate-lab/these-orcas-have-been-trying-to-feed-people-new-research-shows/" target="_blank" rel="noopener">These orcas have been trying to feed people</a> (The Seattle Times)</li>
+    <li><a href="https://www.theguardian.com/environment/2025/dec/11/orca-killer-whale-dolphin-hunt-salmon-study-british-columbia-canada" target="_blank" rel="noopener">Orcas team up with dolphins to hunt salmon</a> (The Guardian)</li>
+  </ul>
+  </div>
+  <div>
+  <h3>From the pod's chat</h3>
+  <p>The team started out as "Pod 4" in August 2023 and were calling themselves the orcas by day two. A few favourites from three years of chat:</p>
+  <ul class="orca-quotes">
+    <li>"I love that we're the orcas. Best animal so far this year."</li>
+    <li>"Please forward our name request: Killer Whales Unite."</li>
+    <li>"We've been summoned. ORCAS ASSEMBLE!"</li>
+    <li>"Baggy pants, a salmon on the head. It'll all come round again."</li>
+    <li>"ORCAS. WE'RE YELLING ABOUT ORCAS!"</li>
+    <li>"Good luck with the presentation today orcas! Try not to sink any yachts."</li>
+  </ul>
+  </div>
+  </div>
+  <p class="orca-story-credit">Orca emoji: Google Noto Emoji, Apache 2.0</p>
+</dialog>
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+  <figure class="lightbox-figure">
+    <img class="lightbox-img" src="" alt="">
+    <figcaption class="lightbox-caption"></figcaption>
+  </figure>
+  <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
+</dialog>
+<script>
+(function(){
+  var dlg=document.getElementById('lightbox'); if(!dlg||!dlg.showModal) return;
+  var img=dlg.querySelector('.lightbox-img'), cap=dlg.querySelector('.lightbox-caption'), opener=null;
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[data-lightbox]'); if(!a) return;
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.button===1) return;
+    e.preventDefault(); opener=a;
+    var t=a.querySelector('img');
+    img.src=a.getAttribute('href'); img.alt=t?t.alt:(a.getAttribute('data-caption')||'');
+    cap.textContent=a.getAttribute('data-caption')||''; cap.hidden=!cap.textContent;
+    dlg.showModal(); document.documentElement.classList.add('lightbox-open');
+  });
+  dlg.querySelector('.lightbox-close').addEventListener('click',function(){dlg.close();});
+  dlg.addEventListener('click',function(e){ if(e.target===dlg||e.target.classList.contains('lightbox-figure')) dlg.close(); });
+  dlg.addEventListener('close',function(){ document.documentElement.classList.remove('lightbox-open'); img.src=''; if(opener) opener.focus(); });
+})();
+</script>
+</body>
+</html>
