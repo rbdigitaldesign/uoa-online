@@ -72,6 +72,6 @@ The review stage has students and faculty review the course in platform, highlig
 <script>
 (function(){var nav=document.querySelector('.pd-steps');if(!nav)return;
 var links=[].slice.call(nav.querySelectorAll('a'));var heads=links.map(function(a){return document.getElementById(decodeURIComponent(a.hash.slice(1)));});
-function spy(){var cur=-1;heads.forEach(function(h,i){if(h&&h.getBoundingClientRect().top<140)cur=i;});links.forEach(function(a,i){if(i===cur)a.setAttribute('aria-current','step');else a.removeAttribute('aria-current');});}
-window.addEventListener('scroll',spy,{passive:true});spy();})();
+function spy(){var cur=-1,line=nav.getBoundingClientRect().height+60;heads.forEach(function(h,i){if(h&&h.getBoundingClientRect().top<line)cur=i;});var last=heads[heads.length-1];if(last&&last.getBoundingClientRect().top<window.innerHeight&&window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)cur=heads.length-1;links.forEach(function(a,i){if(i===cur)a.setAttribute('aria-current','step');else a.removeAttribute('aria-current');});}
+window.addEventListener('scroll',spy,{passive:true});window.addEventListener('resize',spy);spy();})();
 </script>
