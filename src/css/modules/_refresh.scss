@@ -3716,3 +3716,11 @@ article.profile > section h2 { margin-top: 0; }
   article.profile > .profile-picture { grid-row: auto; grid-column: 1; width: 120px; order: -1; margin-bottom: .5rem; }
   main article.profile > h1, article.profile > small, article.profile > ul.external, article.profile > section { grid-column: 1 / -1 !important; }
 }
+
+/* Tool pages: previous / next tool, reusing the course pager */
+.long-page-pager { grid-column: 3 / 5; justify-self: center; box-sizing: border-box; width: calc(100% - 2rem); max-width: 56.75rem; margin: 0 0 3rem; padding: 0; }
+.long-page-pager .tool-pager { margin-left: 0; margin-right: 0; }
+.tool-pager .pager-note a { color: inherit; }
+main > .tool-pager { justify-self: center; box-sizing: border-box; width: calc(100% - 2rem); max-width: 56.75rem; }
+/* Long URLs in body text wrap instead of pushing the page sideways on phones */
+main article p, main .long-page p, main article li { overflow-wrap: anywhere; }

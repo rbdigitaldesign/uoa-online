@@ -1,0 +1,18 @@
+{%- set _ti = -1 -%}
+{%- for t in toolNav -%}{%- if t.url == page.url -%}{%- set _ti = loop.index0 -%}{%- endif -%}{%- endfor -%}
+{%- if _ti > -1 -%}
+  {%- set _n = toolNav | length -%}
+  {%- set prevTool = toolNav[_ti - 1] if _ti > 0 else toolNav[_n - 1] -%}
+  {%- set nextTool = toolNav[_ti + 1] if _ti < _n - 1 else toolNav[0] -%}
+  <nav class="course-pager tool-pager" aria-label="Tool navigation">
+    <p class="pager-note">Tool {{ _ti + 1 }} of {{ _n }}, in the order shown on the <a href="{{ '/tools/' | url }}">Tools page</a></p>
+    <a class="pager-prev" href="{{ prevTool.url | url }}">
+      <span class="pager-label">&larr; Previous tool</span>
+      <span class="pager-title">{{ prevTool.name }}</span>
+    </a>
+    <a class="pager-next" href="{{ nextTool.url | url }}">
+      <span class="pager-label">Next tool &rarr;</span>
+      <span class="pager-title">{{ nextTool.name }}</span>
+    </a>
+  </nav>
+{%- endif -%}

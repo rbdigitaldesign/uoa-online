@@ -5,6 +5,7 @@ layout: base.njk
   <div class="long-page">
     {{ content | replace("<p><img", "<figure><img") | replace("></p>", "></figure>") | safe }}
   </div>
+  <div class="long-page-pager">{% include 'tool-pager.njk' %}</div>
 
   <script>
 document.addEventListener('DOMContentLoaded', function() {
