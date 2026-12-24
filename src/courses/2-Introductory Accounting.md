@@ -78,6 +78,26 @@ Media:
     Link: https://adelaide.h5p.com/content/1291716302721780689/embed
     Description: "A one-question check at the start of the course on the purpose of accounting: to provide information that helps users make decisions.\n\nIt sets up the decision-making focus that runs through the course."
     Location: https://myuni.adelaide.edu.au/courses/76550/pages/lesson-1-dot-1-1-how-can-i-use-accounting-information
+  - Name: Welcome to Introductory Accounting
+    Type: YOUTUBE
+    Link: L9kRPK5l9o8
+    Description: "The course welcome video introduces Introductory Accounting and what students will learn across the modules.\n\nA friendly opening helps students who are new to accounting feel prepared before the technical content begins."
+    Location: https://myuni.adelaide.edu.au/courses/76550/pages/welcome-to-introductory-accounting
+  - Name: "Worked example: applying the accounting equation"
+    Type: YOUTUBE
+    Link: RSoN6Pl_10U
+    Description: "A step-by-step demonstration of how the accounting equation applies to the accounting elements, recorded for Lesson 2.5.\n\nWatching each step modelled gives students a pattern to follow before they practise the calculations themselves, and an accessible written version of the process sits alongside the video."
+    Location: https://myuni.adelaide.edu.au/courses/76550/pages/lesson-2-dot-5-how-is-the-accounting-equation-applied-to-the-accounting-elements
+  - Name: "Worked example: preparing a cash budget"
+    Type: YOUTUBE
+    Link: VkyfHqwsMXc
+    Description: "A worked example from Lesson 9.2 that walks through preparing a cash budget.\n\nBreaking the budget into clear steps shows students how cash inflows and outflows are planned month by month, connecting the earlier financial statements to practical forecasting."
+    Location: https://myuni.adelaide.edu.au/courses/76550/pages/lesson-9-dot-2-how-is-a-cash-budget-prepared
+  - Name: "Users of accounting information (interactive)"
+    Type: IFRAME
+    Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/internal-external
+    Description: "A custom interactive built by the University's media production team. It places internal users of accounting information, such as managers, owners and employees, at the centre, surrounded by external users including investors, lenders, regulators and the tax office.\n\nSeeing every user group in one picture helps students understand why accounting reports are prepared for different audiences, which frames the rest of the course."
+    Location: https://myuni.adelaide.edu.au/courses/76550/pages/lesson-1-dot-1-2-who-are-the-users-of-accounting-information
 Snapshot:
   - Name: "Lesson 5.2: How can income statement and balance sheet transactions be captured using accounting equation techniques?"
     Link: 052_Page_module_5_accounting_equation_techniques_lesson_5_2_how_can_income_statement_and_balance_sheet_transa.png

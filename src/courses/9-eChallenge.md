@@ -107,11 +107,22 @@ Assessments:
       - Portfolio
     Description: > 
       The portfolio captures the weekly excercises learners complete each week in the course, capturing their unique learning journey and exploration of their ideas througout the course. 
-Media: 
-  - Name: 
-    Type: 
-    Link: 
-    Description:
+Media:
+  - Name: Looking for entrepreneurial ideas
+    Type: YOUTUBE
+    Link: 7Zm2-8UVhpk
+    Description: "A short video from ThincLab, the University's startup incubator, on where entrepreneurs look for new ideas.\n\nIt opens Module 1 by showing students that good ideas usually come from noticing everyday problems, which sets up their first venture activities."
+    Location: https://myuni.adelaide.edu.au/courses/96761/pages/lesson-1-dot-1-how-do-you-know-if-an-idea-is-a-good-opportunity
+  - Name: Where opportunities can be found
+    Type: YOUTUBE
+    Link: lAd6djcA5oU
+    Description: "A ThincLab video that follows on from the first, exploring how to tell whether an idea is a genuine opportunity.\n\nPairing the two videos moves students from generating ideas to judging them, the core skill of the opening module."
+    Location: https://myuni.adelaide.edu.au/courses/96761/pages/lesson-1-dot-1-how-do-you-know-if-an-idea-is-a-good-opportunity
+  - Name: Forming successful teams
+    Type: YOUTUBE
+    Link: nWJeUCjBcdA
+    Description: "A ThincLab video on building a founding team with complementary strengths.\n\nIt supports Module 2, where students reflect on their own strengths and consider who they would need around them to make a venture work."
+    Location: https://myuni.adelaide.edu.au/courses/96761/pages/lesson-2-dot-1-how-can-you-set-yourself-up-for-success
 Snapshot:
   - Name: Welcome to eChallenge
     Link: 006_Page_orientation_welcome_to_echallenge.png
