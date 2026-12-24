@@ -3,6 +3,10 @@ layout: page.njk
 title: Principles of Design
 tags: page
 
+tldr:
+  - "Capture the teacher: courses should carry the author's own voice and explain the why and the how, not just the what."
+  - "Design inclusively and accessibly, with diverse perspectives and more than one way to reach every piece of information."
+  - "Think like a user experience designer: advocate for the learner and design every touch point from their point of view."
 ---
 
 While we go about the task of learning design there are a number of Principles that are important to note.

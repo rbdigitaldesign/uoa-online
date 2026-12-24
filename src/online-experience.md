@@ -2,6 +2,10 @@
 layout: page.njk
 title: The Adelaide Online Learning Experience
 tags: page
+tldr:
+  - "Five principles define a quality online course: Clear, Contextual, Interactive, Challenging and Personalised."
+  - "They came from student evaluations, consultation with academics and research into best practice in online education."
+  - "The team used them to guide course design, run quality assurance and keep the experience consistent across both programs."
 ---
 
 As the project began, we recognised the need to establish clear founding principles that would guide our work. We needed to articulate the fundamental experience we were designing for students based on contemporary online learning. These principles would inform every decision we made—from course structure to content development to assessment design.

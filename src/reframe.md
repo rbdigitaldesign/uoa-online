@@ -3,6 +3,10 @@ layout: page.njk
 title: Reframing
 tags: page
 
+tldr:
+  - "Course development is a complex problem, not a complicated one, so linear workflows, templates and handoffs kept producing missed deadlines and uneven quality."
+  - "We reframed it as collaborative design, guided by six working principles: a clear frame, a team focus, human-centred practice, iteration, tools for collaboration and working across layers."
+  - "That approach produced Course Maps, program workshops, Smart Storyboard and Learning Types and Patterns, and other institutions can adopt it with leadership support and a shared language."
 ---
 
 In 2025 with the OUA project in the rear-view mirror, we worked on a paper to help gather the key lessons learnt and what advice would we give to others embraking on similar projects. As a group we started looking at the specific tools, but the reality was that each of these was a respone to a large issue – the approach we have to course development. Traditional approaches often treat it as a *complicated problem* — one that can be solved through linear workflows, templates, and transactional handoffs between roles. This perspective assumes that if you break the process into discrete steps and follow them in sequence, quality courses will emerge on time and on budget. However, our experience developing the two fully online undergraduate programs revealed that our work exists in a complex environment, characterised by interconnected challenges involving pedagogy, technology, quality expectations, diverse stakeholders, and commercial realities.

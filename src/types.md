@@ -5,6 +5,10 @@ tags: page
 resources: 
 - name: Explore the Learning Types site
   link: https://learning-types.com
+tldr:
+  - "Learning Types give everyone a shared language for what students are doing, focused on learning rather than teaching."
+  - "Building on Laurillard's Conversational Framework, there are seven: assimilative, investigative, discursive, formative, productive, evaluative and social."
+  - "The team used them to plan whole courses, design individual lessons and track development."
 ---
 
 One of the recurring challenges in learning design is the lack of a shared vocabulary focused on learning and the learner experience, rather than pedagogy and teaching. To facilitate true collaborative work, we needed to establish this common language.

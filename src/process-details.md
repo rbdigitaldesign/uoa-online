@@ -3,6 +3,10 @@ layout: page.njk
 title: Process Details
 tags: page
 
+tldr:
+  - "Five stages take a course from an audit of what already exists to a signed-off course ready to teach: Discovery, Co-create, Development, Build and Review."
+  - "Each stage produces something concrete, from the Course Catalogue and Course Map to a full storyboard in Smart Storyboard."
+  - "Peer review is built into the early stages, so problems are caught while they are still cheap to fix."
 ---
 
 A large amount of effort the team put into the project was to develop a **sustainable process** for course development. As the university looked towards scaling up its efforts in online programs, the team found that a lot of practices and processes had to evolve and change. The practice of designing a single course was quite different to designing two complete programs with 36.

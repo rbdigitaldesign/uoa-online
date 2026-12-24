@@ -7,6 +7,10 @@ resources:
   link: /uoa-online/courses/introduction-to-marketing/#planning
 - name: Miro example from Managing Organisations and People
   link: /uoa-online/courses/managing-organisations-and-people/#planning
+tldr:
+  - "Miro was the team's shared design space: an infinite canvas that course authors could join without an account."
+  - "Every course had a Course Workspace of eight frames, from course context and constructive alignment to the course catalogue and course map."
+  - "Working visually let academics and designers shape the whole course together and finish with a complete plan before development began."
 ---
 
 Early in the project, the team settled on [Miro](https://miro.com) as our collaborative tool for course design. Miro provided key features essential to our work:

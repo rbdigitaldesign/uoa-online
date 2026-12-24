@@ -3687,3 +3687,11 @@ main article h2[id$="discovery"], main article h2[id$="co-create"], main article
   .pd-glance dl > div { grid-template-columns: 1fr; gap: .1rem; }
   .pd-ex { width: calc(50% - .4rem); }
 }
+
+/* ---------- TL;DR summary at the top of long pages ---------- */
+.tldr { background: #102535; color: #fff; border-radius: 8px; padding: 1.1rem 1.4rem 1.15rem; margin: 1rem 0 2rem; }
+.tldr .tldr-label { margin: 0 0 .5rem; font-weight: 700; letter-spacing: .06em; font-size: .85rem; color: #fff; display: flex; flex-wrap: wrap; gap: .25rem .75rem; align-items: baseline; }
+.tldr .tldr-label span { font-weight: 400; letter-spacing: 0; color: #b9c6d3; font-size: .82rem; }
+.tldr ul { margin: 0; padding-left: 1.15rem; }
+.tldr li { margin: .35rem 0; line-height: 1.5; color: #fff; background: none; padding: 0; }
+.tldr li::marker { color: #4bcaf0; }

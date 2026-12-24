@@ -2,6 +2,10 @@
 layout: page.njk
 title: Smart Storyboard
 tags: page
+tldr:
+  - "Smart Storyboard replaced the Word documents and tracking spreadsheets that kept falling out of sync."
+  - "It breaks each course into lessons and blocks that can be assigned, commented on and tracked, in the same visual style as MyUni."
+  - "It links the plan in Miro to the final build and reports progress in real time, so everyone works from one source."
 ---
 
 With the our increasing focus on collaboration we needed a tool to bridge the gap between planning and production. Existing approaches relied on static documents and proved unreliable and inefficient. Word files passed back and forth got out of sync and failed when in the cloud. Tracking spreadsheets  were disconnected from the workflow and created bottlenecks and confusion. We needed a tool purpose-built for our collaborative, iterative approach to course development.

@@ -4,6 +4,13 @@ layout: base.njk
 <main>
   <article>
   <h1>{{ title | safe }} </h1>
+  {%- if tldr %}
+  {%- set mins = ((content | striptags | wordcount) / 220) | round(0, "ceil") %}
+  <aside class="tldr" aria-label="Summary">
+    <p class="tldr-label">TL;DR <span>{{ mins }} min read in full</span></p>
+    <ul>{%- for t in tldr %}<li>{{ t }}</li>{%- endfor %}</ul>
+  </aside>
+  {%- endif %}
     {{ content | replace("<p><img", "<figure><img") | replace("></p>", "></figure>") | safe }}
 
   {%- if resources != null  %}

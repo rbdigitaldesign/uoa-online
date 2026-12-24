@@ -6,6 +6,10 @@ resources:
 - name: Explore the Learning Patterns library
   link: https://learning-patterns.com
 
+tldr:
+  - "Learning Patterns are reusable building blocks, such as an explanation, a worked example or a scenario and debrief, each tied to a Learning Type."
+  - "They replace rigid templates: a lesson can be assembled quickly from patterns and refined in later passes."
+  - "Used inside Smart Storyboard, they let course authors and designers plan a whole course early, through conversation."
 ---
 
 While Learning Types provided a consistent language to conceptualize learning, they didn't provide the detail required to build a course. Many design processes rely on templates to create structure, but templates force consistency without regard for intention, discipline, or the unique sequence of each learning experience. Rather than supporting intentional design, templates can strip away what makes a course distinctive. We needed a more flexible approach.

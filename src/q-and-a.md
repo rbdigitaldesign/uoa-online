@@ -2,6 +2,10 @@
 layout: page.njk
 title: Quality Assurance  
 tags: page
+tldr:
+  - "Quality was built into every stage of development instead of being checked at the end."
+  - "Each stage had its own check: Course Report, Course Brief, peer review, pre-review checklist, multi-perspective review and a first-run review."
+  - "Issues were flagged early and fixed systematically, so courses reached students ready to teach."
 ---
 
 Quality assurance was critical to the project's success. With the University's reputation and student experience at stake, we needed robust processes to ensure every course met our standards before reaching students. Rather than treating quality as a final checkpoint, we embedded it throughout the development process. We developed a multi-stage quality assurance process that aligned with our course development stages. Each stage had its own review mechanisms, ensuring that potential issues were flagged early and addressed systematically.

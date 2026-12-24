@@ -3,6 +3,10 @@ layout: page.njk
 title: The Role of Learning Design 
 tags: page
 
+tldr:
+  - "Learning design is a process, not a task: it shapes the whole course rather than being applied at the end."
+  - "Learning Designers sit at the centre of course development, connecting course authors, media, developers and teachers, and advocating for the learner."
+  - "Their core contributions are aligning outcomes with assessments and activities, solving problems creatively and creating active learning."
 ---
 
 One of the features of the OUA project was in positioning the role of the Learning Designer as central to the whole process. This wasn't to diminish other contributions, but rather to acknowledge the central role that Learning Designers play in supporting the course development process from beginning to end and facilitating collaboration with all of the indviduals involved. 
