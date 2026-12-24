@@ -3735,3 +3735,18 @@ main article p, main .long-page p, main article li { overflow-wrap: anywhere; }
 main article.profile > .profile-uni { grid-column: 2; margin: 0; color: #13253a; }
 main article.profile > .profile-interests { grid-column: 2; margin: .2rem 0 0; color: #5b6673; font-size: .95rem; }
 @media (max-width: 800px) { main article.profile > .profile-uni, main article.profile > .profile-interests { grid-column: 1 / -1; } }
+
+/* Alignment table: stacked cards on small screens */
+@media (max-width: 700px) {
+  table.align-table, table.align-table tbody, table.align-table tr, table.align-table td { display: block; width: 100% !important; }
+  table.align-table tr:first-child { display: none; }
+  table.align-table tr { border: 1px solid #d5dbe3; border-radius: 8px; margin: 0 0 1rem; padding: .25rem 1rem .75rem; background: #fff; }
+  table.align-table td { border: 0; padding: .35rem 0; text-align: left; }
+  table.align-table td:first-child h4 { margin: .5rem 0 .25rem; font-size: 1.25rem; }
+  table.align-table td:nth-child(2) ul { margin: 0; padding-left: 1.2rem; }
+  table.align-table td:nth-child(n+3)::before { display: block; font-weight: 700; font-size: .85rem; color: #13253a; margin-bottom: .1rem; }
+  table.align-table td:nth-child(3)::before { content: "TELAS alignment"; }
+  table.align-table td:nth-child(4)::before { content: "QM alignment"; }
+  table.align-table td:nth-child(5)::before { content: "HESF alignment"; }
+  table.align-table td p { margin: 0; overflow-wrap: anywhere; }
+}

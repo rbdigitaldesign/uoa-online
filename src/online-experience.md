@@ -67,7 +67,7 @@ The Adelaide Online Learning Experience provided a shared vocabulary for quality
 
 A key component of defining the online experience is to ensure that it aligns with existing quality models and frameworks. The table below maps the Adelaide Online Experience with the [Technology Enhanced Learning Accreditation Standard](https://telas.edu.au/framework/) (TELAS), [Quality Matters](https://www.qualitymatters.org/qa-resources/rubric-standards) (QM) and the [TEQSA Higher Education Standards Framework](https://www.teqsa.gov.au/how-we-regulate/higher-education-standards-framework-2021) (HESF).
 
-<table>
+<table class="align-table">
       <tbody>
         <tr>
           <th colspan="1" rowspan="1" width="15%"><p>Domain</p></th>
@@ -86,6 +86,7 @@ A key component of defining the online experience is to ensure that it aligns wi
               <li>Utilises technology that doesn’t get in the way of learning</li>
               <li>Explains the requirements for interactions</li>
             </ul>
+          </td>
           <td colspan="1" rowspan="1"><p>1.1, 1.2, 1.3, 2.1, 2.2, 3.1, 3.2, 3.3, 5.1</p></td>
           <td colspan="1" rowspan="1"><p>1.1, 1.2, 1.3, 1.4, 1.5, 1.7, 2.1, 2.3, 3.2, 4.2, 5.3, 5.4, 7.1, 7.2, 7.3, 7.4, 8.1, 8.2, 8.3. 8.4, 8.5, 8.6</p></td>
           <td colspan="1" rowspan="1"><p>1.4.1, 1.4.2, 1.4.3, 1.4.4, 1.4.5, 2.2.1, 2.3.3, 3.3.1, 3.3.2, 3.3.3, 3.3.4</p></td>
