@@ -7,6 +7,7 @@ email: tim.klapdor@gmail.com
 website: https://heartsoulmachine.com
 socials: https://mastodon.social/@timklapdor
 linkedin: https://www.linkedin.com/in/timklapdor/
+portfolio: true
 ---
 I led the course development process for this project, which meant figuring out how to build something the university had never done before. I needed to work out the timelines and resource requirements – but also develop new practices and skills from scratch, then build and lead a team who could use, enhance, and innovate on them. And I had to do all this while navigating resourcing challenges with faculties and constant changes to our working environment. My job was equal parts project manager, curriculum designer, negotiator and capacity builder.
 

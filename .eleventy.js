@@ -198,6 +198,49 @@ module.exports = function (eleventyConfig) {
     }).filter(Boolean);
   });
 
+  // Portfolio pages: skills and methods built automatically from the person's courses (Course Development only)
+  eleventyConfig.addFilter("autoSkills", function(courses, name, role) {
+    const mine = (courses || []).filter(c => (c.data.Team || []).some(t => t.Name === name))
+      .sort((a, b) => (Number(a.data.DevCycle) || 0) - (Number(b.data.DevCycle) || 0));
+    if (!mine.length) return [];
+    const ded = /Digital Education Developer/i.test(role || "");
+    const txt = m => (String(m.Name || "") + " " + String(m.Description || "")).toLowerCase();
+    const isScenario = m => /scenario|case study|branching|simulation|journey|decision|dilemma|role-play|role play/.test(txt(m));
+    const isTimeline = m => /timeline|interactive video/.test(String(m.Name || "").toLowerCase());
+    const isCustom = m => m.Type === "IFRAME" && /mediaproduction|oua-interactives|uamediaprod/.test(String(m.Link || ""));
+    const isInteractive = m => m.Type === "H5P" || (m.Type === "IFRAME" && !/miro\.com|canva\.com/i.test(String(m.Link || "")));
+    const defs = ded ? [
+      { name: "H5P practice activities", summary: "Low-stakes activities that let students check their understanding as they work through a lesson.", pool: "Media", test: m => m.Type === "H5P" && !isScenario(m) && !isTimeline(m) },
+      { name: "Scenarios and case-based interactives", summary: "Interactives that put students in a realistic situation and ask them to make the call.", pool: "Media", test: m => isInteractive(m) && isScenario(m) },
+      { name: "Interactive video and timelines", summary: "Turning videos and sequences of events into something students can step through at their own pace.", pool: "Media", test: m => m.Type === "H5P" && isTimeline(m) },
+      { name: "Custom web interactives in the course build", summary: "Bringing the media team's custom interactives into lessons so they sit naturally in the learning sequence.", pool: "Media", test: isCustom },
+      { name: "Course build in MyUni", summary: "Lesson pages built to the visual style guide, with clear structure, signposts and embedded media.", pool: "Snapshot", test: () => true }
+    ] : [
+      { name: "Scenario-based learning", summary: "Decision-making practice where students apply ideas to realistic situations and see the consequences.", pool: "Media", test: m => isInteractive(m) && isScenario(m) },
+      { name: "Interactive design", summary: "Low-stakes practice, in H5P and custom builds with the media team, that turns abstract ideas into something students can explore.", pool: "Media", test: m => isInteractive(m) && !isScenario(m) },
+      { name: "Co-design and planning in Miro", summary: "Course catalogues, maps and alignment frames built with academics to shape the course before development.", pool: "Planning", test: m => /\.(jpe?g|png|gif|webp)$/i.test(String(m.Link || "")) },
+      { name: "Video and media design", summary: "Short videos planned with course authors to explain, demonstrate and bring the teacher's voice into the course.", pool: "Media", test: m => m.Type === "YOUTUBE" },
+      { name: "Lesson design", summary: "Lesson pages that sequence explanation, examples and activities so students know what to do and why.", pool: "Snapshot", test: () => true }
+    ];
+    const used = new Set();
+    const out = [];
+    for (const d of defs) {
+      const perCourse = mine.map(c => (c.data[d.pool] || []).filter(m => m && m.Name && d.test(m)).map(m => ({ course: String(c.data.CourseName || "").trim(), item: String(m.Name).trim() })));
+      const ev = [];
+      for (let round = 0; ev.length < 4 && perCourse.some(l => l.length > round); round++) {
+        for (const l of perCourse) {
+          const e = l[round];
+          if (!e || ev.length >= 4) continue;
+          const key = e.course + "|" + e.item;
+          if (used.has(key)) continue;
+          used.add(key); ev.push(e);
+        }
+      }
+      if (ev.length >= 2) out.push({ name: d.name, summary: d.summary, evidence: ev });
+    }
+    return out;
+  });
+
   // Portfolio pages: toolkit, one dot per course, filled where the tool or format was used
   eleventyConfig.addFilter("personToolkit", function(courses, name, extras) {
     const mine = (courses || [])

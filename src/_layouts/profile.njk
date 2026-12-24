@@ -107,6 +107,8 @@ layout: base.njk
 
 
 
+    {%- set _role0 = (roles[0] if (roles is iterable and roles is not string) else roles) or '' -%}
+    {%- if not (skills and skills | length) and personData and personData.team == 'devel' -%}{%- set skills = collections.courses | autoSkills(name, _role0) -%}{%- endif -%}
     {%- if skills | length -%}
     <section class="portfolio-section portfolio-skills">
       <h2>Skills and methods</h2>
