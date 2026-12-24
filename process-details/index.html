@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Process Details</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798113512450" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798113749173" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
@@ -79,8 +79,8 @@
 <script>
 (function(){var nav=document.querySelector('.pd-steps');if(!nav)return;
 var links=[].slice.call(nav.querySelectorAll('a'));var heads=links.map(function(a){return document.getElementById(decodeURIComponent(a.hash.slice(1)));});
-function spy(){var cur=-1;heads.forEach(function(h,i){if(h&&h.getBoundingClientRect().top<140)cur=i;});links.forEach(function(a,i){if(i===cur)a.setAttribute('aria-current','step');else a.removeAttribute('aria-current');});}
-window.addEventListener('scroll',spy,{passive:true});spy();})();
+function spy(){var cur=-1,line=nav.getBoundingClientRect().height+60;heads.forEach(function(h,i){if(h&&h.getBoundingClientRect().top<line)cur=i;});var last=heads[heads.length-1];if(last&&last.getBoundingClientRect().top<window.innerHeight&&window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)cur=heads.length-1;links.forEach(function(a,i){if(i===cur)a.setAttribute('aria-current','step');else a.removeAttribute('aria-current');});}
+window.addEventListener('scroll',spy,{passive:true});window.addEventListener('resize',spy);spy();})();
 </script>
 </article>
   
