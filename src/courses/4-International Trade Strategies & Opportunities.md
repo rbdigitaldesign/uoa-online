@@ -107,11 +107,19 @@ Media:
     Description: "An interactive timeline of the Incoterms rules, from the International Chamber of Commerce's first studies of trade terms to each new edition.\n\nSeeing why each edition changed helps students understand why the rules matter in contracts today."
     Location: https://myuni.adelaide.edu.au/courses/80193/pages/lesson-8-dot-1-what-are-incoterms
 Snapshot:
-  - Name: "The Big Mac Index "
-    Link: https://adelaideuniversity.box.com/s/y83hjdph33v2jvtuaoqh1rc0f16txl1e
-    Description: This page outlines how much of global society functions as a class
-      of consumers, by using McDonald's ubiquitous 'Big Mac' product to
-      illustrate differences in price across nations.
+  - Name: "Lesson 2.5: What is the consuming class?"
+    Link: 028_Page_module_2_negotiating_modalities_and_techniques_lesson_2_5_what_is_the_consuming_class_.png
+    Description: >-
+      This lesson explains GDP per capita and purchasing power parity, then
+      uses The Economist's Big Mac Index to show how the price of one familiar
+      product reveals differences in purchasing power across nations. Charts
+      on the growing global middle class extend the idea to who is buying in
+      emerging markets.
+
+
+      Reflection prompts ask students to weigh the limits of the Big Mac Index
+      and consider how Australian companies can use wealth data to identify
+      potential export markets.
   - Name: When are assessments due and what do they involve?
     Link: 009_Page_orientation_assessment_overview.png
     Description: 'The assessment overview summarises each task with its weighting, due date and what students will produce.
