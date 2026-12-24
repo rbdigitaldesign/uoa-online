@@ -3695,3 +3695,24 @@ main article h2[id$="discovery"], main article h2[id$="co-create"], main article
 .tldr ul { margin: 0; padding-left: 1.15rem; }
 .tldr li { margin: .35rem 0; line-height: 1.5; color: #fff; background: none; padding: 0; }
 .tldr li::marker { color: #4bcaf0; }
+
+/* ---------- Simple people pages (everyone outside Course Development and Media Production) ---------- */
+main article.profile { display: grid; grid-template-columns: 200px minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; column-gap: 2.5rem; row-gap: .4rem; align-items: start; grid-column: 2 / -2; justify-self: center; width: 100%; max-width: 70rem; margin: 2.5rem 0; padding: 0 1.5rem; box-sizing: border-box; }
+main article.profile > h1 { grid-column: 2 / 3 !important; margin: 0; text-align: left; }
+main article.profile > section { padding: 0; }
+main article.profile #course-list { grid-column: auto; margin: 1rem 0 0; }
+article.profile > small { grid-column: 2; display: block; font-size: 1.05rem; color: #5b6673; }
+main article.profile > ul.external { grid-column: 2; display: flex; justify-content: flex-start; flex-wrap: wrap; gap: .5rem; margin: .6rem 0 0; padding: 0; list-style: none; }
+article.profile > ul.external li { margin: 0; padding: 0; background: none; }
+article.profile > ul.external a { display: inline-flex; align-items: center; gap: .45rem; min-height: 44px; padding: .35rem .9rem; border: 1px solid #cfd6de; border-radius: 6px; color: #13253a; text-decoration: none; font-weight: 600; font-size: .95rem; }
+article.profile > ul.external a:hover, article.profile > ul.external a:focus-visible { border-color: #13253a; }
+article.profile > ul.external svg { width: 1.15rem; height: 1.15rem; }
+article.profile > .profile-picture { grid-column: 1; grid-row: 1 / span 4; margin: 0; }
+article.profile > .profile-picture img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; display: block; }
+article.profile > section { grid-column: 2; margin-top: 1.5rem; }
+article.profile > section h2 { margin-top: 0; }
+@media (max-width: 800px) {
+  main article.profile { grid-template-columns: 1fr; grid-template-rows: none; margin: 1.5rem 0; padding: 0 1rem; }
+  article.profile > .profile-picture { grid-row: auto; grid-column: 1; width: 120px; order: -1; margin-bottom: .5rem; }
+  main article.profile > h1, article.profile > small, article.profile > ul.external, article.profile > section { grid-column: 1 / -1 !important; }
+}

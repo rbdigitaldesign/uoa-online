@@ -2,6 +2,7 @@
 layout: base.njk
 ---
 <main>
+{%- if not (roles and roles | length) -%}{%- set _pc = collections.courses | personCourses(name) -%}{%- if _pc | length -%}{%- set roles = [_pc[0].role] -%}{%- endif -%}{%- endif -%}
 {%- if portfolio -%}
 {%- set personData = people.teamMembers | find("name", name) -%}
 {%- set myCourses = collections.courses | personCourses(name) -%}
@@ -23,7 +24,10 @@ layout: base.njk
         <p class="portfolio-kicker">Portfolio</p>
         <h1>{{ name }}</h1>
         <p class="portfolio-role">{% if roles is iterable and roles is not string %}{{ roles | join(" & ") }}{% else %}{{ roles }}{% endif %}</p>
-        {%- if headline -%}<p class="portfolio-headline">{{ headline }}</p>{%- endif -%}
+        {%- set _hs = collections.courses | personSnapshot(name) -%}
+        {%- if headline -%}<p class="portfolio-headline">{{ headline }}</p>
+        {%- elif _hs.courses -%}<p class="portfolio-headline">{{ (roles[0] if (roles is iterable and roles is not string) else roles) }} on {{ _hs.courses }} fully online {{ "course" if _hs.courses == 1 else "courses" }} for Open Universities Australia, across the {% for p in _hs.programs %}{{ 'International Business' if p == 'ib' else 'Health Services Management' }}{% if not loop.last %} and {% endif %}{% endfor %} {{ "degree" if _hs.programs | length == 1 else "degrees" }}.</p>
+        {%- endif -%}
         <div class="portfolio-actions">
           <button type="button" class="pf-btn pf-btn-main pf-copy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span>Copy link</span></button>
           {%- set shareUrl = siteUrl + page.url + '?view=portfolio' -%}
@@ -43,10 +47,11 @@ layout: base.njk
     </div>
 
     {%- set snap = collections.courses | personSnapshot(name) -%}
+    {%- if snap.courses -%}
     <dl class="portfolio-snapshot" aria-label="Snapshot">
       <div>
         <dd>{{ snap.courses }}</dd>
-        <dt>courses{% if snap.leads == snap.courses %} as lead{% endif %} {{ (roles[0] if (roles is iterable and roles is not string) else roles) | lower }}</dt>
+        <dt>{{ 'course' if snap.courses == 1 else 'courses' }} as {% if snap.leads == snap.courses %}lead {% endif %}{{ (roles[0] if (roles is iterable and roles is not string) else roles) | lower }}</dt>
         {%- if snap.cycleFrom -%}<p>Development cycles {{ snap.cycleFrom }} to {{ snap.cycleTo }}</p>{%- endif -%}
       </div>
       <div>
@@ -65,13 +70,16 @@ layout: base.njk
         <p>{{ snap.videos }} videos · {{ snap.interactives }} interactives{% if snap.other %} · {{ snap.other }} {{ "image" if snap.other == 1 else "images" }}{% endif %}</p>
       </div>
     </dl>
+    {%- endif -%}
 
+    {%- if content | striptags | trim | length -%}
     <section class="portfolio-section portfolio-story">
       <h2>About</h2>
       <div class="ps-body">
       {{ content | safe }}
       </div>
     </section>
+    {%- endif -%}
 
 {%- set apIcons = ['<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" class="fill"/></svg>','<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="10" width="8" height="11" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/></svg>','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5" opacity=".5"/></svg>','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 2.5 20.5 6 17 9.5"/><path d="M3.5 11V9a3 3 0 0 1 3-3h14"/><path d="M7 21.5 3.5 18 7 14.5"/><path d="M20.5 13v2a3 3 0 0 1-3 3h-14"/></svg>'] -%}
     {%- set apRole = ((personData.position if personData and personData.position) or (roles[0] if (roles is iterable and roles is not string) else roles) or '') -%}
@@ -139,7 +147,9 @@ layout: base.njk
     </section>
     {%- endif -%}
 
-    {%- set kit = collections.courses | personToolkit(name, tools) -%}
+    {%- set _r0 = (roles[0] if (roles is iterable and roles is not string) else roles) or '' -%}
+    {%- set kitAll = collections.courses | personToolkit(name, tools) -%}
+    {%- set kit = [] -%}{%- for r in kitAll -%}{%- if r.name != 'Course planning artefacts' or 'Learning Designer' in _r0 or 'Manager' in _r0 -%}{%- set _ = kit.push(r) -%}{%- endif -%}{%- endfor -%}
     {%- if kit | length -%}
     <section class="portfolio-section portfolio-toolkit">
       <h2>Toolkit</h2>
@@ -180,6 +190,7 @@ layout: base.njk
     </section>
     {%- endif -%}
 
+    {%- if myCourses | length -%}
     <section class="portfolio-section">
       <h2>Courses</h2>
       <ol class="portfolio-courses">
@@ -195,6 +206,7 @@ layout: base.njk
         {%- endfor -%}
       </ol>
     </section>
+    {%- endif -%}
 
 
 
@@ -278,22 +290,22 @@ layout: base.njk
     <ul class="external">
       {%- if linkedin and linkedin != "" -%}
       <li>
-        <a href="{{ linkedin}}" title="LinkedIn" target="_blank">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.52 19c.64-2.2 1.84-3 3.22-3h6.52c1.38 0 2.58.8 3.22 3"/><circle cx="12" cy="10" r="3"/><circle cx="12" cy="12" r="10"/></svg>
+        <a href="{{ linkedin}}" title="LinkedIn" target="_blank" rel="noopener">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.52 19c.64-2.2 1.84-3 3.22-3h6.52c1.38 0 2.58.8 3.22 3"/><circle cx="12" cy="10" r="3"/><circle cx="12" cy="12" r="10"/></svg><span>LinkedIn</span>
         </a>
       </li>
       {%- endif -%}
       {%- if email and email != "" -%}
       <li>
         <a href="mailto:{{ email}}?subject=I%20read%20your%20profile%20on%20the%20UoA%20Online%20Website%20" title="Email" target="_blank">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg><span>Email</span>
         </a>
       </li>
       {%- endif -%}
       {%- if website and website != "" -%}
       <li>
         <a href="{{ website }}" title="Website" target="_blank">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg><span>Website</span>
         </a>
       </li>
       {%- endif -%}
@@ -314,10 +326,13 @@ layout: base.njk
     {%-endif-%}
 
   <section>
+    {%- if content | striptags | trim | length %}
     <h2>My time on the project</h2>
     {{ content | replace("<p><img", "<figure><img") | replace("></p>", "></figure>") | safe }}
-
-    <h2>Course Worked on</h2>
+    {%- endif %}
+    {%- set _sc = collections.courses | personCourses(name) %}
+    {%- if _sc | length %}
+    <h2>Courses worked on</h2>
     <ul id="course-list">
       {%- for item in collections.courses | sort(attribute="data.CourseName") | sort(false, false, 'data.DevCycle') -%}
         {%- set personFound = false -%}
@@ -339,6 +354,7 @@ layout: base.njk
    </li>        {%- endif -%}
       {%- endfor -%}
     </ul>
+    {%- endif %}
 
   </section>
   </article>

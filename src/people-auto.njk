@@ -1,0 +1,16 @@
+---js
+{
+  pagination: { data: "peopleAuto", size: 1, alias: "person" },
+  layout: "profile.njk",
+  tags: "people",
+  eleventyComputed: {
+    name: data => data.person.name,
+    roles: data => data.person.position ? [data.person.position] : (data.collections && data.collections.teamMembers ? [...new Set(data.collections.teamMembers.filter(m => m.name === data.person.name).map(m => m.role))] : []),
+    email: data => data.person.email,
+    linkedin: data => data.person.linkedin,
+    portfolio: data => data.person.portfolio,
+    autoProfile: () => true,
+    permalink: data => "people/" + data.person.name.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "/"
+  }
+}
+---

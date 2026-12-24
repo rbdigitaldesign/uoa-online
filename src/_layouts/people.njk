@@ -66,11 +66,7 @@ layout: base.njk
             {%- endif -%}
           {%- endfor -%}
 
-          {%- if foundPerson -%}
-            <a href="{{ foundPerson.url | url }}">{{ person.name }}</a>
-          {%- else -%}
-            {{ person.name }}
-          {%- endif -%}
+          <a href="{{ (foundPerson.url if foundPerson else ('/people/' + (person.name | slugify) + '/')) | url }}">{{ person.name }}</a>
       </h3> 
       <p>{{ person.position }}</p>
     </li>
@@ -86,11 +82,7 @@ layout: base.njk
               {%- set foundPerson = profile -%}
             {%- endif -%}
           {%- endfor -%}
-          {%- if foundPerson -%}
-            <a href="{{ foundPerson.url | url }}">{{ person.name }}</a>
-          {%- else -%}
-            {{ person.name }}
-          {%- endif -%}
+          <a href="{{ (foundPerson.url if foundPerson else ('/people/' + (person.name | slugify) + '/')) | url }}">{{ person.name }}</a>
       </h3> 
       <p>{{ person.position }}</p>
     </li>
@@ -114,11 +106,7 @@ layout: base.njk
               {%- set foundPerson = profile -%}
             {%- endif -%}
           {%- endfor -%}
-          {%- if foundPerson -%}
-            <a href="{{ foundPerson.url | url }}">{{ member.name }}</a>
-          {%- else -%}
-            {{ member.name }}
-          {%- endif -%}
+          <a href="{{ (foundPerson.url if foundPerson else ('/people/' + (member.name | slugify) + '/')) | url }}">{{ member.name }}</a>
       </h3> 
       <p>{{ member.role }}</p>
     </li>
