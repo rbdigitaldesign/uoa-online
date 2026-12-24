@@ -3751,3 +3751,35 @@ main article.profile > .profile-interests { grid-column: 2; margin: .2rem 0 0; c
   table.align-table td p { margin: 0; overflow-wrap: anywhere; }
 }
 main article.profile > .profile-uni .profile-uni-label { font-weight: 600; }
+
+/* Process diagram: tap to enlarge */
+.cdp-zoom { display: block; position: relative; color: inherit; text-decoration: none; }
+.cdp-zoom-hint {
+  position: absolute; left: .5rem; top: .5rem; display: inline-flex; align-items: center; gap: .35rem;
+  padding: .3rem .6rem; border-radius: 999px; background: rgba(19, 37, 58, .85); color: #fff;
+  font-size: .8rem; font-weight: 600; line-height: 1; pointer-events: none;
+}
+.cdp-zoom:focus-visible { outline: 3px solid #13253a; outline-offset: 4px; }
+.lightbox.is-wide .lightbox-img { max-width: 96vw; width: 96vw; max-height: calc(100% - 3rem); }
+@media (max-width: 700px) and (orientation: portrait) {
+  .lightbox.is-wide .lightbox-figure { padding: 0; }
+  .lightbox.is-wide .lightbox-img {
+    width: calc(100vh - 9rem); max-width: none; max-height: none; flex: none;
+    transform: rotate(90deg);
+  }
+  .lightbox.is-wide .lightbox-caption { display: none; }
+}
+
+/* Home logo: light sweep on click */
+nav a.home-logo { position: relative; display: inline-block; }
+nav a.home-logo img { transition: transform .2s ease; }
+nav a.home-logo::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0;
+  background: linear-gradient(105deg, transparent 42%, rgba(255,255,255,.7) 50%, transparent 58%) no-repeat;
+  background-size: 250% 100%; background-position: 130% 0;
+  -webkit-mask: var(--logo-mask) left center / contain no-repeat; mask: var(--logo-mask) left center / contain no-repeat;
+}
+nav a.home-logo.is-shining::after { animation: logo-shine .45s ease-out; }
+nav a.home-logo.is-shining img { transform: scale(.96); }
+@keyframes logo-shine { 0% { opacity: 1; background-position: 130% 0; } 100% { opacity: 1; background-position: -30% 0; } }
+@media (prefers-reduced-motion: reduce) { nav a.home-logo::after { display: none; } }

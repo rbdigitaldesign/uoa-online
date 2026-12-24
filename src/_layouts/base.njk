@@ -33,7 +33,7 @@
     <body>
 
         <nav>
-			    <a href="{{ '/' | url }}">
+			    <a href="{{ '/' | url }}" class="home-logo" style="--logo-mask:url('{{ '/images/Icon.svg' | url }}')">
     			  <h1 class="logo-present">{{ title }}</h1>
     			  <img src="{{ '/images/Icon.svg' | url }}" alt="UoA Online Logo">
   			  </a>
@@ -529,11 +529,27 @@
     var t=a.querySelector('img');
     img.src=a.getAttribute('href'); img.alt=t?t.alt:(a.getAttribute('data-caption')||'');
     cap.textContent=a.getAttribute('data-caption')||''; cap.hidden=!cap.textContent;
+    dlg.classList.toggle('is-wide',a.hasAttribute('data-lightbox-wide'));
     dlg.showModal(); document.documentElement.classList.add('lightbox-open');
   });
   dlg.querySelector('.lightbox-close').addEventListener('click',function(){dlg.close();});
   dlg.addEventListener('click',function(e){ if(e.target===dlg||e.target.classList.contains('lightbox-figure')) dlg.close(); });
   dlg.addEventListener('close',function(){ document.documentElement.classList.remove('lightbox-open'); img.src=''; if(opener) opener.focus(); });
+})();
+</script>
+
+<script>
+/* Logo: a sweep of light across the crest ("Sub cruce lumen") before going home */
+(function(){
+  var a=document.querySelector('nav a.home-logo'); if(!a) return;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  a.addEventListener('click',function(e){
+    if(reduce||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0) return;
+    e.preventDefault();
+    a.classList.remove('is-shining'); void a.offsetWidth; a.classList.add('is-shining');
+    var href=a.href, home=new URL(href).pathname.replace(/\/$/,'')===location.pathname.replace(/\/$/,'');
+    setTimeout(function(){ if(home){ window.scrollTo({top:0,behavior:'smooth'}); a.classList.remove('is-shining'); } else { location.href=href; } },420);
+  });
 })();
 </script>
 </body>
