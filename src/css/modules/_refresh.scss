@@ -3771,8 +3771,8 @@ main article.profile > .profile-uni .profile-uni-label { font-weight: 600; }
 }
 
 /* Home logo: gentle fade between pages */
-body > main, body > footer { transition: opacity .25s ease, transform .25s ease; }
-html.home-leave body > main, html.home-leave body > footer { opacity: 0; transform: translateY(6px); }
-html.home-arrive body > main, html.home-arrive body > footer { animation: home-arrive .45s ease-out both; }
-@keyframes home-arrive { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+body > main, body > footer { transition: opacity .3s ease; }
+html.home-leave body > main, html.home-leave body > footer { opacity: 0; }
+html.home-arrive body > main, html.home-arrive body > footer { animation: home-arrive .5s ease both; }
+@keyframes home-arrive { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { html.home-leave body > main, html.home-arrive body > main, html.home-leave body > footer, html.home-arrive body > footer { opacity: 1; transform: none; animation: none; } }
