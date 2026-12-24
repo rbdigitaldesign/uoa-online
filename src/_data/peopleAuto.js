@@ -23,6 +23,10 @@ module.exports = function () {
       team: p.team || "",
       portfolio: p.team === "devel" || p.team === "media",
       email: email(p.name),
-      linkedin: p.linkedin || ""
+      linkedin: p.linkedin || "",
+      profile: p.profile || "",
+      title: p.title || "",
+      unit: p.unit || "",
+      interests: p.interests || []
     }));
 };

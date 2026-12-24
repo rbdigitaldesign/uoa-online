@@ -3732,3 +3732,6 @@ main article p, main .long-page p, main article li { overflow-wrap: anywhere; }
 .cdp-figure .cdp-toggle { top: 0; right: 0; }
 .cdp-figure .cdp-toggle[hidden] { display: none; }
 
+main article.profile > .profile-uni { grid-column: 2; margin: 0; color: #13253a; }
+main article.profile > .profile-interests { grid-column: 2; margin: .2rem 0 0; color: #5b6673; font-size: .95rem; }
+@media (max-width: 800px) { main article.profile > .profile-uni, main article.profile > .profile-interests { grid-column: 1 / -1; } }

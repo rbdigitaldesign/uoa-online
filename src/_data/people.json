@@ -28,7 +28,11 @@
             "position": "Program Coordinator",
             "team": "program",
             "role": "lead",
-            "linkedin": "https://www.linkedin.com/in/dr-andrew-gardner-8785a239/"
+            "linkedin": "https://www.linkedin.com/in/dr-andrew-gardner-8785a239/",
+            "profile": "https://adelaide.edu.au/people/andrew.gardner",
+            "title": "Program Director",
+            "unit": "School of Public Health, College of Health",
+            "interests": []
         },
         {
             "name": "Ankit Agarwal",
@@ -43,7 +47,15 @@
         {
             "name": "Athar Qureshi",
             "image": "athar-qureshi.png",
-            "linkedin": "https://www.linkedin.com/in/atharqureshi/"
+            "linkedin": "https://www.linkedin.com/in/atharqureshi/",
+            "profile": "https://researchers.adelaide.edu.au/profile/athar.qureshi",
+            "title": "Senior Lecturer",
+            "unit": "School of Public Health, College of Health",
+            "interests": [
+                "organisational behaviour",
+                "industrial and organisational psychology",
+                "organisational planning and management"
+            ]
         },
         {
             "name": "Ben Munro",
@@ -54,7 +66,15 @@
         {
             "name": "Brianna Morello",
             "image": "brianna-morello.jpg",
-            "linkedin": "https://www.linkedin.com/in/brianna-morello/"
+            "linkedin": "https://www.linkedin.com/in/brianna-morello/",
+            "profile": "https://researchers.adelaide.edu.au/profile/brianna.morello",
+            "title": "Associate Lecturer",
+            "unit": "School of Public Health, College of Health",
+            "interests": [
+                "immunology and infection",
+                "epidemiology",
+                "health policy and services"
+            ]
         },
         {
             "name": "Bryan Macdonald",
@@ -64,32 +84,82 @@
         {
             "name": "Camille Schubert",
             "image": "camille-schubert.jpg",
-            "linkedin": "https://www.linkedin.com/in/camille-schubert-76090829/"
+            "linkedin": "https://www.linkedin.com/in/camille-schubert-76090829/",
+            "profile": "https://researchers.adelaide.edu.au/profile/camille.schubert",
+            "title": "Grant-Funded Research Fellow",
+            "unit": "School of Public Health, College of Health",
+            "interests": [
+                "health economics",
+                "health policy and services",
+                "surgical and health systems innovation"
+            ]
         },
         {
             "name": "Carmel Williams",
             "image": "carmel-williams.jpg",
-            "linkedin": "https://www.linkedin.com/in/carmelwilliams/"
+            "linkedin": "https://www.linkedin.com/in/carmelwilliams/",
+            "profile": "https://researchers.adelaide.edu.au/profile/carmel.williams",
+            "title": "Senior Lecturer",
+            "unit": "School of Public Health, College of Health",
+            "interests": [
+                "Aboriginal and Torres Strait Islander health",
+                "health promotion",
+                "planetary health",
+                "built environment and design"
+            ]
         },
         {
             "name": "Caroline Laurence",
             "image": "caroline-laurence.jpg",
-            "linkedin": "https://www.linkedin.com/in/caroline-laurence/"
+            "linkedin": "https://www.linkedin.com/in/caroline-laurence/",
+            "profile": "https://researchers.adelaide.edu.au/profile/caroline.laurence",
+            "title": "Emeritus Professor",
+            "unit": "School of Public Health, College of Health",
+            "interests": [
+                "health policy",
+                "primary health care",
+                "public health and health services"
+            ]
         },
         {
             "name": "Catherine Chittleborough",
             "image": "catherine-chittleborough.jpeg",
-            "linkedin": "https://www.linkedin.com/in/catherine-chittleborough/"
+            "linkedin": "https://www.linkedin.com/in/catherine-chittleborough/",
+            "profile": "https://researchers.adelaide.edu.au/profile/catherine.chittleborough",
+            "title": "Associate Professor",
+            "unit": "School of Public Health, College of Health",
+            "interests": [
+                "community child health",
+                "epidemiology",
+                "inequality studies",
+                "maternal health"
+            ]
         },
         {
             "name": "Chanaka Wijewardena",
             "image": "chanaka-wijewardena.jpg",
-            "linkedin": "https://www.linkedin.com/in/chanaka-wijewardena-b4411486/"
+            "linkedin": "https://www.linkedin.com/in/chanaka-wijewardena-b4411486/",
+            "profile": "https://researchers.adelaide.edu.au/profile/chanaka.wijewardena",
+            "title": "Program Director",
+            "unit": "School of Management, College of Business and Law",
+            "interests": [
+                "entrepreneurship",
+                "international business",
+                "small business management"
+            ]
         },
         {
             "name": "Chris Graves",
             "image": "chris-graves.jpg",
-            "linkedin": "https://www.linkedin.com/in/chris-graves-315bb2b/"
+            "linkedin": "https://www.linkedin.com/in/dr-chris-graves-315bb2b/",
+            "profile": "https://researchers.adelaide.edu.au/profile/christopher.r.graves",
+            "title": "Associate Professor",
+            "unit": "School of Management, College of Business and Law",
+            "interests": [
+                "family business",
+                "small business management",
+                "internationalisation and strategy"
+            ]
         },
         {
             "name": "Claire Paterson",
@@ -125,22 +195,55 @@
         {
             "name": "David Tamblyn",
             "image": "david-tamblyn.jpg",
-            "linkedin": "https://www.linkedin.com/in/davidtamblyn/"
+            "linkedin": "https://www.linkedin.com/in/davidtamblyn/",
+            "profile": "https://researchers.adelaide.edu.au/profile/david.tamblyn",
+            "title": "Lecturer",
+            "unit": "School of Public Health, College of Health",
+            "interests": [
+                "health technology assessment",
+                "health economics",
+                "evaluation methods"
+            ]
         },
         {
             "name": "Devendra Kumaria",
             "image": "devendra-kumaria.jpeg",
-            "linkedin": "https://www.linkedin.com/in/devkumaria/"
+            "linkedin": "https://www.linkedin.com/in/devkumaria/",
+            "profile": "https://researchers.adelaide.edu.au/profile/devendra.kumaria",
+            "title": "Part-time Lecturer and Researcher",
+            "unit": "School of Management, College of Business and Law",
+            "interests": [
+                "business and management",
+                "entrepreneurship",
+                "innovation and technology management"
+            ]
         },
         {
             "name": "Diana Shah",
             "image": "diana-shah.png",
-            "linkedin": "https://www.linkedin.com/in/dianaaks/"
+            "linkedin": "https://www.linkedin.com/in/dianaaks/",
+            "profile": "https://researchers.adelaide.edu.au/profile/diana.shah",
+            "title": "Lecturer",
+            "unit": "School of Computer Science and Information Technology, College of Engineering and Information Technology",
+            "interests": [
+                "information systems",
+                "technology ethics",
+                "computing education",
+                "human-computer interaction"
+            ]
         },
         {
             "name": "Drew Carter",
             "image": "drew-carter.jpg",
-            "linkedin": "https://www.linkedin.com/in/drew-carter-adelaide/"
+            "linkedin": "https://www.linkedin.com/in/drew-carter-adelaide/",
+            "profile": "https://researchers.adelaide.edu.au/profile/drew.carter",
+            "title": "Grant-Funded Research Fellow",
+            "unit": "School of Public Health, College of Health",
+            "interests": [
+                "translational health outcomes",
+                "Indigenous and disadvantaged health",
+                "surgical and health systems innovation"
+            ]
         },
         {
             "name": "Dylan Coleman",
@@ -157,12 +260,28 @@
         {
             "name": "Emma Muhlack",
             "image": "emma-muhlack.jpeg",
-            "linkedin": "https://www.linkedin.com/in/emmamuhlack/"
+            "linkedin": "https://www.linkedin.com/in/emmamuhlack/",
+            "profile": "https://researchers.adelaide.edu.au/profile/emma.muhlack",
+            "title": "Lecturer",
+            "unit": "School of Public Health, College of Health",
+            "interests": [
+                "applied ethics",
+                "public health",
+                "sociology"
+            ]
         },
         {
             "name": "Florian Ploeckl",
             "image": "florian-ploeckl.jpeg",
-            "linkedin": "https://www.linkedin.com/in/florian-ploeckl/"
+            "linkedin": "https://www.linkedin.com/in/florian-ploeckl/",
+            "profile": "https://researchers.adelaide.edu.au/profile/florian.ploeckl",
+            "title": "Senior Lecturer",
+            "unit": "School of Economics, College of Business and Law",
+            "interests": [
+                "economic history",
+                "economic geography",
+                "economic and public policy"
+            ]
         },
         {
             "name": "Georgia Forrest",
@@ -177,7 +296,15 @@
             "position": "Program Coordinator",
             "team": "program",
             "role": "lead",
-            "linkedin": "https://www.linkedin.com/in/henry-shi-53b63a3a/"
+            "linkedin": "https://www.linkedin.com/in/henry-shi-53b63a3a/",
+            "profile": "https://researchers.adelaide.edu.au/profile/henry.shi",
+            "title": "Program Director",
+            "unit": "School of Management, College of Business and Law",
+            "interests": [
+                "entrepreneurship",
+                "international business",
+                "small business management"
+            ]
         },
         {
             "name": "Hugh Leadbeter",
@@ -196,7 +323,15 @@
         {
             "name": "Hussain Rammal",
             "image": "hussain-rammal.jpeg",
-            "linkedin": "https://www.linkedin.com/in/hrammal/"
+            "linkedin": "https://www.linkedin.com/in/hrammal/",
+            "profile": "https://researchers.adelaide.edu.au/profile/hussain.rammal",
+            "title": "Professor",
+            "unit": "School of Management, College of Business and Law",
+            "interests": [
+                "trade in services",
+                "internationalisation of firms",
+                "international business negotiations"
+            ]
         },
         {
             "name": "Jack Eames",
@@ -248,7 +383,15 @@
         {
             "name": "Kym Chappell",
             "image": "kym-chappell.jpg",
-            "linkedin": "https://www.linkedin.com/in/kym-chappell-7b40a632/"
+            "linkedin": "https://www.linkedin.com/in/kym-chappell-7b40a632/",
+            "profile": "https://researchers.adelaide.edu.au/profile/kym.chappell",
+            "title": "Academic, Academic Quality and Integrity",
+            "unit": "",
+            "interests": [
+                "business and management",
+                "international business",
+                "international relations"
+            ]
         },
         {
             "name": "Leonid Turczynowicz",
@@ -264,7 +407,15 @@
         {
             "name": "Manjula Dissanayake",
             "image": "manjula-dissanayake.jpg",
-            "linkedin": "https://www.linkedin.com/in/mdissanayake/"
+            "linkedin": "https://www.linkedin.com/in/mdissanayake/",
+            "profile": "https://researchers.adelaide.edu.au/profile/manjula.dissanayake",
+            "title": "Program Director",
+            "unit": "School of Management, College of Business and Law",
+            "interests": [
+                "entrepreneurial learning",
+                "business model innovation",
+                "entrepreneurship education"
+            ]
         },
         {
             "name": "Margaret Scrimgeour",
@@ -273,7 +424,13 @@
         {
             "name": "Mark Giancaspro",
             "image": "mark-giancaspro.png",
-            "linkedin": "https://www.linkedin.com/in/mark-giancaspro/"
+            "linkedin": "https://www.linkedin.com/in/mark-giancaspro/",
+            "profile": "https://researchers.adelaide.edu.au/profile/mark.giancaspro",
+            "title": "Program Director",
+            "unit": "School of Law, College of Business and Law",
+            "interests": [
+                "commercial and contract law"
+            ]
         },
         {
             "name": "Max Smith",
@@ -301,12 +458,28 @@
         {
             "name": "Nadezhda V. Baryshnikova",
             "image": "nadezhda-v-baryshnikova.jpeg",
-            "linkedin": "https://www.linkedin.com/in/nadezhda-baryshnikova-bb1a7986/"
+            "linkedin": "https://www.linkedin.com/in/nadezhda-baryshnikova-bb1a7986/",
+            "profile": "https://researchers.adelaide.edu.au/profile/nadezhda.baryshnikova",
+            "title": "Lecturer",
+            "unit": "School of Economics, College of Business and Law",
+            "interests": [
+                "applied economics",
+                "development studies",
+                "health economics"
+            ]
         },
         {
             "name": "Nathan Gray",
             "image": "nathan-gray.jpeg",
-            "linkedin": "https://www.linkedin.com/in/nathanhgray/"
+            "linkedin": "https://www.linkedin.com/in/nathanhgray/",
+            "profile": "https://adelaide.edu.au/research/institute-for-international-trade/our-people/",
+            "title": "Senior Research Fellow",
+            "unit": "Institute for International Trade, School of Economics",
+            "interests": [
+                "international trade and investment policy",
+                "trade strategy",
+                "trade capacity building"
+            ]
         },
         {
             "name": "Nigel Barker",
@@ -327,7 +500,15 @@
         {
             "name": "Rebecca Dolan",
             "image": "rebecca-dolan.png",
-            "linkedin": "https://www.linkedin.com/in/rebecca-dolan/"
+            "linkedin": "https://www.linkedin.com/in/rebecca-dolan/",
+            "profile": "https://researchers.adelaide.edu.au/profile/rebecca.dolan",
+            "title": "Dean International and Engagement",
+            "unit": "Office of Business and Law, College of Business and Law",
+            "interests": [
+                "marketing communications",
+                "marketing management",
+                "digital media"
+            ]
         },
         {
             "name": "Rebecca Scrivens",
@@ -357,7 +538,13 @@
         {
             "name": "Sanjeev Abeynayake",
             "image": "sanjeev-abeynayake.webp",
-            "linkedin": "https://www.linkedin.com/in/sanjeev-abeynayake/"
+            "linkedin": "https://www.linkedin.com/in/sanjeev-abeynayake/",
+            "profile": "https://researchers.adelaide.edu.au/profile/sanjeev.abeynayake",
+            "title": "Senior Lecturer, Attainment Model",
+            "unit": "",
+            "interests": [
+                "diversity and inclusion practice"
+            ]
         },
         {
             "name": "Sash Kertes",
@@ -368,17 +555,41 @@
         {
             "name": "Scott Hanson-Easey",
             "image": "scott-hanson-easey.jpg",
-            "linkedin": "https://www.linkedin.com/in/scott-hanson-easey-21577870/"
+            "linkedin": "https://www.linkedin.com/in/scott-hanson-easey-21577870/",
+            "profile": "https://researchers.adelaide.edu.au/profile/scott.hanson-easey",
+            "title": "Program Director",
+            "unit": "School of Public Health, College of Health",
+            "interests": [
+                "public health",
+                "social psychology",
+                "social policy"
+            ]
         },
         {
             "name": "Sharyn Gaskin",
             "image": "sharyn-gaskin.jpg",
-            "linkedin": "https://www.linkedin.com/in/sharyn-gaskin-a97790117/"
+            "linkedin": "https://www.linkedin.com/in/sharyn-gaskin-a97790117/",
+            "profile": "https://researchers.adelaide.edu.au/profile/sharyn.gaskin",
+            "title": "Associate Professor",
+            "unit": "School of Public Health, College of Health",
+            "interests": [
+                "occupational and environmental health",
+                "exposure science",
+                "hazardous chemical management"
+            ]
         },
         {
             "name": "Shona Crabb",
             "image": "shona-crabb.jpeg",
-            "linkedin": "https://www.linkedin.com/in/shona-crabb-44175a9/"
+            "linkedin": "https://www.linkedin.com/in/shona-crabb-44175a9/",
+            "profile": "https://researchers.adelaide.edu.au/profile/shona.crabb",
+            "title": "Associate Professor",
+            "unit": "School of Public Health, College of Health",
+            "interests": [
+                "the social context of alcohol use",
+                "understandings of breast cancer risk and screening",
+                "gender and health"
+            ]
         },
         {
             "name": "Simon Nagy",
@@ -407,7 +618,14 @@
         {
             "name": "Sylvia Villios",
             "image": "sylvia-villios.png",
-            "linkedin": "https://www.linkedin.com/in/dr-sylvia-villios-4121583a/"
+            "linkedin": "https://www.linkedin.com/in/dr-sylvia-villios-4121583a/",
+            "profile": "https://researchers.adelaide.edu.au/profile/sylvia.villios",
+            "title": "Associate Professor",
+            "unit": "School of Law, College of Business and Law",
+            "interests": [
+                "taxation law",
+                "law"
+            ]
         },
         {
             "name": "Tiffany de Sousa Machado",
@@ -431,7 +649,16 @@
         {
             "name": "Tracy Merlin",
             "image": "tracy-merlin.jpg",
-            "linkedin": "https://www.linkedin.com/in/tracymerlin/"
+            "linkedin": "https://www.linkedin.com/in/tracymerlin/",
+            "profile": "https://researchers.adelaide.edu.au/profile/tracy.merlin",
+            "title": "Professor and Dean, School of Public Health",
+            "unit": "College of Health",
+            "interests": [
+                "health technology assessment",
+                "epidemiology",
+                "health economics",
+                "health policy"
+            ]
         },
         {
             "name": "Valerie Hughes",
@@ -443,7 +670,15 @@
         {
             "name": "Virginie Masson",
             "image": "virginie-masson.jpeg",
-            "linkedin": "https://www.linkedin.com/in/virginie-masson-b7b38278/"
+            "linkedin": "https://www.linkedin.com/in/virginie-masson-b7b38278/",
+            "profile": "https://researchers.adelaide.edu.au/profile/virginie.masson",
+            "title": "Associate Professor",
+            "unit": "School of Economics, College of Business and Law",
+            "interests": [
+                "microeconomic theory",
+                "applied economics",
+                "econometric methods"
+            ]
         },
         {
             "name": "Viviana Zuluaga",
@@ -455,7 +690,15 @@
         {
             "name": "Vutha Hing",
             "image": "vutha-hing.png",
-            "linkedin": "https://www.linkedin.com/in/vutha-hing-156b8576/"
+            "linkedin": "https://www.linkedin.com/in/vutha-hing-156b8576/",
+            "profile": "https://researchers.adelaide.edu.au/profile/vutha.hing",
+            "title": "Research Fellow",
+            "unit": "School of Economics, College of Business and Law",
+            "interests": [
+                "international trade policy",
+                "economic growth and development",
+                "international trade agreements"
+            ]
         },
         {
             "name": "Wayne Hobbs",
@@ -464,12 +707,26 @@
         },
         {
             "name": "Wei Li",
-            "image": "wei-li.jpg"
+            "image": "wei-li.jpg",
+            "profile": "https://researchers.adelaide.edu.au/node/40766",
+            "title": "Senior Lecturer",
+            "unit": "Adelaide Business School",
+            "interests": [
+                "accounting",
+                "corporate governance and internal control"
+            ]
         },
         {
             "name": "Wenjie Li",
             "image": "wenjie-li.jpg",
-            "linkedin": "https://www.linkedin.com/in/wenjie-li-phd-asa-0b1567241/"
+            "linkedin": "https://www.linkedin.com/in/wenjie-li-phd-asa-0b1567241/",
+            "profile": "https://researchers.adelaide.edu.au/profile/wenjie.li01",
+            "title": "Higher Degree by Research Candidate",
+            "unit": "School of Management, College of Business and Law",
+            "interests": [
+                "marketing",
+                "digital platforms"
+            ]
         },
         {
             "name": "Zac Vandersman",
