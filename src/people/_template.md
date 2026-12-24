@@ -8,4 +8,6 @@ email:
 website:
 socials: 
 linkedin: 
+# 'How we approach design problems' is shared by role and set in src/_data/teamApproach.json.
+# The only thing each person writes is the About section below.
 ---

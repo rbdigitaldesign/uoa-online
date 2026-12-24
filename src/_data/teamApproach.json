@@ -1,0 +1,57 @@
+{
+  "_note": "Shared 'How we approach design problems' text for every profile, by role. Drawn from the site's Process, Principles of Design, Learning Types, Learning Patterns, Reframing and Adelaide Online Learning Experience pages, the team's ASCILITE 2025 paper, and the OUA ways of working (Dec 2022) and course workflow tasks documents in Box. Edit here, not in individual profiles.",
+  "learningDesigner": [
+    {
+      "title": "Start with what students need to be able to do",
+      "text": "Every course begins with constructive alignment. We treat assessments as evidence of the learning outcomes, then plan activities back from them, so each task has a purpose students can see."
+    },
+    {
+      "title": "Design together, in the open",
+      "text": "Course maps, card sorts and storyboards in Miro and Smart Storyboard let academics, developers and the media team shape a course together, and catch problems while they are still cheap to fix."
+    },
+    {
+      "title": "Use a shared language of types and patterns",
+      "text": "Seven learning types and a library of learning patterns let us plan a whole course early, balance time on task, and agree on the student experience before any content is written."
+    },
+    {
+      "title": "Review, reflect and improve",
+      "text": "Peer review, critique sessions and checks against the Adelaide Online Learning Experience principles keep quality consistent. Retrospectives after each cycle improve the next one."
+    }
+  ],
+  "digitalEducationDeveloper": [
+    {
+      "title": "Set up the foundations early",
+      "text": "We create the course shell and the Smart Storyboard site during the design stage, so the course author and learning designer are working in the real structure from the start."
+    },
+    {
+      "title": "Prototype before the full build",
+      "text": "Building one key part of a course first, such as an interactive or a tricky lesson, tests the idea with the team before the same approach is repeated across twelve modules."
+    },
+    {
+      "title": "Build module by module",
+      "text": "Finished modules are handed over every sprint and built in MyUni (Canvas) straight away, with daily stand-ups alongside the learning designers, so development and build move together."
+    },
+    {
+      "title": "Consistent and accessible by default",
+      "text": "The visual style guide and shared templates give every course the same navigation and signposts, and each course is checked against WCAG before it goes to students."
+    }
+  ],
+  "media": [
+    {
+      "title": "Start from the learning purpose",
+      "text": "Media ideation sessions with the learning designer and course author decide what each video, graphic or interactive needs to teach, before anything is scripted or drawn."
+    },
+    {
+      "title": "Plan media to a budget",
+      "text": "Each course has an agreed media budget, estimated at the media plan stage with the media production calculator, so effort goes where it adds most value for students."
+    },
+    {
+      "title": "Bring the teacher's voice to the screen",
+      "text": "We support course authors on scripts, in the studio and through the edit, so their expertise and presence come through for students who never meet them in a classroom."
+    },
+    {
+      "title": "Consistent, accessible and reusable",
+      "text": "Graphics follow University styles, every video has captions and a transcript, and assets are made in repeatable series so they can be reused across courses long after the build."
+    }
+  ]
+}

@@ -74,12 +74,17 @@ layout: base.njk
     </section>
 
 {%- set apIcons = ['<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" class="fill"/></svg>','<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="10" width="8" height="11" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/></svg>','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5" opacity=".5"/></svg>','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 2.5 20.5 6 17 9.5"/><path d="M3.5 11V9a3 3 0 0 1 3-3h14"/><path d="M7 21.5 3.5 18 7 14.5"/><path d="M20.5 13v2a3 3 0 0 1-3 3h-14"/></svg>'] -%}
-    {%- if approach | length -%}
+    {%- set apRole = ((personData.position if personData and personData.position) or (roles[0] if (roles is iterable and roles is not string) else roles) or '') -%}
+    {%- if 'Digital Education Developer' in apRole -%}{%- set apKey = 'digitalEducationDeveloper' -%}
+    {%- elif (personData and personData.team == 'media') or ('Resource' in apRole) or ('Video' in apRole) or ('Media' in apRole) or ('Creative' in apRole) -%}{%- set apKey = 'media' -%}
+    {%- else -%}{%- set apKey = 'learningDesigner' -%}{%- endif -%}
+    {%- set apSteps = teamApproach[apKey] -%}
+    {%- if apSteps | length -%}
     <section class="portfolio-section portfolio-approach">
       <div class="ap-inner">
-        <h2>How I approach design problems</h2>
+        <h2>How we approach design problems</h2>
         <ol class="ap-path">
-          {%- for step in approach -%}
+          {%- for step in apSteps -%}
           <li class="{{ 'ap-ib' if loop.index0 % 2 == 0 else 'ap-hsm' }}">
             <span class="ap-node">{{ apIcons[loop.index0 % 4] | safe }}</span>
             <span class="ap-num">{{ "0" if loop.index < 10 }}{{ loop.index }}</span>

@@ -8,15 +8,6 @@ socials: https://www.instagram.com/rb_digital_design_/
 linkedin: https://www.linkedin.com/in/richbart11/
 portfolio: true
 headline: Learning designer who turns complex business and health content into scenario-led, interactive online learning. Lead learning designer on eight fully online courses across the International Business and Health Services Management degrees.
-approach:
-  - title: Start with what students need to be able to do
-    text: I work back from the learning outcomes and the assessment, so every activity earns its place and students can see why they are doing it.
-  - title: Make the thinking visible before building
-    text: Card sorts, course maps and storyboards in Miro let the course team shape the structure together and spot problems while they are still cheap to fix.
-  - title: Choose the format for the job
-    text: Branching scenarios for judgement, short explainers for hard concepts, self-assessments for reflection. The format follows the kind of thinking the lesson asks for.
-  - title: Design in patterns
-    text: Repeatable series, such as the systems archetype videos, keep courses consistent for students and make the build faster and easier to maintain.
 tools:
   - name: Canvas LMS (MyUni)
     allCourses: true
