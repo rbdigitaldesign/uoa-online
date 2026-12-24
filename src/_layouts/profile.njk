@@ -290,7 +290,7 @@ layout: base.njk
         {{ roles }}
       {% endif %}
       </small>
-    {%- if uniTitle or uniUnit %}<p class="profile-uni">{{ uniTitle }}{% if uniTitle and uniUnit %}, {% endif %}{{ uniUnit }}</p>{% endif %}
+    {%- if uniTitle or uniUnit %}<p class="profile-uni"><span class="profile-uni-label">Current role:</span> {{ uniTitle }}{% if uniTitle and uniUnit %}, {% endif %}{{ uniUnit }}</p>{% endif %}
     {%- if interests and interests | length %}<p class="profile-interests"><strong>Areas of expertise:</strong> {% for i in interests %}{{ i }}{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
     <ul class="external">
       {%- if linkedin and linkedin != "" -%}
@@ -341,6 +341,13 @@ layout: base.njk
     {{ content | replace("<p><img", "<figure><img") | replace("></p>", "></figure>") | safe }}
     {%- endif %}
     {%- set _sc = collections.courses | personCourses(name) %}
+    {%- if not (content | striptags | trim | length) and not (_sc | length) and personData and teamRoles[personData.team] %}
+    {%- set tr = teamRoles[personData.team] %}
+    <h2>Role on the project</h2>
+    <p>{{ tr.intro }}</p>
+    <ul>{% for b in tr.points %}<li>{{ b }}</li>{% endfor %}</ul>
+    <p><a href="{{ '/about/' | url }}">Read more about how the project was run</a></p>
+    {%- endif %}
     {%- if _sc | length %}
     <h2>Courses worked on</h2>
     <ul id="course-list">
