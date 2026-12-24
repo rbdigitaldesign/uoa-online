@@ -4,13 +4,13 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Process</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798118832770" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798148766425" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
 
         <nav>
-			    <a href="/uoa-online/">
+			    <a href="/uoa-online/" class="home-logo" style="--logo-mask:url('/uoa-online/images/Icon.svg')">
     			  <h1 class="logo-present">Process</h1>
     			  <img src="/uoa-online/images/Icon.svg" alt="UoA Online Logo">
   			  </a>
@@ -42,7 +42,7 @@
   <h1>Process </h1>
     <h2 id="course-development-workflow" tabindex="-1">Course Development Workflow</h2>
 <p>The Course Development team established and refined a robust workflow for course development throughout the project. This approach provided the required flexibility to work for the diverse set of courses being developed, different staffing requirements and availability, course content and learning experiences and quality assurance requirements. The process became a foundation for the universities broader processes and helped to establish best practices across teams.</p>
-<figure class="cdp-figure" id="cdpFigure"><img src="../images/course-development-process.svg?v=3" alt="The course development process: Scope leads into a continuous cycle of Discover, Design, Develop, Build and Review, then Prepare, Deliver and Evaluate, which feeds back into Discover. Build loops back within development, and Maintain loops back to Prepare." width="1300" height="720" style="width:100%;height:auto"><button type="button" class="hero-video-toggle cdp-toggle" aria-pressed="false" aria-label="Pause animation" hidden><span aria-hidden="true">&#10074;&#10074;</span></button></figure>
+<figure class="cdp-figure" id="cdpFigure"><a class="cdp-zoom" href="../images/course-development-process.svg?v=3" data-lightbox data-lightbox-wide data-caption="The course development process"><img src="../images/course-development-process.svg?v=3" alt="The course development process: Scope leads into a continuous cycle of Discover, Design, Develop, Build and Review, then Prepare, Deliver and Evaluate, which feeds back into Discover. Build loops back within development, and Maintain loops back to Prepare." width="1300" height="720" style="width:100%;height:auto"><span class="cdp-zoom-hint" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Enlarge</span><span class="visually-hidden"> (opens an enlarged view)</span></a><button type="button" class="hero-video-toggle cdp-toggle" aria-pressed="false" aria-label="Pause animation" hidden><span aria-hidden="true">&#10074;&#10074;</span></button></figure>
 <ol>
 <li><strong>Scope</strong>
 The scoping stage captures all the planning and development required outside of a course. This would include program design, graduate experience design, project specifications, etc. It would set the grounding parameters for a course to begin.</li>
@@ -290,11 +290,27 @@ btn.addEventListener('click',function(){set(btn.getAttribute('aria-pressed')!=='
     var t=a.querySelector('img');
     img.src=a.getAttribute('href'); img.alt=t?t.alt:(a.getAttribute('data-caption')||'');
     cap.textContent=a.getAttribute('data-caption')||''; cap.hidden=!cap.textContent;
+    dlg.classList.toggle('is-wide',a.hasAttribute('data-lightbox-wide'));
     dlg.showModal(); document.documentElement.classList.add('lightbox-open');
   });
   dlg.querySelector('.lightbox-close').addEventListener('click',function(){dlg.close();});
   dlg.addEventListener('click',function(e){ if(e.target===dlg||e.target.classList.contains('lightbox-figure')) dlg.close(); });
   dlg.addEventListener('close',function(){ document.documentElement.classList.remove('lightbox-open'); img.src=''; if(opener) opener.focus(); });
+})();
+</script>
+
+<script>
+/* Logo: a sweep of light across the crest ("Sub cruce lumen") before going home */
+(function(){
+  var a=document.querySelector('nav a.home-logo'); if(!a) return;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  a.addEventListener('click',function(e){
+    if(reduce||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0) return;
+    e.preventDefault();
+    a.classList.remove('is-shining'); void a.offsetWidth; a.classList.add('is-shining');
+    var href=a.href, home=new URL(href).pathname.replace(/\/$/,'')===location.pathname.replace(/\/$/,'');
+    setTimeout(function(){ if(home){ window.scrollTo({top:0,behavior:'smooth'}); a.classList.remove('is-shining'); } else { location.href=href; } },420);
+  });
 })();
 </script>
 </body>
