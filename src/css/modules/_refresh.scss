@@ -3724,3 +3724,14 @@ article.profile > section h2 { margin-top: 0; }
 main > .tool-pager { justify-self: center; box-sizing: border-box; width: calc(100% - 2rem); max-width: 56.75rem; }
 /* Long URLs in body text wrap instead of pushing the page sideways on phones */
 main article p, main .long-page p, main article li { overflow-wrap: anywhere; }
+
+/* Course development diagram: pause and play */
+.cdp-figure { position: relative; margin: 1.5rem 0; }
+.cdp-figure .cdp-svg { display: block; width: 100%; height: auto; }
+.cdp-figure.is-paused .cdp-svg * { animation-play-state: paused !important; }
+.cdp-toggle { position: static; margin: .5rem 0 0 auto; display: flex; align-items: center; gap: .45rem; min-height: 44px; padding: .4rem .85rem; border: 1px solid #cfd6de; border-radius: 6px; background: rgba(255,255,255,.95); color: #13253a; font: inherit; font-size: .9rem; font-weight: 600; cursor: pointer; }
+.cdp-toggle:hover, .cdp-toggle:focus-visible { border-color: #13253a; }
+.cdp-toggle:focus-visible { outline: 3px solid #4bcaf0; outline-offset: 2px; }
+.cdp-ico { width: .9rem; height: .9rem; display: inline-block; background: linear-gradient(90deg, currentColor 0 35%, transparent 35% 65%, currentColor 65%); }
+.cdp-toggle[aria-pressed="true"] .cdp-ico { background: currentColor; clip-path: polygon(10% 0, 100% 50%, 10% 100%); }
+
