@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798155645156" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798155709762" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"><script>try{if(sessionStorage.getItem('homeTransition')){document.documentElement.classList.add('home-arrive');sessionStorage.removeItem('homeTransition');}}catch(e){}</script>
     </head>
 
@@ -295,7 +295,7 @@
     setTimeout(function(){
       if(here){ window.scrollTo(0,0); html.classList.remove('home-leave'); html.classList.add('home-arrive'); setTimeout(function(){html.classList.remove('home-arrive');},700); }
       else { try{sessionStorage.setItem('homeTransition','1');}catch(err){} location.href=href; }
-    },260);
+    },300);
   });
 })();
 </script>
