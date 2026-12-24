@@ -9,7 +9,7 @@ tags: page
 
 The Course Development team established and refined a robust workflow for course development throughout the project. This approach provided the required flexibility to work for the diverse set of courses being developed, different staffing requirements and availability, course content and learning experiences and quality assurance requirements. The process became a foundation for the universities broader processes and helped to establish best practices across teams. 
 
-<img src="../images/course-development-process.svg" alt="The course development process: Scope leads into a continuous cycle of Discover, Design, Develop, Build and Review, then Prepare, Deliver and Evaluate, which feeds back into Discover. Build loops back within development, and Maintain loops back to Prepare." width="1300" height="720" style="width:100%;height:auto">
+<img src="../images/course-development-process.svg?v=3" alt="The course development process: Scope leads into a continuous cycle of Discover, Design, Develop, Build and Review, then Prepare, Deliver and Evaluate, which feeds back into Discover. Build loops back within development, and Maintain loops back to Prepare." width="1300" height="720" style="width:100%;height:auto">
 
 1. **Scope**
 The scoping stage captures all the planning and development required outside of a course. This would include program design, graduate experience design, project specifications, etc. It would set the grounding parameters for a course to begin.
