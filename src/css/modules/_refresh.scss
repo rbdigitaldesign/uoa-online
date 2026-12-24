@@ -3649,3 +3649,6 @@ header.course-hero #program-details li, header.course-hero .dev-cycle { font-fam
    .review-actions { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: .75rem; }
 }
 @media (max-width: 800px) { .review-closed .review-actions .button { width: 100%; justify-content: center; min-height: 44px; display: inline-flex; align-items: center; } }
+/* Course tiles keep their size when a search or filter leaves only a few:
+   auto-fill keeps the empty columns, so a single result stays a normal tile */
+#course-list { grid-template-columns: repeat(auto-fill, minmax(20ch, 1fr)) !important; }
