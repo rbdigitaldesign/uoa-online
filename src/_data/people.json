@@ -1,336 +1,489 @@
 {
-  "teamMembers": [
-    {
-      "name": "Aaron Honson",
-      "image": "aaron-honson.jpeg",
-      "position": "Creative Coordinator",
-      "team": "media", 
-      "role" : "lead"
-    },{
-      "name": "Alexis Milligan",
-      "image": "alexis-milligan.jpeg",
-      "position": "Digital Education Developer",
-      "team": "devel"
-    },{
-      "name": "Andrew Beatton",
-      "image": "andrew-beatton.jpeg",
-      "position": "Learning Designer",
-      "team": "devel"
-    },{
-      "name": "Andrew Gardner",
-      "image": "andrew-gardner.jpg",
-      "position": "Program Coordinator", 
-      "team" : "program",
-      "role" : "lead"
-    },{
-      "name": "Ankit Agarwal",
-      "image": "ankit-agarwal.jpeg"
-    },{
-      "name": "Anton Jordaan",
-      "image": "anton-jordaan.jpg"
-    },{
-      "name": "Athar Qureshi",
-      "image": "athar-qureshi.png"
-    },{
-      "name": "Ben Munro",
-      "image": "ben-munro.jpeg",
-      "position": "Video Production Technician", 
-      "team": "media"
-    },{
-      "name": "Brianna Morello",
-      "image": "brianna-morello.jpg"
-    },{
-      "name": "Bryan Macdonald",
-      "image": "bryan-macdonald.jpeg"
-    },{
-      "name": "Camille Schubert",
-      "image": "camille-schubert.jpg"
-    },{
-      "name": "Carmel Williams",
-      "image": "carmel-williams.jpg"
-    },{
-      "name": "Caroline Laurence",
-      "image": "caroline-laurence.jpg"
-    },{
-      "name": "Catherine Chittleborough",
-      "image": "catherine-chittleborough.jpeg"
-    },{
-      "name": "Chanaka Wijewardena",
-      "image": "chanaka-wijewardena.jpg"
-    },{
-      "name": "Chris Graves",
-      "image": "chris-graves.jpg"
-    },{
-      "name": "Claire Paterson",
-      "image": "claire-paterson.jpeg",
-      "position": "Project Officer",
-      "team": "project"
-    },{
-      "name": "Dalestair Kidd",
-      "image": "dalestair-kidd.jpeg",
-      "position": "Digital Education Developer", 
-      "team": "devel"
-    },{
-      "name": "Danielle LeMieux",
-      "image": "",
-      "position": "Learning Designer",
-      "team": "devel"
-    },{
-      "name": "Dave Johnston",
-      "image": "dave-johnston.jpg",
-      "position": "Video Production Coordinator",
-      "team": "media"
-    },{
-      "name": "David Pender",
-      "image": "david-pender.jpg"
-    },{
-      "name": "David Tamblyn",
-      "image": "david-tamblyn.jpg"
-    },{
-      "name": "Devendra Kumaria",
-      "image": "devendra-kumaria.jpeg"
-    },{
-      "name": "Diana Shah",
-      "image": "diana-shah.png"
-    },{
-      "name": "Drew Carter",
-      "image": "drew-carter.jpg"
-    },{
-      "name": "Dylan Coleman",
-      "image": "dylan-coleman.jpg"
-    },{
-      "name": "Eleanor Kukla",
-      "image": "eleanor-kukla.jpeg",
-      "position": "Project Officer",
-      "team": "project"
-    },{
-      "name": "Emma Muhlack",
-      "image": "emma-muhlack.jpeg"
-    },{
-      "name": "Florian Ploeckl",
-      "image": "florian-ploeckl.jpeg"
-    },{
-      "name": "Georgia Forrest",
-      "image": "georgia-forrest.jpeg",
-      "position": "Senior Learning Resource Developer", 
-      "team" : "media"
-    },{
-      "name": "Henry Shi",
-      "image": "henry-shi.jpeg",
-      "position": "Program Coordinator",
-      "team" : "program", 
-      "role" : "lead"
-    },{
-      "name": "Hugh Leadbeter",
-      "image": "hugh-leadbeter.jpeg",
-      "position": "Project Officer",
-      "team": "project"
-    },{
-      "name": "Hui Mu",
-      "image": "hui-mu.jpeg",
-      "position": "Learning Resource Developer",
-      "team": "media"
-    },{
-      "name": "Hussain Rammal",
-      "image": "hussain-rammal.jpeg"
-    },{
-      "name": "Jack Eames",
-      "image": "jack-eames.jpeg", 
-      "position": "Digital Education Developer",
-      "team": "devel"
-    },{
-      "name": "James Donovan",
-      "image": "james-donovan.jpeg",
-      "position": "Video Production Specialist",
-      "team": "media"
-    },{
-      "name": "Janin Hentzen",
-      "image": "janin-hentzen.jpeg"
-    },{
-      "name": "Jill Brooking",
-      "image": "jill-brooking.jpeg",
-      "position": "Senior Strategic Partnerships Officer", 
-      "team": "futures"
-    },{
-      "name": "Jola Raptis",
-      "image": "jola-raptis.jpeg",
-      "position": "Project Officer",
-      "team": "project"
-    },{
-      "name": "Jonno Klynsmith",
-      "image": "jonno-klynsmith.jpeg",
-      "position": "Learning Designer",
-      "team": "devel"
-    },{
-      "name": "Kat Alchin",
-      "image": "kat-alchin.jpeg",
-      "position": "Learning Designer", 
-      "team": "devel"
-    },{
-      "name": "Kym Chappell",
-      "image": "kym-chappell.jpg"
-    },{
-      "name": "Leonid Turczynowicz",
-      "image": "leonid-turczynowicz.jpeg"
-    },{
-      "name": "Lisa Japp",
-      "image": "lisa-japp.jpeg",
-      "position": "Learning Resource Developer", 
-      "team": "media"
-    },{
-      "name": "Manjula Dissanayake",
-      "image": "manjula-dissanayake.jpg"
-    },{
-      "name": "Margaret Scrimgeour",
-      "image": "margaret-scrimgeour.jpg"
-    },{
-      "name": "Mark Giancaspro",
-      "image": "mark-giancaspro.png"
-    },{
-      "name": "Max Smith",
-      "image": "max-smith.jpg"
-    },{
-      "name": "Michael Brockhouse",
-      "image": "michael-brockhouse.jpeg",
-      "position": "Learning Resource Developer",
-      "team": "media"
-    },{
-      "name": "Michelle Campbell",
-      "image": "michelle-campbell.jpg",
-      "position": "Associate Director, Strategic Partnerships ", 
-      "team": "futures",
-      "role" : "lead"
-    },{
-      "name": "Mercy Oloo",
-      "image": "mercy-oloo.jpeg"
-    },{
-      "name": "Nadezhda V. Baryshnikova",
-      "image": "nadezhda-v-baryshnikova.jpeg"
-    },{
-      "name": "Nathan Gray",
-      "image": "nathan-gray.jpeg"
-    },{
-      "name": "Nigel Barker",
-      "image": "nigel-barker.jpg"
-    },{
-      "name": "Rachel Applebee",
-      "image": "rachel-applebee.jpeg",
-      "position": "Senior Project Officer",
-      "team": "project"
-    },{
-      "name": "Rea Bachtis",
-      "image": "rea-bachtis.png"
-    },{
-      "name": "Rebecca Dolan",
-      "image": "rebecca-dolan.png"
-    },{
-      "name": "Rebecca Scrivens",
-      "image": "rebecca-scrivens.jpeg",
-      "position": "Strategic Partnerships Officer", 
-      "team": "futures"
-    },{
-      "name": "Rich Bartlett",
-      "image": "rich-bartlett.jpg",
-      "position": "Learning Designer",
-      "team": "devel"
-    },{
-      "name": "Rosemarie Fonseka",
-      "image": "rosemarie-fonseka.jpg",
-      "position": "Learning Designer",
-      "team": "devel"
-    },{
-      "name": "Sabina Zeynalova",
-      "image": "sabina-zeynalova.jpg"
-    },{
-      "name": "Sanjeev Abeynayake",
-      "image": "sanjeev-abeynayake.webp"
-    },{
-      "name": "Sash Kertes",
-      "image": "sash-kertes.jpg",
-      "position": "Learning Designer",
-      "team": "devel"
-    },{
-      "name": "Scott Hanson-Easey",
-      "image": "scott-hanson-easey.jpg"
-    },{
-      "name": "Sharyn Gaskin",
-      "image": "sharyn-gaskin.jpg"
-    },{
-      "name": "Shona Crabb",
-      "image": "shona-crabb.jpeg"
-    },{
-      "name": "Simon Nagy",
-      "image": "simon-nagy.jpeg",
-      "position": "Learning Designer",
-      "team": "devel"
-    },{
-      "name": "Sinead Coulter",
-      "image": "sinead-coulter.jpg",
-      "position": "Learning Designer",
-      "team": "devel"
-    },{
-      "name": "Stella Bachtis",
-      "image": "stella-bachtis.jpeg"
-    },{
-      "name": "Suman Laudari",
-      "image": "suman-laudari.jpeg",
-      "position": "Learning Designer",
-      "team": "devel"
-    },{
-      "name": "Sylvia Villios",
-      "image": "sylvia-villios.png"
-    },{
-      "name": "Tiffany de Sousa Machado",
-      "image": "tiffany-de-sousa-machado.jpg"
-    },{
-      "name": "Tim Klapdor",
-      "image": "tim-klapdor.jpeg",
-      "position": "Manager, Educational Design",
-      "team": "devel", 
-      "role" : "lead"
-    },{
-      "name": "Tom Whitford",
-      "image": "tom-whitford.jpeg",
-      "position": "Learning Designer",
-      "team": "", 
-      "role" : ""
-    },{
-      "name": "Tracy Merlin",
-      "image": "tracy-merlin.jpg"
-    },{
-      "name": "Valerie Hughes",
-      "image": "valerie-hughes.jpeg",
-      "position": "Learning Designer",
-      "team": "devel"
-    },{
-      "name": "Virginie Masson",
-      "image": "virginie-masson.jpeg"
-    },{
-      "name": "Viviana Zuluaga",
-      "image": "viviana-zuluaga.jpeg",
-      "position": "Digital Education Developer",
-      "team": "devel"
-    },{
-      "name": "Vutha Hing",
-      "image": "vutha-hing.png"
-    },{
-      "name": "Wayne Hobbs",
-      "image": "wayne-hobbs.jpg"
-    },{
-      "name": "Wei Li",
-      "image": "wei-li.jpg"
-    },{
-      "name": "Wenjie Li",
-      "image": "wenjie-li.jpg"
-    },{
-      "name": "Zac Vandersman",
-      "image": "zac-vandersman.jpeg",
-      "position": "Digital Education Developer",
-      "team": "devel"
-    },{
-      "name": "Zane Roach",
-      "image": "zane-roach.jpeg",
-      "position": "Video Production Technician",
-      "team": "media" 
-    }]
+    "teamMembers": [
+        {
+            "name": "Aaron Honson",
+            "image": "aaron-honson.jpeg",
+            "position": "Creative Coordinator",
+            "team": "media",
+            "role": "lead",
+            "linkedin": "https://www.linkedin.com/in/aaron-honson-1627a928/"
+        },
+        {
+            "name": "Alexis Milligan",
+            "image": "alexis-milligan.jpeg",
+            "position": "Digital Education Developer",
+            "team": "devel",
+            "linkedin": "https://www.linkedin.com/in/alexis-milligan-342730230/"
+        },
+        {
+            "name": "Andrew Beatton",
+            "image": "andrew-beatton.jpeg",
+            "position": "Learning Designer",
+            "team": "devel",
+            "linkedin": "https://www.linkedin.com/in/andrew-beatton-29930726/"
+        },
+        {
+            "name": "Andrew Gardner",
+            "image": "andrew-gardner.jpg",
+            "position": "Program Coordinator",
+            "team": "program",
+            "role": "lead",
+            "linkedin": "https://www.linkedin.com/in/dr-andrew-gardner-8785a239/"
+        },
+        {
+            "name": "Ankit Agarwal",
+            "image": "ankit-agarwal.jpeg",
+            "linkedin": "https://www.linkedin.com/in/dr-ankit-agarwal-phd-a9ba1344/"
+        },
+        {
+            "name": "Anton Jordaan",
+            "image": "anton-jordaan.jpg",
+            "linkedin": "https://www.linkedin.com/in/anton-jordaan-89b237a/"
+        },
+        {
+            "name": "Athar Qureshi",
+            "image": "athar-qureshi.png",
+            "linkedin": "https://www.linkedin.com/in/atharqureshi/"
+        },
+        {
+            "name": "Ben Munro",
+            "image": "ben-munro.jpeg",
+            "position": "Video Production Technician",
+            "team": "media"
+        },
+        {
+            "name": "Brianna Morello",
+            "image": "brianna-morello.jpg",
+            "linkedin": "https://www.linkedin.com/in/brianna-morello/"
+        },
+        {
+            "name": "Bryan Macdonald",
+            "image": "bryan-macdonald.jpeg",
+            "linkedin": "https://www.linkedin.com/in/bryan-macdonald/"
+        },
+        {
+            "name": "Camille Schubert",
+            "image": "camille-schubert.jpg",
+            "linkedin": "https://www.linkedin.com/in/camille-schubert-76090829/"
+        },
+        {
+            "name": "Carmel Williams",
+            "image": "carmel-williams.jpg",
+            "linkedin": "https://www.linkedin.com/in/carmelwilliams/"
+        },
+        {
+            "name": "Caroline Laurence",
+            "image": "caroline-laurence.jpg",
+            "linkedin": "https://www.linkedin.com/in/caroline-laurence/"
+        },
+        {
+            "name": "Catherine Chittleborough",
+            "image": "catherine-chittleborough.jpeg",
+            "linkedin": "https://www.linkedin.com/in/catherine-chittleborough/"
+        },
+        {
+            "name": "Chanaka Wijewardena",
+            "image": "chanaka-wijewardena.jpg",
+            "linkedin": "https://www.linkedin.com/in/chanaka-wijewardena-b4411486/"
+        },
+        {
+            "name": "Chris Graves",
+            "image": "chris-graves.jpg",
+            "linkedin": "https://www.linkedin.com/in/chris-graves-315bb2b/"
+        },
+        {
+            "name": "Claire Paterson",
+            "image": "claire-paterson.jpeg",
+            "position": "Project Officer",
+            "team": "project",
+            "linkedin": "https://www.linkedin.com/in/claire-paterson-74603a286/"
+        },
+        {
+            "name": "Dalestair Kidd",
+            "image": "dalestair-kidd.jpeg",
+            "position": "Digital Education Developer",
+            "team": "devel",
+            "linkedin": "https://www.linkedin.com/in/dalestair-kidd-71497017a/"
+        },
+        {
+            "name": "Danielle LeMieux",
+            "image": "",
+            "position": "Learning Designer",
+            "team": "devel"
+        },
+        {
+            "name": "Dave Johnston",
+            "image": "dave-johnston.jpg",
+            "position": "Video Production Coordinator",
+            "team": "media"
+        },
+        {
+            "name": "David Pender",
+            "image": "david-pender.jpg",
+            "linkedin": "https://www.linkedin.com/in/david-pender-9a08bb/"
+        },
+        {
+            "name": "David Tamblyn",
+            "image": "david-tamblyn.jpg",
+            "linkedin": "https://www.linkedin.com/in/davidtamblyn/"
+        },
+        {
+            "name": "Devendra Kumaria",
+            "image": "devendra-kumaria.jpeg",
+            "linkedin": "https://www.linkedin.com/in/devkumaria/"
+        },
+        {
+            "name": "Diana Shah",
+            "image": "diana-shah.png",
+            "linkedin": "https://www.linkedin.com/in/dianaaks/"
+        },
+        {
+            "name": "Drew Carter",
+            "image": "drew-carter.jpg",
+            "linkedin": "https://www.linkedin.com/in/drew-carter-adelaide/"
+        },
+        {
+            "name": "Dylan Coleman",
+            "image": "dylan-coleman.jpg",
+            "linkedin": "https://www.linkedin.com/in/dylan-coleman-96681731/"
+        },
+        {
+            "name": "Eleanor Kukla",
+            "image": "eleanor-kukla.jpeg",
+            "position": "Project Officer",
+            "team": "project",
+            "linkedin": "https://www.linkedin.com/in/eleanor-kukla-817a99167/"
+        },
+        {
+            "name": "Emma Muhlack",
+            "image": "emma-muhlack.jpeg",
+            "linkedin": "https://www.linkedin.com/in/emmamuhlack/"
+        },
+        {
+            "name": "Florian Ploeckl",
+            "image": "florian-ploeckl.jpeg",
+            "linkedin": "https://www.linkedin.com/in/florian-ploeckl/"
+        },
+        {
+            "name": "Georgia Forrest",
+            "image": "georgia-forrest.jpeg",
+            "position": "Senior Learning Resource Developer",
+            "team": "media",
+            "linkedin": "https://www.linkedin.com/in/georgia-forrest-079871103/"
+        },
+        {
+            "name": "Henry Shi",
+            "image": "henry-shi.jpeg",
+            "position": "Program Coordinator",
+            "team": "program",
+            "role": "lead",
+            "linkedin": "https://www.linkedin.com/in/henry-shi-53b63a3a/"
+        },
+        {
+            "name": "Hugh Leadbeter",
+            "image": "hugh-leadbeter.jpeg",
+            "position": "Project Officer",
+            "team": "project",
+            "linkedin": "https://www.linkedin.com/in/hughleadbeter/"
+        },
+        {
+            "name": "Hui Mu",
+            "image": "hui-mu.jpeg",
+            "position": "Learning Resource Developer",
+            "team": "media",
+            "linkedin": "https://www.linkedin.com/in/hui-mu-36427b117/"
+        },
+        {
+            "name": "Hussain Rammal",
+            "image": "hussain-rammal.jpeg",
+            "linkedin": "https://www.linkedin.com/in/hrammal/"
+        },
+        {
+            "name": "Jack Eames",
+            "image": "jack-eames.jpeg",
+            "position": "Digital Education Developer",
+            "team": "devel",
+            "linkedin": "https://www.linkedin.com/in/jack-eames/"
+        },
+        {
+            "name": "James Donovan",
+            "image": "james-donovan.jpeg",
+            "position": "Video Production Specialist",
+            "team": "media",
+            "linkedin": "https://www.linkedin.com/in/james-donovan-adl/"
+        },
+        {
+            "name": "Janin Hentzen",
+            "image": "janin-hentzen.jpeg",
+            "linkedin": "https://www.linkedin.com/in/jhentzen/"
+        },
+        {
+            "name": "Jill Brooking",
+            "image": "jill-brooking.jpeg",
+            "position": "Senior Strategic Partnerships Officer",
+            "team": "futures",
+            "linkedin": "https://www.linkedin.com/in/jillian-jill-brooking-2a43a2b7/"
+        },
+        {
+            "name": "Jola Raptis",
+            "image": "jola-raptis.jpeg",
+            "position": "Project Officer",
+            "team": "project",
+            "linkedin": "https://www.linkedin.com/in/jola-raptis-2294b967/"
+        },
+        {
+            "name": "Jonno Klynsmith",
+            "image": "jonno-klynsmith.jpeg",
+            "position": "Learning Designer",
+            "team": "devel",
+            "linkedin": "https://www.linkedin.com/in/jonathon-klynsmith-463340121/"
+        },
+        {
+            "name": "Kat Alchin",
+            "image": "kat-alchin.jpeg",
+            "position": "Learning Designer",
+            "team": "devel",
+            "linkedin": "https://www.linkedin.com/in/kat-alchin-919873a4/"
+        },
+        {
+            "name": "Kym Chappell",
+            "image": "kym-chappell.jpg",
+            "linkedin": "https://www.linkedin.com/in/kym-chappell-7b40a632/"
+        },
+        {
+            "name": "Leonid Turczynowicz",
+            "image": "leonid-turczynowicz.jpeg"
+        },
+        {
+            "name": "Lisa Japp",
+            "image": "lisa-japp.jpeg",
+            "position": "Learning Resource Developer",
+            "team": "media",
+            "linkedin": "https://www.linkedin.com/in/lisa-japp/"
+        },
+        {
+            "name": "Manjula Dissanayake",
+            "image": "manjula-dissanayake.jpg",
+            "linkedin": "https://www.linkedin.com/in/mdissanayake/"
+        },
+        {
+            "name": "Margaret Scrimgeour",
+            "image": "margaret-scrimgeour.jpg"
+        },
+        {
+            "name": "Mark Giancaspro",
+            "image": "mark-giancaspro.png",
+            "linkedin": "https://www.linkedin.com/in/mark-giancaspro/"
+        },
+        {
+            "name": "Max Smith",
+            "image": "max-smith.jpg"
+        },
+        {
+            "name": "Michael Brockhouse",
+            "image": "michael-brockhouse.jpeg",
+            "position": "Learning Resource Developer",
+            "team": "media",
+            "linkedin": "https://www.linkedin.com/in/michael-brockhouse-52a374128/"
+        },
+        {
+            "name": "Michelle Campbell",
+            "image": "michelle-campbell.jpg",
+            "position": "Associate Director, Strategic Partnerships ",
+            "team": "futures",
+            "role": "lead",
+            "linkedin": "https://www.linkedin.com/in/michelle-campbell-5ab16625/"
+        },
+        {
+            "name": "Mercy Oloo",
+            "image": "mercy-oloo.jpeg"
+        },
+        {
+            "name": "Nadezhda V. Baryshnikova",
+            "image": "nadezhda-v-baryshnikova.jpeg",
+            "linkedin": "https://www.linkedin.com/in/nadezhda-baryshnikova-bb1a7986/"
+        },
+        {
+            "name": "Nathan Gray",
+            "image": "nathan-gray.jpeg",
+            "linkedin": "https://www.linkedin.com/in/nathanhgray/"
+        },
+        {
+            "name": "Nigel Barker",
+            "image": "nigel-barker.jpg",
+            "linkedin": "https://www.linkedin.com/in/nigel-barker-160764122/"
+        },
+        {
+            "name": "Rachel Applebee",
+            "image": "rachel-applebee.jpeg",
+            "position": "Senior Project Officer",
+            "team": "project",
+            "linkedin": "https://www.linkedin.com/in/langerachel/"
+        },
+        {
+            "name": "Rea Bachtis",
+            "image": "rea-bachtis.png"
+        },
+        {
+            "name": "Rebecca Dolan",
+            "image": "rebecca-dolan.png",
+            "linkedin": "https://www.linkedin.com/in/rebecca-dolan/"
+        },
+        {
+            "name": "Rebecca Scrivens",
+            "image": "rebecca-scrivens.jpeg",
+            "position": "Strategic Partnerships Officer",
+            "team": "futures",
+            "linkedin": "https://www.linkedin.com/in/rebecca-scrivens-551b1a7b/"
+        },
+        {
+            "name": "Rich Bartlett",
+            "image": "rich-bartlett.jpg",
+            "position": "Learning Designer",
+            "team": "devel"
+        },
+        {
+            "name": "Rosemarie Fonseka",
+            "image": "rosemarie-fonseka.jpg",
+            "position": "Learning Designer",
+            "team": "devel",
+            "linkedin": "https://www.linkedin.com/in/rosemarie-fonseka-395479a1/"
+        },
+        {
+            "name": "Sabina Zeynalova",
+            "image": "sabina-zeynalova.jpg",
+            "linkedin": "https://www.linkedin.com/in/sabina-zeynalova/"
+        },
+        {
+            "name": "Sanjeev Abeynayake",
+            "image": "sanjeev-abeynayake.webp",
+            "linkedin": "https://www.linkedin.com/in/sanjeev-abeynayake/"
+        },
+        {
+            "name": "Sash Kertes",
+            "image": "sash-kertes.jpg",
+            "position": "Learning Designer",
+            "team": "devel"
+        },
+        {
+            "name": "Scott Hanson-Easey",
+            "image": "scott-hanson-easey.jpg",
+            "linkedin": "https://www.linkedin.com/in/scott-hanson-easey-21577870/"
+        },
+        {
+            "name": "Sharyn Gaskin",
+            "image": "sharyn-gaskin.jpg",
+            "linkedin": "https://www.linkedin.com/in/sharyn-gaskin-a97790117/"
+        },
+        {
+            "name": "Shona Crabb",
+            "image": "shona-crabb.jpeg",
+            "linkedin": "https://www.linkedin.com/in/shona-crabb-44175a9/"
+        },
+        {
+            "name": "Simon Nagy",
+            "image": "simon-nagy.jpeg",
+            "position": "Learning Designer",
+            "team": "devel",
+            "linkedin": "https://www.linkedin.com/in/simon-nagy-0659b2197/"
+        },
+        {
+            "name": "Sinead Coulter",
+            "image": "sinead-coulter.jpg",
+            "position": "Learning Designer",
+            "team": "devel",
+            "linkedin": "https://www.linkedin.com/in/sinead-coulter/"
+        },
+        {
+            "name": "Stella Bachtis",
+            "image": "stella-bachtis.jpeg"
+        },
+        {
+            "name": "Suman Laudari",
+            "image": "suman-laudari.jpeg",
+            "position": "Learning Designer",
+            "team": "devel"
+        },
+        {
+            "name": "Sylvia Villios",
+            "image": "sylvia-villios.png",
+            "linkedin": "https://www.linkedin.com/in/dr-sylvia-villios-4121583a/"
+        },
+        {
+            "name": "Tiffany de Sousa Machado",
+            "image": "tiffany-de-sousa-machado.jpg",
+            "linkedin": "https://www.linkedin.com/in/tiffmachado/"
+        },
+        {
+            "name": "Tim Klapdor",
+            "image": "tim-klapdor.jpeg",
+            "position": "Manager, Educational Design",
+            "team": "devel",
+            "role": "lead"
+        },
+        {
+            "name": "Tom Whitford",
+            "image": "tom-whitford.jpeg",
+            "position": "Learning Designer",
+            "team": "",
+            "role": ""
+        },
+        {
+            "name": "Tracy Merlin",
+            "image": "tracy-merlin.jpg",
+            "linkedin": "https://www.linkedin.com/in/tracymerlin/"
+        },
+        {
+            "name": "Valerie Hughes",
+            "image": "valerie-hughes.jpeg",
+            "position": "Learning Designer",
+            "team": "devel",
+            "linkedin": "https://www.linkedin.com/in/valerie-hughes-961721192/"
+        },
+        {
+            "name": "Virginie Masson",
+            "image": "virginie-masson.jpeg",
+            "linkedin": "https://www.linkedin.com/in/virginie-masson-b7b38278/"
+        },
+        {
+            "name": "Viviana Zuluaga",
+            "image": "viviana-zuluaga.jpeg",
+            "position": "Digital Education Developer",
+            "team": "devel",
+            "linkedin": "https://www.linkedin.com/in/viviana-z-97555b23/"
+        },
+        {
+            "name": "Vutha Hing",
+            "image": "vutha-hing.png",
+            "linkedin": "https://www.linkedin.com/in/vutha-hing-156b8576/"
+        },
+        {
+            "name": "Wayne Hobbs",
+            "image": "wayne-hobbs.jpg",
+            "linkedin": "https://www.linkedin.com/in/wayne-hobbs-a1026bb/"
+        },
+        {
+            "name": "Wei Li",
+            "image": "wei-li.jpg"
+        },
+        {
+            "name": "Wenjie Li",
+            "image": "wenjie-li.jpg",
+            "linkedin": "https://www.linkedin.com/in/wenjie-li-phd-asa-0b1567241/"
+        },
+        {
+            "name": "Zac Vandersman",
+            "image": "zac-vandersman.jpeg",
+            "position": "Digital Education Developer",
+            "team": "devel",
+            "linkedin": "https://www.linkedin.com/in/zac-vandersman-41165b138/"
+        },
+        {
+            "name": "Zane Roach",
+            "image": "zane-roach.jpeg",
+            "position": "Video Production Technician",
+            "team": "media",
+            "linkedin": "https://www.linkedin.com/in/zane-roach-1212028a/"
+        }
+    ]
 }

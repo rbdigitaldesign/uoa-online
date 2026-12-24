@@ -60,6 +60,7 @@ skills:
     item: "Case study: should a technology company enter esports?"
   - course: "International Trade: Negotiations & Agreements"
     item: "Case study: how does a country join the World Trade Organization?"
+linkedin: https://www.linkedin.com/in/zac-vandersman-41165b138/
 ---
 I joined the OUA project as a digital education developer and worked on seven courses across the International Business and Health Services Management degrees, from Health Economics in cycle 5 through to Corporate Responsibility for Global Business and Health Technology Assessment in cycle 9.
 
