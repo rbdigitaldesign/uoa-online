@@ -3770,21 +3770,9 @@ main article.profile > .profile-uni .profile-uni-label { font-weight: 600; }
   .lightbox.is-wide .lightbox-caption { display: none; }
 }
 
-/* Home logo: full-screen wipe to the home page */
-.home-wipe {
-  position: fixed; inset: 0; z-index: 10000; background: #13253a; pointer-events: none;
-  display: flex; align-items: center; justify-content: center;
-  clip-path: circle(0 at var(--wx, 3rem) var(--wy, 3rem));
-  transition: clip-path .55s cubic-bezier(.7, 0, .3, 1);
-}
-.home-wipe.is-in { clip-path: circle(150% at var(--wx, 3rem) var(--wy, 3rem)); }
-.home-wipe img { width: min(60vw, 22rem); height: auto; opacity: 0; transform: scale(.85); transition: opacity .3s ease .25s, transform .45s ease .2s; }
-.home-wipe.is-in img { opacity: 1; transform: none; }
-.home-wipe.is-out { opacity: 0; transition: opacity .5s ease; }
-html.home-arrive body::before {
-  content: ""; position: fixed; inset: 0; z-index: 10000; pointer-events: none;
-  background: #13253a var(--home-logo, none) center / min(60vw, 22rem) auto no-repeat;
-  animation: home-arrive .6s ease .2s forwards;
-}
-@keyframes home-arrive { 0% { opacity: 1; } 100% { opacity: 0; } }
-@media (prefers-reduced-motion: reduce) { .home-wipe, html.home-arrive body::before { display: none; } }
+/* Home logo: gentle fade between pages */
+body > main, body > footer { transition: opacity .25s ease, transform .25s ease; }
+html.home-leave body > main, html.home-leave body > footer { opacity: 0; transform: translateY(6px); }
+html.home-arrive body > main, html.home-arrive body > footer { animation: home-arrive .45s ease-out both; }
+@keyframes home-arrive { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { html.home-leave body > main, html.home-arrive body > main, html.home-leave body > footer, html.home-arrive body > footer { opacity: 1; transform: none; animation: none; } }
