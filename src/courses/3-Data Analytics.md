@@ -356,6 +356,9 @@ Planning:
       The map also made it easy to see where content was heavy, prompting
       decisions such as splitting dense weeks into more manageable lessons and
       identifying where animations and bespoke videos would do the most work.
+  - Name: "Course Catalogue"
+    Link: DA-course-catalogue.jpg
+    Description: "The course catalogue lists the planned content for each week, from concepts and worked examples to practice activities.\n\nIt gave the team a production list to build from, alongside the course map."
 Jobs:
   - Media Missing
   - Learning Experience

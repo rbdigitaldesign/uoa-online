@@ -137,4 +137,7 @@ Planning:
 
 
       It shows heavier content early in the course and more room for assessment work later.'
+  - Name: "Course Catalogue"
+    Link: MCDW-course-catalogue.jpg
+    Description: "The course catalogue lists every planned lesson, activity and resource for each week, colour coded by type.\n\nIts density shows how much was planned for each week and gave the team a detailed production list."
 ---

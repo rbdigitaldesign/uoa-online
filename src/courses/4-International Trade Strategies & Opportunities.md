@@ -146,5 +146,8 @@ Planning:
 
 
       It gave the team a clear starting point for spreading an intensive course across a longer online study period.'
+  - Name: "Course Map"
+    Link: ITSO-course-map.jpg
+    Description: "The course map lays out the weeks of the course, with assessment timelines across the top and each week's lessons, activities and resources below.\n\nIt let the team check that each assessment was supported by the learning before it."
 ---
 Note: After course development, a thorough review found an unfortunate number of instances where textbook material had been replicated without citation or reference. This warranted a comprehensive review and edit before rollout to students.

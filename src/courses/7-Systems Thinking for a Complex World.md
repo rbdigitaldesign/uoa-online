@@ -418,6 +418,9 @@ Planning:
       that heavier content weeks did not coincide with assessment deadlines, and
       that overall effort sat within a realistic range for an online learner
       studying part time.
+  - Name: "Course Catalogue (postgraduate source course)"
+    Link: ST-course-catalogue.jpg
+    Description: "This catalogue maps the content of the postgraduate course that Systems Thinking for a Complex World was adapted from, week by week.\n\nThe team used it as a starting point to decide what to keep, adapt or replace for undergraduate students."
 ---
 This course is designed to support students in developing the capability to work effectively in complex, uncertain, and interconnected environments by moving beyond traditional linear problem-solving approaches. Systems thinking is positioned as both a conceptual framework and a practical discipline, with deliberate application to health service management and international business contexts.
 

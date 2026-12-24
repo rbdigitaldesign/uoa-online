@@ -115,5 +115,8 @@ Planning:
 
 
       The four assessments are tracked at the top, with lesson clusters for each week below, so the team could check that practice activities lead into the related assessment.'
+  - Name: "Course Catalogue"
+    Link: MCC-course-catalogue.jpg
+    Description: "The course catalogue maps each week's lessons, activities and media across the course, colour coded by type.\n\nIt helped the team check the mix of activities week by week and plan what needed to be built."
 ---
 

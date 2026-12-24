@@ -157,6 +157,9 @@ Planning:
 
 
       Assessment lines show when each task is introduced and when it is due, so the workload can be checked before the course is built.'
+  - Name: "Course Catalogue"
+    Link: ITNA-course-catalogue.jpg
+    Description: "The course catalogue sets out each week's planned content and activities as a production list, with what needs to be built and in what format.\n\nIt gave the author, learning designer and developer a shared view of the build."
 ---
 
 International Trade: Negotiations and Agreements builds learners' understanding of the core principles of international trade and the politics behind it. Learners develop critical and creative thinking, apply theory, compare historical and contemporary trade agreements, and evaluate trade policy and the actions of governments.

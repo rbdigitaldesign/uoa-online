@@ -155,5 +155,8 @@ Planning:
 
 
       The map makes the link between the two halves of the course visible and shows where each scenario draws on earlier learning.'
+  - Name: "Course Catalogue"
+    Link: EOH-course-catalogue.jpg
+    Description: "The course catalogue lists the planned content and activities for each week in columns, showing what needs to be built and in what form.\n\nIt gave the team a shared production list to work from during development."
 ---
 

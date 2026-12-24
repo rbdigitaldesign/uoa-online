@@ -145,5 +145,8 @@ Planning:
 
 
       The detail helped the team decide what to keep, what to turn into online activities and how to sequence the sociology and Indigenous health topics.'
+  - Name: "Course Map"
+    Link: SFH-course-map.jpg
+    Description: "The course map lays out all weeks of the course on one board, with assessments at the top and the lessons, activities and resources for each week below.\n\nColour-coded cards show the mix of activity types across the course."
 ---
 

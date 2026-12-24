@@ -164,4 +164,7 @@ Planning:
 
 
       Each week lists its lecture content, readings, tutorial activities and independent tasks, which made the existing balance of activity visible before redesign for online study.'
+  - Name: "Course Map"
+    Link: BMB-course-map.jpg
+    Description: "The course map lays out the course week by week, with assessment timelines across the top and colour-coded lessons, activities and resources below.\n\nIt helped the team balance the workload and see how each week builds towards the assessments."
 ---
