@@ -3657,7 +3657,7 @@ header.course-hero #program-details li, header.course-hero .dev-cycle { font-fam
 .portfolio .sx-thumb img[src*="/images/archive/"] { object-position: top center; }
 
 /* ---------- Process Details: stage tracker, at-a-glance cards, examples ---------- */
-.pd-steps { position: sticky; top: 0; z-index: 5; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); margin: 1.5rem 0 2rem; padding: .6rem 0; border-bottom: 1px solid #e3e7ec; }
+.pd-steps { position: sticky; top: 0; z-index: 5; width: auto; max-width: 100%; box-sizing: border-box; left: auto; right: auto; height: auto; display: block; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); margin: 1.5rem 0 2rem; padding: .6rem 0; border-bottom: 1px solid #e3e7ec; }
 .pd-steps ol { list-style: none; margin: 0; padding: 0; display: flex; gap: .4rem; overflow-x: auto; }
 .pd-steps li { flex: 1 0 auto; margin: 0; padding: 0; background: none; }
 .pd-steps a { display: flex; align-items: center; gap: .5rem; min-height: 44px; padding: .3rem .7rem; text-decoration: none; color: #13253a; border-bottom: 3px solid transparent; font-size: .95rem; white-space: nowrap; }
@@ -3679,7 +3679,7 @@ main article h2[id$="discovery"], main article h2[id$="co-create"], main article
 .pd-ex img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; border: 1px solid #dde2e8; border-radius: 6px; margin: 0 0 .3rem; background: #fff; }
 .pd-ex:hover span, .pd-ex:focus-visible span { text-decoration: underline; }
 @media (max-width: 800px) {
-  .pd-steps { margin: 1rem 0 1.5rem; padding: .35rem 0 .25rem; }
+  .pd-steps { max-width: none; margin: 1rem calc((100% - 100vw) / 2) 1.5rem; padding: .35rem calc((100vw - 100%) / 2) .25rem; box-shadow: 0 2px 6px rgba(16,37,53,.06); }
   .pd-steps ol { display: flex; justify-content: space-between; gap: 0; overflow: visible; width: 100%; max-width: none; }
   .pd-steps li { flex: 0 1 auto; }
   .pd-steps a { flex-direction: column; justify-content: center; gap: .2rem; padding: .25rem .1rem; min-height: 48px; white-space: normal; text-align: center; }
