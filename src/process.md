@@ -9,7 +9,7 @@ tags: page
 
 The Course Development team established and refined a robust workflow for course development throughout the project. This approach provided the required flexibility to work for the diverse set of courses being developed, different staffing requirements and availability, course content and learning experiences and quality assurance requirements. The process became a foundation for the universities broader processes and helped to establish best practices across teams. 
 
-<figure class="cdp-figure" id="cdpFigure"><img src="../images/course-development-process.svg?v=3" alt="The course development process: Scope leads into a continuous cycle of Discover, Design, Develop, Build and Review, then Prepare, Deliver and Evaluate, which feeds back into Discover. Build loops back within development, and Maintain loops back to Prepare." width="1300" height="720" style="width:100%;height:auto"><button type="button" class="cdp-toggle" aria-pressed="false" hidden><span class="cdp-ico" aria-hidden="true"></span><span class="cdp-txt">Pause animation</span></button></figure>
+<figure class="cdp-figure" id="cdpFigure"><img src="../images/course-development-process.svg?v=3" alt="The course development process: Scope leads into a continuous cycle of Discover, Design, Develop, Build and Review, then Prepare, Deliver and Evaluate, which feeds back into Discover. Build loops back within development, and Maintain loops back to Prepare." width="1300" height="720" style="width:100%;height:auto"><button type="button" class="hero-video-toggle cdp-toggle" aria-pressed="false" aria-label="Pause animation" hidden><span aria-hidden="true">&#10074;&#10074;</span></button></figure>
 
 1. **Scope**
 The scoping stage captures all the planning and development required outside of a course. This would include program design, graduate experience design, project specifications, etc. It would set the grounding parameters for a course to begin.
@@ -42,6 +42,9 @@ https://youtu.be/IPv_zKrab7k
 (function(){var fig=document.getElementById('cdpFigure');if(!fig)return;var img=fig.querySelector('img'),btn=fig.querySelector('.cdp-toggle');
 if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 fetch(img.src).then(function(r){return r.text();}).then(function(t){var d=new DOMParser().parseFromString(t,'image/svg+xml').documentElement;if(!d||d.nodeName!=='svg')return;
-d.setAttribute('class','cdp-svg');img.replaceWith(d);btn.hidden=false;var txt=btn.querySelector('.cdp-txt');
-btn.addEventListener('click',function(){var paused=btn.getAttribute('aria-pressed')==='true';if(paused){d.unpauseAnimations();fig.classList.remove('is-paused');btn.setAttribute('aria-pressed','false');txt.textContent='Pause animation';}else{d.pauseAnimations();fig.classList.add('is-paused');btn.setAttribute('aria-pressed','true');txt.textContent='Play animation';}});}).catch(function(){});})();
+d.setAttribute('class','cdp-svg');img.replaceWith(d);btn.hidden=false;
+function set(paused){if(paused){d.pauseAnimations();fig.classList.add('is-paused');}else{d.unpauseAnimations();fig.classList.remove('is-paused');}
+btn.setAttribute('aria-pressed',paused?'true':'false');btn.setAttribute('aria-label',paused?'Play animation':'Pause animation');
+btn.innerHTML=paused?'<span aria-hidden="true">&#9654;</span>':'<span aria-hidden="true">&#10074;&#10074;</span>';}
+btn.addEventListener('click',function(){set(btn.getAttribute('aria-pressed')!=='true');});}).catch(function(){});})();
 </script>
