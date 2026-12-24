@@ -241,6 +241,64 @@ Snapshot:
       and step-by-step guidance ensures students gain hands-on insights, making
       the learning experience practical, engaging, and highly applicable to
       real-life marketing scenarios.
+  - Name: "Lesson 4.5: What is Positioning and why is it Important?"
+    Link: 052_Page_module_4_target_marketing_lesson_4_5_what_is_positioning_and_why_is_it_important_.png
+    Description: >-
+      The lesson works through the main positioning bases, such as attribute,
+      price and quality, and use or application, with familiar brands like
+      Apple, KFC and Fender as examples. A perceptual map of chocolate brands
+      sold at Woolworths shows how marketers compare competitors on two
+      dimensions.
+
+
+      Building the map from products students already know makes an abstract
+      idea concrete, and it links directly to the segmentation and target
+      market section of their marketing plan.
+    Location: https://myuni.adelaide.edu.au/courses/76552/pages/lesson-4-dot-5-what-is-positioning-and-why-is-it-important
+  - Name: "Lesson 5.1: How do Consumers make Decisions about their Purchases?"
+    Link: 057_Page_module_5_buyer_behaviour_lesson_5_1_how_do_consumers_make_decisions_about_their_purchases_.png
+    Description: >-
+      Two bespoke diagrams anchor this lesson: one groups the cultural, social,
+      individual and psychological factors behind a purchase, and the other
+      sets out the five stages of the decision-making process. Each stage is
+      then explained with an everyday example, such as deciding what to buy
+      for lunch.
+
+
+      A reflection activity asks students to trace a recent purchase of their
+      own through the five stages, which they reuse later in the module.
+      Connecting the model to personal experience helps it stick.
+    Location: https://myuni.adelaide.edu.au/courses/76552/pages/lesson-5-dot-1-how-do-consumers-make-decisions-about-their-purchases
+  - Name: "Lesson 7.4: How do you Develop New Products?"
+    Link: 082_Page_module_7_product_4_p_s_lesson_7_4_how_do_you_develop_new_products_.png
+    Description: >-
+      Custom process graphics take students through the seven stages of new
+      product development and the five stages of product adoption. A
+      University-produced video on adoption categories, presented by Nigel
+      Barker, sits alongside a video on Clive Sinclair and his C5 electric
+      tricycle.
+
+
+      The lesson ends with an applied task: students plan how they would
+      market a sustainable mobile phone to each adopter category, recording
+      their answers in an embedded documentation tool ready for the weekly
+      drop-in session.
+    Location: https://myuni.adelaide.edu.au/courses/76552/pages/lesson-7-dot-4-how-do-you-develop-new-products
+  - Name: "Lesson 10.2: What are the Different Pricing Approaches?"
+    Link: 108_Page_module_10_price_4_p_s_lesson_10_2_what_are_the_different_pricing_approaches_.png
+    Description: >-
+      The lesson compares cost-based, value-based and market-based pricing,
+      then introduces pricing incentives and strategies for new products.
+      Clear charts illustrate price skimming, price anchoring and penetration
+      pricing, and expandable panels keep the long list of incentives easy to
+      scan.
+
+
+      A short scenario asks students which approach they would choose for
+      three very different new products. The lesson closes with the legal
+      limits on pricing in Australia, so the commercial and ethical sides of
+      the decision are taught together.
+    Location: https://myuni.adelaide.edu.au/courses/76552/pages/lesson-10-dot-2-what-are-the-different-pricing-approaches
 Planning:
   - Name: Course Catalogue
     Link: Intro-marketing-course-catalogue.jpg
