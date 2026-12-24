@@ -25,6 +25,7 @@ module.exports = function () {
       email: email(p.name),
       linkedin: p.linkedin || "",
       profile: p.profile || "",
+      profileLabel: p.profileLabel || "",
       title: p.title || "",
       unit: p.unit || "",
       interests: p.interests || []

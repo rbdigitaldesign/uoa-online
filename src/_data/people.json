@@ -37,12 +37,23 @@
         {
             "name": "Ankit Agarwal",
             "image": "ankit-agarwal.jpeg",
-            "linkedin": "https://www.linkedin.com/in/dr-ankit-agarwal-phd-a9ba1344/"
+            "linkedin": "https://www.linkedin.com/in/dr-ankit-agarwal-phd-a9ba1344/",
+            "profile": "https://researchers.adelaide.edu.au/node/28266",
+            "title": "Lecturer in Management",
+            "unit": "Adelaide Business School",
+            "interests": [
+                "organisational behaviour"
+            ]
         },
         {
             "name": "Anton Jordaan",
             "image": "anton-jordaan.jpg",
-            "linkedin": "https://www.linkedin.com/in/anton-jordaan-89b237a/"
+            "linkedin": "https://www.linkedin.com/in/anton-jordaan-89b237a/",
+            "profile": "https://www.edx.org/bio/anton-jordaan",
+            "title": "Adjunct Associate Professor",
+            "unit": "Adelaide University; CEO, Australian Skills Development Institute",
+            "interests": [],
+            "profileLabel": "edX profile"
         },
         {
             "name": "Athar Qureshi",
@@ -190,7 +201,13 @@
         {
             "name": "David Pender",
             "image": "david-pender.jpg",
-            "linkedin": "https://www.linkedin.com/in/david-pender-9a08bb/"
+            "linkedin": "https://www.linkedin.com/in/david-pender-9a08bb/",
+            "profile": "https://www.adelaide.edu.au/directory/david.pender",
+            "title": "Senior Lecturer",
+            "unit": "Adelaide Business School",
+            "interests": [
+                "systems thinking"
+            ]
         },
         {
             "name": "David Tamblyn",
@@ -248,7 +265,14 @@
         {
             "name": "Dylan Coleman",
             "image": "dylan-coleman.jpg",
-            "linkedin": "https://www.linkedin.com/in/dylan-coleman-96681731/"
+            "linkedin": "https://www.linkedin.com/in/dylan-coleman-96681731/",
+            "profile": "https://www.adelaide.edu.au/directory/dylan.coleman",
+            "title": "Lecturer",
+            "unit": "Yaitya Purruna Indigenous Health Unit, College of Health",
+            "interests": [
+                "Indigenous health",
+                "Indigenous narrative"
+            ]
         },
         {
             "name": "Eleanor Kukla",
@@ -395,7 +419,14 @@
         },
         {
             "name": "Leonid Turczynowicz",
-            "image": "leonid-turczynowicz.jpeg"
+            "image": "leonid-turczynowicz.jpeg",
+            "profile": "https://adelaide.edu.au/people/leonid.turczynowicz",
+            "title": "Senior Research Fellow",
+            "unit": "School of Public Health, College of Health",
+            "interests": [
+                "natural disasters and hazard management",
+                "public health"
+            ]
         },
         {
             "name": "Lisa Japp",
@@ -419,7 +450,14 @@
         },
         {
             "name": "Margaret Scrimgeour",
-            "image": "margaret-scrimgeour.jpg"
+            "image": "margaret-scrimgeour.jpg",
+            "profile": "https://researchers.adelaide.edu.au/profile/margaret.scrimgeour",
+            "title": "Senior Lecturer",
+            "unit": "Office of Health, College of Health",
+            "interests": [
+                "Indigenous health research",
+                "education"
+            ]
         },
         {
             "name": "Mark Giancaspro",
@@ -453,7 +491,12 @@
         },
         {
             "name": "Mercy Oloo",
-            "image": "mercy-oloo.jpeg"
+            "image": "mercy-oloo.jpeg",
+            "profile": "https://business.adelaide.edu.au/news/list/2020/08/18/where-are-they-now-with-mba-alumni-mercy-oloo",
+            "title": "Adelaide MBA alumna and start-up founder",
+            "unit": "",
+            "interests": [],
+            "profileLabel": "Alumni story"
         },
         {
             "name": "Nadezhda V. Baryshnikova",
@@ -484,7 +527,13 @@
         {
             "name": "Nigel Barker",
             "image": "nigel-barker.jpg",
-            "linkedin": "https://www.linkedin.com/in/nigel-barker-160764122/"
+            "linkedin": "https://www.linkedin.com/in/nigel-barker-160764122/",
+            "profile": "https://www.adelaide.edu.au/directory/nigel.barker",
+            "title": "Lecturer in marketing",
+            "unit": "Adelaide Business School",
+            "interests": [
+                "integrated marketing communications"
+            ]
         },
         {
             "name": "Rachel Applebee",
@@ -533,7 +582,11 @@
         {
             "name": "Sabina Zeynalova",
             "image": "sabina-zeynalova.jpg",
-            "linkedin": "https://www.linkedin.com/in/sabina-zeynalova/"
+            "linkedin": "https://www.linkedin.com/in/sabina-zeynalova/",
+            "profile": "https://adelaide.edu.au/people/sabina.zeynalova",
+            "title": "Entrepreneurship Program Manager",
+            "unit": "Entrepreneurship and Innovation, Adelaide University",
+            "interests": []
         },
         {
             "name": "Sanjeev Abeynayake",
@@ -631,7 +684,15 @@
         {
             "name": "Tiffany de Sousa Machado",
             "image": "tiffany-de-sousa-machado.jpg",
-            "linkedin": "https://www.linkedin.com/in/tiffmachado/"
+            "linkedin": "https://www.linkedin.com/in/tiffmachado/",
+            "profile": "https://researchers.adelaide.edu.au/profile/tiffany.desousamachado",
+            "title": "Lecturer",
+            "unit": "School of Management, College of Business and Law",
+            "interests": [
+                "health promotion",
+                "family care",
+                "psychology"
+            ]
         },
         {
             "name": "Tim Klapdor",
@@ -704,7 +765,14 @@
         {
             "name": "Wayne Hobbs",
             "image": "wayne-hobbs.jpg",
-            "linkedin": "https://www.linkedin.com/in/wayne-hobbs-a1026bb/"
+            "linkedin": "https://www.linkedin.com/in/wayne-hobbs-a1026bb/",
+            "profile": "https://www.adelaide.edu.au/directory/wayne.hobbs",
+            "title": "Lecturer",
+            "unit": "Adelaide Business School",
+            "interests": [
+                "operations management",
+                "systems thinking"
+            ]
         },
         {
             "name": "Wei Li",
