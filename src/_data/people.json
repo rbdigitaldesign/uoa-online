@@ -190,13 +190,15 @@
             "name": "Danielle LeMieux",
             "image": "",
             "position": "Learning Designer",
-            "team": "devel"
+            "team": "devel",
+            "profile": "https://researchers.adelaide.edu.au/profile/danielle.lemieux"
         },
         {
             "name": "Dave Johnston",
             "image": "dave-johnston.jpg",
             "position": "Video Production Coordinator",
-            "team": "media"
+            "team": "media",
+            "profile": "https://adelaide.edu.au/directory/dave.johnston"
         },
         {
             "name": "David Pender",
@@ -706,7 +708,9 @@
             "image": "tom-whitford.jpeg",
             "position": "Learning Designer",
             "team": "",
-            "role": ""
+            "role": "",
+            "profile": "https://fbe.unimelb.edu.au/our-people/staff/management-and-marketing/tom-whitford",
+            "profileLabel": "University of Melbourne profile"
         },
         {
             "name": "Tracy Merlin",
