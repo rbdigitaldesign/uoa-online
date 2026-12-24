@@ -3655,3 +3655,31 @@ header.course-hero #program-details li, header.course-hero .dev-cycle { font-fam
 
 /* Portfolio: lesson snapshots are tall page screenshots, so show the top of the page */
 .portfolio .sx-thumb img[src*="/images/archive/"] { object-position: top center; }
+
+/* ---------- Process Details: stage tracker, at-a-glance cards, examples ---------- */
+.pd-steps { position: sticky; top: 0; z-index: 5; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); margin: 1.5rem 0 2rem; padding: .6rem 0; border-bottom: 1px solid #e3e7ec; }
+.pd-steps ol { list-style: none; margin: 0; padding: 0; display: flex; gap: .4rem; overflow-x: auto; }
+.pd-steps li { flex: 1 0 auto; margin: 0; padding: 0; background: none; }
+.pd-steps a { display: flex; align-items: center; gap: .5rem; min-height: 44px; padding: .3rem .7rem; text-decoration: none; color: #13253a; border-bottom: 3px solid transparent; font-size: .95rem; white-space: nowrap; }
+.pd-steps .pd-n { display: inline-grid; place-items: center; width: 1.7rem; height: 1.7rem; border-radius: 50%; border: 2px solid #d7001c; color: #d7001c; font-weight: 700; font-size: .85rem; }
+.pd-steps a:hover .pd-l, .pd-steps a:focus-visible .pd-l { text-decoration: underline; }
+.pd-steps a[aria-current] { border-bottom-color: #d7001c; font-weight: 700; }
+.pd-steps a[aria-current] .pd-n { background: #d7001c; color: #fff; }
+main article h2[id$="discovery"], main article h2[id$="co-create"], main article h2[id$="development"], main article h2[id$="build"], main article h2[id$="review"] { scroll-margin-top: 5rem; }
+.pd-glance { border-left: 4px solid #d7001c; background: #f6f7f9; padding: 1rem 1.25rem; margin: .75rem 0 1.5rem; }
+.pd-glance-title { margin: 0 0 .5rem; font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #5b6673; }
+.pd-glance dl { margin: 0; display: grid; gap: .45rem; }
+.pd-glance dl > div { display: grid; grid-template-columns: 9.5rem 1fr; gap: .75rem; }
+.pd-glance dt { font-weight: 700; color: #13253a; margin: 0; }
+.pd-glance dd { margin: 0; }
+.pd-examples { margin-top: .9rem; }
+.pd-examples > p { margin: 0 0 .45rem; font-size: .85rem; color: #5b6673; }
+.pd-ex-row { display: flex; gap: .75rem; flex-wrap: wrap; }
+.pd-ex { display: block; width: 12rem; text-decoration: none; color: #13253a; font-size: .88rem; font-weight: 600; }
+.pd-ex img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; border: 1px solid #dde2e8; border-radius: 6px; margin: 0 0 .3rem; background: #fff; }
+.pd-ex:hover span, .pd-ex:focus-visible span { text-decoration: underline; }
+@media (max-width: 800px) {
+  .pd-steps .pd-l { font-size: .85rem; }
+  .pd-glance dl > div { grid-template-columns: 1fr; gap: .1rem; }
+  .pd-ex { width: calc(50% - .4rem); }
+}
