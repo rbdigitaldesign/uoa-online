@@ -188,7 +188,8 @@ module.exports = function (eleventyConfig) {
             name: m.Name, kind, label, course: e.course, slug, note,
             url: c.url + (key === "Planning" ? "#planning" : ""),
             youtube: m.Type === "YOUTUBE" ? m.Link : null,
-            image: e.thumb ? "/images/portfolio/" + e.thumb : (local ? (key === "Planning" ? "/images/miro/" + local : "/images/pages/" + local) : "")
+            image: e.thumb ? "/images/portfolio/" + e.thumb : (local ? (key === "Planning" ? "/images/miro/" + local : "/images/archive/" + slug + "/" + local) : ""),
+            isSnapshot: key === "Snapshot"
           };
         }
       }

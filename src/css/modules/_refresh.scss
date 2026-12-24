@@ -3652,3 +3652,6 @@ header.course-hero #program-details li, header.course-hero .dev-cycle { font-fam
 /* Course tiles keep their size when a search or filter leaves only a few:
    auto-fill keeps the empty columns, so a single result stays a normal tile */
 #course-list { grid-template-columns: repeat(auto-fill, minmax(20ch, 1fr)) !important; }
+
+/* Portfolio: lesson snapshots are tall page screenshots, so show the top of the page */
+.portfolio .sx-thumb img[src*="/images/archive/"] { object-position: top center; }
