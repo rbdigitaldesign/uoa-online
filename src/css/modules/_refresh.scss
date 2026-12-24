@@ -2238,7 +2238,7 @@ ol.plos li.plo-anatomy { --content-bg: #d9efdf; --content-ink: #1f5130; }
 .orca-at-video-corner { left: -1.1rem; bottom: -1.2rem; font-size: 1.9rem; opacity: .7; transform: rotate(-12deg); }
 .orca-at-quote-corner { right: .6rem; bottom: .4rem; font-size: 1.3rem; opacity: .35; }
 .orca-at-tile-peek { right: -.55em; top: 38%; font-size: 1.8rem; opacity: .75; transform: rotate(-20deg); }
-.orca-at-figure-drift { right: 3%; top: 4%; font-size: 1.5rem; opacity: .4; animation: orcaDrift 14s ease-in-out infinite; }
+.orca-at-figure-drift { right: 3%; top: auto; bottom: -1.9rem; z-index: 2; font-size: 1.5rem; opacity: .4; animation: orcaDrift 14s ease-in-out infinite; }
 .orca-at-card-surface { right: 1rem; bottom: -.7em; font-size: 2rem; opacity: .8; transform: rotate(8deg); }
 @keyframes orcaDrift {
    0%, 100% { transform: translateX(0) scaleX(1); }
