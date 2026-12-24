@@ -4,13 +4,14 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798148766425" />
-        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798149970152" />
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"><script>try{if(sessionStorage.getItem('homeTransition')){document.documentElement.classList.add('home-arrive');document.documentElement.style.setProperty('--home-logo',"url('/uoa-online/images/Icon.svg')");sessionStorage.removeItem('homeTransition');}}catch(e){}</script>
+    </head>
 
     <body>
 
         <nav>
-			    <a href="/uoa-online/" class="home-logo" style="--logo-mask:url('/uoa-online/images/Icon.svg')">
+			    <a href="/uoa-online/" class="home-logo">
     			  <h1 class="logo-present"></h1>
     			  <img src="/uoa-online/images/Icon.svg" alt="UoA Online Logo">
   			  </a>
@@ -302,17 +303,27 @@
 })();
 </script>
 
+
 <script>
-/* Logo: a sweep of light across the crest ("Sub cruce lumen") before going home */
+/* Logo: a full-screen navy wipe that grows from the logo, then reveals the home page */
 (function(){
   var a=document.querySelector('nav a.home-logo'); if(!a) return;
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var html=document.documentElement;
+  if(html.classList.contains('home-arrive')) setTimeout(function(){html.classList.remove('home-arrive');},1100);
   a.addEventListener('click',function(e){
     if(reduce||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0) return;
     e.preventDefault();
-    a.classList.remove('is-shining'); void a.offsetWidth; a.classList.add('is-shining');
-    var href=a.href, home=new URL(href).pathname.replace(/\/$/,'')===location.pathname.replace(/\/$/,'');
-    setTimeout(function(){ if(home){ window.scrollTo({top:0,behavior:'smooth'}); a.classList.remove('is-shining'); } else { location.href=href; } },420);
+    var r=a.getBoundingClientRect(), x=r.left+r.width*.18, y=r.top+r.height/2;
+    var o=document.createElement('div'); o.className='home-wipe'; o.setAttribute('aria-hidden','true');
+    o.style.setProperty('--wx',x+'px'); o.style.setProperty('--wy',y+'px');
+    o.innerHTML='<img src="'+a.querySelector('img').getAttribute('src')+'" alt="">';
+    document.body.appendChild(o); void o.offsetWidth; o.classList.add('is-in');
+    var href=a.href, here=new URL(href).pathname.replace(/\/$/,'')===location.pathname.replace(/\/$/,'');
+    setTimeout(function(){
+      if(here){ window.scrollTo(0,0); o.classList.add('is-out'); setTimeout(function(){o.remove();},700); }
+      else { try{sessionStorage.setItem('homeTransition','1');}catch(err){} location.href=href; }
+    },650);
   });
 })();
 </script>
