@@ -104,7 +104,7 @@ Assessments:
 Media:
   - Name: Timeline - History of the Ottawa Charter
     Type: H5P
-    Link: https://adelaide.h5p.com/lti/760885/content/1292103371506062839
+    Link: https://adelaide.h5p.com/content/1292103371506062839/embed
     Description: "An interactive timeline of the history of the Ottawa Charter.\n\nMoving through events in order helps students see how ideas about health promotion developed."
     Location: https://myuni.adelaide.edu.au/courses/90116/pages/lesson-1-dot-1-the-ottawa-charter-for-health-promotion?module_item_id=3224921
   - Name: Stanford Cardiovascular Disease Prevention Programs
