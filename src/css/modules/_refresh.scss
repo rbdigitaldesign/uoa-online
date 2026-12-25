@@ -3901,3 +3901,14 @@ a.rc-thumb img, a.award-photo img, span.sx-thumb, main article.profile .profile-
 a.button.detail-cta-btn { border-radius: 999px !important; }
 .course ol.clos > li, .course ol.topics > li, .assessments > ol > li, section.home-story ol.chapters { border-radius: var(--radius-md); }
 a.pd-ex img, main article.profile ul li > a { border-radius: var(--radius-sm) !important; }
+
+/* Radius system, second pass (full-site audit) */
+.assessments > ol > li, ul#course-list > li, main article .callout, div.review-compare > figure,
+figure > div.review-empty, section.review-intro > div.review-closed, main .resource-media figure > img,
+main figure > img:not(.portfolio-photo) { border-radius: var(--radius-md) !important; }
+ul#course-list > li { overflow: hidden; }
+p.program-card-link > a, ol.review-decisions a > img { border-radius: var(--radius-sm) !important; }
+/* Tables: round the outer corners without changing collapsed borders */
+main table { clip-path: inset(0 round var(--radius-md)); }
+@media (max-width: 700px) { main table.align-table { clip-path: none; } }
+.long-page nav ul > li, .long-page aside ul > li, main ul.toc > li, .long-page > article ul:first-of-type > li:has(> a[href^="#"]), main article ul > li:has(> a[target="_blank"]) { border-radius: var(--radius-sm); }
