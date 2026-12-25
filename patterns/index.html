@@ -4,8 +4,9 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Learning Patterns</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798188311258" />
-        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"><script>try{if(sessionStorage.getItem('pageTurn')){document.documentElement.classList.add('turn-in');sessionStorage.removeItem('pageTurn');}}catch(e){}</script>
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798188568922" />
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"><script>window.addEventListener('pageswap',function(e){try{if(e.viewTransition&&!sessionStorage.getItem('pageTurn'))e.viewTransition.skipTransition();}catch(x){}});</script>
+        <script>try{if(sessionStorage.getItem('pageTurn')){document.documentElement.classList.add('turn-in');sessionStorage.removeItem('pageTurn');}}catch(e){}</script>
     </head>
 
     <body>
@@ -359,10 +360,10 @@
     var flap=document.createElement('div'); flap.className='peel-flap'; flapWrap.appendChild(flap); document.body.appendChild(flapWrap);
     html.classList.add('peeling');
     var dx=-W, dy=-(H-top), len=Math.sqrt(dx*dx+dy*dy), ux=dx/len, uy=dy/len; // direction from corner towards top-left
-    var start=null, dur=700;
+    var start=null, dur=950, fired=false;
     function frame(ts){
       if(!start) start=ts; var t=Math.min(1,(ts-start)/dur), e=t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
-      var dist=e*len*1.02, cx=W+ux*dist/2, cy=H+uy*dist/2; // fold line passes halfway between corner and its new spot
+      var dist=e*len*2.08, cx=W+ux*dist/2, cy=H+uy*dist/2; // fold line passes halfway between corner and its new spot
       var c=cx*ux+cy*uy; // line: u·p = c ; corner side has u·p < c
       var kept=clip(rect,ux,uy,c,false), folded=clip(rect,ux,uy,c,true);
       var flapPts=folded.map(function(p){ var d=p[0]*ux+p[1]*uy-c; return [p[0]-2*d*ux, p[1]-2*d*uy]; });
@@ -370,7 +371,8 @@
       els.forEach(function(el){ var r=el.getBoundingClientRect(); el.style.clipPath=kept.length>2?poly(kept,r.left,r.top):'polygon(0 0,0 0,0 0)'; });
       flap.style.clipPath=flapPts.length>2?poly(flapPts,0,0):'polygon(0 0,0 0,0 0)';
       flap.style.setProperty('--fx',(cx/W*100)+'%'); flap.style.setProperty('--fy',(cy/H*100)+'%');
-      if(t<1) requestAnimationFrame(frame); else done();
+      if(t>=.8&&!fired){ fired=true; done(); } // start loading the home page while the corner finishes lifting
+      if(t<1) requestAnimationFrame(frame);
     }
     requestAnimationFrame(frame);
   }
@@ -380,6 +382,7 @@
     if(reduce) return;
     e.preventDefault();
     var href=a.href;
+    var pf=document.createElement('link'); pf.rel='prefetch'; pf.href=href; document.head.appendChild(pf);
     peel(function(){ try{sessionStorage.setItem('pageTurn','1');}catch(err){} location.href=href; });
   });
 })();
