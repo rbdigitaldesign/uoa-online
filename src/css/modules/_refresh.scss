@@ -3829,3 +3829,17 @@ html.home-arrive body > main, html.home-arrive body > footer { animation: home-a
 .detail-cta-btn:hover, .detail-cta-btn:focus-visible { background: #D7001C; color: #fff; }
 .detail-cta-btn span { display: inline-block; transition: transform .2s ease; }
 .detail-cta-btn:hover span { transform: translateX(3px); }
+
+/* Courses search on phones: an always-visible, full-width box instead of an icon on its own row */
+@media (max-width: 800px) {
+   .course-search { display: block; width: 100%; margin: 0 0 1.5rem !important; }
+   .course-search-toggle { display: none !important; }
+   .course-search-field, .course-search-field[hidden] { display: block; width: 100%; }
+   .course-search-field input {
+      width: 100%; height: 3rem; font-size: 1rem; box-sizing: border-box;
+      padding: 0 1rem 0 2.75rem;
+      border: 1.5px solid color-mix(in srgb, var(--primary-default), white 55%);
+      background: var(--rev) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5' fill='none' stroke='%2313253a' stroke-width='2'/%3E%3Cline x1='15.5' y1='15.5' x2='21' y2='21' stroke='%2313253a' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat 1rem center / 1.15rem;
+   }
+   .course-search-field input:focus { border-color: var(--primary-default); }
+}
