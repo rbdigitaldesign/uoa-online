@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798198681288" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798199366353" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"><script>window.addEventListener('pageswap',function(e){try{if(e.viewTransition&&!sessionStorage.getItem('pageTurn'))e.viewTransition.skipTransition();}catch(x){}});</script>
         <script>try{if(sessionStorage.getItem('pageTurn')){document.documentElement.classList.add('turn-in');sessionStorage.removeItem('pageTurn');}}catch(e){}</script>
     </head>
@@ -255,7 +255,7 @@
     </div>
  
     <ul class="list" id="mediaCarousel">
-      <li class="media ECHO">
+      <li class="media YOUTUBE">
         <div class="resource-header">
           <span class="resource-type">Video</span>
           <h4>The international system since 1945</h4>
@@ -265,21 +265,9 @@
 <p>It gives students a chronological frame before they look at theories and institutions.</p>
 
         </div>
-        <div class="resource-media"><p><a href="https://myuni.adelaide.edu.au/courses/86391/pages/lesson-3-dot-3-the-international-system-since-1945?module_item_id=3116869">The international system since 1945</a></p></div>
-
-      </li>
-      <li class="media H5P">
-        <div class="resource-header">
-          <span class="resource-type">Interactive</span>
-          <h4>Formation of the European Union - Timeline</h4>
-        </div>
-        <div class="resource-description" data-clamp>
-          <p>Timeline</p>
-
-        </div>
-        <div class="resource-media">
-              <div class="responsive-iframe-container interactive" ><iframe loading="lazy" class="lti-embed" width="100%" height="800" title="Formation of the European Union - Timeline" src="https://adelaide.h5p.com/lti/646381/content/1291997939842504499" frameborder="0"></iframe></div>
-              <a class="open-resource" href="https://adelaide.h5p.com/lti/646381/content/1291997939842504499" target="_blank" rel="noopener">Open full screen<span class="visually-hidden"> (new tab)</span></a></div>
+        <div class="resource-media"><div class="responsive-iframe-container">
+                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/pol9NJAx8_k" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+              </div></div>
 
       </li>
       <li class="media H5P">
@@ -824,7 +812,14 @@ document.addEventListener('keydown', function(e) {
   function peel(done){
     var nav=document.querySelector('body > nav'), top=nav?Math.max(0,nav.getBoundingClientRect().bottom):0;
     var W=innerWidth, H=innerHeight, rect=[[0,top],[W,top],[W,H],[0,H]];
-    var els=[document.querySelector('body > main'),document.querySelector('body > footer')].filter(Boolean);
+    // everything below the top bar peels as one page: course banners, main content, footer
+    var els=[].slice.call(document.body.children).filter(function(el){
+      if(/^(NAV|SCRIPT|STYLE|LINK|TEMPLATE|DIALOG|IFRAME)$/.test(el.tagName)) return false;
+      if(el.classList.contains('peel-flap-wrap')) return false;
+      var r=el.getBoundingClientRect(); if(r.height<1||r.bottom<top||r.top>H) return false;
+      if(getComputedStyle(el).position==='static'){ el.style.position='relative'; el.style.zIndex='1'; }
+      return true;
+    });
     var flapWrap=document.createElement('div'); flapWrap.className='peel-flap-wrap'; flapWrap.setAttribute('aria-hidden','true');
     var flap=document.createElement('div'); flap.className='peel-flap'; flapWrap.appendChild(flap); document.body.appendChild(flapWrap);
     html.classList.add('peeling');

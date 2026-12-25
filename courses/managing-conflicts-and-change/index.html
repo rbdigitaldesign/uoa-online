@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798198681288" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798199366353" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"><script>window.addEventListener('pageswap',function(e){try{if(e.viewTransition&&!sessionStorage.getItem('pageTurn'))e.viewTransition.skipTransition();}catch(x){}});</script>
         <script>try{if(sessionStorage.getItem('pageTurn')){document.documentElement.classList.add('turn-in');sessionStorage.removeItem('pageTurn');}}catch(e){}</script>
     </head>
@@ -228,43 +228,49 @@
     </div>
  
     <ul class="list" id="mediaCarousel">
-      <li class="media ">
+      <li class="media YOUTUBE">
         <div class="resource-header">
-          <span class="resource-type">Resource</span>
-          <h4></h4>
+          <span class="resource-type">Video</span>
+          <h4>Prioritisation matrix demonstration</h4>
         </div>
         <div class="resource-description" data-clamp>
           <p>A demonstration video of how to use a prioritisation matrix.</p>
 <p>Watching the tool applied step by step helps students use it in their own change planning.</p>
 
         </div>
-        <div class="resource-media"></div>
+        <div class="resource-media"><div class="responsive-iframe-container">
+                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/kT-H2VEokG8" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+              </div></div>
 
       </li>
-      <li class="media ">
+      <li class="media YOUTUBE">
         <div class="resource-header">
-          <span class="resource-type">Resource</span>
-          <h4></h4>
+          <span class="resource-type">Video</span>
+          <h4>Force field analysis demonstration</h4>
         </div>
         <div class="resource-description" data-clamp>
           <p>A demonstration video of a force field analysis, which weighs the forces for and against a change.</p>
 <p>It models the method before students try it themselves.</p>
 
         </div>
-        <div class="resource-media"></div>
+        <div class="resource-media"><div class="responsive-iframe-container">
+                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/atmtXMeCg0U" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+              </div></div>
 
       </li>
-      <li class="media ">
+      <li class="media YOUTUBE">
         <div class="resource-header">
-          <span class="resource-type">Resource</span>
-          <h4></h4>
+          <span class="resource-type">Video</span>
+          <h4>Stakeholder mapping demonstration</h4>
         </div>
         <div class="resource-description" data-clamp>
           <p>A demonstration video of stakeholder mapping.</p>
 <p>Students see how people affected by a change can be placed and prioritised.</p>
 
         </div>
-        <div class="resource-media"></div>
+        <div class="resource-media"><div class="responsive-iframe-container">
+                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/hbqP0vhkitY" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+              </div></div>
 
       </li>
       <li class="media ">
@@ -293,17 +299,19 @@
         <div class="resource-media"></div>
 
       </li>
-      <li class="media ">
+      <li class="media YOUTUBE">
         <div class="resource-header">
-          <span class="resource-type">Resource</span>
-          <h4></h4>
+          <span class="resource-type">Video</span>
+          <h4>Issues, positions, interests and target points</h4>
         </div>
         <div class="resource-description" data-clamp>
           <p>A video explaining issues, positions, interests and target points in negotiation.</p>
 <p>Separating these ideas helps students prepare for a negotiation and analyse one they observe.</p>
 
         </div>
-        <div class="resource-media"></div>
+        <div class="resource-media"><div class="responsive-iframe-container">
+                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/aCXfDKUnik4" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+              </div></div>
 
       </li></ul>
     
@@ -803,7 +811,14 @@ document.addEventListener('keydown', function(e) {
   function peel(done){
     var nav=document.querySelector('body > nav'), top=nav?Math.max(0,nav.getBoundingClientRect().bottom):0;
     var W=innerWidth, H=innerHeight, rect=[[0,top],[W,top],[W,H],[0,H]];
-    var els=[document.querySelector('body > main'),document.querySelector('body > footer')].filter(Boolean);
+    // everything below the top bar peels as one page: course banners, main content, footer
+    var els=[].slice.call(document.body.children).filter(function(el){
+      if(/^(NAV|SCRIPT|STYLE|LINK|TEMPLATE|DIALOG|IFRAME)$/.test(el.tagName)) return false;
+      if(el.classList.contains('peel-flap-wrap')) return false;
+      var r=el.getBoundingClientRect(); if(r.height<1||r.bottom<top||r.top>H) return false;
+      if(getComputedStyle(el).position==='static'){ el.style.position='relative'; el.style.zIndex='1'; }
+      return true;
+    });
     var flapWrap=document.createElement('div'); flapWrap.className='peel-flap-wrap'; flapWrap.setAttribute('aria-hidden','true');
     var flap=document.createElement('div'); flap.className='peel-flap'; flapWrap.appendChild(flap); document.body.appendChild(flapWrap);
     html.classList.add('peeling');

@@ -11,7 +11,7 @@
         <meta property="og:url" content="https://rbdigitaldesign.github.io/uoa-online/people/danielle-lemieux/?view=portfolio">
         <meta name="twitter:card" content="summary">
         <script>try{if(/[?&]view=portfolio\b/.test(location.search))document.documentElement.classList.add('pf-focus')}catch(e){}</script>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798198681288" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798199366353" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"><script>window.addEventListener('pageswap',function(e){try{if(e.viewTransition&&!sessionStorage.getItem('pageTurn'))e.viewTransition.skipTransition();}catch(x){}});</script>
         <script>try{if(sessionStorage.getItem('pageTurn')){document.documentElement.classList.add('turn-in');sessionStorage.removeItem('pageTurn');}}catch(e){}</script>
     </head>
@@ -208,6 +208,14 @@ https://rbdigitaldesign.github.io/uoa-online/people/danielle-lemieux/?view=portf
                     <span class="sx-title">The National Health Reform Agreement</span><span class="sx-note">Dr Andrew Gardner explains the National Health Reform Agreement, which sets out how the Australian Government and the…</span></span>
                 </a>
               </li><li class="sx-video">
+                <a href="/uoa-online/courses/knowing-what-works/">
+                  <span class="sx-thumb" style="--bg: url('../images/banners/optimized/knowing-what-works-400w.jpeg');"><img src="https://i.ytimg.com/vi/0MAvtzfRc-I/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="sx-label">Video</span>
+                  </span>
+                  <span class="sx-text">
+                    <span class="sx-course">Knowing What Works</span>
+                    <span class="sx-title">Benefiting vulnerable and marginalised communities with our evaluation</span><span class="sx-note">Shona Crabb provides a general overview of the concept of vulnerable populations and communities, and explains why it…</span></span>
+                </a>
+              </li><li class="sx-video">
                 <a href="/uoa-online/courses/health-technology-assessment/">
                   <span class="sx-thumb" style="--bg: url('../images/banners/optimized/health-technology-assessment-400w.jpeg');"><img src="https://i.ytimg.com/vi/-65E3pq6PbU/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="sx-label">Video</span>
                   </span>
@@ -222,14 +230,6 @@ https://rbdigitaldesign.github.io/uoa-online/people/danielle-lemieux/?view=portf
                   <span class="sx-text">
                     <span class="sx-course">Health Technology Assessment</span>
                     <span class="sx-title">Working with INAHTA</span><span class="sx-note">Professor Tracy Merlin, a former Chair of the International Network of Agencies for Health Technology Assessment,…</span></span>
-                </a>
-              </li><li class="sx-video">
-                <a href="/uoa-online/courses/health-technology-assessment/">
-                  <span class="sx-thumb" style="--bg: url('../images/banners/optimized/health-technology-assessment-400w.jpeg');"><img src="https://i.ytimg.com/vi/k1IPq17fpLw/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="sx-label">Video</span>
-                  </span>
-                  <span class="sx-text">
-                    <span class="sx-course">Health Technology Assessment</span>
-                    <span class="sx-title">Interview with Adriana Platona on Australia&#39;s HTA Review</span><span class="sx-note">Professor Tracy Merlin talks with Adjunct Professor Adriana Platona about Australia&#39;s HTA Policy and Methods Review:…</span></span>
                 </a>
               </li></ul>
           </div>
@@ -659,7 +659,14 @@ https://rbdigitaldesign.github.io/uoa-online/people/danielle-lemieux/?view=portf
   function peel(done){
     var nav=document.querySelector('body > nav'), top=nav?Math.max(0,nav.getBoundingClientRect().bottom):0;
     var W=innerWidth, H=innerHeight, rect=[[0,top],[W,top],[W,H],[0,H]];
-    var els=[document.querySelector('body > main'),document.querySelector('body > footer')].filter(Boolean);
+    // everything below the top bar peels as one page: course banners, main content, footer
+    var els=[].slice.call(document.body.children).filter(function(el){
+      if(/^(NAV|SCRIPT|STYLE|LINK|TEMPLATE|DIALOG|IFRAME)$/.test(el.tagName)) return false;
+      if(el.classList.contains('peel-flap-wrap')) return false;
+      var r=el.getBoundingClientRect(); if(r.height<1||r.bottom<top||r.top>H) return false;
+      if(getComputedStyle(el).position==='static'){ el.style.position='relative'; el.style.zIndex='1'; }
+      return true;
+    });
     var flapWrap=document.createElement('div'); flapWrap.className='peel-flap-wrap'; flapWrap.setAttribute('aria-hidden','true');
     var flap=document.createElement('div'); flap.className='peel-flap'; flapWrap.appendChild(flap); document.body.appendChild(flapWrap);
     html.classList.add('peeling');

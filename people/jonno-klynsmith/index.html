@@ -12,7 +12,7 @@
         <meta property="og:image" content="https://rbdigitaldesign.github.io/uoa-online/images/people/jonno-klynsmith.jpeg">
         <meta name="twitter:card" content="summary">
         <script>try{if(/[?&]view=portfolio\b/.test(location.search))document.documentElement.classList.add('pf-focus')}catch(e){}</script>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798198681288" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798199366353" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"><script>window.addEventListener('pageswap',function(e){try{if(e.viewTransition&&!sessionStorage.getItem('pageTurn'))e.viewTransition.skipTransition();}catch(x){}});</script>
         <script>try{if(sessionStorage.getItem('pageTurn')){document.documentElement.classList.add('turn-in');sessionStorage.removeItem('pageTurn');}}catch(e){}</script>
     </head>
@@ -209,6 +209,14 @@ https://rbdigitaldesign.github.io/uoa-online/people/jonno-klynsmith/?view=portfo
                     <span class="sx-title">Welcome to Human Resource Management</span><span class="sx-note">Course author Dev Kumaria introduces himself and the course, and sets out why managing people effectively, equitably…</span></span>
                 </a>
               </li><li class="sx-video">
+                <a href="/uoa-online/courses/environmental-and-occupational-health/">
+                  <span class="sx-thumb" style="--bg: url('../images/banners/optimized/environmental-and-occupational-health-400w.jpeg');"><img src="https://i.ytimg.com/vi/9ESPLskHsfA/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="sx-label">Video</span>
+                  </span>
+                  <span class="sx-text">
+                    <span class="sx-course">Environmental &amp; Occupational Health</span>
+                    <span class="sx-title">Addressing silicosis</span><span class="sx-note">Dr. Sharyn Gaskin speaks with Shelley Rowett about how the risk of silicosis is managed in the real world.</span></span>
+                </a>
+              </li><li class="sx-video">
                 <a href="/uoa-online/courses/echallenge/">
                   <span class="sx-thumb" style="--bg: url('../images/banners/optimized/echallenge-400w.jpeg');"><img src="https://i.ytimg.com/vi/7Zm2-8UVhpk/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="sx-label">Video</span>
                   </span>
@@ -223,14 +231,6 @@ https://rbdigitaldesign.github.io/uoa-online/people/jonno-klynsmith/?view=portfo
                   <span class="sx-text">
                     <span class="sx-course">Human Resource Management</span>
                     <span class="sx-title">What is strategic human resource management?</span><span class="sx-note">Dev Kumaria traces how strategic HRM developed, from personnel administration through scientific management,…</span></span>
-                </a>
-              </li><li class="sx-video">
-                <a href="/uoa-online/courses/echallenge/">
-                  <span class="sx-thumb" style="--bg: url('../images/banners/optimized/echallenge-400w.jpeg');"><img src="https://i.ytimg.com/vi/lAd6djcA5oU/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="sx-label">Video</span>
-                  </span>
-                  <span class="sx-text">
-                    <span class="sx-course">eChallenge</span>
-                    <span class="sx-title">Where opportunities can be found</span><span class="sx-note">A ThincLab video that follows on from the first, exploring how to tell whether an idea is a genuine opportunity.</span></span>
                 </a>
               </li></ul>
           </div>
@@ -667,7 +667,14 @@ https://rbdigitaldesign.github.io/uoa-online/people/jonno-klynsmith/?view=portfo
   function peel(done){
     var nav=document.querySelector('body > nav'), top=nav?Math.max(0,nav.getBoundingClientRect().bottom):0;
     var W=innerWidth, H=innerHeight, rect=[[0,top],[W,top],[W,H],[0,H]];
-    var els=[document.querySelector('body > main'),document.querySelector('body > footer')].filter(Boolean);
+    // everything below the top bar peels as one page: course banners, main content, footer
+    var els=[].slice.call(document.body.children).filter(function(el){
+      if(/^(NAV|SCRIPT|STYLE|LINK|TEMPLATE|DIALOG|IFRAME)$/.test(el.tagName)) return false;
+      if(el.classList.contains('peel-flap-wrap')) return false;
+      var r=el.getBoundingClientRect(); if(r.height<1||r.bottom<top||r.top>H) return false;
+      if(getComputedStyle(el).position==='static'){ el.style.position='relative'; el.style.zIndex='1'; }
+      return true;
+    });
     var flapWrap=document.createElement('div'); flapWrap.className='peel-flap-wrap'; flapWrap.setAttribute('aria-hidden','true');
     var flap=document.createElement('div'); flap.className='peel-flap'; flapWrap.appendChild(flap); document.body.appendChild(flapWrap);
     html.classList.add('peeling');
