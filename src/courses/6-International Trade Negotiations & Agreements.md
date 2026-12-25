@@ -102,16 +102,11 @@ Assessments:
     Description: "Learners develop a business proposal and devise a global value
       chain derived from one of the nation’s key imports/exports. "
 Media:
-  - Name: The international system since 1945
-    Type: ECHO
-    Link: https://echo360.net.au/ui/player/568ecc76-f2f8-4b64-95f1-caf40b3c67bc?secureLinkAccessDataId=9a2f366e-f483-45bc-b138-0167136c68e2&autoplay=false&automute=false
+  - Name: "The international system since 1945"
+    Type: YOUTUBE
+    Link: pol9NJAx8_k
     Description: "A video on the international system since 1945, supporting the module on the post war order.\n\nIt gives students a chronological frame before they look at theories and institutions."
     Location: https://myuni.adelaide.edu.au/courses/86391/pages/lesson-3-dot-3-the-international-system-since-1945?module_item_id=3116869
-  - Name: Formation of the European Union - Timeline
-    Type: H5P
-    Link: https://adelaide.h5p.com/lti/646381/content/1291997939842504499
-    Description: Timeline
-    Location: https://myuni.adelaide.edu.au/courses/86391/pages/lesson-3-dot-2-liberal-internationalism?module_item_id=3116868
   - Name: ITNA_M2_0032_Silk Road Timeline
     Type: H5P
     Link: https://h5p.org/h5p/embed/1555678

@@ -105,10 +105,9 @@ Media:
     Description: Nigel Barker expands on Keller's customer-based brand equity model.
     Location: >-
       https://myuni.adelaide.edu.au/courses/86262/pages/lesson-2-dot-1-what-are-the-components-of-customer-based-brand-equity?module_item_id=3062196
-  - Name: Brand Value Chain
-    Type: ECHO
-    Link: >-
-      https://echo360.net.au/ui/player/93e4462c-9c64-4b2c-ba79-88a7394f1cb4?secureLinkAccessDataId=3bd314ce-bc05-4453-8d37-cc94baaf3fc0&autoplay=false&automute=false
+  - Name: "The brand value chain"
+    Type: YOUTUBE
+    Link: ImmUWQHMt0A
     Description: Nigel Barker explains the four stages of the brand value chain, and how the model can be used to create brand equity.
     Location: >-
       https://myuni.adelaide.edu.au/courses/86262/pages/lesson-2-dot-5-how-does-branding-create-value-for-the-business?module_item_id=3062200

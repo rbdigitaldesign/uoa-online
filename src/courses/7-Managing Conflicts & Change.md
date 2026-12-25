@@ -70,16 +70,17 @@ Assessments:
       - Case Study
     Description: "Learners propose an organisational change along with an  implementation plan for a given case study. Using Kotter's 8 Step model they must write an executive report detailing their analysis and recommendations."
 Media:
-  - Name: null
-    Type: 
-    Link: MCC_M0051_Prioritisation matrix demonstration.mp4
+  - Name: "Prioritisation matrix demonstration"
+    Type: YOUTUBE
+    Link: kT-H2VEokG8
     Description: "A demonstration video of how to use a prioritisation matrix.\n\nWatching the tool applied step by step helps students use it in their own change planning."
-  - Name: null
-    Link: MCC_M0053_Forcefield analysis demonstration.mp4
+  - Name: "Force field analysis demonstration"
+    Type: YOUTUBE
+    Link: atmtXMeCg0U
     Description: "A demonstration video of a force field analysis, which weighs the forces for and against a change.\n\nIt models the method before students try it themselves."
-  - Name: null
-    Type:
-    Link: MCC_M0044_Stakeholder mapping demonstration.mp4
+  - Name: "Stakeholder mapping demonstration"
+    Type: YOUTUBE
+    Link: hbqP0vhkitY
     Description: "A demonstration video of stakeholder mapping.\n\nStudents see how people affected by a change can be placed and prioritised."
   - Name: null
     Type:
@@ -89,9 +90,9 @@ Media:
     Type:
     Link: MCC_M0049_Root cause analysis.mp4
     Description: "A video on root cause analysis.\n\nIt encourages students to look past symptoms when diagnosing the need for change."
-  - Name: null
-    Type: 
-    Link: 'MCC_M0054_Issues, positions, interests, and target points.mp4'
+  - Name: "Issues, positions, interests and target points"
+    Type: YOUTUBE
+    Link: aCXfDKUnik4
     Description: "A video explaining issues, positions, interests and target points in negotiation.\n\nSeparating these ideas helps students prepare for a negotiation and analyse one they observe."
 Snapshot:
   - Name: "Lesson 2.3: What does negotiation look like?"

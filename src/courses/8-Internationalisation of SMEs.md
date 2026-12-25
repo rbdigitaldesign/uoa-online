@@ -100,9 +100,9 @@ Media:
     Description: > 
       Entrepreneurs may need to work on attitudes and habits that prevent them from reaching their goals and objectives. This activity will help you understand some of these personal characteristics and why it is important to avoid them.
     Location: Local
-  - Name: Motivations to Internationalise
-    Type: ECHO
-    Link: https://echo360.net.au/ui/player/c5a2ab98-a719-4ca0-ba83-c88143fe2750?secureLinkAccessDataId=a752a978-8362-4023-8397-59321e934103&autoplay=false&automute=false
+  - Name: "Motivations to Internationalise"
+    Type: YOUTUBE
+    Link: 68GhyiCoWTw
     Description: "In this video, you're introduced to two SMEs: Goolwa Pipi Co. and
       Woods Bagot. Each guest gives a brief introduction to their firms, before
       discussing some of the motivations for each of the firms to move into new

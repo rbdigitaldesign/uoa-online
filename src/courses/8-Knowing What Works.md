@@ -134,9 +134,9 @@ Media:
     Description: The diagram shows the PPHB evaluation framework, with six steps for
       evaluation, and each progressing into the next, connected by arrows.
     Location: https://myuni.adelaide.edu.au/courses/97643/pages/lesson-2-dot-2-what-are-the-steps-in-an-evaluation-plan?module_item_id=3402140
-  - Name: Benefiting vulnerable and marginalised communities with our evaluation
-    Type: ECHO
-    Link: https://echo360.net.au/ui/player/e2082ae6-9976-4a46-99eb-7af0cac8257e?secureLinkAccessDataId=2d964d6b-5ee2-4f4d-942b-e5b42d6b3d19&autoplay=false&automute=false
+  - Name: "Benefiting vulnerable and marginalised communities with our evaluation"
+    Type: YOUTUBE
+    Link: 0MAvtzfRc-I
     Description: Shona Crabb provides a general overview of the concept of
       vulnerable populations and communities, and explains why it is important
       for evaluators to work with them, and how evaluation, when approached

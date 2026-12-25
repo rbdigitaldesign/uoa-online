@@ -107,9 +107,9 @@ Media:
     Link: https://adelaide.h5p.com/content/1292103371506062839/embed
     Description: "An interactive timeline of the history of the Ottawa Charter.\n\nMoving through events in order helps students see how ideas about health promotion developed."
     Location: https://myuni.adelaide.edu.au/courses/90116/pages/lesson-1-dot-1-the-ottawa-charter-for-health-promotion?module_item_id=3224921
-  - Name: Stanford Cardiovascular Disease Prevention Programs
-    Type: ECHO
-    Link: https://echo360.net.au/media/950ff824-ce93-4f4f-a9e7-3a29095636e5/public?autoplay=false&automute=false
+  - Name: "The Stanford Cardiovascular Disease Prevention Programs"
+    Type: YOUTUBE
+    Link: t_6gOJBCTC0
     Description: "Carmel Williams and Scott Hanson-Easey discuss the importance and
       relevance of the Stanford Cardiovascular Disease Prevention Programs for
       health promotion practice:"

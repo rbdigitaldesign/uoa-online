@@ -3843,7 +3843,7 @@ main article.profile > .profile-uni .profile-uni-label { font-weight: 600; }
 
 /* Home transition: the page peels from the bottom-right corner */
 html.peeling body { background: #f3f5f8; }
-html.peeling body > main, html.peeling body > footer { background: var(--rev, #fff); }
+html.peeling body > main, html.peeling body > footer, html.peeling body > header { background-color: var(--rev, #fff); }
 .peel-flap-wrap { position: fixed; inset: 0; z-index: 10000; pointer-events: none; filter: drop-shadow(-6px -4px 10px rgba(19, 37, 58, .28)); }
 .peel-flap {
   position: absolute; inset: 0;

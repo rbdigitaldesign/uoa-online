@@ -92,10 +92,9 @@ Assessments:
       Learners identify a topic and identify and assess relevant literature. They then apply relevant
       frameworks to their topic and describe the process of assessing and measuring risk, responding to the hazard, and preventing future exposure.
 Media:
-  - Name: Addressing silicosis
-    Type: ECHO
-    Link: >-
-      https://echo360.net.au/ui/player/02383725-22ec-437b-abd7-078e8f8dc4fa?secureLinkAccessDataId=6eee44b6-37a8-494b-bc38-67ef59e9ec73&autoplay=false&automute=false
+  - Name: "Addressing silicosis"
+    Type: YOUTUBE
+    Link: 9ESPLskHsfA
     Description: "Dr. Sharyn Gaskin speaks with Shelley Rowett about how the risk of silicosis is managed in the real world."
     Location: >-
       https://myuni.adelaide.edu.au/courses/89525/pages/lesson-2-dot-3-what-does-workplace-risk-management-look-like-in-practice?module_item_id=3200264
