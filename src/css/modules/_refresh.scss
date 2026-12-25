@@ -3790,7 +3790,12 @@ html.home-arrive body > main, html.home-arrive body > footer { animation: home-a
 @keyframes home-arrive { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { html.home-leave body > main, html.home-arrive body > main, html.home-leave body > footer, html.home-arrive body > footer { opacity: 1; transform: none; animation: none; } }
 .lightbox.is-wide { background: rgba(8, 14, 22, .9); }
+/* Short landscape screens (phones turned sideways): use the visible height, keep Close out of the way */
+.lightbox.is-wide[open] { height: 100dvh; max-height: 100dvh; }
 @media (max-height: 500px) {
-  .lightbox.is-wide .lightbox-img { max-height: calc(90vh - 3.5rem); margin-top: 2.5rem; }
+  .lightbox.is-wide .lightbox-figure { padding: .5rem 3.75rem; }
+  .lightbox.is-wide .lightbox-img { width: auto; height: auto; max-width: 100%; max-height: calc(100dvh - 1rem); margin: 0; }
   .lightbox.is-wide .lightbox-caption { display: none; }
+  .lightbox.is-wide .lightbox-close { top: .5rem; right: .5rem; padding: .5rem; font-size: 0; gap: 0; }
+  .lightbox.is-wide .lightbox-close span { font-size: 1.5rem; width: 1.5rem; text-align: center; }
 }
