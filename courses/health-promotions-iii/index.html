@@ -4,14 +4,13 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798187644290" />
-        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"><script>try{if(sessionStorage.getItem('homeTransition')){document.documentElement.classList.add('home-arrive');sessionStorage.removeItem('homeTransition');}}catch(e){}</script>
-    </head>
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798187877054" />
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
 
     <body>
 
         <nav>
-			    <a href="/uoa-online/" class="home-logo">
+			    <a href="/uoa-online/">
     			  <h1 class="logo-present"></h1>
     			  <img src="/uoa-online/images/Icon.svg" alt="UoA Online Logo">
   			  </a>
@@ -807,50 +806,6 @@ document.addEventListener('keydown', function(e) {
 </script>
 
 
-<script>
-/* Logo: jacaranda blossoms flutter from the crest while the page fades, and drift on into the home page */
-(function(){
-  var a=document.querySelector('nav a.home-logo'); if(!a) return;
-  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var html=document.documentElement;
-  var shades=['#7E5BB5','#9474C8','#A98ED6','#8A68C0','#B8A2E0'];
-  function petal(c){
-    return 'data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 24"><path d="M10 1C5 6 2 11 3 16c1 4 4 7 7 7s6-3 7-7c1-5-2-10-7-15z" fill="'+c+'"/><path d="M10 6v14" stroke="#fff" stroke-opacity=".35" stroke-width="1"/></svg>');
-  }
-  function blossoms(x,y,n,spread,life){
-    var box=document.createElement('div'); box.className='jac-petals'; box.setAttribute('aria-hidden','true');
-    var w=window.innerWidth, h=window.innerHeight;
-    for(var i=0;i<n;i++){
-      var p=document.createElement('span'), r=Math.random;
-      var size=10+r()*9;
-      p.className='jac-petal';
-      p.style.cssText='left:'+(x+(r()-.5)*spread)+'px;top:'+(y+(r()-.5)*spread*.5)+'px;width:'+size+'px;height:'+(size*1.2)+'px;'+
-        '--dx:'+(w*(.15+r()*.45))+'px;--dy:'+(h*(.35+r()*.5))+'px;--rot:'+(160+r()*360)*(r()<.5?-1:1)+'deg;'+
-        '--dur:'+(life*(.75+r()*.5))+'ms;--delay:'+(r()*life*.25)+'ms;--flip:'+(500+r()*500)+'ms;';
-      p.innerHTML='<i style="background-image:url(\''+petal(shades[i%shades.length])+'\')"></i>';
-      box.appendChild(p);
-    }
-    document.body.appendChild(box);
-    setTimeout(function(){box.remove();},life*1.6);
-  }
-  function origin(){ var r=a.getBoundingClientRect(); return [r.left+r.width*.15, r.top+r.height*.5]; }
-  if(html.classList.contains('home-arrive')){
-    if(!reduce){ var o=origin(); blossoms(o[0]+20,o[1],14,90,1700); }
-    setTimeout(function(){html.classList.remove('home-arrive');},900);
-  }
-  a.addEventListener('click',function(e){
-    if(reduce||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0) return;
-    e.preventDefault();
-    var href=a.href, here=new URL(href).pathname.replace(/\/$/,'')===location.pathname.replace(/\/$/,'');
-    var o=origin(); blossoms(o[0],o[1],10,40,1400);
-    html.classList.add('home-leave');
-    setTimeout(function(){
-      if(here){ window.scrollTo(0,0); html.classList.remove('home-leave'); html.classList.add('home-arrive'); setTimeout(function(){html.classList.remove('home-arrive');},900); }
-      else { try{sessionStorage.setItem('homeTransition','1');}catch(err){} location.href=href; }
-    },450);
-  });
-})();
-</script>
 
 <script>
 /* Process diagram on phones: tap shows a rotate hint; turning the phone sideways opens it enlarged */
