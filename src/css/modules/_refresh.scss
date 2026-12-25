@@ -3857,3 +3857,8 @@ body > nav { view-transition-name: site-nav; }
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .45s; animation-timing-function: ease; }
 @supports (view-transition-name: none) { html.turn-in body > main, html.turn-in body > footer { animation: none; } }
 @media (prefers-reduced-motion: reduce) { html.turn-in body > main, html.turn-in body > footer { animation: none; } ::view-transition-old(root), ::view-transition-new(root) { animation: none; } }
+/* The home page waiting underneath the peel */
+.peel-under { position: fixed; inset: 0; width: 100vw; height: 100vh; border: 0; z-index: -1; visibility: hidden; pointer-events: none; background: #fff; }
+html.peel-has-under .peel-under { visibility: visible; }
+html.peel-has-under.peeling body { background: transparent; }
+html.peeling body > main, html.peeling body > footer { position: relative; z-index: 1; }
