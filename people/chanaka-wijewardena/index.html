@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798155709762" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798180567657" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"><script>try{if(sessionStorage.getItem('homeTransition')){document.documentElement.classList.add('home-arrive');sessionStorage.removeItem('homeTransition');}}catch(e){}</script>
     </head>
 
@@ -269,7 +269,7 @@
     <img class="lightbox-img" src="" alt="">
     <figcaption class="lightbox-caption"></figcaption>
   </figure>
-  <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
+  <button type="button" class="lightbox-close"><span aria-hidden="true">&times;</span> Close</button>
 </dialog>
 <script>
 (function(){
@@ -309,6 +309,28 @@
       else { try{sessionStorage.setItem('homeTransition','1');}catch(err){} location.href=href; }
     },300);
   });
+})();
+</script>
+
+<script>
+/* Process diagram on phones: tap shows a rotate hint; turning the phone sideways opens it enlarged */
+(function(){
+  var a=document.querySelector('a[data-rotate-enlarge]'); if(!a||!window.matchMedia) return;
+  var portraitPhone=matchMedia('(orientation: portrait) and (max-width: 700px)'), coarse=matchMedia('(pointer: coarse)'), land=matchMedia('(orientation: landscape)');
+  var armed=false, bypass=false, t;
+  a.addEventListener('click',function(e){
+    if(bypass){ bypass=false; return; }
+    if(!(coarse.matches&&portraitPhone.matches)) return;
+    e.preventDefault(); e.stopPropagation(); armed=true;
+    a.classList.remove('show-rotate-hint'); void a.offsetWidth; a.classList.add('show-rotate-hint');
+    clearTimeout(t); t=setTimeout(function(){a.classList.remove('show-rotate-hint');},4000);
+  });
+  function onTurn(){
+    var dlg=document.getElementById('lightbox');
+    if(land.matches&&armed){ armed=false; a.classList.remove('show-rotate-hint'); setTimeout(function(){ bypass=true; a.click(); },250); }
+    else if(!land.matches&&dlg&&dlg.open&&dlg.classList.contains('is-wide')) dlg.close();
+  }
+  land.addEventListener?land.addEventListener('change',onTurn):land.addListener(onTurn);
 })();
 </script>
 </body>
