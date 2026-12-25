@@ -27,12 +27,13 @@
                 figcaption {font-size: .9rem;}
             </style>
         {%- endif -%}
+        <script>try{if(sessionStorage.getItem('pageTurn')){document.documentElement.classList.add('turn-in');sessionStorage.removeItem('pageTurn');}}catch(e){}</script>
     </head>
 
     <body>
 
         <nav>
-			    <a href="{{ '/' | url }}">
+			    <a href="{{ '/' | url }}" class="home-logo">
     			  <h1 class="logo-present">{{ title }}</h1>
     			  <img src="{{ '/images/Icon.svg' | url }}" alt="UoA Online Logo">
   			  </a>
@@ -558,6 +559,28 @@
     else if(!land.matches&&dlg&&dlg.open&&dlg.classList.contains('is-wide')) dlg.close();
   }
   land.addEventListener?land.addEventListener('change',onTurn):land.addListener(onTurn);
+})();
+</script>
+
+<script>
+/* Logo: the page turns like a leaf in a book, and the home page settles in as the next chapter */
+(function(){
+  var a=document.querySelector('nav a.home-logo'); if(!a) return;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var html=document.documentElement;
+  function pivot(){ var m=document.querySelector('body > main'); if(!m) return; var top=m.getBoundingClientRect().top; html.style.setProperty('--turn-y',(innerHeight/2-top)+'px'); }
+  if(html.classList.contains('turn-in')){ pivot(); }
+  if(html.classList.contains('turn-in')) setTimeout(function(){html.classList.remove('turn-in');},900);
+  a.addEventListener('click',function(e){
+    if(reduce||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0) return;
+    e.preventDefault();
+    var href=a.href, here=new URL(href).pathname.replace(/\/$/,'')===location.pathname.replace(/\/$/,'');
+    pivot(); html.classList.add('turn-out');
+    setTimeout(function(){
+      if(here){ window.scrollTo(0,0); html.classList.remove('turn-out'); pivot(); html.classList.add('turn-in'); setTimeout(function(){html.classList.remove('turn-in');},900); }
+      else { try{sessionStorage.setItem('pageTurn','1');}catch(err){} location.href=href; }
+    },480);
+  });
 })();
 </script>
 </body>
