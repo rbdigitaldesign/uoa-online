@@ -12,7 +12,7 @@
         <meta property="og:image" content="https://rbdigitaldesign.github.io/uoa-online/images/people/zac-vandersman.jpeg">
         <meta name="twitter:card" content="summary">
         <script>try{if(/[?&]view=portfolio\b/.test(location.search))document.documentElement.classList.add('pf-focus')}catch(e){}</script>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798188568922" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798188895970" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"><script>window.addEventListener('pageswap',function(e){try{if(e.viewTransition&&!sessionStorage.getItem('pageTurn'))e.viewTransition.skipTransition();}catch(x){}});</script>
         <script>try{if(sessionStorage.getItem('pageTurn')){document.documentElement.classList.add('turn-in');sessionStorage.removeItem('pageTurn');}}catch(e){}</script>
     </head>
@@ -727,14 +727,29 @@ https://rbdigitaldesign.github.io/uoa-online/people/zac-vandersman/?view=portfol
     }
     requestAnimationFrame(frame);
   }
+  // Load the home page quietly behind this one as soon as someone reaches for the logo
+  var under=null, underReady=false;
+  function prepare(){
+    if(under||reduce||isHome()) return;
+    under=document.createElement('iframe'); under.className='peel-under'; under.src=a.href;
+    under.setAttribute('aria-hidden','true'); under.setAttribute('tabindex','-1'); under.setAttribute('inert','');
+    under.addEventListener('load',function(){ underReady=true; });
+    document.body.appendChild(under);
+  }
+  ['pointerenter','touchstart','focus'].forEach(function(ev){ a.addEventListener(ev,prepare,{passive:true}); });
   a.addEventListener('click',function(e){
     if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0) return;
     if(isHome()){ e.preventDefault(); return; }
     if(reduce) return;
     e.preventDefault();
     var href=a.href;
-    var pf=document.createElement('link'); pf.rel='prefetch'; pf.href=href; document.head.appendChild(pf);
-    peel(function(){ try{sessionStorage.setItem('pageTurn','1');}catch(err){} location.href=href; });
+    prepare();
+    var waited=0;
+    (function go(){
+      if(!underReady&&waited<600){ waited+=50; return setTimeout(go,50); }
+      if(underReady) html.classList.add('peel-has-under');
+      peel(function(){ try{sessionStorage.setItem('pageTurn','1');}catch(err){} location.href=href; });
+    })();
   });
 })();
 </script>
