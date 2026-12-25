@@ -3869,3 +3869,35 @@ header ul li.program-hsm, header ul li.program-ib {
    display: grid; place-items: center; padding: 0; box-sizing: border-box;
    width: 3.2em; height: 3.2em; margin-left: auto; line-height: 1; letter-spacing: -.01em;
 }
+
+/* ===== Corner radius system =====
+   --radius-sm 4px : buttons, small tags, thumbnails inside cards
+   --radius-md 8px : cards, tiles, panels, media embeds
+   999px          : chips, toggles, hint pills (unchanged)
+   50%            : avatars and program badges (unchanged)
+   Square         : full-bleed heroes, banners, tables and the navigation */
+:root { --radius-sm: 4px; --radius-md: 8px; }
+
+/* Cards, tiles and panels */
+main ul li.filterDiv, ul.tools > li.has-image, ul.team-list > li, ul.development-team > li,
+main .resource-media .responsive-iframe-container, main .eleventy-plugin-youtube-embed iframe,
+.pd-glance, details.rubric-principle, .stage-list li, .detail-cta, aside.tldr,
+.paper-card, aside.award-note, ol.portfolio-courses > li, ul.tk-rows > li, dl.portfolio-snapshot,
+article.portfolio, main article.profile, .review-home-sticker, aside.vote-progress,
+button.video-facade, main li.miro, main ul li:has(> img.snapshot-thumbnail) {
+   border-radius: var(--radius-md) !important;
+}
+main ul li.filterDiv, ul.tools > li.has-image, ul.team-list > li, ul.development-team > li,
+main .resource-media .responsive-iframe-container, button.video-facade,
+main li.miro, main ul li:has(> img.snapshot-thumbnail), .paper-card { overflow: hidden; }
+main .resource-media .responsive-iframe-container iframe { border-radius: 0; }
+img.snapshot-thumbnail { border-radius: var(--radius-md); }
+
+/* Buttons, small tags and small images */
+.button, a.button, button.carousel-nav, .pf-btn, button.pf-expand, p.assessment-weight,
+a.rc-thumb img, a.award-photo img, span.sx-thumb, main article.profile .profile-links a,
+.lightbox .lightbox-img { border-radius: var(--radius-sm) !important; }
+/* keep pill-shaped buttons pill-shaped */
+a.button.detail-cta-btn { border-radius: 999px !important; }
+.course ol.clos > li, .course ol.topics > li, .assessments > ol > li, section.home-story ol.chapters { border-radius: var(--radius-md); }
+a.pd-ex img, main article.profile ul li > a { border-radius: var(--radius-sm) !important; }
