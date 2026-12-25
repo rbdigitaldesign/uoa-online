@@ -3842,13 +3842,18 @@ main article.profile > .profile-uni .profile-uni-label { font-weight: 600; }
 
 
 /* Home transition: the page peels from the bottom-right corner */
-html.peeling body { background: #dfe5ec; }
+html.peeling body { background: #f3f5f8; }
 html.peeling body > main, html.peeling body > footer { background: var(--rev, #fff); }
 .peel-flap-wrap { position: fixed; inset: 0; z-index: 10000; pointer-events: none; filter: drop-shadow(-6px -4px 10px rgba(19, 37, 58, .28)); }
 .peel-flap {
   position: absolute; inset: 0;
   background: linear-gradient(135deg, #ffffff 0%, #f2f4f7 45%, #d9dfe6 100%);
 }
-html.turn-in body > main, html.turn-in body > footer { animation: page-settle .5s ease-out both; }
-@keyframes page-settle { from { opacity: 0; } to { opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { html.turn-in body > main, html.turn-in body > footer { animation: none; } }
+html.turn-in body > main, html.turn-in body > footer { animation: page-settle .45s ease-out both; }
+@keyframes page-settle { from { opacity: .35; } to { opacity: 1; } }
+/* Browsers that support it crossfade between pages instead of flashing white */
+@view-transition { navigation: auto; }
+body > nav { view-transition-name: site-nav; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .45s; animation-timing-function: ease; }
+@supports (view-transition-name: none) { html.turn-in body > main, html.turn-in body > footer { animation: none; } }
+@media (prefers-reduced-motion: reduce) { html.turn-in body > main, html.turn-in body > footer { animation: none; } ::view-transition-old(root), ::view-transition-new(root) { animation: none; } }
