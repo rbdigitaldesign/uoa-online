@@ -3917,3 +3917,14 @@ div.resource-header > span.resource-type { border-radius: var(--radius-sm) !impo
 main.course > div.course-details, ul.jobs > li.feature { border-radius: var(--radius-md) !important; }
 /* Boxes with a thick coloured left edge: square that side so the corners don't mix two radii */
 .pd-glance, aside.award-note, div.review-closed, main article .callout.callout-warning { border-radius: 0 var(--radius-md) var(--radius-md) 0 !important; }
+
+/* Custom interactives (IFRAME): give each one its full working height so buttons and results
+   are not cut off inside a 4:3 box. A course entry can set its own height with `Height: 950`.
+   Canva and Miro embeds are slides or boards, so they keep a 16:9 frame. */
+main .learning-resources .responsive-iframe-container.interactive.is-custom { aspect-ratio: auto !important; height: auto !important; }
+main .learning-resources .responsive-iframe-container.interactive.is-custom iframe { aspect-ratio: auto !important; height: var(--frame-h, 860px) !important; }
+main .learning-resources .responsive-iframe-container.interactive.is-custom.is-slides iframe { aspect-ratio: 16 / 9 !important; height: auto !important; }
+@media (max-width: 800px) {
+   main .learning-resources .responsive-iframe-container.interactive.is-custom iframe { height: max(560px, 80vh) !important; }
+   main .learning-resources .responsive-iframe-container.interactive.is-custom.is-slides iframe { height: auto !important; }
+}
