@@ -3843,3 +3843,10 @@ html.home-arrive body > main, html.home-arrive body > footer { animation: home-a
    }
    .course-search-field input:focus { border-color: var(--primary-default); }
 }
+/* Phones: search sits just above the results, so the tiles stay in view while typing */
+@media (max-width: 800px) {
+   .course-filters { display: flex; flex-direction: column; }
+   .course-filters > * { order: 0; }
+   .course-filters > .course-search { order: 1; margin: .5rem 0 .75rem !important; scroll-margin-top: 1rem; }
+   .course-filters > .filter-status { order: 2; }
+}

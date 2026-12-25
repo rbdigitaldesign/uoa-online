@@ -220,6 +220,12 @@ title: Courses
       if (open) { searchInput.focus(); } else { searchInput.value = ''; apply(current, false); }
     });
     searchInput.addEventListener('input', function () { apply(current, false); });
+    // On phones the box sits above the tiles: bring it to the top so results show above the keyboard
+    searchInput.addEventListener('focus', function () {
+      if (window.matchMedia && matchMedia('(max-width: 800px)').matches) {
+        setTimeout(function () { document.getElementById('courseSearch').scrollIntoView({ block: 'start', behavior: 'smooth' }); }, 250);
+      }
+    });
     searchInput.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') { searchInput.value = ''; apply(current, false); field.hidden = true; toggle.setAttribute('aria-expanded', 'false'); toggle.focus(); }
     });
