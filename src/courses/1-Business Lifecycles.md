@@ -103,6 +103,16 @@ Media:
     Description: This graphic illustrates the different leadership and management
       approaches required for diffferent stages of business growth and
       highlights the different aspects of leadership and management that change.
+  - Name: "Welcome to Business Lifecycles"
+    Type: YOUTUBE
+    Link: OOhB-KQ3nEY
+    Description: "The course welcome video, introducing learners to Business Lifecycles and how the course follows a business from its start through growth, maturity and exit."
+    Location: https://myuni.adelaide.edu.au/courses/69866/pages/welcome-to-business-lifecycles
+  - Name: "Case study: fish and chips"
+    Type: YOUTUBE
+    Link: zkF-IEipst4
+    Description: "A short case study of a fish and chip shop, used to show how a business model is turned into a business plan. It supports Lesson 3.2.3, From a business model to a business plan."
+    Location: https://myuni.adelaide.edu.au/courses/69866/pages/3-dot-2-3-from-a-business-model-to-a-business-plan
 Snapshot:
   - Name: "4.1.3: The basic marketing mix (product and place)"
     Link: 076_Page_module_4_developing_a_marketing_plan_4_1_3_the_basic_marketing_mix_product_and_place_.png

@@ -94,6 +94,26 @@ Media:
     Type: YOUTUBE
     Link: 4H0Ax0OqzJI 
     Description: "Andrew Gardner introduces the different types of outcomes you can measure and what's required for evaluating long-term outcomes, impacts, and processes of interventions."
+  - Name: "Why public health matters"
+    Type: YOUTUBE
+    Link: ChdqIFvDhMg
+    Description: "A short video on why public health matters, opening Module 1. It supports Lesson 1.1, which introduces the meanings of health and public health and asks learners to start thinking about health from a population perspective."
+    Location: https://myuni.adelaide.edu.au/courses/76553/pages/lesson-1-dot-1-what-is-population-health-and-why-does-it-matter
+  - Name: "Prevalence and cumulative incidence"
+    Type: YOUTUBE
+    Link: oG7wqnPOpCA
+    Description: "A short explainer on prevalence and cumulative incidence, two core measures of how often a disease occurs in a population. It supports Lesson 3.2, which looks at how the occurrence and frequency of health and disease are measured through prevalence, incidence and rates."
+    Location: https://myuni.adelaide.edu.au/courses/76553/pages/lesson-3-dot-2-how-can-the-occurrence-and-frequency-of-health-and-disease-in-populations-be-measured-by-prevalence-incidence-and-rates
+  - Name: "Reasons you might observe associations"
+    Type: YOUTUBE
+    Link: 7awnika3ffc
+    Description: "A short explainer on the reasons an association can appear in data without one thing causing the other. It supports Lesson 9.1, which asks whether association is the same as causation and helps learners question the associations they see reported."
+    Location: https://myuni.adelaide.edu.au/courses/76553/pages/lesson-9-dot-1-is-association-the-same-as-causation
+  - Name: "Study designs within experimental and observational epidemiology"
+    Type: YOUTUBE
+    Link: rLdOPGcg0zY
+    Description: "An overview of the main study designs used in experimental and observational epidemiology. It supports Lesson 11.2, which introduces research designs from experimental and observational quantitative studies through to qualitative approaches, so learners can recognise and choose an appropriate design for a research question."
+    Location: https://myuni.adelaide.edu.au/courses/76553/pages/lesson-11-dot-2-how-can-a-research-study-be-designed-to-answer-an-identified-question
 Snapshot:
   - Name: Module 1 Review Summary
     Link: 029_Page_module_1_thinking_about_health_from_a_population_perspective_module_1_review_summary.png
