@@ -3802,13 +3802,8 @@ main article.profile > .profile-uni .profile-uni-label { font-weight: 600; }
 .stage-list li {
   --stage: #D7001C;
   counter-increment: stage; position: relative; margin: 0;
-  padding: .95rem 1rem 1rem 3.4rem; border: 1px solid #dfe4ea; border-left: 4px solid var(--stage);
+  padding: .95rem 1.1rem 1rem; border: 1px solid #dfe4ea; border-left: 4px solid var(--stage);
   border-radius: 8px; background: #fff; line-height: 1.55; font-size: .95rem;
-}
-.stage-list li::before {
-  content: counter(stage); position: absolute; left: .85rem; top: .9rem;
-  width: 1.75rem; height: 1.75rem; border-radius: 50%; display: grid; place-items: center;
-  background: var(--stage); color: #fff; font-weight: 700; font-size: .85rem;
 }
 .stage-list li strong { display: block; margin-bottom: .25rem; font-size: 1.15rem; line-height: 1.5; color: #13253a; }
 .stage-list li:nth-child(1), .stage-list li:nth-child(8), .stage-list li:nth-child(10) { --stage: #B08D1A; }
