@@ -3862,3 +3862,10 @@ body > nav { view-transition-name: site-nav; }
 html.peel-has-under .peel-under { visibility: visible; }
 html.peel-has-under.peeling body { background: transparent; }
 html.peeling body > main, html.peeling body > footer { position: relative; z-index: 1; }
+
+/* Course header program badges: centre the label inside the circle (HSM was pushed off-centre by the padding) */
+.course header ul li.program-hsm, .course header ul li.program-ib,
+header ul li.program-hsm, header ul li.program-ib {
+   display: grid; place-items: center; padding: 0; box-sizing: border-box;
+   width: 3.2em; height: 3.2em; margin-left: auto; line-height: 1; letter-spacing: -.01em;
+}
