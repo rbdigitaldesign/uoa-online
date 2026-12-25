@@ -3799,3 +3799,33 @@ html.home-arrive body > main, html.home-arrive body > footer { animation: home-a
   .lightbox.is-wide .lightbox-close { top: .5rem; right: .5rem; padding: .5rem; font-size: 0; gap: 0; }
   .lightbox.is-wide .lightbox-close span { font-size: 1.5rem; width: 1.5rem; text-align: center; }
 }
+
+/* Process page: stage cards keyed to the diagram's colours */
+.stage-list ol {
+  list-style: none; counter-reset: stage; margin: 2rem 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: .9rem;
+}
+.stage-list li {
+  --stage: #D7001C;
+  counter-increment: stage; position: relative; margin: 0;
+  padding: .95rem 1rem 1rem 3.4rem; border: 1px solid #dfe4ea; border-left: 4px solid var(--stage);
+  border-radius: 8px; background: #fff; line-height: 1.55; font-size: .95rem;
+}
+.stage-list li::before {
+  content: counter(stage); position: absolute; left: .85rem; top: .9rem;
+  width: 1.75rem; height: 1.75rem; border-radius: 50%; display: grid; place-items: center;
+  background: var(--stage); color: #fff; font-weight: 700; font-size: .85rem;
+}
+.stage-list li strong { display: block; margin-bottom: .25rem; font-size: 1.15rem; line-height: 1.5; color: #13253a; }
+.stage-list li:nth-child(1), .stage-list li:nth-child(8), .stage-list li:nth-child(10) { --stage: #B08D1A; }
+.stage-list li:nth-child(7), .stage-list li:nth-child(9) { --stage: #0A5CA3; }
+.stage-list li:nth-child(5), .stage-list li:nth-child(10) { border-left-style: dashed; }
+.detail-cta {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 1.5rem;
+  margin: 2rem 0; padding: 1.25rem 1.5rem; border-radius: 10px; background: #13253a; color: #fff;
+}
+.detail-cta p { margin: 0; flex: 1 1 18rem; color: #fff; }
+.detail-cta-btn { background: #fff; color: #13253a; white-space: nowrap; }
+.detail-cta-btn:hover, .detail-cta-btn:focus-visible { background: #D7001C; color: #fff; }
+.detail-cta-btn span { display: inline-block; transition: transform .2s ease; }
+.detail-cta-btn:hover span { transform: translateX(3px); }

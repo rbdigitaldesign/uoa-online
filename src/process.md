@@ -11,6 +11,8 @@ The Course Development team established and refined a robust workflow for course
 
 <figure class="cdp-figure" id="cdpFigure"><a class="cdp-zoom" href="../images/course-development-process.svg?v=3" data-lightbox data-lightbox-wide data-rotate-enlarge data-caption="The course development process"><img src="../images/course-development-process.svg?v=3" alt="The course development process: Scope leads into a continuous cycle of Discover, Design, Develop, Build and Review, then Prepare, Deliver and Evaluate, which feeds back into Discover. Build loops back within development, and Maintain loops back to Prepare." width="1300" height="720" style="width:100%;height:auto"><span class="cdp-zoom-hint" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>Enlarge</span><span class="visually-hidden"> (opens an enlarged view)</span><span class="cdp-rotate-hint" role="status"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M21 15a9 9 0 0 1-5 5.5M3 9a9 9 0 0 1 5-5.5"/></svg><span>Rotate your phone to enlarge</span></span></a><button type="button" class="hero-video-toggle cdp-toggle" aria-pressed="false" aria-label="Pause animation" hidden><span aria-hidden="true">&#10074;&#10074;</span></button></figure>
 
+<div class="stage-list">
+
 1. **Scope**
 The scoping stage captures all the planning and development required outside of a course. This would include program design, graduate experience design, project specifications, etc. It would set the grounding parameters for a course to begin.
 2. **Discover**
@@ -32,7 +34,12 @@ The process of reviewing the delivery of a course to seek areas for improvement 
 10. **Maintain**
 The process of making small improvements to the existing course. These would be minor amendments, tweaks and changes to make the course run more smoothly.
 
-A more [detailed explanation of the tasks involved in the Course Development Process]({{ '/process-details/' | url }}) - Discover through to Review. 
+</div>
+
+<div class="detail-cta">
+<p>A more detailed explanation of the tasks involved in the Course Development Process - Discover through to Review.</p>
+<a class="button detail-cta-btn" href="{{ '/process-details/' | url }}">Explore the detailed process <span aria-hidden="true">&rarr;</span></a>
+</div> 
 
 This video walks through the design and development process developed of online courses for Open Universities Australia. It walks through the stages of the process and ways of working created to Discover, Design, Develop, Build & Review new courses.
 
