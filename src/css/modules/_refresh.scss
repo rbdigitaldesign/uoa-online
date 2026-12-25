@@ -3802,13 +3802,13 @@ main article.profile > .profile-uni .profile-uni-label { font-weight: 600; }
 .stage-list li {
   --stage: #D7001C;
   counter-increment: stage; position: relative; margin: 0;
-  padding: .95rem 1.1rem 1rem; border: 1px solid #dfe4ea; border-left: 4px solid var(--stage);
+  padding: .95rem 1.1rem 1rem 1.3rem; border: 1px solid #dfe4ea; box-shadow: inset 4px 0 0 var(--stage);
   border-radius: 8px; background: #fff; line-height: 1.55; font-size: .95rem;
 }
 .stage-list li strong { display: block; margin-bottom: .25rem; font-size: 1.15rem; line-height: 1.5; color: #13253a; }
 .stage-list li:nth-child(1), .stage-list li:nth-child(8), .stage-list li:nth-child(10) { --stage: #B08D1A; }
 .stage-list li:nth-child(7), .stage-list li:nth-child(9) { --stage: #0A5CA3; }
-.stage-list li:nth-child(5), .stage-list li:nth-child(10) { border-left-style: dashed; }
+.stage-list li:nth-child(5), .stage-list li:nth-child(10) { box-shadow: none; background-image: repeating-linear-gradient(to bottom, var(--stage) 0 6px, transparent 6px 10px); background-size: 4px 100%; background-repeat: no-repeat; }
 .detail-cta {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 1.5rem;
   margin: 2rem 0; padding: 1.25rem 1.5rem; border-radius: 10px; background: #13253a; color: #fff;
@@ -3871,12 +3871,12 @@ header ul li.program-hsm, header ul li.program-ib {
 }
 
 /* ===== Corner radius system =====
-   --radius-sm 4px : buttons, small tags, thumbnails inside cards
-   --radius-md 8px : cards, tiles, panels, media embeds
+   --radius-sm 3px : buttons, small tags, thumbnails inside cards
+   --radius-md 6px : cards, tiles, panels, media embeds
    999px          : chips, toggles, hint pills (unchanged)
    50%            : avatars and program badges (unchanged)
    Square         : full-bleed heroes, banners, tables and the navigation */
-:root { --radius-sm: 4px; --radius-md: 8px; }
+:root { --radius-sm: 3px; --radius-md: 6px; --radius: var(--radius-md); }
 
 /* Cards, tiles and panels */
 main ul li.filterDiv, ul.tools > li.has-image, ul.team-list > li, ul.development-team > li,
@@ -3912,3 +3912,8 @@ p.program-card-link > a, ol.review-decisions a > img { border-radius: var(--radi
 main table { clip-path: inset(0 round var(--radius-md)); }
 @media (max-width: 700px) { main table.align-table { clip-path: none; } }
 .long-page nav ul > li, .long-page aside ul > li, main ul.toc > li, .long-page > article ul:first-of-type > li:has(> a[href^="#"]), main article ul > li:has(> a[target="_blank"]) { border-radius: var(--radius-sm); }
+/* Radius pass 3: 6px / 3px system */
+div.resource-header > span.resource-type { border-radius: var(--radius-sm) !important; }
+main.course > div.course-details, ul.jobs > li.feature { border-radius: var(--radius-md) !important; }
+/* Boxes with a thick coloured left edge: square that side so the corners don't mix two radii */
+.pd-glance, aside.award-note, div.review-closed, main article .callout.callout-warning { border-radius: 0 var(--radius-md) var(--radius-md) 0 !important; }
