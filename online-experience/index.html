@@ -4,13 +4,14 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>The Adelaide Online Learning Experience</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798187877054" />
-        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"></head>
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798188009702" />
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"><script>try{if(sessionStorage.getItem('pageTurn')){document.documentElement.classList.add('turn-in');sessionStorage.removeItem('pageTurn');}}catch(e){}</script>
+    </head>
 
     <body>
 
         <nav>
-			    <a href="/uoa-online/">
+			    <a href="/uoa-online/" class="home-logo">
     			  <h1 class="logo-present">The Adelaide Online Learning Experience</h1>
     			  <img src="/uoa-online/images/Icon.svg" alt="UoA Online Logo">
   			  </a>
@@ -425,6 +426,28 @@
     else if(!land.matches&&dlg&&dlg.open&&dlg.classList.contains('is-wide')) dlg.close();
   }
   land.addEventListener?land.addEventListener('change',onTurn):land.addListener(onTurn);
+})();
+</script>
+
+<script>
+/* Logo: the page turns like a leaf in a book, and the home page settles in as the next chapter */
+(function(){
+  var a=document.querySelector('nav a.home-logo'); if(!a) return;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var html=document.documentElement;
+  function pivot(){ var m=document.querySelector('body > main'); if(!m) return; var top=m.getBoundingClientRect().top; html.style.setProperty('--turn-y',(innerHeight/2-top)+'px'); }
+  if(html.classList.contains('turn-in')){ pivot(); }
+  if(html.classList.contains('turn-in')) setTimeout(function(){html.classList.remove('turn-in');},900);
+  a.addEventListener('click',function(e){
+    if(reduce||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0) return;
+    e.preventDefault();
+    var href=a.href, here=new URL(href).pathname.replace(/\/$/,'')===location.pathname.replace(/\/$/,'');
+    pivot(); html.classList.add('turn-out');
+    setTimeout(function(){
+      if(here){ window.scrollTo(0,0); html.classList.remove('turn-out'); pivot(); html.classList.add('turn-in'); setTimeout(function(){html.classList.remove('turn-in');},900); }
+      else { try{sessionStorage.setItem('pageTurn','1');}catch(err){} location.href=href; }
+    },480);
+  });
 })();
 </script>
 </body>
