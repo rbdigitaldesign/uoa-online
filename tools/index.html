@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Tools</title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798188115542" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798188311258" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"><script>try{if(sessionStorage.getItem('pageTurn')){document.documentElement.classList.add('turn-in');sessionStorage.removeItem('pageTurn');}}catch(e){}</script>
     </head>
 
@@ -45,39 +45,39 @@
 <p>This led the team to develop practical innovations that aimed to shift the focus from delivering the <em>minimum viable</em> product to instead create the <strong>maximum value</strong> through meaningful collaboration and sustainable practices. This required the development of tools and practices that opened up the possibilites for involvement and collaboration, sharing the skills, knowledge, and experience of all involved.</p>
 
 
-  <ul class="tools"><li class="has-image" style="background-image: url('/uoa-online/images/tools/online-experience.svg?v=1798188115542');">
+  <ul class="tools"><li class="has-image" style="background-image: url('/uoa-online/images/tools/online-experience.svg?v=1798188311258');">
       <h3>Online Learning Experience</h3>
       <p>The experience we wanted to create in each course.</p>
       <a href="../online-experience/"></a>
-    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/learning-types.svg?v=1798188115542');">
+    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/learning-types.svg?v=1798188311258');">
       <h3>Learning Types</h3>
       <p>A shared vocabulary to discuss and design learning.</p>
       <a href="../types/"></a>
-    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/miro.svg?v=1798188115542');">
+    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/miro.svg?v=1798188311258');">
       <h3>Miro Templates</h3>
       <p>Collaborative spaces for planninig, design and co-creation.</p>
       <a href="../miro/"></a>
-    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/learning-patterns.svg?v=1798188115542');">
+    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/learning-patterns.svg?v=1798188311258');">
       <h3>Learning Patterns</h3>
       <p>A library of common activities and scaffolding to develop lessons.</p>
       <a href="../patterns/"></a>
-    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/smart-storyboard.svg?v=1798188115542');">
+    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/smart-storyboard.svg?v=1798188311258');">
       <h3>Smart Storyboard</h3>
       <p>An authoring tool that facilitates collaborative and real-time data.</p>
       <a href="../ssb/"></a>
-    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/written-style-guide.svg?v=1798188115542');">
+    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/written-style-guide.svg?v=1798188311258');">
       <h3>Written style guide</h3>
       <p>A framework to achieve consistency and best practice.</p>
       <a href="../style-guide/"></a>
-    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/visual-style-guide.svg?v=1798188115542');">
+    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/visual-style-guide.svg?v=1798188311258');">
       <h3>Visual style guide</h3>
       <p>Unique elements that signpost the learning experience.</p>
       <a href="../styles/"></a>
-    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/qa-assessment.svg?v=1798188115542');">
+    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/qa-assessment.svg?v=1798188311258');">
       <h3>QA Assessment</h3>
       <p>Evaluating a course and ensuring a worthy experience.</p>
       <a href="../q-and-a/"></a>
-    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/reframing.svg?v=1798188115542');">
+    </li><li class="has-image" style="background-image: url('/uoa-online/images/tools/reframing.svg?v=1798188311258');">
       <h3>Reframing</h3>
       <p>Outlining our design approach across the project.</p>
       <a href="../reframe/"></a>
@@ -327,23 +327,55 @@
 </script>
 
 <script>
-/* Logo: the page turns like a leaf in a book, and the home page settles in as the next chapter */
+/* Logo: the page peels away from the bottom-right corner, revealing the home page beneath */
 (function(){
   var a=document.querySelector('nav a.home-logo'); if(!a) return;
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   var html=document.documentElement;
-  function pivot(){ var m=document.querySelector('body > main'); if(!m) return; var top=m.getBoundingClientRect().top; html.style.setProperty('--turn-y',(innerHeight/2-top)+'px'); }
-  if(html.classList.contains('turn-in')){ pivot(); }
-  if(html.classList.contains('turn-in')) setTimeout(function(){html.classList.remove('turn-in');},900);
+  if(html.classList.contains('turn-in')) setTimeout(function(){html.classList.remove('turn-in');},800);
+  function isHome(){ return new URL(a.href).pathname.replace(/\/$/,'')===location.pathname.replace(/\/$/,''); }
+  // keep the part of a polygon on one side of the line n·p <= c
+  function clip(poly,nx,ny,c,keepInside){
+    var out=[];
+    for(var i=0;i<poly.length;i++){
+      var p=poly[i], q=poly[(i+1)%poly.length];
+      var dp=(p[0]*nx+p[1]*ny-c)*(keepInside?1:-1), dq=(q[0]*nx+q[1]*ny-c)*(keepInside?1:-1);
+      if(dp<=0) out.push(p);
+      if((dp<0&&dq>0)||(dp>0&&dq<0)){ var t=dp/(dp-dq); out.push([p[0]+(q[0]-p[0])*t, p[1]+(q[1]-p[1])*t]); }
+    }
+    return out;
+  }
+  function poly(pts,ox,oy){ return 'polygon('+pts.map(function(p){return (p[0]-ox).toFixed(1)+'px '+(p[1]-oy).toFixed(1)+'px';}).join(',')+')'; }
+  function peel(done){
+    var nav=document.querySelector('body > nav'), top=nav?Math.max(0,nav.getBoundingClientRect().bottom):0;
+    var W=innerWidth, H=innerHeight, rect=[[0,top],[W,top],[W,H],[0,H]];
+    var els=[document.querySelector('body > main'),document.querySelector('body > footer')].filter(Boolean);
+    var flapWrap=document.createElement('div'); flapWrap.className='peel-flap-wrap'; flapWrap.setAttribute('aria-hidden','true');
+    var flap=document.createElement('div'); flap.className='peel-flap'; flapWrap.appendChild(flap); document.body.appendChild(flapWrap);
+    html.classList.add('peeling');
+    var dx=-W, dy=-(H-top), len=Math.sqrt(dx*dx+dy*dy), ux=dx/len, uy=dy/len; // direction from corner towards top-left
+    var start=null, dur=700;
+    function frame(ts){
+      if(!start) start=ts; var t=Math.min(1,(ts-start)/dur), e=t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+      var dist=e*len*1.02, cx=W+ux*dist/2, cy=H+uy*dist/2; // fold line passes halfway between corner and its new spot
+      var c=cx*ux+cy*uy; // line: u·p = c ; corner side has u·p < c
+      var kept=clip(rect,ux,uy,c,false), folded=clip(rect,ux,uy,c,true);
+      var flapPts=folded.map(function(p){ var d=p[0]*ux+p[1]*uy-c; return [p[0]-2*d*ux, p[1]-2*d*uy]; });
+      flapPts=clip(flapPts,0,-1,-top,true); // stay below the top bar
+      els.forEach(function(el){ var r=el.getBoundingClientRect(); el.style.clipPath=kept.length>2?poly(kept,r.left,r.top):'polygon(0 0,0 0,0 0)'; });
+      flap.style.clipPath=flapPts.length>2?poly(flapPts,0,0):'polygon(0 0,0 0,0 0)';
+      flap.style.setProperty('--fx',(cx/W*100)+'%'); flap.style.setProperty('--fy',(cy/H*100)+'%');
+      if(t<1) requestAnimationFrame(frame); else done();
+    }
+    requestAnimationFrame(frame);
+  }
   a.addEventListener('click',function(e){
-    if(reduce||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0) return;
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0) return;
+    if(isHome()){ e.preventDefault(); return; }
+    if(reduce) return;
     e.preventDefault();
-    var href=a.href, here=new URL(href).pathname.replace(/\/$/,'')===location.pathname.replace(/\/$/,'');
-    pivot(); html.classList.add('turn-out');
-    setTimeout(function(){
-      if(here){ window.scrollTo(0,0); html.classList.remove('turn-out'); pivot(); html.classList.add('turn-in'); setTimeout(function(){html.classList.remove('turn-in');},900); }
-      else { try{sessionStorage.setItem('pageTurn','1');}catch(err){} location.href=href; }
-    },480);
+    var href=a.href;
+    peel(function(){ try{sessionStorage.setItem('pageTurn','1');}catch(err){} location.href=href; });
   });
 })();
 </script>
