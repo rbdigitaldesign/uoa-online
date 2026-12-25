@@ -3786,7 +3786,7 @@ main article.profile > .profile-uni .profile-uni-label { font-weight: 600; }
 /* Home logo: gentle fade between pages */
 body > main, body > footer { transition: opacity .3s ease; }
 html.home-leave body > main, html.home-leave body > footer { opacity: 0; }
-html.home-arrive body > main, html.home-arrive body > footer { animation: home-arrive .5s ease both; }
+html.home-arrive body > main, html.home-arrive body > footer { animation: home-arrive .6s ease .1s both; }
 @keyframes home-arrive { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { html.home-leave body > main, html.home-arrive body > main, html.home-leave body > footer, html.home-arrive body > footer { opacity: 1; transform: none; animation: none; } }
 .lightbox.is-wide { background: rgba(8, 14, 22, .9); }
@@ -3850,3 +3850,22 @@ html.home-arrive body > main, html.home-arrive body > footer { animation: home-a
    .course-filters > .course-search { order: 1; margin: .5rem 0 .75rem !important; scroll-margin-top: 1rem; }
    .course-filters > .filter-status { order: 2; }
 }
+
+/* Home transition: jacaranda blossoms */
+.jac-petals { position: fixed; inset: 0; z-index: 10000; pointer-events: none; overflow: hidden; }
+.jac-petal {
+  position: absolute; display: block; opacity: 0;
+  animation: jac-fall var(--dur) cubic-bezier(.25, .6, .4, 1) var(--delay) forwards;
+}
+.jac-petal i {
+  display: block; width: 100%; height: 100%; background: center / contain no-repeat;
+  animation: jac-flutter var(--flip) ease-in-out infinite alternate;
+}
+@keyframes jac-fall {
+  0% { opacity: 0; transform: translate(0, 0) rotate(0); }
+  12% { opacity: .9; }
+  70% { opacity: .75; }
+  100% { opacity: 0; transform: translate(var(--dx), var(--dy)) rotate(var(--rot)); }
+}
+@keyframes jac-flutter { from { transform: rotateY(-35deg) rotateX(20deg); } to { transform: rotateY(65deg) rotateX(-25deg); } }
+@media (prefers-reduced-motion: reduce) { .jac-petals { display: none; } }
