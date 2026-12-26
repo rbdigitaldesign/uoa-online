@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title></title>
-        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798276974179" />
+        <link rel="stylesheet" href="/uoa-online/css/style.css?v=1798277066665" />
         <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&display=swap" rel="stylesheet"><script>window.addEventListener('pageswap',function(e){try{if(e.viewTransition&&!sessionStorage.getItem('pageTurn'))e.viewTransition.skipTransition();}catch(x){}});</script>
         <script>try{if(sessionStorage.getItem('pageTurn')){document.documentElement.classList.add('turn-in');sessionStorage.removeItem('pageTurn');}}catch(e){}</script>
     </head>
@@ -340,7 +340,7 @@
 
         </div>
         <div class="resource-media"><div class="responsive-iframe-container">
-                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/-2ZHbzHnYkg" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/-2ZHbzHnYkg?enablejsapi=1&rel=0" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
               </div></div>
 
       </li>
@@ -355,7 +355,7 @@
 
         </div>
         <div class="resource-media"><div class="responsive-iframe-container">
-                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/VPyY7s8kWf4" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/VPyY7s8kWf4?enablejsapi=1&rel=0" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
               </div></div>
 
       </li>
@@ -370,7 +370,7 @@
 
         </div>
         <div class="resource-media"><div class="responsive-iframe-container">
-                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/gUU_FETxXSI" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/gUU_FETxXSI?enablejsapi=1&rel=0" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
               </div></div>
 
       </li>
@@ -385,7 +385,7 @@
 
         </div>
         <div class="resource-media"><div class="responsive-iframe-container">
-                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/3OG-M4cQmyI" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/3OG-M4cQmyI?enablejsapi=1&rel=0" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
               </div></div>
 
       </li>
@@ -400,7 +400,7 @@
 
         </div>
         <div class="resource-media"><div class="responsive-iframe-container">
-                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/YCHTREpwfts" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+                <iframe loading="lazy" title="YouTube video player" src="https://www.youtube-nocookie.com/embed/YCHTREpwfts?enablejsapi=1&rel=0" width="560" height="315" loading="lazy" allowfullscreen="allowfullscreen" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
               </div></div>
 
       </li>
@@ -589,8 +589,31 @@ document.addEventListener('keydown', function(e) {
   window.addEventListener('load', fitHeight);
   if ('ResizeObserver' in window) new ResizeObserver(realign).observe(carousel);
 
+  // Pause any video that is no longer on show (YouTube through its player API;
+  // an Echo360 video that was started is reset, as it has no pause message)
+  const touched = new Set();
+  window.addEventListener('blur', () => {
+    const f = document.activeElement;
+    if (f && f.tagName === 'IFRAME' && carousel.contains(f)) touched.add(f);
+  });
+  function pauseHidden() {
+    items.forEach((item, i) => {
+      if (i === currentIndex) return;
+      item.querySelectorAll('iframe').forEach((f) => {
+        const src = f.getAttribute('src') || '';
+        if (src.includes('youtube')) {
+          try { f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*'); } catch (e) {}
+        } else if (touched.has(f) && /echo360/i.test(src)) {
+          f.setAttribute('src', src);
+          touched.delete(f);
+        }
+      });
+    });
+  }
+
   function updateIndicators() {
     fitHeight();
+    pauseHidden();
     indicators.querySelectorAll('button').forEach((btn, index) => {
       btn.classList.toggle('active', index === currentIndex);
     });
