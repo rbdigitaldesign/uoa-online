@@ -241,7 +241,7 @@ layout: base.njk
 
             {%- if media.Type=="IFRAME"%}
                 {%- set isSlides = ("canva.com" in media.Link) or ("miro.com" in media.Link) -%}
-                <div class="responsive-iframe-container interactive is-custom{% if isSlides %} is-slides{% endif %}"{% if media.Height %} style="--frame-h: {{ media.Height }}px"{% endif %}>
+                <div class="responsive-iframe-container interactive is-custom{% if isSlides %} is-slides{% endif %}"{% if media.Height or media.MobileHeight %} style="{% if media.Height %}--frame-h: {{ media.Height }}px;{% endif %}{% if media.MobileHeight %} --frame-hm: {{ media.MobileHeight }}px;{% endif %}"{% endif %}>
                   {%- if "https://" in media.Link or "http://" in media.Link -%}
                     <iframe loading="lazy" class="lti-embed" width="100%" height="800" title="{{ media.Name }}" src="{{ media.Link }}" frameborder="0"></iframe>
                   {%- else -%}

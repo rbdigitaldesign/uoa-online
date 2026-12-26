@@ -64,7 +64,7 @@ CLOs:
     Choose appropriate system locations to intervene when system change is
     required.
   - >-
-    Ccompare and resolve the archetypal patterns of systems dynamics that may
+    Compare and resolve the archetypal patterns of systems dynamics that may
     give rise to unintended consequences of systems interventions.
   - >-
     Propose systems interventions in an insightful way within identified
@@ -73,29 +73,18 @@ CLOs:
     Diagnose uncertain, messy systems environments and the issues that emerge
     from complex living systems.
 Topics:
-  - Introduction to systems and systems thinking
-  - Understanding complexity and patterns
-  - Visualising and analysing systems
-  - System representation using diagrams
-  - Stock and flow vs causal loop diagrams
-  - Behaviour over time and feedback loops
-  - Hierarchies, boundaries, and resilience in systems
-  - Limits, self-organisation, and pathways to results
-  - Observing systems and systemic layers
-  - "Mental models: formation and application"
-  - System delays and causal loop representations
-  - Role of information flows and root cause analysis
-  - Introduction to systems archetypes
-  - Common archetypes (e.g., fixes that fail, limits to growth)
-  - Advanced archetypes (e.g., escalation, conflicting goals)
-  - Analysing variation in systems
-  - Measuring progress and applying principles
-  - Meadows' intervention points
-  - Low-, medium-, and high-leverage interventions
-  - Linking interventions to systems archetypes
-  - Complex adaptive systems and their properties
-  - Emergence and practical examples
-  - Applying systems thinking in organisational and sectoral contexts
+  - Systems thinking and complexity
+  - Representing systems
+  - Systems structure
+  - Mental models and the systems iceberg
+  - From root causes to information flows
+  - Systems archetypes part 1
+  - Systems archetypes part 2
+  - Variation and indicators of progress
+  - Interventions part 1
+  - Interventions part 2
+  - Adding complexity to systems thinking
+  - Consolidation and application
 Assessments:
   - Name: Research Report
     Weighting: 25
@@ -104,7 +93,7 @@ Assessments:
     Description: >-
       In this assessment learners apply the theory of systems archetypes to a
       real-world scenario derived from their experience. By exploring the
-      application of systems archetypes, leaners deepen their understanding of
+      application of systems archetypes, learners deepen their understanding of
       systemic behaviours, dynamics, and interdependencies, fostering insights
       that can contribute to effective problem-solving and decision-making
       within complex systems.

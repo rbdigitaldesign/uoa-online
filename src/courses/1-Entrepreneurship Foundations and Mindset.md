@@ -62,13 +62,13 @@ Topics:
   - Feasibility Report (D-G)
   - The Final Preparation
 Assessments:
-  - Name: Entrepreneurial charachterisitics and behaviours
+  - Name: Entrepreneurial characteristics and behaviours
     Weighting: 15
     Type:
       - Short Response Questions
     Description: Learners complete a short report that identifies common
       characteristics and behaviours of entrepreneurs. They use this information
-      to discuss the characteristics and behaviours theuy need to develop for
+      to discuss the characteristics and behaviours they need to develop for
       their own entrepreneurial mindset.
   - Name: Concept statement
     Weighting: 20

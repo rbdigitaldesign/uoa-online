@@ -80,7 +80,7 @@ Assessments:
     Weighting: 40
     Type:
       - Media Task
-    Description: "Learners are asked to create a presentation of 5 to 8 minute that provides summaryof how a health condition or issue can be prevented. It assess the learners understanding of how to respond to public health issues with disease prevention, health promotion, and protection interventions."
+    Description: "Learners are asked to create a presentation of 5 to 8 minutes that provides a summary of how a health condition or issue can be prevented. It assess the learners understanding of how to respond to public health issues with disease prevention, health promotion, and protection interventions."
 Media: 
   - Name: "The five stages of the demographic transition"
     Type: "IMG"
@@ -117,7 +117,7 @@ Media:
 Snapshot:
   - Name: Module 1 Review Summary
     Link: 029_Page_module_1_thinking_about_health_from_a_population_perspective_module_1_review_summary.png
-    Description: "An end of module review allows students to check their understanding of the concepts and ideas covered thoughout the course content. It provide a formative learning opportunity for learners to check their own progress and revise areas they are struggling with."
+    Description: "An end of module review allows students to check their understanding of the concepts and ideas covered throughout the course content. It provides a formative learning opportunity for learners to check their own progress and revise areas they are struggling with."
   - Name: Lesson 8.1 What are ethical values and how do they shape public health issues?
     Link: 082_Page_module_8_weighing_up_population_health_against_values_and_vested_interests_lesson_8_1_what_are_ethic.png
     Description: "The lesson introduces values as a way to think about public health ethics, summarising three ethical theories in a shaded panel before looking at individual, institutional and cultural values.\n\nA compact comparison gives students language to use in later debate."

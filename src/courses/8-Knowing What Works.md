@@ -145,6 +145,8 @@ Media:
   - Name: Analysis Perspectives
     Type: IFRAME
     Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/perspectiveChart
+    Height: 560
+    MobileHeight: 620
     Description: The interactive graphic below shows different items likely to be
       included in an economic evaluation at different levels of analysis
       (international, government - state and local, community, and household)

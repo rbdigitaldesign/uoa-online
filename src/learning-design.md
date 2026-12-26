@@ -9,7 +9,7 @@ tldr:
   - "Their core contributions are aligning outcomes with assessments and activities, solving problems creatively and creating active learning."
 ---
 
-One of the features of the OUA project was in positioning the role of the Learning Designer as central to the whole process. This wasn't to diminish other contributions, but rather to acknowledge the central role that Learning Designers play in supporting the course development process from beginning to end and facilitating collaboration with all of the indviduals involved. 
+One of the features of the OUA project was in positioning the role of the Learning Designer as central to the whole process. This wasn't to diminish other contributions, but rather to acknowledge the central role that Learning Designers play in supporting the course development process from beginning to end and facilitating collaboration with all of the individuals involved. 
 
 This page is aimed at describing the role that learning design and learning designers, played within the project. 
 
@@ -19,7 +19,7 @@ There are a lot of ways to think about design but ultimately design is a creativ
 > [!Callout]
 > Learning design is a process, as opposed to a task.
 
-It’s not an individual or singular thing, and you you can’t simply apply learning design to a course. Learning Design is the process of producing and crafting that course. Design isn't something that can be applied to a course, because it is the way of doing it.
+It’s not an individual or singular thing, and you can’t simply apply learning design to a course. Learning Design is the process of producing and crafting that course. Design isn't something that can be applied to a course, because it is the way of doing it.
 
 The process of design includes developing an understanding of the audience, of the project constraints, the medium and the intent — all of which shape the final product. Design is the act of thinking about the whole, of negotiating and shaping the experience that the learner will have and the space in which it will happen.
 
@@ -33,7 +33,7 @@ These aspects of the role - collaboration and advocating for the learner - drive
 An outline of the tasks that are required to be completed is outlined in the Course Development Process.
 
 ## Roles & Responsibilities
-In a collaborative relationship it can be difficult to manage the roles and responsibilities as there is often a lot of cross over and dialogue. Instead of specifics tasks it is more useful to think of the larger areas that learning designers contribtute:  
+In a collaborative relationship it can be difficult to manage the roles and responsibilities as there is often a lot of cross over and dialogue. Instead of specifics tasks it is more useful to think of the larger areas that learning designers contribute:  
 
 #### Alignment of outcomes with assessments and activities 
 Ensure the relationship between these elements of the course is direct and explicit. You should ensure that each element of the course has a purpose and help to articulate that for the learner so that it becomes obvious.

@@ -3925,6 +3925,6 @@ main .learning-resources .responsive-iframe-container.interactive.is-custom { as
 main .learning-resources .responsive-iframe-container.interactive.is-custom iframe { aspect-ratio: auto !important; height: var(--frame-h, 860px) !important; }
 main .learning-resources .responsive-iframe-container.interactive.is-custom.is-slides iframe { aspect-ratio: 16 / 9 !important; height: auto !important; }
 @media (max-width: 800px) {
-   main .learning-resources .responsive-iframe-container.interactive.is-custom iframe { height: max(560px, 80vh) !important; }
+   main .learning-resources .responsive-iframe-container.interactive.is-custom iframe { height: var(--frame-hm, max(560px, 80vh)) !important; }
    main .learning-resources .responsive-iframe-container.interactive.is-custom.is-slides iframe { height: auto !important; }
 }

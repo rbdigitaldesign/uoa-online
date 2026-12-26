@@ -46,7 +46,7 @@ Assessments:
     Weighting: 10
     Type: 
       - Discussion 
-    Description: Learner are prompted each week to discuss some of the key issues and concepts raised in the content from the week, to share their perspectives and connect contemporary events to those raised in the course. 
+    Description: Learners are prompted each week to discuss some of the key issues and concepts raised in the content from the week, to share their perspectives and connect contemporary events to those raised in the course. 
   - Name: "Written response to prompts"
     Weighting: 10
     Type: 

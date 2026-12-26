@@ -20,7 +20,7 @@ ToDo:
 Team:
   - Name: "Wei Li"
     Role: "Course Author"
-    Involvement: "Colaborator"
+    Involvement: "Collaborator"
   - Name: "Anton Jordaan"
     Role: "Course Author"
     Involvement: "Lead"
@@ -56,7 +56,7 @@ Assessments:
     Weighting: 30
     Type: 
       - Report
-    Description: "This practical task requires learners to present an income statement and a balance sheet and use themto analyse how a series of transactions might impact the owner’s equity in a business."
+    Description: "This practical task requires learners to present an income statement and a balance sheet and use them to analyse how a series of transactions might impact the owner’s equity in a business."
   - Name:  "Financial statement analysis & presentation"
     Weighting: 30
     Type: 
@@ -96,12 +96,14 @@ Media:
   - Name: "Users of accounting information (interactive)"
     Type: IFRAME
     Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/internal-external
+    Height: 900
+    MobileHeight: 440
     Description: "A custom interactive built by the University's media production team. It places internal users of accounting information, such as managers, owners and employees, at the centre, surrounded by external users including investors, lenders, regulators and the tax office.\n\nSeeing every user group in one picture helps students understand why accounting reports are prepared for different audiences, which frames the rest of the course."
     Location: https://myuni.adelaide.edu.au/courses/76550/pages/lesson-1-dot-1-2-who-are-the-users-of-accounting-information
 Snapshot:
   - Name: "Lesson 5.2: How can income statement and balance sheet transactions be captured using accounting equation techniques?"
     Link: 052_Page_module_5_accounting_equation_techniques_lesson_5_2_how_can_income_statement_and_balance_sheet_transa.png
-    Description: "Broke up a complex module into several worked example activities, simplified pages, included helpful graphics to further illustrate the relationshiph between the theories equations and steps, included plenty of activities for students to practice each calculation at each point."
+    Description: "Broke up a complex module into several worked example activities, simplified pages, included helpful graphics to further illustrate the relationship between the theories equations and steps, included plenty of activities for students to practice each calculation at each point."
   - Name: "Lesson 2.5: How is the accounting equation applied to the accounting elements?"
     Link: 030_Page_module_2_the_accounting_process_lesson_2_5_how_is_the_accounting_equation_applied_to_the_accounting_.png
     Description: "Overhauled lesson by including demonstration videos, including accessible versions of the process outlined in the video."
@@ -110,7 +112,7 @@ Snapshot:
     Description: "overhauled lesson by including demonstration videos, including accessible versions of the process outlined in the video"
   - Name: "Lesson 6.1: What is the purpose of the statement of cash flows?"
     Link: 057_Page_module_6_statement_of_cash_flows_lesson_6_1_what_is_the_purpose_of_the_statement_of_cash_flows_.png
-    Description: "overhauled the explanation so that graphic illustrations could be co-designed, further additions were made for user experinece including embedding the use of a case study into the learning activity with optional external link"
+    Description: "overhauled the explanation so that graphic illustrations could be co-designed, further additions were made for user experience including embedding the use of a case study into the learning activity with optional external link"
   - Name: "Lesson 8.3: What is the cash conversion period, and how is it calculated?"
     Link: 069_Page_module_8_working_capital_lesson_8_3_what_is_the_cash_conversion_period_and_how_is_it_calculated_.png
     Description: "complex demonstration of cash flow budgeting concept, including several worked examples, as well as opportunity for student to attempt to calculate on their own and then compare their answer."

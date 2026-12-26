@@ -97,17 +97,17 @@ Media:
 Snapshot:
   - Name: "Lesson 2.3: What does negotiation look like?"
     Link: 033_Page_module_2_negotiation_lesson_2_3_what_does_negotiation_look_like_.png
-    Description: "Originally a heavily theory based lessons, sourced further media for students to engage in, as well as a short media-based activity where students would practice applying these theories in practice. It was discussed that students often struggled with applyimg or understanding these theories to real-world scenarios in their assessments or, so we focused several practice activities on asking students to do this."
+    Description: "Originally a heavily theory based lessons, sourced further media for students to engage in, as well as a short media-based activity where students would practice applying these theories in practice. It was discussed that students often struggled with applying or understanding these theories to real-world scenarios in their assessments or, so we focused several practice activities on asking students to do this."
   - Name: "Lesson 7.3: How do you apply stakeholder mapping to the planned change approach?"
     Link: 093_Page_module_7_diagnosing_and_planning_change_lesson_7_3_how_do_you_apply_stakeholder_mapping_to_the_plann.png
-    Description: "Set up a visual link to a compelex stepped process, with clearly explained how to demonstration videos, as ewll as graphics that situate learner into an overall process and how it links with the theories they've learnt, which they'll also use for the assessments."
+    Description: "Set up a visual link to a complex stepped process, with clearly explained how-to demonstration videos, as well as graphics that situate learners in an overall process and how it links with the theories they've learnt, which they'll also use for the assessments."
   - Name: "Discussion 10.2: Organisational change"
     Link: 138_discussion_discussion_discussion_10_2_organisational_change.png
     Description: "Discussion boards in this course always gave students the option to upload a voice recording instead of writing out responses, so that students could
       best manage workloads and choose how to personalise learning according to their skills."
   - Name: "Lesson 11.2: What is the choice management – change management model?"
     Link: 124_Page_module_11_varieties_of_change_choice_change_management_model_lesson_11_2_what_is_the_choice_manageme.png
-    Description: "Co-designed images to help explain and link the choice and change process  with worked examples, and inforgraphics to demonstrate the process better,
+    Description: "Co-designed images to help explain and link the choice and change process  with worked examples, and infographics to demonstrate the process better,
       as well as it's links to earlier management leadership framework model."
 Planning:
   - Name: Course Mapping Plan

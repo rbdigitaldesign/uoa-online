@@ -101,7 +101,7 @@ Media:
   - Name: Stages of change model
     Type: IMG
     Link: SFH_M5_0043_Stages of change model.png
-    Description: "Stages of Change model indicating the bidrectional approach to change - precontemplation, contemplation, preparation, action and maintenance."
+    Description: "Stages of Change model indicating the bidirectional approach to change - precontemplation, contemplation, preparation, action and maintenance."
   - Name: Critical Sensibility in Practice
     Type: ECHO
     Link: "https://myuni.adelaide.edu.au/courses/86610/external_tools/retrieve?display=borderless&url=https%3A%2F%2Fecho360.net.au%2Flti%2F5444fea8-33ce-4784-934a-2e9f0cb5a200%3FmediaId%3D344748ed-ae98-4cb1-b383-9bab9794f650%26autoplay%3Dfalse%26automute%3Dfalse"

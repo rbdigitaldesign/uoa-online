@@ -106,7 +106,7 @@ Assessments:
     Type:
       - Portfolio
     Description: > 
-      The portfolio captures the weekly excercises learners complete each week in the course, capturing their unique learning journey and exploration of their ideas througout the course. 
+      The portfolio captures the weekly excercises learners complete each week in the course, capturing their unique learning journey and exploration of their ideas throughout the course. 
 Media:
   - Name: Looking for entrepreneurial ideas
     Type: YOUTUBE

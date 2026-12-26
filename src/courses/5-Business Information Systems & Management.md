@@ -62,7 +62,7 @@ Assessments:
   - Name: "Data visualisations report"
     Weighting: 15
     Type: Report
-    Description: This assignment requires leaners to use different types of business data and produce a report to help managers make effective decisions based on the visualisation developed.
+    Description: This assignment requires learners to use different types of business data and produce a report to help managers make effective decisions based on the visualisation developed.
   - Name: "Business requirement analysis report"
     Weighting: 30
     Type: Report

@@ -91,7 +91,7 @@ Assessments:
       - Report
     Description: >
       In this assessment learners demonstrate their understanding of strategic
-      planning, analytical thinking, and critical evaluation throught the
+      planning, analytical thinking, and critical evaluation through the
       development of a written report.
   - Name: Concept Poster
     Weighting: 15

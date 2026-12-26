@@ -97,6 +97,8 @@ Media:
   - Name: Trade through colonisation map
     Type: IFRAME
     Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/trade-through-colonisation-map
+    Height: 720
+    MobileHeight: 720
     Description: Brief interactive map demonstrating the history and expansion of
       global trade. Demonstrates some of the precise illustrative work done by
       the media team.

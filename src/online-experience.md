@@ -127,7 +127,7 @@ A key component of defining the online experience is to ensure that it aligns wi
               <li>Creates new knowledge, skills and extends existing ones</li>
               <li>Has support from a teacher that is present throughout the course</li>
             </ul>
-          <td colspan="1" rowspan="1"><p>6.2, 4,2</p></td>
+          <td colspan="1" rowspan="1"><p>6.2, 4.2</p></td>
           <td colspan="1" rowspan="1"><p>1.8, 3.1, 4.3, 5.1, 6.1</p></td>
           <td colspan="1" rowspan="1"><p>1.4.3, 1.4.4, 1.4.5. 3.1.3. 3.2.2, 3.2.5</p></td>
         </tr>

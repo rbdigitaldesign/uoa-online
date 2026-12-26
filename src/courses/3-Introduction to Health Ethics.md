@@ -54,7 +54,7 @@ Assessments:
   - Name: "Policy review"
     Weighting: 15
     Type: "Review"
-    Description: This assignment assesses learners ability to identify and discuss ethical underpinnings of a policy and how core principles of health ethics have informed and shaped the policy.
+    Description: This assignment assesses learners' ability to identify and discuss ethical underpinnings of a policy and how core principles of health ethics have informed and shaped the policy.
   - Name: "Critical incident review"
     Weighting: 30
     Type: "Review"

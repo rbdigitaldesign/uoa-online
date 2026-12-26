@@ -101,7 +101,7 @@ Media:
     Type: IMG
     Link: BL_M8_05.png
     Description: This graphic illustrates the different leadership and management
-      approaches required for diffferent stages of business growth and
+      approaches required for different stages of business growth and
       highlights the different aspects of leadership and management that change.
   - Name: "Welcome to Business Lifecycles"
     Type: YOUTUBE

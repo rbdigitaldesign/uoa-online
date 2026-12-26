@@ -120,12 +120,14 @@ Assessments:
       - Discussion
     Description: >-
       Learners share their recommended solutions and justifications and provide
-      feedback to their peers on their work and how theu have understood the
+      feedback to their peers on their work and how they have understood the
       issues discussed.
 Media:
   - Name: Sustainable Development Goals explorer
     Type: IFRAME
     Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/sustainable-development-goals
+    Height: 810
+    MobileHeight: 670
     Description: >-
       This interactive presents the 17 United Nations Sustainable Development
       Goals as a clickable wheel. Selecting a goal reveals what it aims to
@@ -150,6 +152,8 @@ Media:
   - Name: Diversity and the Sustainable Development Goals
     Type: IFRAME
     Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/diversity-and-sustainable-development-goals
+    Height: 680
+    MobileHeight: 690
     Description: >-
       This interactive revisits the SDG wheel through a diversity lens. Learners
       can switch between an SDG view and a diversity view, and selecting a goal
@@ -216,6 +220,8 @@ Media:
   - Name: Locus of control self-assessment
     Type: IFRAME
     Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/locusofcontrol
+    Height: 640
+    MobileHeight: 1160
     Description: >-
       A bespoke self-assessment where learners rate a series of statements to
       find out whether they lean towards an internal or external locus of

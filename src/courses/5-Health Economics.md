@@ -159,6 +159,8 @@ Media:
       and Multi-Attribute Utility Instrument (MAUI) methods
     Type: IFRAME
     Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/health-utility
+    Height: 1120
+    MobileHeight: 1790
     Description: >-
       A bespoke interactive where learners work out utility values for a health
       state using three methods: the Standard Gamble, the Time Trade-Off and a

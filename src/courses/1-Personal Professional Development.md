@@ -90,7 +90,7 @@ Assessments:
     Description: >-
       This assessment challenges learners to work cooperatively to develop
       possible solutions to challenges. Using the discussion tool, learners are
-      asked to develop sustainable pratcices and learn to cooperate effectively
+      asked to develop sustainable practices and learn to cooperate effectively
       in the process.
 Media:
   - Name: What is a learning ecosystem?
@@ -203,15 +203,19 @@ Media:
   - Name: "Tutorial activity 1.3: How to Respond to an Ethical Dilemma"
     Type: IFRAME
     Link: https://uamediaprod.github.io/oua/ppd-scenario-table
+    Height: 720
+    MobileHeight: 920
     Description: >-
       In this interactive learners are asked how they would respond in three
       scenarios. There are no right or wrong answers, the aim is to help
-      facilitate discussiong and compare selections in tutorial session with the
+      facilitate discussion and compare selections in tutorial session with the
       tutor and other students.
     Location: https://myuni.adelaide.edu.au/courses/76549/pages/lesson-3-dot-3-how-do-i-respond-to-a-request-to-implement-an-unethical-decision
   - Name: The Work-life Balance Wheel
     Type: IFRAME
     Link: https://uamediaprod.github.io/oua/wheel-of-life-radargraph/?d=wheel
+    Height: 660
+    MobileHeight: 850
     Description: >-
       The Work-life Balance Wheel is a simple but powerful tool that helps
       learners visualise all the important areas of their life at once. The

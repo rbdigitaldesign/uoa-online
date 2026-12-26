@@ -59,20 +59,18 @@ CLOs:
     construct well-founded policy arguments and analyses on international trade
     issues.
 Topics:
-  - International Relations Theory
-  - Understanding the International System
-  - Politics, Trade, and Power
-  - The International System Since WWII
-  - International Political Economy (IPE)
-  - Economic Diplomacy
-  - IPE and Economic Diplomacy
-  - International and Supra-National Bodies
-  - Global Value Chains
-  - Domestic Requirements for Free Trade
-  - Trade Policy and Domestic Economy
+  - Introduction to international relations
+  - Politics, trade, and power
+  - The international system since World War II
+  - Foundations of international political economy
+  - Economic diplomacy
+  - International and supra-national bodies
+  - Trade policy and domestic economy
+  - Domestic requirements for free trade
+  - Global value chains (GVC)
   - Negotiation
-  - Change and Continuity
-  - Trade and Strategic Alliances
+  - Trade and strategic alliances
+  - Change and continuity
 Assessments:
   - Name: Quizzes
     Weighting: 30
@@ -91,7 +89,7 @@ Assessments:
     Weighting: 20
     Type:
       - Essay
-    Description: "Learners role play senior negotiator and assess how their
+    Description: "Learners role-play a senior negotiator and assess how their
       geographic location, international bodies, risk and rewards, potential
       influence and other relevant factors impact on international trade
       negotiations. "

@@ -63,7 +63,7 @@ Assessments:
     Weighting: 25
     Type: 
       - Case Study
-    Description: "Throught the development of a report, learners review and identify ethical conflicts and challenges that may emerge because of differences in cultures and values when taking such policies to another country. This assessment focuses on comparing two cultures to identify ethical conflicts and challenges that may emerge as a result of differences in cultural values."
+    Description: "Through the development of a report, learners review and identify ethical conflicts and challenges that may emerge because of differences in cultures and values when taking such policies to another country. This assessment focuses on comparing two cultures to identify ethical conflicts and challenges that may emerge as a result of differences in cultural values."
   - Name: "Policy recommendations"
     Weighting: 25
     Type: 

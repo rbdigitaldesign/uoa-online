@@ -74,7 +74,7 @@ Media:
   - Name: International strategy interview
     Type: YOUTUBE
     Link: P20VoLgyyng
-    Description: "An interview with the General Manager of International Sales from REDARC, Craig Herriot, where he shares his experiences directly with learners and some of the internationalisation decisions the firm made, and how they came to formulate their strategies for international opertaions."
+    Description: "An interview with the General Manager of International Sales from REDARC, Craig Herriot, where he shares his experiences directly with learners and some of the internationalisation decisions the firm made, and how they came to formulate their strategies for international operations."
   - Name: Incoterms
     Type: YOUTUBE
     Link: RWj9HE8T_oI
@@ -82,6 +82,8 @@ Media:
   - Name: Slider Scale Interactive
     Type: IFRAME
     Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/control-slider
+    Height: 980
+    MobileHeight: 980
     Description: "A slider interactive that asks students to place their judgement on a scale of organisational control.\n\nMoving the slider encourages students to think of control as a matter of degree when comparing organisational structures."
     Location: https://myuni.adelaide.edu.au/courses/80194/pages/lesson-2-dot-6-which-organisational-structures-are-common-for-global-firms?module_item_id=2892967
   - Name: Drag and drop on FDI
@@ -100,13 +102,13 @@ Snapshot:
     Description: "Guest interviews with a local small business, discussing how the structure has adjusted over time according to their changes in strategy at different points in their internalisation journey, as well as a practice activity for students to test their understanding of structure and strategy relationships."
   - Name: "Lesson 3.4: How do you screen countries to identify target markets?"
     Link: 040_Page_module_3_global_market_opportunity_assessment_lesson_3_4_how_do_you_screen_countries_to_identify_tar.png
-    Description: "Linked the academics' simplified method of market screening  using 4 simplified questions, to a theoretical method knwon as graudal elmination.  Included several research and case study learning activities into the lesson to link the methods with real world examples, a skill to be used in the assessments for the course."
+    Description: "Linked the academics' simplified method of market screening  using 4 simplified questions, to a theoretical method known as gradual elimination.  Included several research and case study learning activities into the lesson to link the methods with real world examples, a skill to be used in the assessments for the course."
   - Name: "Lesson 4.2: What are Incoterms?"
     Link: 051_Page_module_4_exporting_lesson_4_2_what_are_incoterms_.png
     Description: "Guest interview on Incoterms, and research activity for students to understand where to find the latest terms and how they apply in the overall export process context"
   - Name: "Lesson 4.4: What are the different types of foreign intermediaries?"
     Link: 054_Page_module_4_exporting_lesson_4_4_what_are_the_different_types_of_foreign_intermediaries_.png
-    Description: "Concerted effort throughout the course to get students to research markets outside of Australia, inclduing emerging markets such as China and South Africa. Examples and case studies were also included from a variety of regions and markets throughout the course, as it was noticied that the textbook and earlier course materials tended to focus on the US and Western Europe. In this lesson, students were asked to find details on both the South African and Chinese markets, as well as understand the Japanese, Australian and US markets."
+    Description: "Concerted effort throughout the course to get students to research markets outside of Australia, including emerging markets such as China and South Africa. Examples and case studies were also included from a variety of regions and markets throughout the course, as it was noticed that the textbook and earlier course materials tended to focus on the US and Western Europe. In this lesson, students were asked to find details on both the South African and Chinese markets, as well as understand the Japanese, Australian and US markets."
   - Name: "Lesson 6.6.2: What factors do you need consider when choosing FDI locations?"
     Link: 077_Page_module_6_foreign_direct_investment_lesson_6_6_2_what_factors_do_you_need_consider_when_choosing_fdi_.png
     Description: "Practice activity for students to step through a complex stepped process, with an opportunity to practice doing these steps before their assessment. Also allows students to link earlier learning with current theory, and research into a sample market. Students then share and compare their answers and working."

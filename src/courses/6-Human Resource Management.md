@@ -85,7 +85,7 @@ Assessments:
     Type:
       - Report
     Description: >-
-      Learners prepare business report that contains targeted strategic Human
+      Learners prepare a business report that contains targeted strategic Human
       Resource Management advice for to address issues relating to leadership
       capability, remuneration and reward, and strategic workforce planning.
 Media:

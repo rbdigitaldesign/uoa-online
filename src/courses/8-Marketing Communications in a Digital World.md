@@ -96,7 +96,7 @@ Media:
     Description: Four-quadrant diagram outlining the key structure for marketing
       communication decisions.
     Location: https://myuni.adelaide.edu.au/courses/90064/pages/lesson-1-dot-2-what-is-the-marketing-communication-process?module_item_id=3222163
-  - Name: Mckinsey's "Consumer decision journey"
+  - Name: McKinsey's "Consumer decision journey"
     Type: IMG
     Link: MCDW_M7_0066_Consumer decision journey.png
     Description: "A diagram of McKinsey's consumer decision journey, showing evaluation, purchase, the experience afterwards and the loyalty loop.\n\nThe loop helps students see that communication continues after a sale."

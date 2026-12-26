@@ -92,6 +92,8 @@ Media:
   - Name: Hofstede's onion model
     Type: IFRAME
     Link: https://mediaproduction.adelaide.edu.au/oua-interactives/#/onion
+    Height: 900
+    MobileHeight: 560
     Description: "An interactive version of Hofstede's onion model of culture.\n\nRevealing the layers one at a time helps students move from visible practices to underlying values."
     Location: https://myuni.adelaide.edu.au/courses/88422/pages/lesson-4-dot-1-how-do-we-conceptualise-culture-for-international-marketing?module_item_id=3201316
   - Name: Evolution of technology

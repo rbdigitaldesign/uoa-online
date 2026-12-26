@@ -45,7 +45,7 @@ The following examples demonstrate capitalising a job title and not capitalising
 > Andrew Beatton, who is a learning designer, has been employed by the University of Adelaide since 2014. ('Learning designer' refers to a role in a generic/general sense.)
 
 > [!Example] 
-> In Module 3, you will learn about puppies. ('Module 3' is usedin the capital noun sense.)
+> In Module 3, you will learn about puppies. ('Module 3' is used in the capital noun sense.)
 
 > [!Example] 
 > In this module, you will learn about puppies. ('Module 3' is used in the standard noun sense.)
@@ -358,7 +358,7 @@ Each weekly module is expected to include the following standard pages:
 - Module welcome page (including an overview of the focus of the module, list of lessons, and important details about upcoming assessments and the weekly interactive session
 - Main lessons
 - Optional end pages: 
-  - Interactive Session pagee
+  - Interactive Session page
   - Module Summary page
 
 A module is expected to include approximately 3 to 5 lessons, though this may vary depending on the specifics of the course.
@@ -464,7 +464,7 @@ For example, insert worked/improved example below
 
 **One idea per paragraph helps learners absorb information.** People find it easier to understand content when a paragraph contains only one idea or theme. Don’t introduce a new idea in the middle or at the end of a paragraph. Start a new paragraph instead. 
 
-Introduction or summary paragraphs recap ideas covered in the content. If you are writing an introduction that identifies the key learning components on that page, then don't copy and paste the same details at the end of the page; summarise the details (differently to how those details were presented in the introduction) or or Group sentences in these paragraphs by theme – for example, to help users understand how the content is structured. 
+Introduction or summary paragraphs recap ideas covered in the content. If you are writing an introduction that identifies the key learning components on that page, then don't copy and paste the same details at the end of the page; summarise the details (differently to how those details were presented in the introduction) or Group sentences in these paragraphs by theme – for example, to help users understand how the content is structured. 
 
 Organise paragraphs under headings to help users scan the content. Order paragraphs in a logical sequence, such as: 
 - steps in a transaction 
@@ -719,7 +719,7 @@ If there is an activity around the information contained in the source, then the
 
 An easy way to think about this is if you are inputting a cue box, such as `adx-direction-read` or `adx-direction-reflect`.
 
-For example, where students are directed to read two sources, compare them, and then will use this to discuss their findings in an interactive session. The intext citation is included, with a permalink to the Course Readings to direct students to the article. The full references are added to the Reference List at the bottom.
+For example, where students are directed to read two sources, compare them, and then will use this to discuss their findings in an interactive session. The in-text citation is included, with a permalink to the Course Readings to direct students to the article. The full references are added to the Reference List at the bottom.
 
 #### External Link only
 

@@ -75,7 +75,7 @@ Assessments:
       - Discussion
     Description: >-
       Learners are asked to add to a discussion prompt each week and share their
-      experiences and perspecives with the class.
+      experiences and perspectives with the class.
   - Name: Marketing plan research and presentation
     Weighting: 45
     Type:

@@ -185,6 +185,8 @@ Media:
   - Name: Probability simulator
     Type: IFRAME
     Link: https://mediaproduction.adelaide.edu.au/alliance-interactives/#/probability
+    Height: 810
+    MobileHeight: 810
     Description: >-
       An interactive coin toss simulator. Learners toss a coin one at a time or
       simulate a hundred tosses, and watch the observed proportions of heads and

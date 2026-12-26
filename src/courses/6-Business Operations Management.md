@@ -92,7 +92,7 @@ Assessments:
       - Case Study
     Description: >-
       Leaners are asked research an existing business venture or operation. They
-      are asked to to enrich their analysis by employing several techniques to
+      are asked to enrich their analysis by employing several techniques to
       structure the problem and examine the system being considered. They are
       required to look at the broader system and the techniques and models
       employed. As a result of their investigation, they are required to make
