@@ -362,7 +362,7 @@ layout: base.njk
 
       {%- set courseSlug = item.data.CourseName | slugify -%}
       {%- set bannerFile = courseSlug + '.png' -%}
-      <li 
+      <li class="{% for program in item.data.Programs %}program-{{ program | lower }} {% endfor %}"
         style="background: url('../{% bgImageUrlShort bannerFile, 400 %}') no-repeat, var(--accent-default); background-size: cover; background-blend-mode: soft-light; background-position: 55% 30%;"
         >
         <a href="{{ item.url |url }}">
