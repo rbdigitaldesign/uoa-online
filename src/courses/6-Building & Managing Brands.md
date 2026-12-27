@@ -98,10 +98,9 @@ Assessments:
       In this report learners are asked to provide recommendations for a chosen
       brand based on the market and competitive environment.
 Media:
-  - Name: CBBE Model Explained
-    Type: ECHO
-    Link: >-
-      https://echo360.net.au/ui/player/a30e50de-d59a-42e9-8200-d6f12ab99936?secureLinkAccessDataId=f26e26a1-b4b0-4c20-afe8-bb86670cfc73&autoplay=false&automute=false
+  - Name: CBBE model explained
+    Type: YOUTUBE
+    Link: G2BoX9kwD1g
     Description: Nigel Barker expands on Keller's customer-based brand equity model.
     Location: >-
       https://myuni.adelaide.edu.au/courses/86262/pages/lesson-2-dot-1-what-are-the-components-of-customer-based-brand-equity?module_item_id=3062196

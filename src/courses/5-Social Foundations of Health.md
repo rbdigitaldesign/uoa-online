@@ -81,17 +81,18 @@ Assessments:
       initiatives. Learners must draw on their understanding of cultural competencies and analytical skills, to explore the relationships between determinants of health, community engagement and health outcomes exemplified in their chosen case study."
 Media:
   - Name: The social and cultural determinants of Indigenous health
-    Link: https://echo360.net.au/ui/player/b48b6046-b9e3-4ea8-9e38-7fdeb0d9ed31?secureLinkAccessDataId=2a7a5ec4-b684-46ff-9f3f-50a026a690f1&autoplay=false&automute=false
+    Type: YOUTUBE
+    Link: 8HcCJ75OV7Q
     Description: 'In this video, Dr Dylan Coleman will introduce you to the importance of understanding social determinants of Aboriginal and Torres Strait Islander  health in health service management, and how the cultural determinants can offer a strengths-based view and approach.'
     Location: "https://myuni.adelaide.edu.au/courses/86610/pages/lesson-10-dot-2-what-are-social-and-cultural-determinants-of-indigenous-health-in-australia?module_item_id=3053195"
   - Name: Community engagement
-    Type: ECHO
-    Link: "https://echo360.net.au/ui/player/c0953c86-a1a1-44d8-985d-633be9114432?secureLinkAccessDataId=04db4059-fb2d-4c9f-b3ef-5ef10250cf6d&autoplay=false&automute=false"
-    Description: "In this interview, Andrew Gardner will explains the importance of engaging with community, and the positive impacts it can have."
+    Type: YOUTUBE
+    Link: Eq6x5dULX4k
+    Description: "In this interview, Andrew Gardner explains the importance of engaging with community, and the positive impacts it can have."
     Location: "https://myuni.adelaide.edu.au/courses/86610/pages/lesson-8-dot-1-what-role-does-public-engagement-play-in-social-change?module_item_id=3078029"
-  - Name: Behaviour Change Models in Public Health Campaigns.
-    Type: ECHO
-    Link: "https://echo360.net.au/ui/player/7da29f06-28aa-4c02-aed0-eb092bd94179?secureLinkAccessDataId=11db8bdf-feb0-43bf-bc6b-8d30c4464311&autoplay=false&automute=false"
+  - Name: Behaviour change models in public health campaigns
+    Type: YOUTUBE
+    Link: 24FC3hRGgIw
     Description: "A video on behaviour change models used in public health campaigns, placed in the lesson on social marketing.\n\nIt helps students connect the theory of behaviour change with the design of real campaigns."
     Location: "https://myuni.adelaide.edu.au/courses/86610/pages/lesson-6-dot-3-what-is-social-marketing?module_item_id=3078016"
   - Name: Structural behavioural change continuum
@@ -102,9 +103,9 @@ Media:
     Type: IMG
     Link: SFH_M5_0043_Stages of change model.png
     Description: "Stages of Change model indicating the bidirectional approach to change - precontemplation, contemplation, preparation, action and maintenance."
-  - Name: Critical Sensibility in Practice
-    Type: ECHO
-    Link: "https://myuni.adelaide.edu.au/courses/86610/external_tools/retrieve?display=borderless&url=https%3A%2F%2Fecho360.net.au%2Flti%2F5444fea8-33ce-4784-934a-2e9f0cb5a200%3FmediaId%3D344748ed-ae98-4cb1-b383-9bab9794f650%26autoplay%3Dfalse%26automute%3Dfalse"
+  - Name: Critical sensibility in practice
+    Type: YOUTUBE
+    Link: ZjvWdjFwO2Q
     Description: In this video, Dr Shona Crabb demonstrates how to apply a critical lens in  practice.
   - Name: Breast cancer treatment timeline
     Type: H5P
